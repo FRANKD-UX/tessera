@@ -1,0 +1,7 @@
+{
+  "name": "Tessera M0 read-only probe",
+  "description": "Synthetic fixture capability checks for M0 qualification",
+  "code": "probe.js",
+  "version": 2,
+  "permissions": ["content:read", "library:read", "allow:downloads"]
+}

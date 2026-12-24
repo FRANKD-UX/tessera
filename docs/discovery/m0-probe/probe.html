@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Tessera M0 evidence</title>
+<button id="run">Run read-only probe</button>
+<button id="download" disabled>Download evidence ZIP</button>
+<pre id="result" aria-live="polite"></pre>
+<script type="module">
+  import {strToU8, zipSync} from '/fflate.js';
+  const run = document.querySelector('#run');
+  const download = document.querySelector('#download');
+  const result = document.querySelector('#result');
+  run.onclick = () => {
+    run.disabled = true;
+    download.disabled = true;
+    result.textContent = 'Reading synthetic fixture…';
+    parent.postMessage('tessera-m0-read', 'http://localhost:19001');
+  };
+  addEventListener('message', (event) => {
+    if (event.source !== parent || event.origin !== 'http://localhost:19001' || event.data?.type !== 'tessera-m0-result') return;
+    const {report, assets} = event.data;
+    result.textContent = JSON.stringify(report, null, 2);
+    run.disabled = false;
+    download.disabled = Boolean(report.fixture?.error);
+    download.onclick = () => {
+      const zip = zipSync({...assets, 'probe.json': strToU8(result.textContent)});
+      const url = URL.createObjectURL(new Blob([zip], {type:'application/zip'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'tessera-m0-probe.zip';
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+  });
+</script>

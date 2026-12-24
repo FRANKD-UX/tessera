@@ -1,0 +1,15 @@
+{
+  "name": "tessera-m0-qualification-probe",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "node serve.cjs",
+    "compare": "node compare.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "pixelmatch": "7.1.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}

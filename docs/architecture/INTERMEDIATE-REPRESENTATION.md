@@ -1,0 +1,55 @@
+# Tessera design IR v1 — M0 proposal
+
+**Status:** Proposed logical wire contract; no schema implementation at M0. Based on [specification §§4–6](../ENGINEERING-SPEC.md) and constrained by the [observed Penpot surface](../discovery/M0-CAPABILITY-MATRIX.md). API objects must be projected explicitly; raw host state is not part of the IR.
+
+## Envelope and identity
+
+```ts
+interface DesignIRv1 {
+  schemaVersion: 1;
+  sourceVersion: string; // Qualified Penpot build version, not Tessera version.
+  boards: Board[];
+  nodes: Node[];
+  components: Component[];
+  tokens: TokenLibrary;
+  assets: Asset[];
+  interactions: Interaction[];
+  diagnostics: Diagnostic[];
+}
+
+type Observed<T> =
+  | { state: 'value' | 'explicit-default' | 'source-default'; value: T }
+  | { state: 'absent' }
+  | { state: 'unavailable' | 'unsupported'; diagnosticId: string };
+```
+
+Required structural keys are always present. `absent` means the source genuinely has no value; null inside a known value is legal only where the relevant field defines it. `explicit-default` requires evidence the designer set it; `source-default` means the public API returned/resolved a default without authored provenance. `unavailable` covers permission/version/opaque metadata; `unsupported` means the feature is observed but Tessera cannot preserve it. Tessera fallbacks are compiler decisions, never authored values. Do not infer availability from truthiness (zero, empty string and `false` can be authored).
+
+Use opaque source IDs scoped by kind and the source file/page or library as appropriate. Keep an authored order where meaningful. Node parent/child links use scoped IDs; exported filenames and digests are derived later. Do not infer IDs from display names, byte offsets or array loop indices. Keep explicit responsive board mappings as validated request data in the `boards` records; no guessed breakpoints.
+
+## Records and invariants
+
+| Record | Required meaning |
+| --- | --- |
+| Board | ID, root node, page ID, viewport size, optional explicit preview order and authored-to-export mapping. Only selected/approved target boards are routable. |
+| Node | ID, type, parent and ordered children; visibility, local bounds and transform; layout, paint, text, asset and component fields when applicable. Unrecognized shape types retain identity plus a diagnostic. |
+| Geometry/layout | CSS pixels for lengths, explicit local coordinate frame and transform origin; typed 2D affine matrix when observed/derivable. Keep authored flex/grid intent, sizing, padding/gaps, track definitions, placement, margins, constraints and explicit positioning distinct from measured bounds. Do not double-apply translation by combining measured bounds and matrix. |
+| Paint/text | Ordered fills/strokes/effects, opacity, clipping/masks and gradient stops with units. Text stores original string plus ordered half-open UTF-16 ranges, paragraph properties, font identity and style fields; preserve whitespace and distinguish generated test fonts from authored fonts. Reject split surrogate boundaries and overlapping ranges or retain source text with a diagnostic when ranges are unavailable. |
+| Component | Definition/instance relation and owning library; variant family, named axes and authored values where available. Instance references include overrides identified by definition-node ID and property path, with the resolved visual subtree retained. If no direct override map is exposed, compare only where correspondence and property semantics are proven; do not infer missing identity from similar names. |
+| Token library | Qualified source token identity, set identity and order, type, authored literal or source expression/reference, theme groups, ordered set activation and observed property bindings. Preserve both authored reference and resolved literal where available. Resolve against explicit active context, detect cycles and disallow unresolved silent substitution. |
+| Asset | ID, kind, MIME, size and digest once resolved; bounded byte store keyed separately from JSON. Node uses carry crop/fit and SVG viewport semantics as applicable. Keep entitlement/redistribution outcome as a structured field. No session cookies, remote resolver credentials or arbitrary external URLs in generated output. |
+| Interaction | Source node and ordered action; discriminated trigger/action types with observed destination or anchor, overlay placement/behavior, and motion kind/direction/duration/delay/easing as applicable. Preserve a recognized source kind even when an action cannot be lowered. An unreachable or excluded target receives a diagnostic with resolution guidance. |
+| Diagnostic | Stable code and ID, severity (`info`, `warning`, `fatal`), source IDs, property path, reason, suggested resolution and whether fidelity is lost. Use stable ordering independent of promise completion; never include unrestricted raw inputs in diagnostics. |
+
+Normalize numeric units with no rounding before emission except explicitly documented rendering precision. Preserve source string values separately when conversion would be lossy. Each field family has an allowlisted discriminator and unit; unknown values should be captured only as safe bounded metadata for diagnosis.
+
+Keep full native HTML/CSS/SVG/font strings in a separate, bounded capture record keyed by board ID, generator/options, renderer and host version. They are not trusted IR fields. If qualification supports reusing a native value, parse it in the capture/normalization boundary, tie it to an unambiguous source ID and validate the resulting typed value before placing it in the IR. Native asset bytes enter the asset store through the same validation as other bytes. Record intentional use of native-derived values so failures can be traced to the relevant generator and version.
+
+## Validation and evolution
+
+1. Validate transport kind/version, byte/count/depth limits before traversal, then validate types, discriminators, finite numbers and unit/range rules.
+2. Enforce unique IDs, root/parent agreement, ordering, valid references and acyclic node and component containment. Resolve aliases in their effective theme/set context; detect cycles. Prototype navigation cycles are legal; guard against self-triggering timers/effects at runtime rather than banning authored back navigation.
+3. Distinguish broken IR references (fatal validation) from explicitly unavailable authoring data (diagnose, allow only documented partial output). Require valid byte references, bounded lengths and digests before emitting paths. Freeze or copy inputs so async jobs cannot mutate validated data.
+4. Keep host capability version distinct from IR schema and emitter/template versions. Reject unknown major schemas with an actionable error; use explicit migrations and fixtures if previous stored captures become a supported input. Exclude time, device paths and credentials from the stable export contract.
+
+This contract is an M0 review artifact. M1 must prove the serializer and validator with real synthetic-board captures before claiming per-field support.
