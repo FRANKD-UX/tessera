@@ -1,15 +1,15 @@
 # Project status
 
-**Current milestone:** M2.1 — typography fidelity follow-up, at the M2 stakeholder acceptance gate.
+**Current milestone:** M3.1 — general raster assets, at stakeholder acceptance.
 
 | Milestone | Status |
 |---|---|
 | M0 — Discovery and architecture | Accepted as discovery; see [M0 acceptance](handoffs/M0-ACCEPTANCE.md) for scope and limitations. |
 | M1 — Plugin and intermediate representation | [Accepted within the qualified capture scope](handoffs/M1-ACCEPTANCE.md). |
-| M2 — Runnable React export | Earlier [M2 evidence](handoffs/M2-STAKEHOLDER-REVIEW.md) preserved. The [M2.1 requalification](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) verifies both Fieldnotes and the original M2 fixture; acceptance remains pending. |
-| M3 — Design fidelity | Planned |
+| M2 / M2.1 — Runnable React export and typography follow-up | [Accepted](handoffs/M2-ACCEPTANCE.md) within the qualified scope. Earlier [M2](handoffs/M2-STAKEHOLDER-REVIEW.md) and [M2.1](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) evidence preserved. |
+| M3 — Design fidelity | M3.1 implemented and at [stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md). M3.2–M3.6 remain gated. |
 | M4 — Layout and behavior | Planned |
 | M5 — Hardening | Planned |
 | M6 — Packaged qualification | Planned |
 
-M2 exports editable React/TypeScript/CSS from one qualified board with source-linked diagnostics and a local font and image where verified. It does not qualify component fidelity, responsive layout, or prototype execution. M3 and M4 require separate stakeholder approval. The prior evidence is preserved. Follow the [engineering specification](ENGINEERING-SPEC.md) for acceptance gates.
+M3.1 adds permission-aware local PNG/JPEG packaging for one supported board. Generic crop metadata, advanced typography, vector paints, components, tokens, responsive layout and prototype replay are outside this result. Stop before M3.2. Follow the [engineering specification](ENGINEERING-SPEC.md) for acceptance gates.

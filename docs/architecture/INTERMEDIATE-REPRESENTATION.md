@@ -69,3 +69,9 @@ The captured asset `rights: 'unconfirmed'` remains intact. Redistribution approv
 ## M2.1 baseline metadata
 
 `sourceRenderer` and `text.value.layoutBounds` are additive and optional on IR v1. The adapter records the active renderer from the public file features and copies Penpot's public `Text.textBounds` position-data bounds when the simple text style was captured. These bounds are distinct from the editable layer's geometry and are used to verify a single laid-out line, not to replace the layer box. For untransformed Penpot 2.20.0 WebGL text in the qualified bundled regular face, the compiler derives a baseline from font metrics and authored line height. Legacy IR keeps browser positioning; an unverified WebGL line uses the same fallback and receives a diagnostic. See the [typography fidelity report](../handoffs/M2.1-TYPOGRAPHY-FIDELITY.md).
+
+## M3.1 asset additions
+
+IR v1 retains legacy PNG records and also accepts `image/jpeg` and an optional `displayName` for image review. The adapter records the original bytes' digest, format, intrinsic dimensions and `rights: 'unconfirmed'`. The iframe message protocol is v2: the opt-in capture flag is now `options.images`. The UI validates attachments and browser-decodes normalized candidates before preflight. An asset that fails decode remains in the captured graph so affected fills receive missing-byte diagnostics rather than being silently removed.
+
+Export decisions are separate from IR observations. Each original digest needs explicit ownership or redistribution attestation. The packaged filename is derived from the normalized bytes, not the authored name or source ID. The manifest records packaged digests, original source IDs and digests, user attestations and whether known non-rendering metadata was removed. Generic crop metadata stays unavailable and aspect-mismatched or otherwise unsupported placements are diagnosed. See the [asset fidelity report](../handoffs/M3.1-ASSET-FIDELITY.md).

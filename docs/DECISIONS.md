@@ -33,7 +33,7 @@ Acceptance is scoped to discovery and architecture; no production export, broade
 
 Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDER-REVIEW.md). The [M1 acceptance record](handoffs/M1-ACCEPTANCE.md) authorizes M2.
 
-## M2 implementation decisions — pending stakeholder acceptance
+## M2 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -42,4 +42,14 @@ Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDE
 | **M2-03 — Preflight and deterministic ZIP** | Keep compilation pure and qualify bytes in the exporter. Use a pinned standalone template and lockfile, deterministic naming and ZIP order/time, and source-linked diagnostics. Block fatal findings and require an explicit acknowledgment for a partial capture before packaging it. Browser download is the only additional manifest permission. |
 | **M2-04 — Independent visual check** | Compare the actual downloaded project in development and production modes to Penpot's own 1× board render. Verify pixel difference, geometry, loaded local assets and zero off-origin browser requests. |
 
-The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md) records the evidence and remaining limitations. M3 and M4 remain gated.
+The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md), [typography follow-up](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) and [acceptance record](handoffs/M2-ACCEPTANCE.md) record the evidence and scope. Only M3.1 is authorized.
+
+## M3.1 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M3.1-01 — Bounded raster read and export** | Capture opt-in original PNG/JPEG bytes through Penpot's public `ImageData.data()`, checking format, dimensions, structural integrity and byte limits. Validate transport digest and normalized browser decode; diagnose unusable images. Raw URLs do not enter compilation. |
+| **M3.1-02 — Consent and deduplication** | The original authoring record stays `unconfirmed`. Preflight requires explicit ownership or redistribution attestation for each captured source digest. Normalize known non-rendering metadata, then deduplicate packaged bytes and name files by their packaged SHA-256 and verified extension. Changing consent invalidates the pending ZIP and partial-output acknowledgment. |
+| **M3.1-03 — Geometry limit** | Preserve natural and proportionally scaled rectangular fills with full aspect and 100% fill opacity. Penpot does not expose general crop metadata; incompatible geometry is omitted with a source-linked warning. The browser gets local image resources with no Penpot connection. |
+
+See the [M3.1 stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md). M3.2 and M4 remain gated.
