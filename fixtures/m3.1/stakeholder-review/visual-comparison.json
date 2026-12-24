@@ -1,0 +1,650 @@
+{
+  "width": 880,
+  "height": 620,
+  "threshold": 0.1,
+  "includeAA": true,
+  "differingPixels": 2809,
+  "differingPercent": 0.5148460410557185,
+  "maxGeometryDeviationCssPx": 1.1368683772161603e-13,
+  "pixelGatePercent": 1,
+  "geometryGateCssPx": 2,
+  "fontLoaded": true,
+  "images": [
+    [
+      808,
+      260
+    ],
+    [
+      248,
+      130
+    ],
+    [
+      248,
+      120
+    ],
+    [
+      248,
+      140
+    ]
+  ],
+  "geometry": [
+    {
+      "name": "Board",
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 880,
+        "height": 620
+      },
+      "actual": {
+        "x": 0,
+        "y": 0,
+        "width": 880,
+        "height": 620
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "hero",
+      "expected": {
+        "x": 36,
+        "y": 72,
+        "width": 808,
+        "height": 260
+      },
+      "actual": {
+        "x": 36,
+        "y": 72,
+        "width": 808,
+        "height": 260
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "braies",
+      "expected": {
+        "x": 36,
+        "y": 389,
+        "width": 248,
+        "height": 130
+      },
+      "actual": {
+        "x": 36,
+        "y": 389,
+        "width": 248,
+        "height": 130
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "gardena",
+      "expected": {
+        "x": 596,
+        "y": 389,
+        "width": 248,
+        "height": 120
+      },
+      "actual": {
+        "x": 596,
+        "y": 389,
+        "width": 248,
+        "height": 120
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 36,
+        "y": 28,
+        "width": 1,
+        "height": 9
+      },
+      "actual": {
+        "x": 36,
+        "y": 28,
+        "width": 1,
+        "height": 9
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 36,
+        "y": 58,
+        "width": 808,
+        "height": 2
+      },
+      "actual": {
+        "x": 36,
+        "y": 58,
+        "width": 808,
+        "height": 2
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 56,
+        "y": 97,
+        "width": 354,
+        "height": 213
+      },
+      "actual": {
+        "x": 56,
+        "y": 97,
+        "width": 354,
+        "height": 213
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 73,
+        "y": 246,
+        "width": 160,
+        "height": 35
+      },
+      "actual": {
+        "x": 73,
+        "y": 246,
+        "width": 160,
+        "height": 35
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 728,
+        "y": 18,
+        "width": 116,
+        "height": 40
+      },
+      "actual": {
+        "x": 728,
+        "y": 18,
+        "width": 116,
+        "height": 40
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 36,
+        "y": 574,
+        "width": 807.9999999999999,
+        "height": 2
+      },
+      "actual": {
+        "x": 36,
+        "y": 574,
+        "width": 808,
+        "height": 2
+      },
+      "maxDeviationCssPx": 1.1368683772161603e-13
+    },
+    {
+      "name": "ALTO",
+      "expected": {
+        "x": 54,
+        "y": 18,
+        "width": 150,
+        "height": 40
+      },
+      "actual": {
+        "x": 54,
+        "y": 18,
+        "width": 150,
+        "height": 40
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ALPINE TRAVEL",
+      "expected": {
+        "x": 124,
+        "y": 28,
+        "width": 130,
+        "height": 30
+      },
+      "actual": {
+        "x": 124,
+        "y": 28,
+        "width": 130,
+        "height": 30
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "THE JOURNEY",
+      "expected": {
+        "x": 393,
+        "y": 23,
+        "width": 95,
+        "height": 20
+      },
+      "actual": {
+        "x": 393,
+        "y": 23,
+        "width": 95,
+        "height": 20
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "DESTINATIONS",
+      "expected": {
+        "x": 501,
+        "y": 23,
+        "width": 111,
+        "height": 20
+      },
+      "actual": {
+        "x": 501,
+        "y": 23,
+        "width": 111,
+        "height": 20
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "TRAVEL NOTES",
+      "expected": {
+        "x": 616,
+        "y": 23,
+        "width": 104,
+        "height": 20
+      },
+      "actual": {
+        "x": 616,
+        "y": 23,
+        "width": 104,
+        "height": 20
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "PLAN YOUR TRIP",
+      "expected": {
+        "x": 744,
+        "y": 24,
+        "width": 100,
+        "height": 19
+      },
+      "actual": {
+        "x": 744,
+        "y": 24,
+        "width": 100,
+        "height": 19
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ITALY  /  ALPINE ESCAPES",
+      "expected": {
+        "x": 73,
+        "y": 113,
+        "width": 306,
+        "height": 25
+      },
+      "actual": {
+        "x": 73,
+        "y": 113,
+        "width": 306,
+        "height": 25
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The high road.",
+      "expected": {
+        "x": 70.99999999999997,
+        "y": 139,
+        "width": 339,
+        "height": 65
+      },
+      "actual": {
+        "x": 71,
+        "y": 139,
+        "width": 339,
+        "height": 65
+      },
+      "maxDeviationCssPx": 2.842170943040401e-14
+    },
+    {
+      "name": "A slower way through the Dolomites.",
+      "expected": {
+        "x": 73,
+        "y": 211,
+        "width": 320,
+        "height": 35
+      },
+      "actual": {
+        "x": 73,
+        "y": 211,
+        "width": 320,
+        "height": 35
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "EXPLORE THE ROUTE",
+      "expected": {
+        "x": 87,
+        "y": 253,
+        "width": 139,
+        "height": 28
+      },
+      "actual": {
+        "x": 87,
+        "y": 253,
+        "width": 139,
+        "height": 28
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The Dolomites, three ways",
+      "expected": {
+        "x": 36,
+        "y": 341,
+        "width": 528,
+        "height": 48
+      },
+      "actual": {
+        "x": 36,
+        "y": 341,
+        "width": 528,
+        "height": 48
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD GUIDE  /  03",
+      "expected": {
+        "x": 727,
+        "y": 352,
+        "width": 117,
+        "height": 24
+      },
+      "actual": {
+        "x": 727,
+        "y": 352,
+        "width": 117,
+        "height": 24
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Lago di Braies",
+      "expected": {
+        "x": 36,
+        "y": 525,
+        "width": 248,
+        "height": 30
+      },
+      "actual": {
+        "x": 36,
+        "y": 525,
+        "width": 248,
+        "height": 30
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Still water and first light.",
+      "expected": {
+        "x": 36,
+        "y": 553,
+        "width": 248,
+        "height": 21
+      },
+      "actual": {
+        "x": 36,
+        "y": 553,
+        "width": 248,
+        "height": 21
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Tre Cime",
+      "expected": {
+        "x": 316,
+        "y": 535,
+        "width": 241,
+        "height": 29
+      },
+      "actual": {
+        "x": 316,
+        "y": 535,
+        "width": 241,
+        "height": 29
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Three peaks. One defining walk.",
+      "expected": {
+        "x": 316,
+        "y": 559,
+        "width": 248,
+        "height": 17
+      },
+      "actual": {
+        "x": 316,
+        "y": 559,
+        "width": 248,
+        "height": 17
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Val Gardena",
+      "expected": {
+        "x": 596,
+        "y": 515,
+        "width": 248,
+        "height": 35
+      },
+      "actual": {
+        "x": 596,
+        "y": 515,
+        "width": 248,
+        "height": 35
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Meadow trails into the valley.",
+      "expected": {
+        "x": 596,
+        "y": 545,
+        "width": 248,
+        "height": 23
+      },
+      "actual": {
+        "x": 596,
+        "y": 545,
+        "width": 248,
+        "height": 23
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Photographs: Mona Hassan Abo-Abda, Walter799, Daniele Bonaldo, Dmitry A. Mottl",
+      "expected": {
+        "x": 36.00000000000003,
+        "y": 585,
+        "width": 600,
+        "height": 18
+      },
+      "actual": {
+        "x": 36,
+        "y": 585,
+        "width": 600,
+        "height": 18
+      },
+      "maxDeviationCssPx": 2.842170943040401e-14
+    },
+    {
+      "name": "CC BY-SA 3.0 / 4.0",
+      "expected": {
+        "x": 731,
+        "y": 585,
+        "width": 113.00000000000011,
+        "height": 18
+      },
+      "actual": {
+        "x": 731,
+        "y": 585,
+        "width": 113,
+        "height": 18
+      },
+      "maxDeviationCssPx": 1.1368683772161603e-13
+    },
+    {
+      "name": "tre-cime-clean",
+      "expected": {
+        "x": 316,
+        "y": 389,
+        "width": 248,
+        "height": 140
+      },
+      "actual": {
+        "x": 316,
+        "y": 389,
+        "width": 248,
+        "height": 140
+      },
+      "maxDeviationCssPx": 0
+    }
+  ],
+  "baselines": [
+    {
+      "name": "ALTO",
+      "expected": 40,
+      "actual": 40,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ALPINE TRAVEL",
+      "expected": 38,
+      "actual": 38,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "THE JOURNEY",
+      "expected": 36,
+      "actual": 36,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "DESTINATIONS",
+      "expected": 36,
+      "actual": 36,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "TRAVEL NOTES",
+      "expected": 36,
+      "actual": 36,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "PLAN YOUR TRIP",
+      "expected": 36,
+      "actual": 36,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ITALY  /  ALPINE ESCAPES",
+      "expected": 125,
+      "actual": 125,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The high road.",
+      "expected": 185,
+      "actual": 185,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "A slower way through the Dolomites.",
+      "expected": 227,
+      "actual": 227,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "EXPLORE THE ROUTE",
+      "expected": 266,
+      "actual": 266,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The Dolomites, three ways",
+      "expected": 367,
+      "actual": 367,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD GUIDE  /  03",
+      "expected": 365,
+      "actual": 365,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Lago di Braies",
+      "expected": 546,
+      "actual": 546,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Still water and first light.",
+      "expected": 566,
+      "actual": 566,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Tre Cime",
+      "expected": 555,
+      "actual": 555,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Three peaks. One defining walk.",
+      "expected": 571,
+      "actual": 571,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Val Gardena",
+      "expected": 536,
+      "actual": 536,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Meadow trails into the valley.",
+      "expected": 558,
+      "actual": 558,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Photographs: Mona Hassan Abo-Abda, Walter799, Daniele Bonaldo, Dmitry A. Mottl",
+      "expected": 595,
+      "actual": 595,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "CC BY-SA 3.0 / 4.0",
+      "expected": 595,
+      "actual": 595,
+      "maxDeviationCssPx": 0
+    }
+  ]
+}
