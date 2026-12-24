@@ -1,5 +1,4 @@
-import { sha256 } from '@noble/hashes/sha2.js';
-import { bytesToHex } from '@noble/hashes/utils.js';
+import { digest, imageForPackaging, inspectImage } from '@tessera/assets';
 import { compilerVersion, compile, fontFile } from '@tessera/compiler';
 import type { LocalImage } from '@tessera/compiler';
 import { limits, parseIR } from '@tessera/ir';
@@ -17,6 +16,7 @@ import viteConfig from '../template/vite.config.ts?raw';
 
 type FileData = string | Uint8Array;
 export type Attachment = { id: string; data: Uint8Array };
+export type ImagePermission = 'owned' | 'redistribution-permitted';
 export type PreparedExport = {
   files: ReadonlyMap<string, FileData>;
   diagnostics: Diagnostic[];
@@ -24,9 +24,7 @@ export type PreparedExport = {
   blocked: boolean;
 };
 
-const imageDigest = 'e8eec0d4fd5e30636177b752c42f0809c112f3dea487abb6e805dcdf6b14f229';
 const fontDigest = '9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2';
-const hash = (data: Uint8Array) => bytesToHex(sha256(data));
 const json = (data: unknown) => `${JSON.stringify(data, null, 2)}\n`;
 const sortByKey = ([a]: readonly [string, unknown], [b]: readonly [string, unknown]) => a < b ? -1 : a > b ? 1 : 0;
 
@@ -35,25 +33,40 @@ function readFont(): Uint8Array<ArrayBuffer> {
   const split = fontData.indexOf(prefix);
   if (split < 0) throw new Error('The qualified local font could not be read.');
   const bytes = Uint8Array.from(atob(fontData.slice(split + prefix.length)), character => character.charCodeAt(0));
-  if (hash(bytes) !== fontDigest) throw new Error('The qualified local font does not match its published checksum.');
+  if (digest(bytes) !== fontDigest) throw new Error('The qualified local font does not match its published checksum.');
   return bytes;
 }
 
 /** Qualify captured assets and build the complete file plan before asking for acknowledgment. */
-export function prepareExport(irJson: string, attachments: readonly Attachment[]): PreparedExport {
+export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map()): PreparedExport {
   const result = parseIR(irJson);
   if (!result.ok) throw new Error(result.issue);
   const ir = result.ir;
   const byId = new Map(attachments.map(attachment => [attachment.id, attachment.data]));
+  if (byId.size !== attachments.length) throw new Error('Duplicate image attachments.');
   const images = new Map<string, LocalImage>();
-  const imageBytes = new Map<string, Uint8Array>();
+  const packaged = new Map<string, {
+    bytes: Uint8Array; sha256: string; mime: string; width: number; height: number;
+    sources: { assetId: string; sha256: string; permission: ImagePermission; metadataRemoved: boolean }[];
+  }>();
   for (const asset of ir.assets) {
     const bytes = byId.get(asset.id);
-    if (asset.digest !== imageDigest || asset.width !== 16 || asset.height !== 16 ||
-        asset.size !== 100 || !bytes || bytes.byteLength !== asset.size || hash(bytes) !== asset.digest) continue;
-    const file = `image-${asset.digest}.png`;
-    images.set(asset.id, { file, width: asset.width, height: asset.height });
-    imageBytes.set(file, Uint8Array.from(bytes));
+    if (!bytes) { images.set(asset.id, { issue: 'missing' }); continue; }
+    const info = bytes.byteLength === asset.size && digest(bytes) === asset.digest && inspectImage(bytes);
+    if (!info || info.mime !== asset.mime || info.width !== asset.width || info.height !== asset.height) {
+      images.set(asset.id, { issue: 'invalid' }); continue;
+    }
+    const permission = permissions.get(asset.digest);
+    if (permission !== 'owned' && permission !== 'redistribution-permitted') {
+      images.set(asset.id, { issue: 'not-approved' }); continue;
+    }
+    const clean = imageForPackaging(bytes, info);
+    const sha256 = digest(clean);
+    const file = `image-${sha256}.${info.mime === 'image/png' ? 'png' : 'jpg'}`;
+    const entry = packaged.get(file) ?? { bytes: clean, sha256, mime: info.mime, width: info.width, height: info.height, sources: [] };
+    entry.sources.push({ assetId: asset.id, sha256: asset.digest, permission, metadataRemoved: info.remove.length > 0 });
+    packaged.set(file, entry);
+    images.set(asset.id, { file, width: info.width, height: info.height });
   }
 
   const plan = compile(ir, images);
@@ -71,11 +84,13 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   const includedAssets = [];
   for (const file of plan.images) {
     const path = `src/assets/${file}`;
-    files.set(path, imageBytes.get(file)!);
-    includedAssets.push({ path, sha256: imageDigest, rights: 'Original Tessera synthetic solid-color swatch', notice: 'licenses/fixture-image.txt' });
+    const { bytes, sources, ...metadata } = packaged.get(file)!;
+    files.set(path, bytes);
+    includedAssets.push({ path, ...metadata, sources: [...sources].sort((a,b) => a.assetId < b.assetId ? -1 : a.assetId > b.assetId ? 1 : 0),
+      rights: 'User-confirmed image permissions', notice: 'licenses/image-permissions.txt' });
   }
   if (plan.images.length) {
-    files.set('licenses/fixture-image.txt', 'Original 16×16 solid red swatch created for the Tessera synthetic fixture. It contains no third-party material and may be copied and redistributed with the fixture.\n');
+    files.set('licenses/image-permissions.txt', 'Image inclusion decisions are recorded by source SHA-256 in export-manifest.json.\nThe exporter confirmed the bytes and recorded the user’s ownership or redistribution attestation. This is not independent proof or a license grant. Supply any required attribution or asset license notices before redistribution.\n');
   }
   if (plan.usesFont) {
     const path = `src/assets/${fontFile}`;
@@ -87,7 +102,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
     boards: ir.boards, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
     features: ['single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
-      ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['verified local PNG'] : [])],
+      ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['permission-confirmed local raster images'] : [])],
     assets: includedAssets,
     warnings: diagnostics.filter(diagnostic => diagnostic.severity === 'warning').map(diagnostic => diagnostic.code),
   }));

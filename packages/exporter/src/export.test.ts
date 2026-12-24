@@ -1,13 +1,16 @@
 import { readFileSync } from 'node:fs';
 import { strFromU8, unzipSync } from 'fflate';
 import { describe, expect, it } from 'vitest';
+import { assetId, nodeId } from '@tessera/ir';
 import type { DesignIR } from '@tessera/ir';
 import { buildZip, prepareExport } from './index';
+import type { ImagePermission } from './index';
 
 const captured = JSON.parse(readFileSync(new URL('../../../fixtures/m1/evidence/selected-boards.ir.json', import.meta.url), 'utf8')) as DesignIR;
 const png = Uint8Array.from(readFileSync(new URL('../../../fixtures/m1/source-image.png', import.meta.url)));
 const originalAsset = captured.assets[0]!;
 const attachment = { id: originalAsset.id, data: png };
+const owned = new Map<string, ImagePermission>([[originalAsset.digest, 'owned']]);
 
 function selectBoard(index: number): DesignIR {
   const ir = structuredClone(captured);
@@ -26,7 +29,7 @@ function selectBoard(index: number): DesignIR {
 describe('editable source and project ZIP', () => {
   it('lowers measured geometry to CSS and includes the qualified PNG with source mappings', () => {
     const ir = selectBoard(1);
-    const prepared = prepareExport(JSON.stringify(ir), [attachment]);
+    const prepared = prepareExport(JSON.stringify(ir), [attachment], owned);
     expect(prepared.blocked).toBe(false);
     expect(prepared.partial).toBe(true);
     expect(() => buildZip(prepared, false)).toThrow('Acknowledge');
@@ -41,19 +44,51 @@ describe('editable source and project ZIP', () => {
     expect(manifest.sourceMap[ir.boards[0]!.id]).toMatch(/^src\/pages\/[a-z0-9_-]+\.tsx$/);
     expect(manifest.assets[0]).toMatchObject({ path, sha256: originalAsset.digest });
     expect(entries['package-lock.json']).toBeDefined();
-    expect(entries['licenses/fixture-image.txt']).toBeDefined();
-    expect(buildZip(prepareExport(JSON.stringify(ir), [attachment]), true)).toEqual(buildZip(prepared, true));
+    expect(entries['licenses/image-permissions.txt']).toBeDefined();
+    expect(manifest.assets[0].sources).toEqual([{ assetId: originalAsset.id, sha256: originalAsset.digest, permission: 'owned', metadataRemoved: false }]);
+    expect(buildZip(prepareExport(JSON.stringify(ir), [attachment], owned), true)).toEqual(buildZip(prepared, true));
   });
 
   it('does not package an image with missing, changed or unverified bytes', () => {
     const ir = selectBoard(1);
     const altered = Uint8Array.from(png);
     altered[altered.length - 1] = 0;
-    for (const input of [[], [{ id: originalAsset.id, data: altered }]]) {
-      const plan = prepareExport(JSON.stringify(ir), input);
+    const encoded = JSON.stringify(ir);
+    const inputs = [
+      { plan: prepareExport(encoded, [], owned), code: 'IMAGE_BYTES_MISSING' },
+      { plan: prepareExport(encoded, [{ id: originalAsset.id, data: altered }], owned), code: 'IMAGE_BYTES_INVALID' },
+      { plan: prepareExport(encoded, [attachment]), code: 'IMAGE_NOT_APPROVED' },
+    ];
+    for (const { plan, code } of inputs) {
       expect([...plan.files.keys()].some(path => path.endsWith('.png'))).toBe(false);
-      expect(plan.diagnostics).toContainEqual(expect.objectContaining({ code: 'IMAGE_RIGHTS_OR_BYTES' }));
+      expect(plan.diagnostics).toContainEqual(expect.objectContaining({ code }));
     }
+  });
+
+  it('shares packaged bytes across distinct media IDs and same-aspect placements', () => {
+    const ir = selectBoard(1);
+    const alias = { ...originalAsset, id: assetId(ir.source.fileId, 'duplicate'), sourceId: 'duplicate', displayName: '../../do-not-use' };
+    ir.assets.push(alias);
+    const imageNode = ir.nodes.find(node => 'value' in node.paint.fills &&
+      node.paint.fills.value.some(fill => 'value' in fill && fill.value.kind === 'image'))!;
+    const duplicate = structuredClone(imageNode);
+    duplicate.id = nodeId(ir.source, 'second-image');
+    duplicate.sourceId = 'second-image';
+    duplicate.sourceIndex = 12;
+    duplicate.geometry.pageBounds.width = duplicate.geometry.pageBounds.height = 32;
+    const remapped = JSON.parse(JSON.stringify(duplicate).replaceAll(imageNode.id, duplicate.id).replaceAll(originalAsset.id, alias.id));
+    ir.nodes.push(remapped);
+    ir.nodes[0]!.children.push(duplicate.id);
+    for (const diag of ir.diagnostics.filter(item => item.sourceIds.includes(imageNode.id))) {
+      ir.diagnostics.push({ ...diag, id: diag.id.replace(imageNode.id, duplicate.id), sourceIds: [duplicate.id] });
+    }
+    const plan = prepareExport(JSON.stringify(ir), [attachment, { id: alias.id, data: png }], owned);
+    const files = [...plan.files.keys()].filter(path => path.endsWith('.png'));
+    expect(files).toEqual([`src/assets/image-${originalAsset.digest}.png`]);
+    expect(plan.files.get('src/components/layers.tsx')?.toString().match(/<img /g)).toHaveLength(2);
+    const manifest = JSON.parse(String(plan.files.get('export-manifest.json')));
+    expect(manifest.assets[0].sources).toHaveLength(2);
+    expect(JSON.stringify(manifest)).not.toContain(alias.displayName);
   });
 
   it('preserves text data as escaped JSX and bundles the regular font with its license', () => {

@@ -1,0 +1,8 @@
+{
+  "name": "@tessera/assets",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": { "@noble/hashes": "2.5.1" }
+}

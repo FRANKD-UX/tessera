@@ -8,8 +8,8 @@
     "preview": "vite preview --host 127.0.0.1 --port 19003 --strictPort"
   },
   "dependencies": {
-    "@noble/hashes": "2.5.1",
-    "@tessera/exporter": "0.2.0",
+    "@tessera/assets": "0.3.1",
+    "@tessera/exporter": "0.3.1",
     "@tessera/ir": "0.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",

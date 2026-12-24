@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import type { Penpot } from '@penpot/plugin-types';
 import { limits, nodeId, parseIR } from '@tessera/ir';
@@ -10,10 +11,10 @@ import type { CaptureRequest, Response } from '../protocol';
 import { validateResult } from '../ui/result';
 
 const source = { fileId: 'fixture-file', pageId: 'fixture-page' };
-const png = Uint8Array.from(Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M/wHwAF/gL+dYVJvgAAAABJRU5ErkJggg==', 'base64'));
+const png = Uint8Array.from(readFileSync(new URL('../../../../fixtures/m1/source-image.png', import.meta.url)));
 const request: CaptureRequest = {
-  version: 1, kind: 'capture', jobId: 'test-job', scope: source,
-  ids: ['board-a'], options: { png: true, native: false },
+  version: 2, kind: 'capture', jobId: 'test-job', scope: source,
+  ids: ['board-a'], options: { images: true, native: false },
 };
 
 type FixtureShape = ReturnType<typeof shape> & { parent?: FixtureShape; children?: FixtureShape[] };
@@ -28,7 +29,7 @@ function shape(id: string, type: string, sourceIndex = 0, fills: unknown[] = [])
 
 function fixture(data = async () => png) {
   const parent: FixtureShape = shape('page-root', 'board');
-  const image = { id: 'png', mtype: 'image/png', width: 1, height: 1, data };
+  const image = { id: 'png', mtype: 'image/png', width: 16, height: 16, data };
   const first: FixtureShape = shape('board-a', 'board');
   const second: FixtureShape = shape('board-b', 'board', 1, [{ fillColor: '#000000' }]);
   const firstChild: FixtureShape = shape('child-z', 'rectangle', 1, [{ fillImage: image, fillOpacity: 0 }]);
@@ -142,29 +143,29 @@ describe('scoped capture and IR validation', () => {
   it('captures PNG only when requested and verifies binary integrity on receipt', async () => {
     const read = vi.fn(async () => png);
     const sample = fixture(read);
-    const noPng = await run(sample, { ...request, options: { native: false, png: false } });
+    const noPng = await run(sample, { ...request, options: { native: false, images: false } });
     expect(read).not.toHaveBeenCalled();
-    expect(parse(noPng.irJson).diagnostics.some(item => item.code === 'PNG_NOT_REQUESTED')).toBe(true);
+    expect(parse(noPng.irJson).diagnostics.some(item => item.code === 'IMAGE_NOT_REQUESTED')).toBe(true);
     const captured = await run(sample);
     expect(read).toHaveBeenCalledTimes(1);
     const asset = parse(captured.irJson).assets[0];
-    expect(asset).toMatchObject({ mime: 'image/png', size: png.byteLength, width: 1, height: 1, rights: 'unconfirmed' });
+    expect(asset).toMatchObject({ mime: 'image/png', size: png.byteLength, width: 16, height: 16, rights: 'unconfirmed' });
     const data = Uint8Array.from(png);
     data[data.length - 1] = 1;
     expect(() => validateResult({ ...captured, bytes: [{ id: asset!.id, data }] }, request)).toThrow('digest');
     const bad = await run(fixture(async () => new Uint8Array(50)));
     expect(bad.bytes).toEqual([]);
-    expect(parse(bad.irJson).diagnostics.some(item => item.code === 'PNG_INVALID')).toBe(true);
+    expect(parse(bad.irJson).diagnostics.some(item => item.code === 'IMAGE_INVALID')).toBe(true);
   });
 });
 
 describe('validated bridge and job lifecycle', () => {
   it('rejects bad versions, duplicate IDs, invalid origins and unrelated sources', () => {
-    expect(readRequest({ ...request, version: 2 })).toBeNull();
+    expect(readRequest({ ...request, version: 1 })).toBeNull();
     expect(readRequest({ ...request, ids: ['board-a', 'board-a'] })).toBeNull();
-    expect(readRequest({ ...request, options: { png: true, native: false, folder: '/tmp' } })).toBeNull();
+    expect(readRequest({ ...request, options: { images: true, native: false, folder: '/tmp' } })).toBeNull();
     const parent = {} as Window;
-    const event = { source: parent, origin: 'http://localhost:19001', data: { version: 1, kind: 'protocol-error' } } as MessageEvent;
+    const event = { source: parent, origin: 'http://localhost:19001', data: { version: 2, kind: 'protocol-error' } } as MessageEvent;
     expect(readResponse(event, {} as Window, event.origin)).toBeNull();
     expect(readResponse(event, parent, 'http://localhost:19004')).toBeNull();
     expect(readResponse(event, parent, event.origin)?.kind).toBe('protocol-error');
@@ -188,7 +189,7 @@ describe('validated bridge and job lifecycle', () => {
     const receive = connectHost(test.host, message => published.push(message));
     receive(request);
     await vi.waitFor(() => expect(read).toHaveBeenCalledOnce());
-    receive({ version: 1, kind: 'cancel', jobId: request.jobId });
+    receive({ version: 2, kind: 'cancel', jobId: request.jobId });
     await vi.waitFor(() => expect(published).toContainEqual(expect.objectContaining({ kind: 'cancelled' })));
     complete(png);
     expect(published.some(item => item.kind === 'result')).toBe(false);

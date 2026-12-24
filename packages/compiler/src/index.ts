@@ -1,10 +1,10 @@
 import type { DesignIR, Diagnostic, Node } from '@tessera/ir';
 import { singleLineBaseline } from './typography';
 
-export const compilerVersion = '0.2.1';
+export const compilerVersion = '0.3.1';
 export const fontFile = 'sourcesanspro-regular.woff';
 
-export type LocalImage = { file: string; width: number; height: number };
+export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
   files: Record<string, string>;
   sourceMap: Record<string, string>;
@@ -49,18 +49,30 @@ function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<str
     return undefined;
   }
   const id = observation(fill.asset);
-  if (!id) return undefined; // Missing bytes have a source-linked capture diagnostic.
+  if (!id) {
+    if (fill.asset.state === 'absent') report(node.id, 'IMAGE_BYTES_MISSING', 'paint.fills.0.asset', 'No captured asset is associated with this image fill. Its paint was omitted.', 'Recapture the image or review the partial export.');
+    return undefined;
+  }
   const image = images.get(id);
-  if (!image || !/^image-[a-f0-9]{64}\.png$/.test(image.file)) {
-    report(node.id, 'IMAGE_RIGHTS_OR_BYTES', 'paint.fills.0.asset', 'The image has no verified redistribution entry or usable PNG bytes. Its paint was omitted.', 'Use the verified synthetic PNG or accept an export without this image.');
+  if (!image || 'issue' in image) {
+    const issue = image?.issue ?? 'missing';
+    const findings = {
+      missing: ['IMAGE_BYTES_MISSING', 'Usable image bytes are missing or the browser could not decode them.', 'Recapture a readable PNG or JPEG.'],
+      invalid: ['IMAGE_BYTES_INVALID', 'The image attachment does not match its captured integrity or format.', 'Recapture the board and supply a valid image.'],
+      'not-approved': ['IMAGE_NOT_APPROVED', 'Redistribution was not approved for this image.', 'Confirm ownership or redistribution permission, or omit the image.'],
+    } as const;
+    const [code, reason, resolution] = findings[issue];
+    report(node.id, code, 'paint.fills.0.asset', `${reason} Its paint was omitted.`, resolution);
     return undefined;
   }
   const { width, height } = node.geometry.pageBounds;
   if ((node.type !== 'rectangle' && node.type !== 'image') ||
-      width !== image.width || height !== image.height || opacity !== 1 || observation(fill.crop)) {
-    report(node.id, 'IMAGE_GEOMETRY', 'paint.fills.0', 'M2 only packages a single opaque, native-size PNG on a rectangular layer. This paint was omitted.', 'Use an opaque PNG at its natural size without crop metadata.');
+      width <= 0 || height <= 0 || Math.abs(height - width * image.height / image.width) > 0.01 || opacity !== 1 ||
+      (fill.crop.state !== 'absent' && fill.crop.state !== 'unavailable')) {
+    report(node.id, 'IMAGE_GEOMETRY', 'paint.fills.0', 'This image fit, crop, opacity or shape is outside the supported same-aspect rectangular case. Its paint was omitted.', 'Use a full-aspect rectangular image fill at 100% fill opacity.');
     return undefined;
   }
+  if (!/^image-[a-f0-9]{64}\.(?:png|jpg)$/.test(image.file)) throw new Error('Invalid packaged image path.');
   report(node.id, 'IMAGE_SEMANTICS', 'paint.fills.0.asset', 'This image fill is exported as decorative because no alternative text is available.', 'Add alternative text in the exported application if the image conveys meaning.');
   return image.file;
 }

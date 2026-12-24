@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { limits, scopeSchema, scopedId, sourceId } from '@tessera/ir';
 
-export const protocolVersion = 1;
+export const protocolVersion = 2;
 export const qualifiedHostVersion = '2.20.0';
 const version = z.literal(protocolVersion);
 const jobId = z.string().regex(/^[a-zA-Z0-9_-]{1,64}$/);
@@ -18,7 +18,7 @@ export type Selection = z.infer<typeof selectionSchema>;
 
 const captureRequest = z.strictObject({
   version, kind: z.literal('capture'), jobId, scope: scopeSchema, ids,
-  options: z.strictObject({ png: z.boolean(), native: z.boolean() }),
+  options: z.strictObject({ images: z.boolean(), native: z.boolean() }),
 });
 const requestSchema = z.discriminatedUnion('kind', [
   z.strictObject({ version, kind: z.literal('inspect') }),

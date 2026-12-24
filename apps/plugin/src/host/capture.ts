@@ -1,7 +1,7 @@
 import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
 import { assetId, boardId, limits, nodeId, parseIR, sourceId } from '@tessera/ir';
 import type { Asset, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
-import { digest, pngDimensions } from '../png';
+import { digest, imageMimes, inspectImage, safeDimensions } from '@tessera/assets';
 import { payloadSchema } from '../protocol';
 import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
 import type { ReadSelection } from './selection';
@@ -169,28 +169,29 @@ async function resolveAssets(media: Images, request: CaptureRequest, job: Captur
   for (const [mediaId, entry] of media) {
     job.throwIfCancelled();
     const id = assetId(request.scope.fileId, mediaId);
-    let code = 'PNG_UNSUPPORTED';
-    let reason = 'Only Penpot-hosted PNG fill bytes are qualified for M1.';
-    if (!request.options.png) {
-      code = 'PNG_NOT_REQUESTED';
+    let code = 'IMAGE_UNSUPPORTED';
+    let reason = 'Only bounded Penpot-hosted PNG and JPEG image fills are supported.';
+    if (!request.options.images) {
+      code = 'IMAGE_NOT_REQUESTED';
       reason = 'Local image bytes were not requested for this capture.';
     } else if (assets.length >= limits.assets) {
-      code = 'PNG_LIMIT';
-      reason = 'The number of readable PNG assets exceeds the capture limit.';
-    } else if (sourceId.safeParse(mediaId).success && entry.source.mtype === 'image/png' &&
-               [entry.source.width, entry.source.height].every(size => Number.isInteger(size) && size > 0 && size <= 16_384)) {
+      code = 'IMAGE_LIMIT';
+      reason = 'The number of readable images exceeds the capture limit.';
+    } else if (sourceId.safeParse(mediaId).success && imageMimes.some(mime => mime === entry.source.mtype) &&
+               safeDimensions(entry.source.width, entry.source.height)) {
       try {
         const data = await waitFor(entry.source.data(), job);
-        const dims = data instanceof Uint8Array && pngDimensions(data);
-        if (!dims || dims.width < 1 || dims.height < 1 || dims.width > 16_384 || dims.height > 16_384 ||
-            dims.width !== entry.source.width || dims.height !== entry.source.height ||
-            data.byteLength > limits.assetBytes || sum + data.byteLength > limits.totalAssetBytes) {
-          code = 'PNG_INVALID';
-          reason = 'The PNG failed capture limits or its header disagrees with Penpot metadata.';
+        const info = data instanceof Uint8Array && data.byteLength <= limits.assetBytes &&
+          sum + data.byteLength <= limits.totalAssetBytes && inspectImage(data);
+        if (!info || info.mime !== entry.source.mtype || info.width !== entry.source.width || info.height !== entry.source.height) {
+          code = 'IMAGE_INVALID';
+          reason = 'The image failed format, metadata, integrity, or capture-limit validation.';
         } else {
           const hash = digest(data);
           job.throwIfCancelled();
-          assets.push({ id, sourceId: mediaId, kind: 'image', mime: 'image/png', size: data.byteLength, ...dims, digest: hash, rights: 'unconfirmed' });
+          assets.push({ id, sourceId: mediaId, kind: 'image', mime: info.mime, size: data.byteLength,
+            width: info.width, height: info.height, digest: hash, rights: 'unconfirmed',
+            displayName: entry.source.name?.slice(0, limits.name) });
           bytes.push({ id, data: Uint8Array.from(data) });
           sum += data.byteLength;
           for (const use of entry.uses) use.fill.asset = value(id);
@@ -199,12 +200,12 @@ async function resolveAssets(media: Images, request: CaptureRequest, job: Captur
         }
       } catch {
         job.throwIfCancelled();
-        code = 'PNG_READ_FAILED';
+        code = 'IMAGE_READ_FAILED';
         reason = 'Penpot did not return readable image bytes.';
       }
     }
     for (const use of entry.uses) {
-      use.fill.asset = unavailable(report(use.node, code, use.path, reason, 'Use a bounded Penpot-hosted PNG and enable image capture, or review the missing asset.'));
+      use.fill.asset = unavailable(report(use.node, code, use.path, reason, 'Use a bounded Penpot-hosted PNG or JPEG without unqualified metadata, enable image capture, or review the missing asset.'));
     }
   }
   return { assets: assets.sort(compareIds), bytes: bytes.sort(compareIds) };

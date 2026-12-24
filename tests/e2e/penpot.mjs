@@ -89,7 +89,7 @@ try {
     if (url.origin === hostOrigin) messages.push({ method: request.method(), path: url.pathname });
   };
   context.on('request', record);
-  await frame.getByLabel('Read Penpot-hosted PNG fills').check();
+  await frame.getByLabel('Read Penpot-hosted image fills').check();
   await frame.getByLabel('Capture native snippets as evidence').check();
   await layer(boardNames[0]);
   const second = boardNames[0] === boardNames[1] ? 1 : 0;
@@ -140,8 +140,8 @@ try {
   await iframe.screenshot({ path: join(evidence, 'diagnostics.png') });
 
   const bridge = frame.locator('main');
-  const request = { version: 1, kind: 'capture', jobId: 'e2e-cancel', scope: ir.source,
-    ids: ir.boards.map(board => nodes.get(board.root).sourceId), options: { png: true, native: true } };
+  const request = { version: 2, kind: 'capture', jobId: 'e2e-cancel', scope: ir.source,
+    ids: ir.boards.map(board => nodes.get(board.root).sourceId), options: { images: true, native: true } };
   const observed = await bridge.evaluate((_, { origin, request }) => new Promise((resolve, reject) => {
     const kinds = [];
     const timer = setTimeout(() => { window.removeEventListener('message', read); reject(new Error('Cancel response timed out')); }, 15_000);
@@ -156,7 +156,7 @@ try {
     }
     window.addEventListener('message', read);
     window.parent.postMessage(request, origin);
-    window.parent.postMessage({ version: 1, kind: 'cancel', jobId: request.jobId }, origin);
+    window.parent.postMessage({ version: 2, kind: 'cancel', jobId: request.jobId }, origin);
   }), { origin: hostOrigin, request });
   assert(observed.includes('progress') && observed.at(-1) === 'cancelled' && !observed.includes('result'));
   log('Live cancellation emitted progress then cancelled, with no result.');

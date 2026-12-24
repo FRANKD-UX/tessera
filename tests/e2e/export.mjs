@@ -16,7 +16,8 @@ const evidence = process.env.TESSERA_EVIDENCE_DIR;
 const chrome = process.env.CHROME_BIN;
 const boardName = process.env.TESSERA_BOARD_LABEL || 'Board';
 const fieldnotes = process.env.TESSERA_VISUAL_FIXTURE === 'fieldnotes';
-const expectedText = process.env.TESSERA_EXPECTED_TEXT || (fieldnotes ? 'Take the' : 'Tessera M2');
+const assetFixture = process.env.TESSERA_VISUAL_FIXTURE === 'assets';
+const expectedText = process.env.TESSERA_EXPECTED_TEXT || (fieldnotes ? 'Take the' : assetFixture ? 'Morning field guide' : 'Tessera M2');
 assert(workspace && profile && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE and TESSERA_EVIDENCE_DIR.');
 assert.equal(new URL(workspace).origin, 'http://localhost:19001', 'This fixture harness expects the local qualified Penpot origin.');
 await mkdir(evidence, { recursive: true });
@@ -73,22 +74,45 @@ async function getExports() {
     const plugin = iframe.contentFrame();
     await plugin.getByTestId('selection').filter({ hasText: /Capture will include only/ }).waitFor();
     assert.equal(await plugin.locator('section').first().locator('li').count(), 1);
-    await plugin.getByLabel('Read Penpot-hosted PNG fills').check();
+    await plugin.getByLabel('Read Penpot-hosted image fills').check();
     const capture = plugin.getByRole('button', { name: 'Capture selected boards' });
     const build = plugin.getByRole('button', { name: 'Build project ZIP' });
     const acknowledge = plugin.getByLabel('I acknowledge the partial export findings for this capture.');
     const link = plugin.getByRole('link', { name: 'Download project ZIP' });
+    let verifiedWithholding = false;
+
+    async function downloadZip() {
+      await acknowledge.check();
+      await build.click();
+      await plugin.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
+      const archive = await download(link);
+      assert.equal(archive.name, 'tessera-react-project.zip');
+      return archive;
+    }
 
     async function captureZip() {
       await capture.click();
       await plugin.getByRole('status').filter({ hasText: /Capture complete/ }).waitFor();
       await build.waitFor();
       assert(await build.isDisabled(), 'A partial capture must require acknowledgment');
-      await acknowledge.check();
-      await build.click();
-      await plugin.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
-      const archive = await download(link);
-      assert.equal(archive.name, 'tessera-react-project.zip');
+      const decisions = plugin.getByTestId('image-permission');
+      assert.equal(await decisions.count(), assetFixture ? 2 : 1);
+      assert((await plugin.locator('section').filter({ has: plugin.getByRole('heading', { name: 'React project export' }) }).textContent()).includes('IMAGE_NOT_APPROVED'));
+      if (assetFixture && !verifiedWithholding) {
+        const withheld = unzipSync((await downloadZip()).bytes);
+        assert(!Object.keys(withheld).some(path => /\.(?:png|jpg)$/.test(path)));
+        const warnings = JSON.parse(strFromU8(withheld['export-diagnostics.json'])).diagnostics;
+        assert.equal(warnings.filter(item => item.code === 'IMAGE_NOT_APPROVED').length, 3);
+        log('Actual partial download with permission withheld packaged no images and diagnosed all three omitted paints.');
+        verifiedWithholding = true;
+      }
+      for (const decision of await decisions.all()) {
+        assert.equal(await decision.inputValue(), '', 'Image inclusion requires a fresh explicit consent decision');
+        await decision.selectOption('owned');
+      }
+      assert.equal(await link.count(), 0, 'Changing image permissions invalidates the previous download');
+      assert(await build.isDisabled(), 'Changing image permissions requires acknowledgment again');
+      const archive = await downloadZip();
       const raw = await plugin.getByTestId('ir').textContent();
       return { archive, raw };
     }
@@ -210,13 +234,21 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
           const { x, y, width, height } = element.getBoundingClientRect();
           return { id: element.dataset.sourceId, x, y, width, height };
         }),
-        images: [...document.images].map(image => ({ width: image.naturalWidth, height: image.naturalHeight })),
+        images: [...document.images].map(image => ({
+          width: image.naturalWidth, height: image.naturalHeight, src: image.currentSrc,
+          displayedWidth: image.getBoundingClientRect().width, displayedHeight: image.getBoundingClientRect().height,
+        })),
         font: getComputedStyle(text).fontFamily,
         loadedFont: [...document.fonts].some(font => font.family.includes('Tessera Source Sans Pro') && font.status === 'loaded'),
         baselineEdges: [...document.querySelectorAll('main p > span')].map(span => [span.parentElement.dataset.sourceId, span.getBoundingClientRect().bottom]),
       };
     });
-    assert.deepEqual(metrics.images, [{ width: 16, height: 16 }]);
+    const naturalSizes = metrics.images.map(image => [image.width, image.height]);
+    if (assetFixture) {
+      assert.deepEqual(naturalSizes, [[360, 232], [144, 96], [144, 96]]);
+      assert.equal(new Set(metrics.images.map(image => image.src)).size, 2);
+      assert.deepEqual(metrics.images.map(image => [image.displayedWidth, image.displayedHeight]), [[360, 232], [144, 96], [180, 120]]);
+    } else assert.deepEqual(naturalSizes, [[16, 16]]);
     assert(metrics.font.includes('Tessera Source Sans Pro'));
     assert(metrics.loadedFont, 'The local font must be loaded, not just declared');
     assert.deepEqual(blocked, []);
@@ -250,7 +282,7 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       return { name: label, expected, actual, maxDeviationCssPx: Math.abs(expected - actual) };
     });
     const imageInk = ['red PNG swatch', (r, g, b) => r === 255 && g === 0 && b === 0];
-    const inkFeatures = fieldnotes ? [imageInk] : [
+    const inkFeatures = assetFixture ? [] : fieldnotes ? [imageInk] : [
       ['gray rectangle', (r, g, b) => r === 177 && g === 178 && b === 181],
       imageInk,
       ['text ink below RGB 100', (r, g, b) => r < 100 && g < 100 && b < 100],
@@ -264,7 +296,8 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
     return { width, height, threshold: 0.1, includeAA: true, differingPixels: changed,
       differingFraction: changed / (width * height),
       maxGeometryDeviationCssPx: Math.max(...[...geometry, ...paintedGeometry, ...textBaselines].map(item => item.maxDeviationCssPx)),
-      geometry, paintedGeometry, textBaselines, offOriginRequests: blocked.length, browserErrors: issues.length };
+      geometry, paintedGeometry, textBaselines, localImages: naturalSizes,
+      offOriginRequests: blocked.length, browserErrors: issues.length };
   } finally {
     await context.close();
   }
@@ -275,7 +308,18 @@ const entries = unzipSync(archive);
 const manifest = JSON.parse(strFromU8(entries['export-manifest.json']));
 assert.equal(manifest.partial, true);
 assert.equal(manifest.boards.length, 1);
-assert.deepEqual(manifest.assets.map(asset => asset.rights), ['Original Tessera synthetic solid-color swatch', 'SIL Open Font License 1.1']);
+const images = manifest.assets.filter(asset => asset.mime);
+assert.equal(images.length, assetFixture ? 2 : 1);
+assert(manifest.assets.some(asset => asset.rights === 'SIL Open Font License 1.1'));
+assert(images.every(asset => asset.rights === 'User-confirmed image permissions' && asset.sources.every(source => source.permission === 'owned')));
+if (assetFixture) {
+  assert.deepEqual(images.map(image => image.mime).sort(), ['image/jpeg', 'image/png']);
+  for (const name of ['dawn-ridge.jpg', 'river-study.png']) {
+    const source = await readFile(new URL(`../../fixtures/m3.1/assets/${name}`, import.meta.url));
+    assert(images.some(image => image.sha256 === sha256(source)));
+  }
+  log('The approved original PNG and JPEG bytes match the supplied artwork. Three painted images share two packaged raster files.');
+}
 for (const asset of manifest.assets) {
   assert.equal(sha256(entries[asset.path]), asset.sha256);
   assert(entries[asset.notice]);

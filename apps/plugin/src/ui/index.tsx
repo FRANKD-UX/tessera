@@ -4,7 +4,7 @@ import { boardId } from '@tessera/ir';
 import { penpotOrigin } from '../config';
 import { protocolVersion, readResponse } from '../protocol';
 import type { CaptureRequest, JobError, Request, Selection } from '../protocol';
-import { validateResult } from './result';
+import { decodeForExport, validateResult } from './result';
 import { ExportPanel } from './ExportPanel';
 import styles from './panel.module.css';
 
@@ -24,14 +24,14 @@ const errorLabels: Record<JobError, string> = {
   limit: 'The selection exceeds a capture limit. Select fewer or smaller boards.',
   'capture-failed': 'Penpot data could not be captured as valid IR. No result was saved.',
 };
-const phaseLabels = { nodes: 'Reading shapes', assets: 'Reading requested PNGs', native: 'Reading native evidence', validate: 'Validating IR' };
+const phaseLabels = { nodes: 'Reading shapes', assets: 'Reading requested images', native: 'Reading native evidence', validate: 'Validating IR' };
 const frameId = Array.from(crypto.getRandomValues(new Uint8Array(8)), byte => byte.toString(16).padStart(2, '0')).join('');
 
 function send(request: Request) { window.parent.postMessage(request, penpotOrigin); }
 
 function Panel() {
   const [selection, setSelection] = useState<Selection | null>(null);
-  const [png, setPng] = useState(false);
+  const [images, setImages] = useState(false);
   const [native, setNative] = useState(false);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState('Waiting for Penpot…');
@@ -50,7 +50,7 @@ function Panel() {
       active.current = null;
       setBusy(false);
     }
-    function receive(event: MessageEvent<unknown>) {
+    async function receive(event: MessageEvent<unknown>) {
       const response = readResponse(event, window.parent, penpotOrigin);
       if (!response) return;
       if (response.kind === 'selection') {
@@ -76,7 +76,7 @@ function Panel() {
       } else if (response.kind === 'result') {
         setStatus('Checking received IR and asset bytes…');
         try {
-          const validated = validateResult(response.payload, job.request);
+          const validated = await decodeForExport(validateResult(response.payload, job.request), () => active.current === job);
           if (active.current !== job) return;
           setResult(validated);
           setStatus('Capture complete.');
@@ -101,7 +101,7 @@ function Panel() {
     if (selection?.status !== 'ready' || active.current) return;
     const request: CaptureRequest = {
       version: protocolVersion, kind: 'capture', jobId: `${frameId}-${++sequence.current}`,
-      scope: selection.scope, ids: selection.selected.map(shape => shape.id), options: { png, native },
+      scope: selection.scope, ids: selection.selected.map(shape => shape.id), options: { images, native },
     };
     const timer = window.setTimeout(() => {
       if (active.current?.request !== request) return;
@@ -136,7 +136,7 @@ function Panel() {
       <p data-testid="selection">{selection ? selectionLabels[selection.status] : 'Connect to Penpot to inspect the selection.'}</p>
       {!!selection?.selected.length && <ul>{selection.selected.map(shape => <li key={shape.id}>{shape.name || 'Unnamed shape'}{shape.isBoard ? '' : ' (not a board)'}</li>)}</ul>}
       <div className={styles.options}>
-        <label><input type="checkbox" checked={png} disabled={busy} onChange={event => setPng(event.target.checked)} /> Read Penpot-hosted PNG fills</label>
+        <label><input type="checkbox" checked={images} disabled={busy} onChange={event => setImages(event.target.checked)} /> Read Penpot-hosted image fills</label>
         <label><input type="checkbox" checked={native} disabled={busy} onChange={event => setNative(event.target.checked)} /> Capture native snippets as evidence</label>
       </div>
       <div className={styles.actions}>
@@ -147,12 +147,12 @@ function Panel() {
       <p role="status">{status}</p>
       {error && <p role="alert">{error}</p>}
     </section>
-    {result && (captureMatches ? <ExportPanel capture={result.payload} /> : <section>
+    {result && (captureMatches ? <ExportPanel capture={result.payload} assets={result.ir.assets} /> : <section>
       <p>The board selection changed. Capture the selected boards again to export.</p>
     </section>)}
     {result && <section aria-labelledby="capture-heading">
       <h2 id="capture-heading">Captured IR</h2>
-      <p data-testid="summary">{result.ir.boards.length} boards · {result.ir.nodes.length} nodes · {result.ir.assets.length} PNG assets · {result.ir.diagnostics.length} diagnostics</p>
+      <p data-testid="summary">{result.ir.boards.length} boards · {result.ir.nodes.length} nodes · {result.ir.assets.length} captured images · {result.ir.diagnostics.length} diagnostics</p>
       <p>{result.ir.diagnostics.some(item => item.fidelityLoss) ? 'Partial capture: review fidelity diagnostics.' : 'No fidelity loss was reported for this capture subset.'}</p>
       {!!result.ir.diagnostics.length && <details>
         <summary>Source-linked diagnostics</summary>

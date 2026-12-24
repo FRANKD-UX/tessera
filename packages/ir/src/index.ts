@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { imageMimes, maxImageDimension, safeDimensions } from '@tessera/assets';
 
 export const limits = {
   boards: 16,
@@ -107,11 +108,12 @@ const node = z.strictObject({
 });
 
 const asset = z.strictObject({
-  id: scopedId, sourceId, kind: z.literal('image'), mime: z.literal('image/png'),
+  id: scopedId, sourceId, kind: z.literal('image'), mime: z.enum(imageMimes),
+  displayName: name.optional(),
   size: z.number().int().min(24).max(limits.assetBytes),
-  width: z.number().int().positive().max(16_384), height: z.number().int().positive().max(16_384),
+  width: z.number().int().positive().max(maxImageDimension), height: z.number().int().positive().max(maxImageDimension),
   digest: z.string().regex(/^[a-f0-9]{64}$/), rights: z.literal('unconfirmed'),
-});
+}).refine(asset => safeDimensions(asset.width, asset.height));
 
 export const irSchema = z.strictObject({
   schemaVersion: z.literal(1), sourceVersion: name.min(1), source: scopeSchema,
