@@ -1,6 +1,6 @@
 # Tessera compiler architecture
 
-**Status:** Accepted design direction; the M1 capture boundary is implemented. The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria. The [capability matrix](../discovery/M0-CAPABILITY-MATRIX.md), [engine audit](../discovery/M0-PENPOT-ENGINE-AUDIT.md) and [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) record the evidence. The compiler and exporter begin in M2.
+**Status:** M1 capture is accepted; the M2 compiler and exporter are implemented for the qualified static-board subset. The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria. The [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) and [M2 handoff](../handoffs/M2-STAKEHOLDER-REVIEW.md) record the evidence.
 
 ```text
 Penpot public plugin API (host)  → bounded capture and normalization
@@ -48,3 +48,9 @@ Use native HTML, CSS, SVG and font-face APIs alongside structured data. The host
 Penpot calls stay in `apps/plugin/src/host/`; the shipped host accepts only version 2.20.0 and only the explicit current selection. The Vite build ships a host IIFE and a separate React iframe. The iframe verifies the parent Window and exact configured origin. On the host, Penpot's public `onMessage` supplies only the message body after host-side iframe routing. Tessera validates the version, kind, scope, IDs and active job. The ordered IR is serialized and validated in both runtimes; native text and validated PNG bytes travel alongside it as separate bounded payloads.
 
 The host rechecks selection, page/file IDs and public file revision; subscribed shape changes cancel a job. This is a conservative consistency check, not a transactional snapshot. Cancellation prevents a result; it cannot stop an already-started non-abortable Penpot image or synchronous native-generator call. Native font CSS is requested only for boards with no text or the verified bundled family, and is never injected. The capture manifest needs only `content:read`; library catalog reads and downloads are outside this milestone.
+
+### M2 implemented vertical slice
+
+`@tessera/compiler` accepts validated IR and qualified local image references only. Its output is editable page and layer TSX, CSS Modules and a source map. A single freeform board uses its authored pixel viewport. Unsupported paint/layout/transform cases have source-linked diagnostics. The compiler never reads native snippets or flattens a board.
+
+`@tessera/exporter` verifies image and font bytes, applies the versioned Vite template and its lockfile, checks file paths, and produces an in-memory ZIP with ordered entries and fixed timestamps. The iframe requires acknowledgment of partial findings for the selected snapshot and exposes a download link only after packaging succeeds. The M2 manifest adds `allow:downloads` and keeps design access read-only. Packaging cancellation can discard a queued build or its link; the bounded synchronous ZIP step cannot be preempted once it starts.

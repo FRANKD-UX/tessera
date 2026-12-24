@@ -1,6 +1,6 @@
 # Tessera design IR v1
 
-**Status:** Logical wire contract with an implemented M1 subset. Based on [specification §§4–6](../ENGINEERING-SPEC.md) and constrained by the [observed Penpot surface](../discovery/M0-CAPABILITY-MATRIX.md). API objects must be projected explicitly; raw host state is not part of the IR.
+**Status:** Logical wire contract with the M1 capture subset and M2 uniform typography extension. Based on [specification §§4–6](../ENGINEERING-SPEC.md) and constrained by the [observed Penpot surface](../discovery/M0-CAPABILITY-MATRIX.md). API objects must be projected explicitly; raw host state is not part of the IR.
 
 ## Envelope and identity
 
@@ -59,3 +59,9 @@ Keep full native HTML/CSS/SVG/font strings in a separate, bounded capture record
 M1 implements basic solid and PNG fill slots, visible/opacity values, corner radii and board clipping, a limited flex snapshot, and basic text characters/family. Sections reserved for component definitions and interactions are empty in M1; the adapter reports source-linked notices for observed instances and actions. A linked diagnostic marks the unread token catalog, and observed token bindings are diagnosed. Native evidence and binary assets are outside the JSON. The byte store accepts opt-in PNG fills from the public host accessor, checked against the header size and SHA-256, with redistribution rights unconfirmed. `name`, text and native snippets are treated as data and displayed as text.
 
 Capture limits: 16 selected boards, 500 nodes, 64 levels, 32 fills per node, 4 Mi code units of serialized IR, 64 Ki code units per native sample and 512 Ki total, 16 PNGs at up to 2 MiB each and 8 MiB total. PNG header dimensions are limited to 16,384 per side. These limits bound accepted payloads; the public byte accessor may allocate the original before Tessera can reject it. The [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) records what the live host actually returned.
+
+## M2 additive wire extension
+
+`text.value.typography` is optional on v1 to preserve earlier captures. When uniform simple text is observed, the adapter captures `fontId`, numeric CSS pixel `fontSize`/`letterSpacing`, a numeric `fontWeight`, `fontStyle`, unitless `lineHeight` and alignment. Incomplete or complex cases retain characters and carry a linked diagnostic. The M2 emitter qualifies only plain single-line text using the verified bundled regular face; M1 snapshots without the extension remain valid and get an explicit export fallback.
+
+The captured asset `rights: 'unconfirmed'` remains intact. Redistribution approval is separate from design observations: the exporter rechecks the exact qualified byte digest and writes a notice into the archive. Source IDs map to generated files via `export-manifest.json`; source-linked capture and lowering diagnostics travel together in `export-diagnostics.json`.

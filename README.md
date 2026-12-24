@@ -4,20 +4,20 @@
 
 Tessera is a planned Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
 
-> **Status:** M1 local qualification. The [read-only capture plugin](apps/plugin/README.md) runs on Penpot 2.20.0; standalone project export is a later milestone.
+> **Status:** M2 local qualification. The [plugin](apps/plugin/README.md) exports one supported board from Penpot 2.20.0 to an editable standalone React/Vite project.
 
 ## The goal
 
 Design in [Penpot](https://penpot.app/), select your boards, review export diagnostics, and download a ZIP containing editable React, TypeScript, CSS, local assets and Vite configuration.
 
-Once Tessera is implemented, you will extract the generated project, open its root directory and run:
+Extract the generated project, open its root directory and run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-The exported website should match the approved design, preserve supported behavior and run without Penpot or AI inference. The commands above describe the future exported application, not the current repository.
+The M2 export preserves the qualified static board features and runs without Penpot or AI inference. These commands run from the extracted project, not the Tessera repository.
 
 ## Planned capabilities
 
@@ -36,7 +36,7 @@ Penpot boards → read-only plugin adapter → validated design IR
               → standalone React + Vite application
 ```
 
-The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Playwright. M0 measured native generation and API coverage; M1 implements the Penpot adapter and IR capture. No separate server or inference service is planned for ordinary exports.
+The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Playwright. M1 implemented the capture adapter and validated IR; M2 adds the compiler, export diagnostics and local ZIP packaging. No separate server or inference service is required for ordinary exports.
 
 ## Roadmap
 

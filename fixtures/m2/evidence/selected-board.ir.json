@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "2.20.0",
+  "source": {
+    "fileId": "034fec5f-a6df-812c-8009-24fe08eb09f4",
+    "pageId": "de621f2d-4b99-8037-8009-25403df54929"
+  },
+  "boards": [
+    {
+      "id": "board:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "root": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "pageId": "de621f2d-4b99-8037-8009-25403df54929",
+      "width": 400,
+      "height": 300
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "sourceId": "cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "type": "board",
+      "parent": null,
+      "children": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f35daaf2",
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f5130f16",
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c"
+      ],
+      "sourceIndex": 0,
+      "name": {
+        "state": "value",
+        "value": "Board"
+      },
+      "geometry": {
+        "pageBounds": {
+          "x": 152,
+          "y": 245,
+          "width": 400,
+          "height": 300
+        },
+        "parentPosition": {
+          "state": "absent"
+        },
+        "rotation": {
+          "state": "value",
+          "value": 0
+        },
+        "flipX": {
+          "state": "value",
+          "value": false
+        },
+        "flipY": {
+          "state": "value",
+          "value": false
+        },
+        "matrix": {
+          "state": "unavailable",
+          "diagnosticId": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb:AFFINE_MATRIX:geometry.matrix"
+        }
+      },
+      "visible": {
+        "state": "value",
+        "value": true
+      },
+      "layout": {
+        "state": "absent"
+      },
+      "paint": {
+        "opacity": {
+          "state": "absent"
+        },
+        "fills": {
+          "state": "value",
+          "value": [
+            {
+              "state": "value",
+              "value": {
+                "kind": "solid",
+                "color": "#FFFFFF",
+                "opacity": {
+                  "state": "value",
+                  "value": 1
+                }
+              }
+            }
+          ]
+        },
+        "cornerRadii": {
+          "state": "value",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "clipContent": {
+          "state": "value",
+          "value": true
+        }
+      },
+      "text": {
+        "state": "absent"
+      },
+      "component": {
+        "state": "absent"
+      }
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f35daaf2",
+      "sourceId": "cea06215-29a2-80d2-8009-2540f35daaf2",
+      "type": "rectangle",
+      "parent": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "children": [],
+      "sourceIndex": 0,
+      "name": {
+        "state": "value",
+        "value": "Rectangle"
+      },
+      "geometry": {
+        "pageBounds": {
+          "x": 182,
+          "y": 330,
+          "width": 150,
+          "height": 80
+        },
+        "parentPosition": {
+          "state": "value",
+          "value": {
+            "x": 30,
+            "y": 85
+          }
+        },
+        "rotation": {
+          "state": "value",
+          "value": 0
+        },
+        "flipX": {
+          "state": "value",
+          "value": false
+        },
+        "flipY": {
+          "state": "value",
+          "value": false
+        },
+        "matrix": {
+          "state": "unavailable",
+          "diagnosticId": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f35daaf2:AFFINE_MATRIX:geometry.matrix"
+        }
+      },
+      "visible": {
+        "state": "value",
+        "value": true
+      },
+      "layout": {
+        "state": "absent"
+      },
+      "paint": {
+        "opacity": {
+          "state": "absent"
+        },
+        "fills": {
+          "state": "value",
+          "value": [
+            {
+              "state": "value",
+              "value": {
+                "kind": "solid",
+                "color": "#B1B2B5",
+                "opacity": {
+                  "state": "value",
+                  "value": 1
+                }
+              }
+            }
+          ]
+        },
+        "cornerRadii": {
+          "state": "value",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "clipContent": {
+          "state": "absent"
+        }
+      },
+      "text": {
+        "state": "absent"
+      },
+      "component": {
+        "state": "absent"
+      }
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f5130f16",
+      "sourceId": "cea06215-29a2-80d2-8009-2540f5130f16",
+      "type": "text",
+      "parent": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "children": [],
+      "sourceIndex": 1,
+      "name": {
+        "state": "value",
+        "value": "Tessera M2"
+      },
+      "geometry": {
+        "pageBounds": {
+          "x": 182,
+          "y": 280,
+          "width": 170,
+          "height": 30
+        },
+        "parentPosition": {
+          "state": "value",
+          "value": {
+            "x": 30,
+            "y": 35
+          }
+        },
+        "rotation": {
+          "state": "value",
+          "value": 0
+        },
+        "flipX": {
+          "state": "value",
+          "value": false
+        },
+        "flipY": {
+          "state": "value",
+          "value": false
+        },
+        "matrix": {
+          "state": "unavailable",
+          "diagnosticId": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f5130f16:AFFINE_MATRIX:geometry.matrix"
+        }
+      },
+      "visible": {
+        "state": "value",
+        "value": true
+      },
+      "layout": {
+        "state": "absent"
+      },
+      "paint": {
+        "opacity": {
+          "state": "absent"
+        },
+        "fills": {
+          "state": "value",
+          "value": [
+            {
+              "state": "value",
+              "value": {
+                "kind": "solid",
+                "color": "#000000",
+                "opacity": {
+                  "state": "value",
+                  "value": 1
+                }
+              }
+            }
+          ]
+        },
+        "cornerRadii": {
+          "state": "absent"
+        },
+        "clipContent": {
+          "state": "absent"
+        }
+      },
+      "text": {
+        "state": "value",
+        "value": {
+          "characters": "Tessera M2",
+          "fontFamily": {
+            "state": "value",
+            "value": "sourcesanspro"
+          },
+          "typography": {
+            "state": "value",
+            "value": {
+              "fontId": "sourcesanspro",
+              "fontSize": 14,
+              "fontWeight": 400,
+              "fontStyle": "normal",
+              "lineHeight": 1.2,
+              "letterSpacing": 0,
+              "align": "left"
+            }
+          }
+        }
+      },
+      "component": {
+        "state": "absent"
+      }
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c",
+      "sourceId": "cea06215-29a2-80d2-8009-2540f7903b3c",
+      "type": "rectangle",
+      "parent": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb",
+      "children": [],
+      "sourceIndex": 2,
+      "name": {
+        "state": "value",
+        "value": "source-image"
+      },
+      "geometry": {
+        "pageBounds": {
+          "x": 394,
+          "y": 472,
+          "width": 16,
+          "height": 16
+        },
+        "parentPosition": {
+          "state": "value",
+          "value": {
+            "x": 242,
+            "y": 227
+          }
+        },
+        "rotation": {
+          "state": "value",
+          "value": 0
+        },
+        "flipX": {
+          "state": "value",
+          "value": false
+        },
+        "flipY": {
+          "state": "value",
+          "value": false
+        },
+        "matrix": {
+          "state": "unavailable",
+          "diagnosticId": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c:AFFINE_MATRIX:geometry.matrix"
+        }
+      },
+      "visible": {
+        "state": "value",
+        "value": true
+      },
+      "layout": {
+        "state": "absent"
+      },
+      "paint": {
+        "opacity": {
+          "state": "absent"
+        },
+        "fills": {
+          "state": "value",
+          "value": [
+            {
+              "state": "value",
+              "value": {
+                "kind": "image",
+                "opacity": {
+                  "state": "value",
+                  "value": 1
+                },
+                "asset": {
+                  "state": "value",
+                  "value": "asset:034fec5f-a6df-812c-8009-24fe08eb09f4:034fec5f-a6df-812c-8009-2540f76c931d"
+                },
+                "crop": {
+                  "state": "unavailable",
+                  "diagnosticId": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c:IMAGE_CROP:paint.fills.0.crop"
+                }
+              }
+            }
+          ]
+        },
+        "cornerRadii": {
+          "state": "value",
+          "value": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "clipContent": {
+          "state": "absent"
+        }
+      },
+      "text": {
+        "state": "absent"
+      },
+      "component": {
+        "state": "absent"
+      }
+    }
+  ],
+  "components": [],
+  "tokens": {
+    "catalog": {
+      "state": "unsupported",
+      "diagnosticId": "board:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb:TOKEN_CATALOG:tokens.catalog"
+    }
+  },
+  "assets": [
+    {
+      "id": "asset:034fec5f-a6df-812c-8009-24fe08eb09f4:034fec5f-a6df-812c-8009-2540f76c931d",
+      "sourceId": "034fec5f-a6df-812c-8009-2540f76c931d",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 100,
+      "width": 16,
+      "height": 16,
+      "digest": "e8eec0d4fd5e30636177b752c42f0809c112f3dea487abb6e805dcdf6b14f229",
+      "rights": "unconfirmed"
+    }
+  ],
+  "interactions": [],
+  "diagnostics": [
+    {
+      "id": "board:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb:TOKEN_CATALOG:tokens.catalog",
+      "code": "TOKEN_CATALOG",
+      "sourceIds": [
+        "board:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb"
+      ],
+      "severity": "warning",
+      "path": "tokens.catalog",
+      "reason": "M1 does not read the file or library token catalog.",
+      "resolution": "Qualify theme precedence and bindings before emitting CSS custom properties.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f0f7ebeb"
+      ],
+      "severity": "info",
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f35daaf2:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f35daaf2"
+      ],
+      "severity": "info",
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f5130f16:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f5130f16"
+      ],
+      "severity": "info",
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c"
+      ],
+      "severity": "info",
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c:IMAGE_CROP:paint.fills.0.crop",
+      "code": "IMAGE_CROP",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-24fe08eb09f4:de621f2d-4b99-8037-8009-25403df54929:cea06215-29a2-80d2-8009-2540f7903b3c"
+      ],
+      "severity": "warning",
+      "path": "paint.fills.0.crop",
+      "reason": "The Plugin API does not expose general authored crop metadata.",
+      "resolution": "Review placement against the source board.",
+      "fidelityLoss": true
+    }
+  ]
+}

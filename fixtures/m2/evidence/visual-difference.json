@@ -1,0 +1,256 @@
+{
+  "dev": {
+    "width": 400,
+    "height": 300,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 373,
+    "differingFraction": 0.003108333333333333,
+    "maxGeometryDeviationCssPx": 1,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 300
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 300
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "actual": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Tessera M2",
+        "expected": {
+          "x": 30,
+          "y": 35,
+          "width": 170,
+          "height": 30
+        },
+        "actual": {
+          "x": 30,
+          "y": 35,
+          "width": 170,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "source-image",
+        "expected": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [
+      {
+        "name": "gray rectangle",
+        "expected": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "actual": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "red PNG swatch",
+        "expected": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "text ink below RGB 100",
+        "expected": {
+          "x": 31,
+          "y": 39,
+          "width": 62,
+          "height": 9
+        },
+        "actual": {
+          "x": 31,
+          "y": 38,
+          "width": 62,
+          "height": 9
+        },
+        "maxDeviationCssPx": 1
+      }
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  },
+  "production": {
+    "width": 400,
+    "height": 300,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 373,
+    "differingFraction": 0.003108333333333333,
+    "maxGeometryDeviationCssPx": 1,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 300
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 400,
+          "height": 300
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "actual": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Tessera M2",
+        "expected": {
+          "x": 30,
+          "y": 35,
+          "width": 170,
+          "height": 30
+        },
+        "actual": {
+          "x": 30,
+          "y": 35,
+          "width": 170,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "source-image",
+        "expected": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [
+      {
+        "name": "gray rectangle",
+        "expected": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "actual": {
+          "x": 30,
+          "y": 85,
+          "width": 150,
+          "height": 80
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "red PNG swatch",
+        "expected": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 242,
+          "y": 227,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "text ink below RGB 100",
+        "expected": {
+          "x": 31,
+          "y": 39,
+          "width": 62,
+          "height": 9
+        },
+        "actual": {
+          "x": 31,
+          "y": 38,
+          "width": 62,
+          "height": 9
+        },
+        "maxDeviationCssPx": 1
+      }
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  }
+}

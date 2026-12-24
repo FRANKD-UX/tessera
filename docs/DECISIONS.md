@@ -18,11 +18,11 @@
 | **M0-04 — Licenses** | Adopt Apache-2.0 for independently authored Tessera software and MIT for Tessera scaffold copied into exports. Use the installed host rather than distributing Penpot's MPL-covered implementation. See the [licensing review](discovery/M0-LICENSING-REVIEW.md). | Licensing direction accepted; confirm rights holders and scope before application. No license has been applied. |
 | **M0-05 — Fidelity** | Adopt the spec's proposed per-fixture 1% pixel budget at 0.1 threshold, 2 CSS px key geometry, and ±50 ms timing for supported transitions. See the [strategy](testing/VISUAL-FIDELITY-STRATEGY.md). | Verify fonts, renderer and behavior; owner approval required for threshold changes. |
 
-See the [M0 handoff](handoffs/M0-STAKEHOLDER-REVIEW.md) for qualification evidence, remaining blockers and the M1 scope proposal. M1 is authorized under the [M0 acceptance record](handoffs/M0-ACCEPTANCE.md); M2 remains gated.
+See the [M0 handoff](handoffs/M0-STAKEHOLDER-REVIEW.md) for qualification evidence and the [M0 acceptance record](handoffs/M0-ACCEPTANCE.md) for the authorized M1 scope.
 
 Acceptance is scoped to discovery and architecture; no production export, broader visual fidelity or interaction replay has been qualified.
 
-## M1 implementation decisions — pending stakeholder acceptance
+## M1 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -31,4 +31,15 @@ Acceptance is scoped to discovery and architecture; no production export, broade
 | **M1-03 — Bridge and job validity** | Validate host/UI messages and bind them to the configured origin and active selection/job. The iframe checks exact origin and parent Window; the host relies on Penpot's public routing plus payload validation. Use a sandbox-compatible cooperative cancellation job and reject stale scope or revision. |
 | **M1-04 — Asset and native evidence** | The only verified asset path is a Penpot-hosted PNG fill through `ImageData.data()`. Validate dimensions, limits and SHA-256 and carry bytes separately from the IR. Native HTML, CSS, SVG and eligible font CSS are captured as bounded plain text. Redistribution rights remain unconfirmed. |
 
-Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDER-REVIEW.md). M2 remains gated.
+Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDER-REVIEW.md). The [M1 acceptance record](handoffs/M1-ACCEPTANCE.md) authorizes M2.
+
+## M2 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M2-01 — Single fixed viewport** | Lower one selected board to a page and editable React layer functions. Emit measured pixel coordinates and a CSS Module, preserve basic paint and visibility, and report non-freeform layout or transforms as partial. Multiple selected boards are captured for inspection but block this export. |
+| **M2-02 — Text and redistribution** | Add optional uniform single-line typography to IR v1 without invalidating M1 captures. Package only the exact verified OFL Source Sans Pro Regular and the exact source PNG swatch hash. Other image bytes are never put in the ZIP; report the missing paint. |
+| **M2-03 — Preflight and deterministic ZIP** | Keep compilation pure and qualify bytes in the exporter. Use a pinned standalone template and lockfile, deterministic naming and ZIP order/time, and source-linked diagnostics. Block fatal findings and require an explicit acknowledgment for a partial capture before packaging it. Browser download is the only additional manifest permission. |
+| **M2-04 — Independent visual check** | Compare the actual downloaded project in development and production modes to Penpot's own 1× board render. Verify pixel difference, geometry, loaded local assets and zero off-origin browser requests. |
+
+The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md) records the evidence and remaining limitations. M3 and M4 remain gated.
