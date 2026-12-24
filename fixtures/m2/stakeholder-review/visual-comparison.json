@@ -1,0 +1,15 @@
+{
+  "width": 860,
+  "height": 480,
+  "threshold": 0.1,
+  "includeAA": true,
+  "differingPixels": 12073,
+  "differingPercent": 2.924660852713178,
+  "fontLoaded": true,
+  "images": [
+    [
+      16,
+      16
+    ]
+  ]
+}
