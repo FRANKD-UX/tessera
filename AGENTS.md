@@ -8,8 +8,8 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## Execution
 
-- M0 discovery is accepted. Read [the acceptance and M1 authorization](docs/handoffs/M0-ACCEPTANCE.md), the M0 handoff, architecture and IR before implementation.
-- Begin M1 only, preserving the disclosed capability limits. Do not begin M2 until the maintainer reviews M1 evidence.
+- M1 is accepted. Read the [M1 acceptance and M2 authorization](docs/handoffs/M1-ACCEPTANCE.md), the M1 handoff, architecture and IR before implementation.
+- Implement M2 only, preserving the disclosed capability limits. Do not begin M3 or M4 until the maintainer reviews M2 evidence.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -19,4 +19,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Deliver M1: packaged read-only plugin, explicit selection, typed IR and validation, real Penpot capture, and reproducible evidence. No broad repeated discovery, production React export, or new paid budget is granted by this file.
+Deliver M2: first standalone, editable React/Vite ZIP through the packaged plugin, a clean local run and build, and reproducible comparison against a synthetic Penpot board. No broad repeated discovery, public deployment, or new paid budget is granted by this file.

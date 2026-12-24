@@ -12,7 +12,7 @@ const hostOrigin = new URL(workspace).origin;
 assert(['localhost', '127.0.0.1'].includes(new URL(workspace).hostname), 'Use a loopback Penpot qualification instance.');
 const manifestURL = 'http://localhost:19003/manifest.json';
 const manifest = await (await fetch(manifestURL)).json();
-assert.deepEqual(manifest.permissions, ['content:read']);
+assert.deepEqual(manifest.permissions, ['content:read', 'allow:downloads']);
 const boardNames = (process.env.TESSERA_BOARD_LABELS || 'Board,Board').split(',');
 assert.equal(boardNames.length, 2);
 const nonBoardLabel = process.env.TESSERA_NON_BOARD_LABEL || 'Ellipse';
@@ -60,7 +60,7 @@ try {
     await input.fill(manifestURL);
     await page.getByRole('button', { name: 'Install', exact: true }).dispatchEvent('click');
     await page.getByRole('button', { name: 'Allow', exact: true }).dispatchEvent('click');
-    log('Packaged manifest accepted in Penpot with content:read only.');
+    log('Packaged manifest accepted in Penpot with content read and browser download permissions.');
   }
   const entry = page.getByText(manifest.name, { exact: true });
   await entry.locator('../..').getByRole('button', { name: 'Open', exact: true }).dispatchEvent('click');
@@ -104,6 +104,9 @@ try {
     return await frame.getByTestId('ir').textContent();
   }
   const firstIR = await captureIR();
+  await waitForText(frame.getByTestId('export-preflight'), /Export blocked/);
+  assert.equal(await frame.getByRole('button', { name: 'Build project ZIP' }).count(), 0);
+  log('Multi-board capture still works; M2 export is explicitly blocked for multiple boards.');
   const ir = JSON.parse(firstIR);
   assert.equal(ir.schemaVersion, 1);
   assert.equal(ir.sourceVersion, '2.20.0');

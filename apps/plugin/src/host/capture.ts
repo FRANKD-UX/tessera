@@ -1,4 +1,4 @@
-import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape } from '@penpot/plugin-types';
+import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
 import { assetId, boardId, limits, nodeId, parseIR, sourceId } from '@tessera/ir';
 import type { Asset, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
 import { digest, pngDimensions } from '../png';
@@ -50,6 +50,41 @@ function readFill(fill: PenpotFill, index: number, id: string, media: Images, re
   return unsupported(report(id, 'FILL_UNSUPPORTED', path, 'This paint slot uses an unsupported gradient or fill value.', 'Keep this paint as a qualification case for the next fidelity milestone.'));
 }
 
+function textNumber(raw: unknown, allowPixels: boolean): number {
+  if (typeof raw === 'number') return raw;
+  if (typeof raw !== 'string') return Number.NaN;
+  const trimmed = raw.trim();
+  const numeric = allowPixels ? trimmed.replace(/px$/, '') : trimmed;
+  return /^-?(?:\d+\.?\d*|\.\d+)$/.test(numeric) ? Number(numeric) : Number.NaN;
+}
+
+function readText(shape: Text, id: string, report: Report): Node['text'] {
+  const characters = shape.characters;
+  if (characters.length > limits.text) throw new CaptureError('limit');
+  const fontFamily = shape.fontFamily === 'mixed'
+    ? unsupported(report(id, 'MIXED_FONT', 'text.fontFamily', 'Text has multiple font families.', 'Qualify styled ranges to preserve the original families.'))
+    : optional(shape.fontFamily);
+  const fontSize = textNumber(shape.fontSize ?? '', true);
+  const fontWeight = textNumber(shape.fontWeight ?? '', false);
+  const lineHeight = textNumber(shape.lineHeight ?? '', false);
+  const letterSpacing = textNumber(shape.letterSpacing ?? '', true);
+  const { fontId, fontStyle, align } = shape;
+  const singleLine = !/[\r\n\t]/.test(characters) && characters.length <= 96;
+  const plainText = [null, undefined, 'none'].includes(shape.textDecoration) &&
+    [null, undefined, 'none'].includes(shape.textTransform) && [null, undefined, 'ltr'].includes(shape.direction) &&
+    [null, undefined, 'top'].includes(shape.verticalAlign);
+  if (singleLine && plainText && sourceId.safeParse(fontId).success &&
+      (fontStyle === 'normal' || fontStyle === 'italic') && (align === 'left' || align === 'center' || align === 'right') &&
+      fontSize > 0 && fontSize <= 512 && Number.isInteger(fontWeight) && fontWeight >= 1 && fontWeight <= 1000 &&
+      lineHeight > 0 && lineHeight <= 20 && Math.abs(letterSpacing) <= 512) {
+    return value({ characters, fontFamily, typography: value({ fontId, fontSize, fontWeight, fontStyle, lineHeight, letterSpacing, align }) });
+  }
+  return value({ characters, fontFamily, typography: unsupported(report(
+    id, 'TEXT_PARTIAL', 'text.typography', 'Uniform and uncomplicated single-line metrics could not be established for this text.',
+    'Use a single uniformly formatted line for M2 or accept the plain-text fallback.',
+  )) });
+}
+
 function readNode(shape: Shape, id: string, parent: string | null, children: string[], media: Images, report: Report): Node {
   const allowed = ['board', 'group', 'boolean', 'rectangle', 'path', 'text', 'ellipse', 'svg-raw', 'image'];
   const type = allowed.includes(shape.type) ? shape.type : 'unknown';
@@ -83,17 +118,6 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
     report(id, 'LAYOUT_CONSTRAINTS', 'layout.constraints', 'Child sizing, constraints and placement are not captured.', 'Compare authored constraints before interpreting measured geometry as responsive layout.');
   }
 
-  let text: Node['text'] = absent();
-  if (shape.type === 'text') {
-    if (shape.characters.length > limits.text) throw new CaptureError('limit');
-    report(id, 'TEXT_PARTIAL', 'text', 'Only characters and one shape-level family are captured; styled runs, wrapping and font bytes are not.', 'Qualify typography and redistribution rights before emission.');
-    text = value({
-      characters: shape.characters,
-      fontFamily: shape.fontFamily === 'mixed'
-        ? unsupported(report(id, 'MIXED_FONT', 'text.fontFamily', 'Text has multiple font families.', 'Qualify styled ranges to preserve the original families.'))
-        : optional(shape.fontFamily),
-    });
-  }
   const radii: [number, number, number, number] = [
     shape.borderRadiusTopLeft, shape.borderRadiusTopRight, shape.borderRadiusBottomRight, shape.borderRadiusBottomLeft,
   ];
@@ -115,7 +139,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       cornerRadii: radii.every(Number.isFinite) ? value(radii) : absent(),
       clipContent: shape.type === 'board' ? optional(shape.clipContent) : absent(),
     },
-    text,
+    text: shape.type === 'text' ? readText(shape, id, report) : absent(),
     component: shape.isComponentInstance() ? unsupported(report(id, 'COMPONENT', 'component', 'A component relationship exists but its definition and override provenance are not captured.', 'Qualify component identity, variants and overrides before code generation.')) : absent(),
   };
 }

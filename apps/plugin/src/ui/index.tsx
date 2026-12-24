@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { boardId } from '@tessera/ir';
 import { penpotOrigin } from '../config';
 import { protocolVersion, readResponse } from '../protocol';
 import type { CaptureRequest, JobError, Request, Selection } from '../protocol';
 import { validateResult } from './result';
+import { ExportPanel } from './ExportPanel';
 import styles from './panel.module.css';
 
 const selectionLabels: Record<Selection['status'], string> = {
@@ -37,6 +39,10 @@ function Panel() {
   const [result, setResult] = useState<Awaited<ReturnType<typeof validateResult>> | null>(null);
   const active = useRef<{ request: CaptureRequest; timer: number } | null>(null);
   const sequence = useRef(0);
+  const captureMatches = result && selection?.status === 'ready' &&
+    selection.scope.fileId === result.ir.source.fileId && selection.scope.pageId === result.ir.source.pageId &&
+    selection.selected.length === result.ir.boards.length &&
+    selection.selected.every(shape => result.ir.boards.some(board => board.id === boardId(selection.scope, shape.id)));
 
   useEffect(() => {
     function settle() {
@@ -124,7 +130,7 @@ function Panel() {
   }
 
   return <main className={styles.panel}>
-    <header><h1>Tessera</h1><p>Read-only design capture · IR v1</p></header>
+    <header><h1>Tessera</h1><p>Read-only design capture and editable React export</p></header>
     <section aria-labelledby="selection-heading">
       <h2 id="selection-heading">Board selection</h2>
       <p data-testid="selection">{selection ? selectionLabels[selection.status] : 'Connect to Penpot to inspect the selection.'}</p>
@@ -141,6 +147,9 @@ function Panel() {
       <p role="status">{status}</p>
       {error && <p role="alert">{error}</p>}
     </section>
+    {result && (captureMatches ? <ExportPanel capture={result.payload} /> : <section>
+      <p>The board selection changed. Capture the selected boards again to export.</p>
+    </section>)}
     {result && <section aria-labelledby="capture-heading">
       <h2 id="capture-heading">Captured IR</h2>
       <p data-testid="summary">{result.ir.boards.length} boards · {result.ir.nodes.length} nodes · {result.ir.assets.length} PNG assets · {result.ir.diagnostics.length} diagnostics</p>

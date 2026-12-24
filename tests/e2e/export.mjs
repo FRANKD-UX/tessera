@@ -1,0 +1,297 @@
+import assert from 'node:assert/strict';
+import { execFile, spawn } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { promisify } from 'node:util';
+import { strFromU8, unzipSync } from 'fflate';
+import pixelmatch from 'pixelmatch';
+import { chromium } from 'playwright';
+import { PNG } from 'pngjs';
+
+const workspace = process.env.TESSERA_WORKSPACE_URL;
+const profile = process.env.TESSERA_CHROME_PROFILE;
+const evidence = process.env.TESSERA_EVIDENCE_DIR;
+const chrome = process.env.CHROME_BIN;
+const boardName = process.env.TESSERA_BOARD_LABEL || 'Board';
+const expectedText = process.env.TESSERA_EXPECTED_TEXT || 'Tessera M2';
+assert(workspace && profile && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE and TESSERA_EVIDENCE_DIR.');
+assert.equal(new URL(workspace).origin, 'http://localhost:19001', 'This fixture harness expects the local qualified Penpot origin.');
+await mkdir(evidence, { recursive: true });
+const logLines = [];
+const log = message => { logLines.push(message); console.log(message); };
+const sha256 = data => createHash('sha256').update(data).digest('hex');
+const run = promisify(execFile);
+
+async function getExports() {
+  const context = await chromium.launchPersistentContext(profile, {
+    executablePath: chrome, headless: true, acceptDownloads: true,
+    viewport: { width: 1440, height: 960 }, deviceScaleFactor: 1,
+    args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
+  });
+  const page = context.pages()[0];
+  page.setDefaultTimeout(30_000);
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+
+  async function openPlugin(port, replacing) {
+    const url = `http://localhost:${port}/manifest.json`;
+    const manifest = await (await fetch(url)).json();
+    if (port === 19003) assert.deepEqual(manifest.permissions, ['content:read', 'allow:downloads']);
+    await page.goto(workspace, { waitUntil: 'domcontentloaded', timeout: 65_000 });
+    await page.getByText('Layers', { exact: true }).first().dispatchEvent('click');
+    await page.getByTestId('layer-tree').getByText(boardName, { exact: true }).dispatchEvent('click');
+    await page.keyboard.press('Control+Alt+p');
+    const input = page.getByPlaceholder('Write a plugin URL');
+    await input.waitFor();
+    if (replacing && await page.getByText(replacing, { exact: true }).count()) {
+      await page.getByText(replacing, { exact: true }).locator('../..').getByRole('button', { name: 'Remove plugin' }).dispatchEvent('click');
+      await page.getByRole('button', { name: 'Remove plugin', exact: true }).last().dispatchEvent('click');
+    }
+    const entry = page.getByText(manifest.name, { exact: true });
+    if (!(await entry.count())) {
+      await input.fill(url);
+      await page.getByRole('button', { name: 'Install', exact: true }).dispatchEvent('click');
+      await page.getByRole('button', { name: 'Allow', exact: true }).dispatchEvent('click');
+    }
+    await entry.locator('../..').getByRole('button', { name: 'Open', exact: true }).dispatchEvent('click');
+    return page.locator(`iframe[src*="${port}"]`);
+  }
+
+  async function download(link) {
+    const pending = page.waitForEvent('download');
+    await link.click();
+    const output = await pending;
+    assert.equal(await output.failure(), null);
+    return { name: output.suggestedFilename(), bytes: await readFile(await output.path()) };
+  }
+
+  try {
+    const iframe = await openPlugin(19003, 'Tessera M1');
+    const plugin = iframe.contentFrame();
+    await plugin.getByTestId('selection').filter({ hasText: /Capture will include only/ }).waitFor();
+    assert.equal(await plugin.locator('section').first().locator('li').count(), 1);
+    await plugin.getByLabel('Read Penpot-hosted PNG fills').check();
+    const capture = plugin.getByRole('button', { name: 'Capture selected boards' });
+    const build = plugin.getByRole('button', { name: 'Build project ZIP' });
+    const acknowledge = plugin.getByLabel('I acknowledge the partial export findings for this capture.');
+    const link = plugin.getByRole('link', { name: 'Download project ZIP' });
+
+    async function captureZip() {
+      await capture.click();
+      await plugin.getByRole('status').filter({ hasText: /Capture complete/ }).waitFor();
+      await build.waitFor();
+      assert(await build.isDisabled(), 'A partial capture must require acknowledgment');
+      await acknowledge.check();
+      await build.click();
+      await plugin.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
+      const archive = await download(link);
+      assert.equal(archive.name, 'tessera-react-project.zip');
+      const raw = await plugin.getByTestId('ir').textContent();
+      return { archive, raw };
+    }
+
+    const first = await captureZip();
+    const second = await captureZip();
+    assert.equal(first.raw, second.raw);
+    assert.deepEqual(first.archive.bytes, second.archive.bytes);
+    await plugin.getByRole('heading', { name: 'React project export' }).scrollIntoViewIfNeeded();
+    await iframe.screenshot({ path: join(evidence, 'plugin.png') });
+    log(`Two actual plugin downloads were byte-identical: ${sha256(first.archive.bytes)}.`);
+
+    const source = (await openPlugin(19002)).contentFrame();
+    await source.getByRole('button', { name: 'Run read-only probe' }).click();
+    const native = unzipSync((await download(source.getByRole('button', { name: 'Download evidence ZIP' }))).bytes);
+    const details = JSON.parse(strFromU8(native['probe.json']));
+    const ir = JSON.parse(first.raw);
+    assert.equal(details.tree.board, boardName);
+    assert.deepEqual(details.tree.selection, ['board']);
+    assert.equal(details.tree.width, ir.boards[0].width);
+    assert.equal(details.tree.height, ir.boards[0].height);
+    assert.equal(details.tree.children.length, ir.nodes.length - 1);
+    assert.equal(errors.length, 0, errors.join('\n'));
+    await writeFile(join(evidence, 'tessera-react-project.zip'), first.archive.bytes);
+    await writeFile(join(evidence, 'selected-board.ir.json'), `${first.raw}\n`);
+    await writeFile(join(evidence, 'penpot-reference.png'), native['reference.png']);
+    log('Read-only Penpot probe captured the selected board at 1× as the visual reference.');
+    return { archive: first.archive.bytes, ir, original: PNG.sync.read(Buffer.from(native['reference.png'])) };
+  } catch (error) {
+    if (process.env.TESSERA_DEBUG) {
+      for (const frame of page.frames().filter(frame => /:1900[23]/.test(frame.url()))) {
+        console.error(await frame.locator('body').innerText({ timeout: 2000 }).catch(() => 'Unavailable frame'));
+      }
+    }
+    throw error;
+  } finally {
+    await context.close();
+  }
+}
+
+function startServer(cwd, script, port) {
+  const origin = `http://127.0.0.1:${port}`;
+  const process = spawn('npm', ['run', script, '--', '--host', '127.0.0.1', '--port', String(port), '--strictPort'], {
+    cwd, detached: true, stdio: ['ignore', 'pipe', 'pipe'],
+  });
+  const ready = new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(`${script} did not start`)), 30_000);
+    let output = '';
+    const read = data => {
+      output += data.toString();
+      if (output.includes(origin)) { clearTimeout(timer); resolve(); }
+    };
+    process.stdout.on('data', read);
+    process.stderr.on('data', read);
+    process.once('error', error => { clearTimeout(timer); reject(error); });
+    process.once('exit', code => { clearTimeout(timer); reject(new Error(`${script} exited ${code}: ${output}`)); });
+  });
+  return { origin, ready, pid: process.pid };
+}
+
+function paintedBounds(image, match) {
+  let left = image.width;
+  let top = image.height;
+  let right = -1;
+  let bottom = -1;
+  for (let y = 0; y < image.height; y++) {
+    for (let x = 0; x < image.width; x++) {
+      const offset = (y * image.width + x) * 4;
+      if (image.data[offset + 3] !== 255 || !match(image.data[offset], image.data[offset + 1], image.data[offset + 2])) continue;
+      left = Math.min(left, x);
+      top = Math.min(top, y);
+      right = Math.max(right, x);
+      bottom = Math.max(bottom, y);
+    }
+  }
+  assert(right >= left && bottom >= top, 'Expected painted feature is missing');
+  return { x: left, y: top, width: right - left + 1, height: bottom - top + 1 };
+}
+
+async function compareApp(browser, server, kind, ir, original) {
+  const { width, height } = original;
+  const allowedHost = new URL(server.origin).host;
+  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
+  const blocked = [];
+  await context.route('**/*', route => {
+    if (new URL(route.request().url()).origin === server.origin) return route.continue();
+    blocked.push(new URL(route.request().url()).origin);
+    return route.abort();
+  });
+  await context.routeWebSocket(/.*/, websocket => {
+    if (new URL(websocket.url()).host === allowedHost) return websocket.connectToServer();
+    blocked.push(new URL(websocket.url()).origin);
+    return websocket.close();
+  });
+  try {
+    await server.ready;
+    const page = await context.newPage();
+    const issues = [];
+    page.on('pageerror', error => issues.push(error.message));
+    page.on('response', response => { if (response.status() >= 400) issues.push(`${response.status()} on local response`); });
+    await page.goto(server.origin);
+    await page.getByText(expectedText, { exact: true }).waitFor();
+    const metrics = await page.evaluate(async () => {
+      await document.fonts.ready;
+      await Promise.all([...document.images].map(image => image.decode()));
+      const text = document.querySelector('main p');
+      return {
+        dimensions: [...document.querySelectorAll('[data-source-id]')].map(element => {
+          const { x, y, width, height } = element.getBoundingClientRect();
+          return { id: element.dataset.sourceId, x, y, width, height };
+        }),
+        images: [...document.images].map(image => ({ width: image.naturalWidth, height: image.naturalHeight })),
+        font: getComputedStyle(text).fontFamily,
+        loadedFont: [...document.fonts].some(font => font.family.includes('Tessera Source Sans Pro') && font.status === 'loaded'),
+      };
+    });
+    assert.deepEqual(metrics.images, [{ width: 16, height: 16 }]);
+    assert(metrics.font.includes('Tessera Source Sans Pro'));
+    assert(metrics.loadedFont, 'The local font must be loaded, not just declared');
+    assert.deepEqual(blocked, []);
+    assert.deepEqual(issues, []);
+    const shot = await page.screenshot({ path: join(evidence, `${kind}.png`), animations: 'disabled', omitBackground: true });
+    const actual = PNG.sync.read(shot);
+    const diff = new PNG({ width, height });
+    const changed = pixelmatch(original.data, actual.data, diff.data, width, height, { threshold: 0.1, includeAA: true });
+    await writeFile(join(evidence, `${kind}-diff.png`), PNG.sync.write(diff));
+    const keyed = new Map(metrics.dimensions.map(box => [box.id, box]));
+    assert.equal(keyed.size, ir.nodes.length);
+    const root = ir.nodes.find(node => node.id === ir.boards[0].root);
+    const geometry = ir.nodes.map(node => {
+      assert(node === root || node.parent === root.id, 'Fixture requires flat authored layers.');
+      const expected = node === root ? { x: 0, y: 0, width, height } : {
+        x: node.geometry.parentPosition.value.x, y: node.geometry.parentPosition.value.y,
+        width: node.geometry.pageBounds.width, height: node.geometry.pageBounds.height,
+      };
+      const box = keyed.get(node.id);
+      const max = Math.max(...Object.keys(expected).map(key => Math.abs(expected[key] - box[key])));
+      return { name: node.name.value, expected, actual: { x: box.x, y: box.y, width: box.width, height: box.height }, maxDeviationCssPx: max };
+    });
+    const inkFeatures = [
+      ['gray rectangle', (r, g, b) => r === 177 && g === 178 && b === 181],
+      ['red PNG swatch', (r, g, b) => r === 255 && g === 0 && b === 0],
+      ['text ink below RGB 100', (r, g, b) => r < 100 && g < 100 && b < 100],
+    ];
+    const paintedGeometry = inkFeatures.map(([name, match]) => {
+      const expected = paintedBounds(original, match);
+      const rendered = paintedBounds(actual, match);
+      const maxDeviationCssPx = Math.max(...Object.keys(expected).map(key => Math.abs(expected[key] - rendered[key])));
+      return { name, expected, actual: rendered, maxDeviationCssPx };
+    });
+    return { width, height, threshold: 0.1, includeAA: true, differingPixels: changed,
+      differingFraction: changed / (width * height),
+      maxGeometryDeviationCssPx: Math.max(...[...geometry, ...paintedGeometry].map(item => item.maxDeviationCssPx)),
+      geometry, paintedGeometry, offOriginRequests: blocked.length, browserErrors: issues.length };
+  } finally {
+    await context.close();
+  }
+}
+
+const { archive, ir, original } = await getExports();
+const entries = unzipSync(archive);
+const manifest = JSON.parse(strFromU8(entries['export-manifest.json']));
+assert.equal(manifest.partial, true);
+assert.equal(manifest.boards.length, 1);
+assert.deepEqual(manifest.assets.map(asset => asset.rights), ['Original Tessera synthetic solid-color swatch', 'SIL Open Font License 1.1']);
+for (const asset of manifest.assets) {
+  assert.equal(sha256(entries[asset.path]), asset.sha256);
+  assert(entries[asset.notice]);
+}
+const stage = await mkdtemp(join(tmpdir(), 'tessera-m2-installed-'));
+const browser = await chromium.launch({ executablePath: chrome, headless: true });
+const servers = [];
+try {
+  await run('unzip', ['-q', join(evidence, 'tessera-react-project.zip'), '-d', stage]);
+  log('unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.');
+  assert(!Object.keys(entries).some(path => path.includes('node_modules') || path.endsWith('.svg') || path.includes('reference')));
+  for (const [path, data] of Object.entries(entries)) {
+    if (/\.(tsx|css|html|ts)$/.test(path)) assert(!/https?:\/\/|penpotapp|localhost:19001/i.test(strFromU8(data)), `Runtime network dependency: ${path}`);
+  }
+  const install = await run('npm', ['install'], { cwd: stage, timeout: 120_000 });
+  log(`npm install in the clean extraction: exit 0.\n${install.stdout.trim()}`);
+  const dev = startServer(stage, 'dev', 19004);
+  servers.push(dev);
+  const devDiff = await compareApp(browser, dev, 'browser-dev', ir, original);
+  log('npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.');
+  const build = await run('npm', ['run', 'build'], { cwd: stage, timeout: 120_000 });
+  log(`npm run build: exit 0.\n${build.stdout.trim()}`);
+  const production = startServer(stage, 'preview', 19005);
+  servers.push(production);
+  const prodDiff = await compareApp(browser, production, 'browser-production', ir, original);
+  log('npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.');
+  const metrics = { dev: devDiff, production: prodDiff };
+  await writeFile(join(evidence, 'visual-difference.json'), `${JSON.stringify(metrics, null, 2)}\n`);
+  for (const [name, result] of Object.entries(metrics)) {
+    log(`${name}: ${result.differingPixels}/${result.width * result.height} differing pixels; maximum key geometry deviation ${result.maxGeometryDeviationCssPx} CSS px.`);
+    assert(result.differingFraction <= 0.01, `${name} exceeded the 1% visual limit`);
+    assert(result.maxGeometryDeviationCssPx <= 2, `${name} exceeded the 2 px geometry limit`);
+  }
+  await writeFile(join(evidence, 'live-checks.txt'), `${logLines.join('\n')}\n`);
+} finally {
+  await browser.close();
+  for (const server of servers) if (server.pid) {
+    try { process.kill(-server.pid, 'SIGTERM'); }
+    catch (error) { if (error.code !== 'ESRCH') throw error; }
+  }
+  await rm(stage, { recursive: true, force: true });
+}

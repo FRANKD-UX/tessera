@@ -70,6 +70,15 @@ const layout = z.strictObject({
   padding: z.tuple([z.number(), z.number(), z.number(), z.number()]),
   alignItems: observed(name), justifyContent: observed(name),
 });
+const typography = z.strictObject({
+  fontId: sourceId,
+  fontSize: z.number().positive().max(512),
+  fontWeight: z.number().int().min(1).max(1000),
+  fontStyle: z.enum(['normal', 'italic']),
+  lineHeight: z.number().positive().max(20),
+  letterSpacing: z.number().min(-512).max(512),
+  align: z.enum(['left', 'center', 'right']),
+});
 
 const node = z.strictObject({
   id: scopedId, sourceId, name: observed(name),
@@ -90,7 +99,9 @@ const node = z.strictObject({
     cornerRadii: observed(z.tuple([length, length, length, length])),
     clipContent: observed(z.boolean()),
   }),
-  text: observed(z.strictObject({ characters: textValue, fontFamily: observed(name) })),
+  text: observed(z.strictObject({
+    characters: textValue, fontFamily: observed(name), typography: observed(typography).optional(),
+  })),
   component: observed(scopedId),
 });
 

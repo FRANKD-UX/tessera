@@ -1,7 +1,7 @@
 {
-  "name": "Tessera M1",
-  "description": "Read-only structured capture of explicitly selected boards",
+  "name": "Tessera M2",
+  "description": "Capture a selected Penpot board and download editable React source",
   "code": "plugin.js",
   "version": 2,
-  "permissions": ["content:read"]
+  "permissions": ["content:read", "allow:downloads"]
 }

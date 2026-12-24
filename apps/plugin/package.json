@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@noble/hashes": "2.5.1",
+    "@tessera/exporter": "0.2.0",
     "@tessera/ir": "0.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",

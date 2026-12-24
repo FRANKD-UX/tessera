@@ -1,0 +1,178 @@
+import type { DesignIR, Diagnostic, Node } from '@tessera/ir';
+
+export const compilerVersion = '0.2.0';
+export const fontFile = 'sourcesanspro-regular.woff';
+
+export type LocalImage = { file: string; width: number; height: number };
+export type FilePlan = {
+  files: Record<string, string>;
+  sourceMap: Record<string, string>;
+  images: string[];
+  usesFont: boolean;
+  diagnostics: Diagnostic[];
+};
+type Report = (nodeId: string, code: string, path: string, reason: string, resolution: string, severity?: Diagnostic['severity']) => void;
+
+function observation<T>(field: { value: T } | { state: string } | undefined): T | undefined {
+  return field && 'value' in field ? field.value : undefined;
+}
+
+function stringLiteral(value: string) {
+  return JSON.stringify(value).replaceAll('<', '\\u003c').replaceAll('\u2028', '\\u2028').replaceAll('\u2029', '\\u2029');
+}
+
+function boardFile(shape: Node) {
+  const label = (observation(shape.name) ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 36);
+  return `board-${label || 'untitled'}-${shape.sourceId.toLowerCase()}`;
+}
+
+function withOpacity(hex: string, opacity: number) {
+  if (opacity === 1) return hex;
+  const [r, g, b, a = 255] = hex.slice(1).match(/../g)!.map(pair => Number.parseInt(pair, 16));
+  return `rgba(${r}, ${g}, ${b}, ${(a / 255) * opacity})`;
+}
+
+function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<string, LocalImage>, report: Report) {
+  const fills = observation(node.paint.fills);
+  if (!fills?.length) return undefined;
+  if (fills.length > 1) report(node.id, 'PAINT_LAYERS', 'paint.fills', 'M2 emits only the first paint slot.', 'Review overlapping paint in Penpot before using the partial export.');
+  const fill = observation(fills[0]);
+  if (!fill) return undefined; // The captured observation carries its own diagnostic.
+  const opacity = observation(fill.opacity);
+  if (opacity === undefined) {
+    report(node.id, 'PAINT_OPACITY', 'paint.fills.0.opacity', 'The first paint has no usable opacity value and was omitted.', 'Choose a fill with a known opacity.');
+    return undefined;
+  }
+  if (fill.kind === 'solid') {
+    declarations.push(`${node.type === 'text' ? 'color' : 'background-color'}: ${withOpacity(fill.color, opacity)}`);
+    return undefined;
+  }
+  const id = observation(fill.asset);
+  if (!id) return undefined; // Missing bytes have a source-linked capture diagnostic.
+  const image = images.get(id);
+  if (!image || !/^image-[a-f0-9]{64}\.png$/.test(image.file)) {
+    report(node.id, 'IMAGE_RIGHTS_OR_BYTES', 'paint.fills.0.asset', 'The image has no verified redistribution entry or usable PNG bytes. Its paint was omitted.', 'Use the verified synthetic PNG or accept an export without this image.');
+    return undefined;
+  }
+  const { width, height } = node.geometry.pageBounds;
+  if ((node.type !== 'rectangle' && node.type !== 'image') ||
+      width !== image.width || height !== image.height || opacity !== 1 || observation(fill.crop)) {
+    report(node.id, 'IMAGE_GEOMETRY', 'paint.fills.0', 'M2 only packages a single opaque, native-size PNG on a rectangular layer. This paint was omitted.', 'Use an opaque PNG at its natural size without crop metadata.');
+    return undefined;
+  }
+  report(node.id, 'IMAGE_SEMANTICS', 'paint.fills.0.asset', 'This image fill is exported as decorative because no alternative text is available.', 'Add alternative text in the exported application if the image conveys meaning.');
+  return image.file;
+}
+
+function renderText(node: Node, declarations: string[], report: Report) {
+  const text = observation(node.text);
+  if (!text) return false;
+  const typography = observation(text.typography);
+  if (!typography || typography.fontId !== 'sourcesanspro' || observation(text.fontFamily) !== 'sourcesanspro' ||
+      typography.fontStyle !== 'normal' || typography.fontWeight !== 400 || !/^[ -~]*$/.test(text.characters)) {
+    report(node.id, 'TEXT_FALLBACK', 'text.typography', 'The uniform bundled Source Sans Pro Regular path does not cover this text. Characters remain editable with browser typography.', 'Use the bundled regular face and simple Latin text or set the type styling in the exported source.');
+    declarations.push('white-space: pre-wrap');
+    return false;
+  }
+  declarations.push('font-family: "Tessera Source Sans Pro", sans-serif',
+    `font-size: ${typography.fontSize}px`, `line-height: ${typography.lineHeight}`, `letter-spacing: ${typography.letterSpacing}px`,
+    `text-align: ${typography.align}`, 'font-weight: 400', 'font-style: normal', 'text-rendering: geometricPrecision', 'white-space: break-spaces');
+  return true;
+}
+
+function position(node: Node, parent: Node, report: Report) {
+  const position = observation(node.geometry.parentPosition);
+  if (position) return position;
+  report(node.id, 'POSITION_FALLBACK', 'geometry.parentPosition', 'The parent position is unavailable. The measured page-bound difference was used.', 'Review the position in the source and output.');
+  return { x: node.geometry.pageBounds.x - parent.geometry.pageBounds.x, y: node.geometry.pageBounds.y - parent.geometry.pageBounds.y };
+}
+
+function rule(selector: string, declarations: string[]) {
+  return `.${selector} {\n${declarations.map(declaration => `  ${declaration};`).join('\n')}\n}`;
+}
+
+/** Lower a validated IR and prequalified asset references without any host, browser, filesystem or network access. */
+export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): FilePlan {
+  const plan: FilePlan = { files: {}, sourceMap: {}, images: [], usesFont: false, diagnostics: [...ir.diagnostics] };
+  const report: Report = (id, code, path, reason, resolution, severity = 'warning') => {
+    plan.diagnostics.push({ id: `export:${id}:${code}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
+  };
+  const board = ir.boards[0]!;
+  if (ir.boards.length !== 1) {
+    report(board.id, 'ONE_BOARD', 'boards', 'M2 generates one editable board per project.', 'Select exactly one board and recapture.', 'fatal');
+    return plan;
+  }
+  if (plan.diagnostics.some(item => item.severity === 'fatal')) return plan;
+
+  const nodes = new Map(ir.nodes.map(node => [node.id, node]));
+  const root = nodes.get(board.root)!;
+  const stem = boardFile(root);
+  const pagePath = `src/pages/${stem}.tsx`;
+  const layerPath = 'src/components/layers.tsx';
+  const cssPath = `src/styles/${stem}.module.css`;
+  const cssImport = `import styles from '../styles/${stem}.module.css';`;
+  const layerSource: string[] = [];
+  const layerRules: string[] = [];
+  const usedImages = new Set<string>();
+  const layerNames = new Map<string, string>();
+  let counter = 0;
+
+  report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
+
+  function renderNode(node: Node, parent?: Node): string {
+    const index = counter++;
+    const selector = `layer${index}`;
+    const component = `Layer${index}`;
+    const supported = ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
+    const size = parent ? node.geometry.pageBounds : board;
+    const declarations = [parent ? 'position: absolute' : 'position: relative', `width: ${size.width}px`, `height: ${size.height}px`];
+    if (parent) {
+      const measured = position(node, parent, report);
+      declarations.push(`left: ${measured.x}px`, `top: ${measured.y}px`);
+    }
+    if (node.layout.state !== 'absent') report(node.id, 'FIXED_PLACEMENT_FALLBACK', 'layout', 'Authored layout behavior is replaced by measured fixed placement.', 'Review the static result; flex and grid behavior are not emitted in M2.');
+    if (observation(node.geometry.rotation) || observation(node.geometry.flipX) || observation(node.geometry.flipY) || observation(node.geometry.matrix)) {
+      report(node.id, 'TRANSFORM_FALLBACK', 'geometry', 'The authored transform was not applied to the measured bounds.', 'Use an untransformed layer or review the partial export.');
+    }
+    if (observation(node.visible) === false) declarations.push('display: none');
+    const opacity = observation(node.paint.opacity);
+    if (opacity !== undefined && opacity !== 1) declarations.push(`opacity: ${opacity}`);
+    if (observation(node.paint.clipContent)) declarations.push('overflow: hidden');
+    const radii = observation(node.paint.cornerRadii);
+    if (node.type === 'ellipse') declarations.push('border-radius: 50%');
+    else if (radii?.some(radius => radius > 0)) declarations.push(`border-radius: ${radii.map(radius => `${radius}px`).join(' ')}`);
+    if (!supported) report(node.id, 'SHAPE_FALLBACK', 'type', 'The layer is represented by an unpainted wrapper at its measured position.', 'Qualify the original shape before relying on this export.');
+    const paint = supported ? renderPaint(node, declarations, images, report) : undefined;
+    if (node.type === 'text' && renderText(node, declarations, report)) plan.usesFont = true;
+    layerRules.push(rule(selector, declarations));
+    plan.sourceMap[node.id] = parent ? layerPath : pagePath;
+
+    const image = paint ? `<img className={styles.imageFill} alt="" src={new URL('../assets/${paint}', import.meta.url).href} />` : '';
+    if (paint) usedImages.add(paint);
+    const characters = node.type === 'text' ? observation(node.text)?.characters : undefined;
+    const contents = [image, characters === undefined ? '' : `{${stringLiteral(characters)}}`,
+      ...node.children.map(id => renderNode(nodes.get(id)!, node))].filter(Boolean);
+    const tag = parent ? node.type === 'text' && node.children.length === 0 ? 'p' : 'div' : 'main';
+    const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
+    const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
+    if (!parent) return jsx;
+    layerNames.set(node.id, component);
+    layerSource.push(`export function ${component}() {\n  return (\n${jsx}\n  );\n}`);
+    return `<${component} />`;
+  }
+
+  const view = renderNode(root);
+  const pageLayers = root.children.map(id => layerNames.get(id)!);
+  const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
+  plan.files[pagePath] = `${cssImport}${pageImports}\n\nexport default function BoardPage() {\n  return (\n${view}\n  );\n}\n`;
+  if (layerSource.length) plan.files[layerPath] = `${cssImport}\n\n${layerSource.join('\n\n')}\n`;
+  const base = ':global(body) { margin: 0; }\n:global(p) { margin: 0; }';
+  const font = plan.usesFont
+    ? `\n\n@font-face {\n  font-family: "Tessera Source Sans Pro";\n  src: url('../assets/${fontFile}') format('woff');\n  font-style: normal;\n  font-weight: 400;\n  font-display: block;\n}` : '';
+  const image = usedImages.size ? '\n\n.imageFill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; border-radius: inherit; }' : '';
+  plan.files[cssPath] = `${base}${font}${image}\n\n${layerRules.join('\n\n')}\n`;
+  plan.files['src/App.tsx'] = `import BoardPage from './pages/${stem}';\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
+  plan.sourceMap[board.id] = pagePath;
+  plan.images = [...usedImages].sort();
+  return plan;
+}

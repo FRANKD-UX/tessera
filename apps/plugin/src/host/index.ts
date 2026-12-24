@@ -6,4 +6,4 @@ declare const penpot: Penpot;
 
 // Penpot's public onMessage routes events from the plugin's iframe; it does not pass a MessageEvent.
 penpot.ui.onMessage(connectHost(penpot, response => penpot.ui.sendMessage(response, true)));
-penpot.ui.open('Tessera M1', `${pluginOrigin}/index.html`, { width: 550, height: 670 });
+penpot.ui.open('Tessera M2', `${pluginOrigin}/index.html`, { width: 550, height: 730 });

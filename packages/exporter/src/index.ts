@@ -1,0 +1,131 @@
+import { sha256 } from '@noble/hashes/sha2.js';
+import { bytesToHex } from '@noble/hashes/utils.js';
+import { compilerVersion, compile, fontFile } from '@tessera/compiler';
+import type { LocalImage } from '@tessera/compiler';
+import { limits, parseIR } from '@tessera/ir';
+import type { Diagnostic } from '@tessera/ir';
+import { strToU8, zipSync } from 'fflate';
+import type { Zippable } from 'fflate';
+import fontData from '../assets/sourcesanspro-regular.woff?inline';
+import ofl from '../assets/ofl-sourcesanspro.txt?raw';
+import indexHtml from '../template/index.html?raw';
+import main from '../template/main.tsx?raw';
+import packageLock from '../template/package-lock.json?raw';
+import packageJson from '../template/package.json?raw';
+import tsconfig from '../template/tsconfig.json?raw';
+import viteConfig from '../template/vite.config.ts?raw';
+
+type FileData = string | Uint8Array;
+export type Attachment = { id: string; data: Uint8Array };
+export type PreparedExport = {
+  files: ReadonlyMap<string, FileData>;
+  diagnostics: Diagnostic[];
+  partial: boolean;
+  blocked: boolean;
+};
+
+const imageDigest = 'e8eec0d4fd5e30636177b752c42f0809c112f3dea487abb6e805dcdf6b14f229';
+const fontDigest = '9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2';
+const hash = (data: Uint8Array) => bytesToHex(sha256(data));
+const json = (data: unknown) => `${JSON.stringify(data, null, 2)}\n`;
+const sortByKey = ([a]: readonly [string, unknown], [b]: readonly [string, unknown]) => a < b ? -1 : a > b ? 1 : 0;
+
+function readFont(): Uint8Array<ArrayBuffer> {
+  const prefix = 'base64,';
+  const split = fontData.indexOf(prefix);
+  if (split < 0) throw new Error('The qualified local font could not be read.');
+  const bytes = Uint8Array.from(atob(fontData.slice(split + prefix.length)), character => character.charCodeAt(0));
+  if (hash(bytes) !== fontDigest) throw new Error('The qualified local font does not match its published checksum.');
+  return bytes;
+}
+
+/** Qualify captured assets and build the complete file plan before asking for acknowledgment. */
+export function prepareExport(irJson: string, attachments: readonly Attachment[]): PreparedExport {
+  const result = parseIR(irJson);
+  if (!result.ok) throw new Error(result.issue);
+  const ir = result.ir;
+  const byId = new Map(attachments.map(attachment => [attachment.id, attachment.data]));
+  const images = new Map<string, LocalImage>();
+  const imageBytes = new Map<string, Uint8Array>();
+  for (const asset of ir.assets) {
+    const bytes = byId.get(asset.id);
+    if (asset.digest !== imageDigest || asset.width !== 16 || asset.height !== 16 ||
+        asset.size !== 100 || !bytes || bytes.byteLength !== asset.size || hash(bytes) !== asset.digest) continue;
+    const file = `image-${asset.digest}.png`;
+    images.set(asset.id, { file, width: asset.width, height: asset.height });
+    imageBytes.set(file, Uint8Array.from(bytes));
+  }
+
+  const plan = compile(ir, images);
+  const diagnostics = plan.diagnostics;
+  const blocked = diagnostics.some(diagnostic => diagnostic.severity === 'fatal');
+  const partial = diagnostics.some(diagnostic => diagnostic.severity === 'warning' || diagnostic.fidelityLoss);
+  if (blocked) return { diagnostics, partial, blocked, files: new Map() };
+
+  const files = new Map<string, FileData>([
+    ['package.json', packageJson], ['package-lock.json', packageLock], ['index.html', indexHtml],
+    ['vite.config.ts', viteConfig], ['tsconfig.json', tsconfig], ['src/main.tsx', main],
+    ['README.md', `# Tessera board export\n\n${partial ? '**Partial export.** Review the source-linked findings in \`export-diagnostics.json\`.\n\n' : ''}Use Node 22.12 or newer within Node 22.\n\n\`\`\`sh\nnpm install\nnpm run dev\n\`\`\`\n\nOpen the URL printed by Vite. Use \`npm run build\` to type-check and build, and \`npm run preview\` to serve the production build locally.\n\nThe board is editable in \`src/pages/\` and \`src/components/\`, with CSS Modules in \`src/styles/\`. Its captured viewport uses fixed pixels. Images and fonts, when included, are local and have notices under \`licenses/\`. See \`export-manifest.json\` for source mappings and supported features.\n`],
+    ...Object.entries(plan.files),
+  ]);
+  const includedAssets = [];
+  for (const file of plan.images) {
+    const path = `src/assets/${file}`;
+    files.set(path, imageBytes.get(file)!);
+    includedAssets.push({ path, sha256: imageDigest, rights: 'Original Tessera synthetic solid-color swatch', notice: 'licenses/fixture-image.txt' });
+  }
+  if (plan.images.length) {
+    files.set('licenses/fixture-image.txt', 'Original 16×16 solid red swatch created for the Tessera synthetic fixture. It contains no third-party material and may be copied and redistributed with the fixture.\n');
+  }
+  if (plan.usesFont) {
+    const path = `src/assets/${fontFile}`;
+    files.set(path, readFont());
+    files.set('licenses/ofl-sourcesanspro.txt', ofl);
+    includedAssets.push({ path, sha256: fontDigest, rights: 'SIL Open Font License 1.1', notice: 'licenses/ofl-sourcesanspro.txt' });
+  }
+  files.set('export-manifest.json', json({
+    schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, compilerVersion, partial,
+    boards: ir.boards, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
+    features: ['single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
+      ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['verified local PNG'] : [])],
+    assets: includedAssets,
+    warnings: diagnostics.filter(diagnostic => diagnostic.severity === 'warning').map(diagnostic => diagnostic.code),
+  }));
+  files.set('export-diagnostics.json', json({ partial, diagnostics }));
+  validateFiles(files);
+  return { files, diagnostics, partial, blocked };
+}
+
+function validateFiles(files: ReadonlyMap<string, FileData>) {
+  const allowedSegment = /^[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/;
+  const windowsReserved = /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i;
+  const paths = new Set<string>();
+  let size = 0;
+  for (const [path, value] of files) {
+    const key = path.toLowerCase();
+    if (path.length > 200 || path.split('/').some(part => !allowedSegment.test(part) || part.endsWith('.') || windowsReserved.test(part)) || paths.has(key)) {
+      throw new Error('The output contains an invalid or colliding path.');
+    }
+    paths.add(key);
+    size += typeof value === 'string' ? strToU8(value).byteLength : value.byteLength;
+  }
+  if (size > limits.totalAssetBytes + 4 * 1024 * 1024) throw new Error('The project exceeds the archive size limit.');
+}
+
+/** The ZIP is assembled entirely in memory, with fixed timestamps and stable order. */
+export function buildZip(prepared: PreparedExport, acknowledgeWarnings: boolean): Uint8Array<ArrayBuffer> {
+  if (prepared.blocked || prepared.diagnostics.some(diagnostic => diagnostic.severity === 'fatal')) {
+    throw new Error('Resolve blocking findings before downloading.');
+  }
+  if (prepared.partial && !acknowledgeWarnings) throw new Error('Acknowledge the partial export findings first.');
+  validateFiles(prepared.files);
+  const entries: Zippable = Object.create(null) as Zippable;
+  const mtime = new Date(2000, 0, 1);
+  for (const directory of ['src/assets/', 'src/components/', 'src/pages/', 'src/styles/']) {
+    entries[directory] = [new Uint8Array(), { mtime, attrs: 0x10 }];
+  }
+  for (const [path, value] of [...prepared.files].sort(sortByKey)) {
+    entries[path] = [typeof value === 'string' ? strToU8(value) : value, { mtime }];
+  }
+  return Uint8Array.from(zipSync(entries, { level: 0, mtime }));
+}

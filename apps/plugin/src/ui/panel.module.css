@@ -20,3 +20,5 @@ body { margin: 0; color: var(--ink); }
 .panel pre { overflow: auto; max-height: 300px; }
 .panel code { overflow-wrap: anywhere; }
 .panel [role='alert'] { color: light-dark(#a2263b, #ffaab7); }
+.acknowledge { display: block; margin: 12px 0; }
+.download { display: inline-block; padding: 8px 12px; border-radius: 5px; font-weight: 600; background: var(--surface); color: var(--ink); }
