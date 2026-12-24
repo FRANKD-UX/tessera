@@ -4,7 +4,7 @@
 
 Tessera is a planned Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
 
-> **Status:** Pre-implementation / M0 discovery. No installable plugin or working export is available yet.
+> **Status:** M1 local qualification. The [read-only capture plugin](apps/plugin/README.md) runs on Penpot 2.20.0; standalone project export is a later milestone.
 
 ## The goal
 
@@ -36,7 +36,7 @@ Penpot boards → read-only plugin adapter → validated design IR
               → standalone React + Vite application
 ```
 
-The proposed stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Playwright. M0 will establish actual Penpot API coverage and whether its native code generation can be reused. No separate server or inference service is planned for ordinary exports.
+The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Playwright. M0 measured native generation and API coverage; M1 implements the Penpot adapter and IR capture. No separate server or inference service is planned for ordinary exports.
 
 ## Roadmap
 

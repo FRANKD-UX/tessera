@@ -1,6 +1,6 @@
-# Tessera compiler architecture — M0 proposal
+# Tessera compiler architecture
 
-**Status:** Proposed for maintainer acceptance. This design has no implementation or qualification results. The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria; the [capability matrix](../discovery/M0-CAPABILITY-MATRIX.md) and [engine audit](../discovery/M0-PENPOT-ENGINE-AUDIT.md) define the evidence available to the adapter.
+**Status:** Accepted design direction; the M1 capture boundary is implemented. The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria. The [capability matrix](../discovery/M0-CAPABILITY-MATRIX.md), [engine audit](../discovery/M0-PENPOT-ENGINE-AUDIT.md) and [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) record the evidence. The compiler and exporter begin in M2.
 
 ```text
 Penpot public plugin API (host)  → bounded capture and normalization
@@ -42,3 +42,9 @@ Use strict TypeScript, npm workspaces, React, Vite, CSS Modules and CSS custom p
 ## Reuse and scope decisions
 
 Use native HTML, CSS, SVG and font-face APIs alongside structured data. The host adapter captures their outputs as optional, versioned evidence; start by rendering a native comparison baseline. Admit particular native values into the emitted result only after parsing, source-ID association, validation, offline asset resolution, license review and fixture parity. Keep structured metadata authoritative for reusable React components, authored layout, tokens, text and interactions. Prefer safe, isolated native SVG bytes for eligible vectors and use native font CSS to identify needed faces when policy permits its requests; CSS URLs alone supply neither redistributable bytes nor rights. The [engine audit](../discovery/M0-PENPOT-ENGINE-AUDIT.md) explains why the public output is more practical to reuse than the renderer or private Inspect pipeline. Private API or fork requirements trigger a scope decision under specification §3. Keep the [visual strategy](../testing/VISUAL-FIDELITY-STRATEGY.md) checks as admission gates for every mapping.
+
+### M1 implemented boundary
+
+Penpot calls stay in `apps/plugin/src/host/`; the shipped host accepts only version 2.20.0 and only the explicit current selection. The Vite build ships a host IIFE and a separate React iframe. The iframe verifies the parent Window and exact configured origin. On the host, Penpot's public `onMessage` supplies only the message body after host-side iframe routing. Tessera validates the version, kind, scope, IDs and active job. The ordered IR is serialized and validated in both runtimes; native text and validated PNG bytes travel alongside it as separate bounded payloads.
+
+The host rechecks selection, page/file IDs and public file revision; subscribed shape changes cancel a job. This is a conservative consistency check, not a transactional snapshot. Cancellation prevents a result; it cannot stop an already-started non-abortable Penpot image or synchronous native-generator call. Native font CSS is requested only for boards with no text or the verified bundled family, and is never injected. The capture manifest needs only `content:read`; library catalog reads and downloads are outside this milestone.

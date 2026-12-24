@@ -1,6 +1,6 @@
-# Tessera design IR v1 — M0 proposal
+# Tessera design IR v1
 
-**Status:** Proposed logical wire contract; no schema implementation at M0. Based on [specification §§4–6](../ENGINEERING-SPEC.md) and constrained by the [observed Penpot surface](../discovery/M0-CAPABILITY-MATRIX.md). API objects must be projected explicitly; raw host state is not part of the IR.
+**Status:** Logical wire contract with an implemented M1 subset. Based on [specification §§4–6](../ENGINEERING-SPEC.md) and constrained by the [observed Penpot surface](../discovery/M0-CAPABILITY-MATRIX.md). API objects must be projected explicitly; raw host state is not part of the IR.
 
 ## Envelope and identity
 
@@ -52,4 +52,10 @@ Keep full native HTML/CSS/SVG/font strings in a separate, bounded capture record
 3. Distinguish broken IR references (fatal validation) from explicitly unavailable authoring data (diagnose, allow only documented partial output). Require valid byte references, bounded lengths and digests before emitting paths. Freeze or copy inputs so async jobs cannot mutate validated data.
 4. Keep host capability version distinct from IR schema and emitter/template versions. Reject unknown major schemas with an actionable error; use explicit migrations and fixtures if previous stored captures become a supported input. Exclude time, device paths and credentials from the stable export contract.
 
-This contract is an M0 review artifact. M1 must prove the serializer and validator with real synthetic-board captures before claiming per-field support.
+## M1 wire subset
+
+[`packages/ir/src/index.ts`](../../packages/ir/src/index.ts) is the executable schema and graph validator. The envelope adds `source` with opaque file/page IDs. IDs are namespaced by kind and scope; board roots sort by scoped ID, while descendants follow the host's `.children` order and also retain the separately observed `parentIndex`. An explicitly selected nested board becomes an IR root; selecting it together with an ancestor is rejected. Page-space bounds and parent-position getters are represented separately from rotation/flips and the unavailable raw matrix.
+
+M1 implements basic solid and PNG fill slots, visible/opacity values, corner radii and board clipping, a limited flex snapshot, and basic text characters/family. Sections reserved for component definitions and interactions are empty in M1; the adapter reports source-linked notices for observed instances and actions. A linked diagnostic marks the unread token catalog, and observed token bindings are diagnosed. Native evidence and binary assets are outside the JSON. The byte store accepts opt-in PNG fills from the public host accessor, checked against the header size and SHA-256, with redistribution rights unconfirmed. `name`, text and native snippets are treated as data and displayed as text.
+
+Capture limits: 16 selected boards, 500 nodes, 64 levels, 32 fills per node, 4 Mi code units of serialized IR, 64 Ki code units per native sample and 512 Ki total, 16 PNGs at up to 2 MiB each and 8 MiB total. PNG header dimensions are limited to 16,384 per side. These limits bound accepted payloads; the public byte accessor may allocate the original before Tessera can reject it. The [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) records what the live host actually returned.

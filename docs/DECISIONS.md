@@ -21,3 +21,14 @@
 See the [M0 handoff](handoffs/M0-STAKEHOLDER-REVIEW.md) for qualification evidence, remaining blockers and the M1 scope proposal. M1 is authorized under the [M0 acceptance record](handoffs/M0-ACCEPTANCE.md); M2 remains gated.
 
 Acceptance is scoped to discovery and architecture; no production export, broader visual fidelity or interaction replay has been qualified.
+
+## M1 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M1-01 — Explicit selection and permissions** | Accept only Penpot 2.20.0 and the exact active board-only selection; reject the root frame, mixed selection and overlapping boards. Build a workspace plugin with just `content:read`. Native evidence and hosted PNG reads require explicit opt-in. |
+| **M1-02 — Ordered, portable IR** | Use a bounded JSON schema and graph validation in the Penpot host and React UI. Scope identities by file/page and retain the API child list and source index separately. Unsupported fields and relationships carry source-linked diagnostics. `@tessera/ir` has no Penpot or UI dependency. |
+| **M1-03 — Bridge and job validity** | Validate host/UI messages and bind them to the configured origin and active selection/job. The iframe checks exact origin and parent Window; the host relies on Penpot's public routing plus payload validation. Use a sandbox-compatible cooperative cancellation job and reject stale scope or revision. |
+| **M1-04 — Asset and native evidence** | The only verified asset path is a Penpot-hosted PNG fill through `ImageData.data()`. Validate dimensions, limits and SHA-256 and carry bytes separately from the IR. Native HTML, CSS, SVG and eligible font CSS are captured as bounded plain text. Redistribution rights remain unconfirmed. |
+
+Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDER-REVIEW.md). M2 remains gated.

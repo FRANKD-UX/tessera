@@ -1,0 +1,103 @@
+v22.23.4
+10.9.9
+Google Chrome 159.0.8154.112
+
+added 143 packages in 18s
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 .
+
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  11:35:13
+   Duration  1.04s (tests 45%, transform 32%, import 21%, worker 1%)
+
+
+> build
+> npm run build --workspace @tessera/plugin
+
+
+> @tessera/plugin@0.1.0 build
+> vite build && vite build --config vite.host.config.ts
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 119 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.54 kB │ gzip:   0.33 kB
+dist/assets/index-BZBJj8_8.css    1.52 kB │ gzip:   0.61 kB
+dist/assets/index-U8666KWO.js   328.85 kB │ gzip: 101.05 kB
+
+✓ built in 2.65s
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 109 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/plugin.js  117.40 kB │ gzip: 35.75 kB
+
+✓ built in 91ms
+found 0 vulnerabilities
+
+Recheck after tightening bundled-font identity validation:
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 .
+
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  11:36:56
+   Duration  1.37s (tests 43%, transform 28%, import 28%, worker 1%)
+
+
+> build
+> npm run build --workspace @tessera/plugin
+
+
+> @tessera/plugin@0.1.0 build
+> vite build && vite build --config vite.host.config.ts
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 119 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.54 kB │ gzip:   0.33 kB
+dist/assets/index-BZBJj8_8.css    1.52 kB │ gzip:   0.61 kB
+dist/assets/index-U8666KWO.js   328.85 kB │ gzip: 101.05 kB
+
+✓ built in 337ms
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 109 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/plugin.js  117.43 kB │ gzip: 35.76 kB
+
+✓ built in 229ms
+found 0 vulnerabilities

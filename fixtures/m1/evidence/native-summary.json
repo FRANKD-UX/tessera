@@ -1,0 +1,20 @@
+[
+  {
+    "boardId": "board:034fec5f-a6df-812c-8009-24fe08eb09f4:034fec5f-a6df-812c-8009-24fe08eb09f5:b0e2ff85-b6d1-807d-8009-2501c3264fe0",
+    "sourceVersion": "2.20.0",
+    "renderer": "wasm",
+    "htmlChars": 1135,
+    "cssChars": 1134,
+    "svgChars": 3450,
+    "fontChars": 207
+  },
+  {
+    "boardId": "board:034fec5f-a6df-812c-8009-24fe08eb09f4:034fec5f-a6df-812c-8009-24fe08eb09f5:dde67845-bb11-80bf-8009-24fe6b313af8",
+    "sourceVersion": "2.20.0",
+    "renderer": "wasm",
+    "htmlChars": 399,
+    "cssChars": 773,
+    "svgChars": 3636,
+    "fontChars": 0
+  }
+]
