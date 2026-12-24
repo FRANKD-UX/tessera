@@ -15,7 +15,8 @@ const profile = process.env.TESSERA_CHROME_PROFILE;
 const evidence = process.env.TESSERA_EVIDENCE_DIR;
 const chrome = process.env.CHROME_BIN;
 const boardName = process.env.TESSERA_BOARD_LABEL || 'Board';
-const expectedText = process.env.TESSERA_EXPECTED_TEXT || 'Tessera M2';
+const fieldnotes = process.env.TESSERA_VISUAL_FIXTURE === 'fieldnotes';
+const expectedText = process.env.TESSERA_EXPECTED_TEXT || (fieldnotes ? 'Take the' : 'Tessera M2');
 assert(workspace && profile && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE and TESSERA_EVIDENCE_DIR.');
 assert.equal(new URL(workspace).origin, 'http://localhost:19001', 'This fixture harness expects the local qualified Penpot origin.');
 await mkdir(evidence, { recursive: true });
@@ -110,12 +111,22 @@ async function getExports() {
     assert.equal(details.tree.width, ir.boards[0].width);
     assert.equal(details.tree.height, ir.boards[0].height);
     assert.equal(details.tree.children.length, ir.nodes.length - 1);
+    const nativeBaselines = await page.evaluate(svg => {
+      const dom = new DOMParser().parseFromString(svg, 'image/svg+xml');
+      return [...dom.querySelectorAll('text')].map(text => {
+        const label = text.textContent.trim().replace(/\s+/g, ' ');
+        const y = text.getAttribute('y');
+        return [label, y === null ? null : Number(y)];
+      });
+    }, strFromU8(native['reference.svg']));
+    assert.equal(nativeBaselines.length, ir.nodes.filter(node => node.type === 'text').length);
+    assert(nativeBaselines.every(([, y]) => Number.isFinite(y)));
     assert.equal(errors.length, 0, errors.join('\n'));
     await writeFile(join(evidence, 'tessera-react-project.zip'), first.archive.bytes);
     await writeFile(join(evidence, 'selected-board.ir.json'), `${first.raw}\n`);
     await writeFile(join(evidence, 'penpot-reference.png'), native['reference.png']);
     log('Read-only Penpot probe captured the selected board at 1× as the visual reference.');
-    return { archive: first.archive.bytes, ir, original: PNG.sync.read(Buffer.from(native['reference.png'])) };
+    return { archive: first.archive.bytes, ir, nativeBaselines, original: PNG.sync.read(Buffer.from(native['reference.png'])) };
   } catch (error) {
     if (process.env.TESSERA_DEBUG) {
       for (const frame of page.frames().filter(frame => /:1900[23]/.test(frame.url()))) {
@@ -167,7 +178,7 @@ function paintedBounds(image, match) {
   return { x: left, y: top, width: right - left + 1, height: bottom - top + 1 };
 }
 
-async function compareApp(browser, server, kind, ir, original) {
+async function compareApp(browser, server, kind, ir, original, nativeBaselines) {
   const { width, height } = original;
   const allowedHost = new URL(server.origin).host;
   const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
@@ -202,6 +213,7 @@ async function compareApp(browser, server, kind, ir, original) {
         images: [...document.images].map(image => ({ width: image.naturalWidth, height: image.naturalHeight })),
         font: getComputedStyle(text).fontFamily,
         loadedFont: [...document.fonts].some(font => font.family.includes('Tessera Source Sans Pro') && font.status === 'loaded'),
+        baselineEdges: [...document.querySelectorAll('main p > span')].map(span => [span.parentElement.dataset.sourceId, span.getBoundingClientRect().bottom]),
       };
     });
     assert.deepEqual(metrics.images, [{ width: 16, height: 16 }]);
@@ -227,9 +239,20 @@ async function compareApp(browser, server, kind, ir, original) {
       const max = Math.max(...Object.keys(expected).map(key => Math.abs(expected[key] - box[key])));
       return { name: node.name.value, expected, actual: { x: box.x, y: box.y, width: box.width, height: box.height }, maxDeviationCssPx: max };
     });
-    const inkFeatures = [
+    const baselineByLabel = new Map(nativeBaselines);
+    const baselineEdges = new Map(metrics.baselineEdges);
+    assert.equal(baselineEdges.size, nativeBaselines.length, 'Expected a qualified baseline anchor for each fixture line.');
+    const textBaselines = ir.nodes.filter(node => node.type === 'text').map(node => {
+      const label = node.text.value.characters.trim().replace(/\s+/g, ' ');
+      assert(baselineByLabel.has(label) && baselineEdges.has(node.id), `Missing baseline for ${label}`);
+      const expected = baselineByLabel.get(label) - root.geometry.pageBounds.y;
+      const actual = baselineEdges.get(node.id);
+      return { name: label, expected, actual, maxDeviationCssPx: Math.abs(expected - actual) };
+    });
+    const imageInk = ['red PNG swatch', (r, g, b) => r === 255 && g === 0 && b === 0];
+    const inkFeatures = fieldnotes ? [imageInk] : [
       ['gray rectangle', (r, g, b) => r === 177 && g === 178 && b === 181],
-      ['red PNG swatch', (r, g, b) => r === 255 && g === 0 && b === 0],
+      imageInk,
       ['text ink below RGB 100', (r, g, b) => r < 100 && g < 100 && b < 100],
     ];
     const paintedGeometry = inkFeatures.map(([name, match]) => {
@@ -240,14 +263,14 @@ async function compareApp(browser, server, kind, ir, original) {
     });
     return { width, height, threshold: 0.1, includeAA: true, differingPixels: changed,
       differingFraction: changed / (width * height),
-      maxGeometryDeviationCssPx: Math.max(...[...geometry, ...paintedGeometry].map(item => item.maxDeviationCssPx)),
-      geometry, paintedGeometry, offOriginRequests: blocked.length, browserErrors: issues.length };
+      maxGeometryDeviationCssPx: Math.max(...[...geometry, ...paintedGeometry, ...textBaselines].map(item => item.maxDeviationCssPx)),
+      geometry, paintedGeometry, textBaselines, offOriginRequests: blocked.length, browserErrors: issues.length };
   } finally {
     await context.close();
   }
 }
 
-const { archive, ir, original } = await getExports();
+const { archive, ir, original, nativeBaselines } = await getExports();
 const entries = unzipSync(archive);
 const manifest = JSON.parse(strFromU8(entries['export-manifest.json']));
 assert.equal(manifest.partial, true);
@@ -258,7 +281,8 @@ for (const asset of manifest.assets) {
   assert(entries[asset.notice]);
 }
 const stage = await mkdtemp(join(tmpdir(), 'tessera-m2-installed-'));
-const browser = await chromium.launch({ executablePath: chrome, headless: true });
+// Match the headed Chrome used to produce the Fieldnotes stakeholder reference comparison.
+const browser = await chromium.launch({ executablePath: chrome, headless: !fieldnotes });
 const servers = [];
 try {
   await run('unzip', ['-q', join(evidence, 'tessera-react-project.zip'), '-d', stage]);
@@ -271,13 +295,13 @@ try {
   log(`npm install in the clean extraction: exit 0.\n${install.stdout.trim()}`);
   const dev = startServer(stage, 'dev', 19004);
   servers.push(dev);
-  const devDiff = await compareApp(browser, dev, 'browser-dev', ir, original);
+  const devDiff = await compareApp(browser, dev, 'browser-dev', ir, original, nativeBaselines);
   log('npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.');
   const build = await run('npm', ['run', 'build'], { cwd: stage, timeout: 120_000 });
   log(`npm run build: exit 0.\n${build.stdout.trim()}`);
   const production = startServer(stage, 'preview', 19005);
   servers.push(production);
-  const prodDiff = await compareApp(browser, production, 'browser-production', ir, original);
+  const prodDiff = await compareApp(browser, production, 'browser-production', ir, original, nativeBaselines);
   log('npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.');
   const metrics = { dev: devDiff, production: prodDiff };
   await writeFile(join(evidence, 'visual-difference.json'), `${JSON.stringify(metrics, null, 2)}\n`);

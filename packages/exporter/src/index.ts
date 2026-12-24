@@ -84,7 +84,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     includedAssets.push({ path, sha256: fontDigest, rights: 'SIL Open Font License 1.1', notice: 'licenses/ofl-sourcesanspro.txt' });
   }
   files.set('export-manifest.json', json({
-    schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, compilerVersion, partial,
+    schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
     boards: ir.boards, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
     features: ['single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
       ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['verified local PNG'] : [])],

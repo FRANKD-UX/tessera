@@ -74,6 +74,30 @@ describe('editable source and project ZIP', () => {
     expect([...prepared.files.keys()].find(key => key.startsWith('src/pages/'))).toMatch(/^src\/pages\/board-evil-con-[a-z0-9-]+\.tsx$/);
   });
 
+  it('anchors measured WebGL text while retaining editable JSX and the normal wrapping fallback', () => {
+    const ir = selectBoard(0);
+    ir.sourceRenderer = 'wasm';
+    const text = ir.nodes.find(node => node.type === 'text')!.text;
+    if (!('value' in text)) throw new Error('Fixture does not contain text');
+    text.value.typography = { state: 'value', value: {
+      fontId: 'sourcesanspro', fontSize: 14, fontWeight: 400, fontStyle: 'normal', lineHeight: 1.2, letterSpacing: 0, align: 'left',
+    } };
+    text.value.layoutBounds = { x: 0, y: 0, width: 70, height: 18.12 };
+    const prepare = () => prepareExport(JSON.stringify(ir), []);
+    const prepared = prepare();
+    const css = [...prepared.files].find(([key]) => key.endsWith('.module.css'))?.[1];
+    expect(css).toContain('--tessera-baseline: 13px');
+    expect(css).toContain('text-box-edge: text alphabetic');
+    expect(prepared.files.get('src/components/layers.tsx')).toContain('<span className={styles.baselineText}>{"Tessera M0"}</span>');
+
+    text.value.layoutBounds.height = 35.12;
+    const wrapped = prepare();
+    expect(wrapped.files.get('src/components/layers.tsx')).not.toContain('baselineText');
+    expect(wrapped.diagnostics).toContainEqual(expect.objectContaining({ code: 'TEXT_BASELINE_UNVERIFIED' }));
+    ir.sourceRenderer = 'classic';
+    expect(prepare().diagnostics.some(item => item.code === 'TEXT_BASELINE_UNVERIFIED')).toBe(false);
+  });
+
   it('does not choose a board implicitly, and blocks unsafe or colliding output paths', () => {
     const multiple = prepareExport(JSON.stringify(captured), [attachment]);
     expect(multiple.diagnostics).toContainEqual(expect.objectContaining({ code: 'ONE_BOARD', severity: 'fatal' }));

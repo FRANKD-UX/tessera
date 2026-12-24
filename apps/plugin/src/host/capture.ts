@@ -77,7 +77,11 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
       (fontStyle === 'normal' || fontStyle === 'italic') && (align === 'left' || align === 'center' || align === 'right') &&
       fontSize > 0 && fontSize <= 512 && Number.isInteger(fontWeight) && fontWeight >= 1 && fontWeight <= 1000 &&
       lineHeight > 0 && lineHeight <= 20 && Math.abs(letterSpacing) <= 512) {
-    return value({ characters, fontFamily, typography: value({ fontId, fontSize, fontWeight, fontStyle, lineHeight, letterSpacing, align }) });
+    const measured = shape.textBounds;
+    const layoutBounds = measured && [measured.x, measured.y, measured.width, measured.height].every(Number.isFinite) &&
+      measured.width >= 0 && measured.height >= 0
+      ? { x: measured.x, y: measured.y, width: measured.width, height: measured.height } : undefined;
+    return value({ characters, fontFamily, typography: value({ fontId, fontSize, fontWeight, fontStyle, lineHeight, letterSpacing, align }), layoutBounds });
   }
   return value({ characters, fontFamily, typography: unsupported(report(
     id, 'TEXT_PARTIAL', 'text.typography', 'Uniform and uncomplicated single-line metrics could not be established for this text.',
@@ -206,10 +210,8 @@ async function resolveAssets(media: Images, request: CaptureRequest, job: Captur
   return { assets: assets.sort(compareIds), bytes: bytes.sort(compareIds) };
 }
 
-async function nativeEvidence(host: Penpot, selection: Selection, request: CaptureRequest, fontSafeBoards: Set<string>, job: CaptureJob, report: Report, progress: Progress) {
+async function nativeEvidence(host: Penpot, selection: Selection, request: CaptureRequest, fontSafeBoards: Set<string>, renderer: NonNullable<DesignIR['sourceRenderer']>, job: CaptureJob, report: Report, progress: Progress) {
   const native: Payload['native'] = [];
-  const features = selection.file.features;
-  const renderer = features == null ? 'unknown' : features.includes('render-wasm/v1') ? 'wasm' : 'classic';
   let remaining = limits.totalNativeChars as number;
   for (const board of [...selection.boards].sort(compareIds)) {
     job.throwIfCancelled();
@@ -243,6 +245,8 @@ async function nativeEvidence(host: Penpot, selection: Selection, request: Captu
 export async function capture(host: Penpot, selection: Selection, request: CaptureRequest, job: CaptureJob, progress: Progress, watch: (id: string) => void): Promise<Payload> {
   const scope = request.scope;
   const revision = selection.file.revn;
+  const features = selection.file.features;
+  const sourceRenderer = features == null ? 'unknown' : features.includes('render-wasm/v1') ? 'wasm' : 'classic';
   const diagnostics: Diagnostic[] = [];
   const report: Report = (id, code, path, reason, resolution, loss = true) => {
     if (diagnostics.length >= limits.diagnostics) throw new CaptureError('limit');
@@ -290,7 +294,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   await pause();
   progress('assets', 0);
   const { assets, bytes } = await resolveAssets(media, request, job, report, progress);
-  const native = request.options.native ? await nativeEvidence(host, selection, request, fontSafe, job, report, progress) : [];
+  const native = request.options.native ? await nativeEvidence(host, selection, request, fontSafe, sourceRenderer, job, report, progress) : [];
   progress('validate', 0);
   await pause();
   job.throwIfCancelled();
@@ -298,7 +302,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
     throw new CaptureError('stale-selection');
   }
   const ir: DesignIR = {
-    schemaVersion: 1, sourceVersion: host.version, source: scope,
+    schemaVersion: 1, sourceVersion: host.version, source: scope, sourceRenderer,
     boards, nodes, components: [], tokens, assets, interactions: [], diagnostics: diagnostics.sort(compareIds),
   };
   const payload = { irJson: JSON.stringify(ir, null, 2), bytes, native };

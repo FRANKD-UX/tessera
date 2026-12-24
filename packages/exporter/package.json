@@ -6,7 +6,7 @@
   "exports": "./src/index.ts",
   "dependencies": {
     "@noble/hashes": "2.5.1",
-    "@tessera/compiler": "0.2.0",
+    "@tessera/compiler": "0.2.1",
     "@tessera/ir": "0.1.0",
     "fflate": "0.8.4"
   }

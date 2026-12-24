@@ -1,6 +1,7 @@
 import type { DesignIR, Diagnostic, Node } from '@tessera/ir';
+import { singleLineBaseline } from './typography';
 
-export const compilerVersion = '0.2.0';
+export const compilerVersion = '0.2.1';
 export const fontFile = 'sourcesanspro-regular.woff';
 
 export type LocalImage = { file: string; width: number; height: number };
@@ -66,18 +67,18 @@ function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<str
 
 function renderText(node: Node, declarations: string[], report: Report) {
   const text = observation(node.text);
-  if (!text) return false;
+  if (!text) return undefined;
   const typography = observation(text.typography);
   if (!typography || typography.fontId !== 'sourcesanspro' || observation(text.fontFamily) !== 'sourcesanspro' ||
       typography.fontStyle !== 'normal' || typography.fontWeight !== 400 || !/^[ -~]*$/.test(text.characters)) {
     report(node.id, 'TEXT_FALLBACK', 'text.typography', 'The uniform bundled Source Sans Pro Regular path does not cover this text. Characters remain editable with browser typography.', 'Use the bundled regular face and simple Latin text or set the type styling in the exported source.');
     declarations.push('white-space: pre-wrap');
-    return false;
+    return undefined;
   }
   declarations.push('font-family: "Tessera Source Sans Pro", sans-serif',
     `font-size: ${typography.fontSize}px`, `line-height: ${typography.lineHeight}`, `letter-spacing: ${typography.letterSpacing}px`,
     `text-align: ${typography.align}`, 'font-weight: 400', 'font-style: normal', 'text-rendering: geometricPrecision', 'white-space: break-spaces');
-  return true;
+  return typography;
 }
 
 function position(node: Node, parent: Node, report: Report) {
@@ -116,6 +117,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const usedImages = new Set<string>();
   const layerNames = new Map<string, string>();
   let counter = 0;
+  let usesBaseline = false;
+  const hasWebglBaselines = ir.sourceVersion === '2.20.0' && ir.sourceRenderer === 'wasm';
 
   report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
 
@@ -131,7 +134,9 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
       declarations.push(`left: ${measured.x}px`, `top: ${measured.y}px`);
     }
     if (node.layout.state !== 'absent') report(node.id, 'FIXED_PLACEMENT_FALLBACK', 'layout', 'Authored layout behavior is replaced by measured fixed placement.', 'Review the static result; flex and grid behavior are not emitted in M2.');
-    if (observation(node.geometry.rotation) || observation(node.geometry.flipX) || observation(node.geometry.flipY) || observation(node.geometry.matrix)) {
+    const transformed = observation(node.geometry.rotation) || observation(node.geometry.flipX) ||
+      observation(node.geometry.flipY) || observation(node.geometry.matrix);
+    if (transformed) {
       report(node.id, 'TRANSFORM_FALLBACK', 'geometry', 'The authored transform was not applied to the measured bounds.', 'Use an untransformed layer or review the partial export.');
     }
     if (observation(node.visible) === false) declarations.push('display: none');
@@ -143,14 +148,32 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     else if (radii?.some(radius => radius > 0)) declarations.push(`border-radius: ${radii.map(radius => `${radius}px`).join(' ')}`);
     if (!supported) report(node.id, 'SHAPE_FALLBACK', 'type', 'The layer is represented by an unpainted wrapper at its measured position.', 'Qualify the original shape before relying on this export.');
     const paint = supported ? renderPaint(node, declarations, images, report) : undefined;
-    if (node.type === 'text' && renderText(node, declarations, report)) plan.usesFont = true;
+    const text = node.type === 'text' ? observation(node.text) : undefined;
+    const typography = node.type === 'text' ? renderText(node, declarations, report) : undefined;
+    let baseline: number | undefined;
+    if (typography) {
+      plan.usesFont = true;
+      const bounds = text?.layoutBounds;
+      if (hasWebglBaselines && text?.characters.trim()) {
+        if (!transformed && bounds && bounds.width <= size.width + 0.02 && node.children.length === 0) {
+          baseline = singleLineBaseline(typography.fontSize, typography.lineHeight, bounds.height);
+        }
+        if (baseline === undefined) {
+          report(node.id, 'TEXT_BASELINE_UNVERIFIED', 'text.layoutBounds', 'A single WebGL text line could not be verified. Browser line positioning is preserved.', 'Review wrapped or transformed text in the partial export.');
+        } else {
+          declarations.push(`--tessera-baseline: ${baseline}px`);
+          usesBaseline = true;
+        }
+      }
+    }
     layerRules.push(rule(selector, declarations));
     plan.sourceMap[node.id] = parent ? layerPath : pagePath;
 
     const image = paint ? `<img className={styles.imageFill} alt="" src={new URL('../assets/${paint}', import.meta.url).href} />` : '';
     if (paint) usedImages.add(paint);
-    const characters = node.type === 'text' ? observation(node.text)?.characters : undefined;
-    const contents = [image, characters === undefined ? '' : `{${stringLiteral(characters)}}`,
+    const literal = text ? `{${stringLiteral(text.characters)}}` : '';
+    const editableText = baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
+    const contents = [image, editableText,
       ...node.children.map(id => renderNode(nodes.get(id)!, node))].filter(Boolean);
     const tag = parent ? node.type === 'text' && node.children.length === 0 ? 'p' : 'div' : 'main';
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
@@ -170,7 +193,21 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const font = plan.usesFont
     ? `\n\n@font-face {\n  font-family: "Tessera Source Sans Pro";\n  src: url('../assets/${fontFile}') format('woff');\n  font-style: normal;\n  font-weight: 400;\n  font-display: block;\n}` : '';
   const image = usedImages.size ? '\n\n.imageFill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; border-radius: inherit; }' : '';
-  plan.files[cssPath] = `${base}${font}${image}\n\n${layerRules.join('\n\n')}\n`;
+  // Anchor the child's alphabetic edge without moving the authored layer box. The identity filter
+  // composites this run without LCD color fringes, using the browser's normal glyph hinting.
+  const baselineCss = usesBaseline ? `\n\n@supports (text-box-trim: trim-end) and (text-box-edge: text alphabetic) {
+  .baselineText {
+    position: absolute;
+    inset-inline: 0;
+    bottom: calc(100% - var(--tessera-baseline));
+    text-box-trim: trim-end;
+    text-box-edge: text alphabetic;
+    white-space: pre;
+    text-rendering: auto;
+    filter: opacity(1);
+  }
+}` : '';
+  plan.files[cssPath] = `${base}${font}${image}${baselineCss}\n\n${layerRules.join('\n\n')}\n`;
   plan.files['src/App.tsx'] = `import BoardPage from './pages/${stem}';\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
   plan.sourceMap[board.id] = pagePath;
   plan.images = [...usedImages].sort();

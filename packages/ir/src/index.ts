@@ -101,6 +101,7 @@ const node = z.strictObject({
   }),
   text: observed(z.strictObject({
     characters: textValue, fontFamily: observed(name), typography: observed(typography).optional(),
+    layoutBounds: bounds.optional(),
   })),
   component: observed(scopedId),
 });
@@ -114,6 +115,7 @@ const asset = z.strictObject({
 
 export const irSchema = z.strictObject({
   schemaVersion: z.literal(1), sourceVersion: name.min(1), source: scopeSchema,
+  sourceRenderer: z.enum(['wasm', 'classic', 'unknown']).optional(),
   boards: z.array(z.strictObject({
     id: scopedId, root: scopedId, pageId: sourceId, width: length.positive(), height: length.positive(),
   })).min(1).max(limits.boards),
