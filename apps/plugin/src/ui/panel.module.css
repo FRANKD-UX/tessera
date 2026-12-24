@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+  --surface: light-dark(#f4f5fc, #202437);
+  --ink: light-dark(#1a2032, #f1f2ff);
+  --border: light-dark(#dbe0f1, #4e5875);
+}
+body { margin: 0; color: var(--ink); }
+.panel { padding: 18px; display: grid; gap: 14px; }
+.panel h1, .panel h2 { margin: 0; }
+.panel header p { margin: 4px 0 0; }
+.panel section { border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+.options, .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.options { flex-direction: column; }
+.panel button { font: inherit; padding: 6px 9px; border: 1px solid var(--border); border-radius: 5px; cursor: pointer; }
+.panel button:disabled { cursor: default; opacity: .55; }
+.primary { background: light-dark(#3949ab, #aebcff); color: light-dark(white, #161c43); }
+.panel :focus-visible { outline: 2px solid #5279f5; outline-offset: 2px; }
+.panel details { margin-top: 6px; padding: 8px; border-radius: 5px; background: var(--surface); }
+.panel pre { overflow: auto; max-height: 300px; }
+.panel code { overflow-wrap: anywhere; }
+.panel [role='alert'] { color: light-dark(#a2263b, #ffaab7); }

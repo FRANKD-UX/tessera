@@ -1,0 +1,7 @@
+{
+  "name": "Tessera M1",
+  "description": "Read-only structured capture of explicitly selected boards",
+  "code": "plugin.js",
+  "version": 2,
+  "permissions": ["content:read"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "tessera",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^22.12.0" },
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "npm run build --workspace @tessera/plugin",
+    "preview": "npm run preview --workspace @tessera/plugin",
+    "test:penpot": "node tests/e2e/penpot.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "eslint": "10.17.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

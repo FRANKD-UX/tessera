@@ -1,0 +1,210 @@
+import { z } from 'zod';
+
+export const limits = {
+  boards: 16,
+  nodes: 500,
+  depth: 64,
+  paints: 32,
+  name: 512,
+  text: 16_384,
+  diagnostics: 8_192,
+  assets: 16,
+  assetBytes: 2 * 1024 * 1024,
+  totalAssetBytes: 8 * 1024 * 1024,
+  irChars: 4 * 1024 * 1024,
+  nativeChars: 64 * 1024,
+  totalNativeChars: 512 * 1024,
+} as const;
+
+export const sourceId = z.string().regex(/^[a-zA-Z0-9_-]{1,64}$/);
+export const scopedId = z.string().max(320).regex(/^[a-zA-Z0-9_:.-]+$/);
+export const scopeSchema = z.strictObject({ fileId: sourceId, pageId: sourceId });
+export type Scope = z.infer<typeof scopeSchema>;
+
+export function nodeId(scope: Scope, shapeId: string): string {
+  return `node:${scope.fileId}:${scope.pageId}:${shapeId}`;
+}
+
+export function boardId(scope: Scope, shapeId: string): string {
+  return `board:${scope.fileId}:${scope.pageId}:${shapeId}`;
+}
+
+export function assetId(fileId: string, mediaId: string): string {
+  return `asset:${fileId}:${mediaId}`;
+}
+
+export const observed = <T extends z.ZodType>(value: T) => z.union([
+  z.strictObject({ state: z.enum(['value', 'explicit-default', 'source-default']), value }),
+  z.strictObject({ state: z.literal('absent') }),
+  z.strictObject({ state: z.enum(['unavailable', 'unsupported']), diagnosticId: scopedId }),
+]);
+
+const name = z.string().max(limits.name);
+const textValue = z.string().max(limits.text);
+const color = z.string().regex(/^#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?$/);
+const unit = z.number().min(0).max(1);
+const length = z.number().nonnegative();
+const bounds = z.strictObject({ x: z.number(), y: z.number(), width: length, height: length });
+
+export const diagnosticSchema = z.strictObject({
+  id: scopedId,
+  code: z.string().regex(/^[A-Z][A-Z0-9_]{0,47}$/),
+  severity: z.enum(['info', 'warning', 'fatal']),
+  sourceIds: z.array(scopedId).min(1).max(2),
+  path: z.string().max(128),
+  reason: name.min(1),
+  resolution: name.min(1),
+  fidelityLoss: z.boolean(),
+});
+
+const solidFill = z.strictObject({ kind: z.literal('solid'), color, opacity: observed(unit) });
+const imageFill = z.strictObject({
+  kind: z.literal('image'), asset: observed(scopedId), opacity: observed(unit),
+  crop: observed(z.strictObject({ x: z.number(), y: z.number(), width: length, height: length })),
+});
+const fill = observed(z.discriminatedUnion('kind', [solidFill, imageFill]));
+const layout = z.strictObject({
+  kind: z.literal('flex'),
+  direction: z.enum(['row', 'row-reverse', 'column', 'column-reverse']),
+  rowGap: z.number(), columnGap: z.number(),
+  padding: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+  alignItems: observed(name), justifyContent: observed(name),
+});
+
+const node = z.strictObject({
+  id: scopedId, sourceId, name: observed(name),
+  type: z.enum(['board', 'group', 'boolean', 'rectangle', 'path', 'text', 'ellipse', 'svg-raw', 'image', 'unknown']),
+  parent: scopedId.nullable(),
+  sourceIndex: z.number().int().nonnegative(),
+  children: z.array(scopedId).max(limits.nodes),
+  geometry: z.strictObject({
+    pageBounds: bounds,
+    parentPosition: observed(z.strictObject({ x: z.number(), y: z.number() })),
+    rotation: observed(z.number()), flipX: observed(z.boolean()), flipY: observed(z.boolean()),
+    matrix: observed(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number(), z.number()])),
+  }),
+  visible: observed(z.boolean()),
+  layout: observed(layout),
+  paint: z.strictObject({
+    opacity: observed(unit), fills: observed(z.array(fill).max(limits.paints)),
+    cornerRadii: observed(z.tuple([length, length, length, length])),
+    clipContent: observed(z.boolean()),
+  }),
+  text: observed(z.strictObject({ characters: textValue, fontFamily: observed(name) })),
+  component: observed(scopedId),
+});
+
+const asset = z.strictObject({
+  id: scopedId, sourceId, kind: z.literal('image'), mime: z.literal('image/png'),
+  size: z.number().int().min(24).max(limits.assetBytes),
+  width: z.number().int().positive().max(16_384), height: z.number().int().positive().max(16_384),
+  digest: z.string().regex(/^[a-f0-9]{64}$/), rights: z.literal('unconfirmed'),
+});
+
+export const irSchema = z.strictObject({
+  schemaVersion: z.literal(1), sourceVersion: name.min(1), source: scopeSchema,
+  boards: z.array(z.strictObject({
+    id: scopedId, root: scopedId, pageId: sourceId, width: length.positive(), height: length.positive(),
+  })).min(1).max(limits.boards),
+  nodes: z.array(node).min(1).max(limits.nodes),
+  components: z.tuple([]),
+  tokens: z.strictObject({ catalog: observed(z.tuple([])) }),
+  assets: z.array(asset).max(limits.assets),
+  interactions: z.tuple([]),
+  diagnostics: z.array(diagnosticSchema).max(limits.diagnostics),
+});
+
+export type DesignIR = z.infer<typeof irSchema>;
+export type Node = z.infer<typeof node>;
+export type Fill = z.infer<typeof fill>;
+export type Asset = z.infer<typeof asset>;
+export type Diagnostic = z.infer<typeof diagnosticSchema>;
+
+export type IRResult = { ok: true; ir: DesignIR } | { ok: false; issue: string };
+
+function hasUnlinkedObservation(root: unknown, diagnostics: Map<string, Diagnostic>, sources: string[]) {
+  const pending = [root];
+  while (pending.length > 0) {
+    const next = pending.pop();
+    if (typeof next !== 'object' || next === null) continue;
+    if ('diagnosticId' in next && typeof next.diagnosticId === 'string') {
+      const diagnostic = diagnostics.get(next.diagnosticId);
+      if (!diagnostic?.sourceIds.some(id => sources.includes(id))) return true;
+    }
+    pending.push(...Object.values(next));
+  }
+  return false;
+}
+
+function graphIssue(ir: DesignIR): string | undefined {
+  const scope = ir.source;
+  const nodes = new Map(ir.nodes.map(node => [node.id, node]));
+  const assets = new Map(ir.assets.map(asset => [asset.id, asset]));
+  const diagnostics = new Map(ir.diagnostics.map(diagnostic => [diagnostic.id, diagnostic]));
+  if (nodes.size !== ir.nodes.length || assets.size !== ir.assets.length || diagnostics.size !== ir.diagnostics.length) {
+    return 'Duplicate node, asset or diagnostic ID.';
+  }
+  if (ir.assets.some(asset => asset.id !== assetId(scope.fileId, asset.sourceId)) ||
+      ir.assets.reduce((size, asset) => size + asset.size, 0) > limits.totalAssetBytes) {
+    return 'Invalid asset identity or total size.';
+  }
+  const roots = new Set<string>();
+  const pending: { id: string; depth: number }[] = [];
+  for (const board of ir.boards) {
+    const root = nodes.get(board.root);
+    if (root?.type !== 'board' || root.parent !== null || board.id !== boardId(scope, root.sourceId) ||
+        board.pageId !== scope.pageId || roots.has(board.root)) return 'Invalid or duplicate board root.';
+    roots.add(board.root);
+    pending.push({ id: board.root, depth: 0 });
+  }
+  const visited = new Set<string>();
+  const usedAssets = new Set<string>();
+  const scopedSources = new Set([...nodes.keys(), ...assets.keys(), ...ir.boards.map(board => board.id)]);
+  if (ir.diagnostics.some(diagnostic => diagnostic.sourceIds.some(id => !scopedSources.has(id)))) {
+    return 'Diagnostic source does not exist.';
+  }
+  while (pending.length > 0) {
+    const next = pending.pop()!;
+    const node = nodes.get(next.id);
+    if (!node || visited.has(node.id) || next.depth > limits.depth) return 'Invalid, cyclic or excessively deep node tree.';
+    if (node.id !== nodeId(scope, node.sourceId)) return 'Invalid node identity.';
+    visited.add(node.id);
+    const indices = new Set<number>();
+    for (const childId of node.children) {
+      const child = nodes.get(childId);
+      if (child?.parent !== node.id || indices.has(child.sourceIndex)) return 'Child/parent references or sibling indices disagree.';
+      indices.add(child.sourceIndex);
+      pending.push({ id: childId, depth: next.depth + 1 });
+    }
+    if (hasUnlinkedObservation(node, diagnostics, [node.id])) return 'Node observation lacks a matching diagnostic.';
+    if ('value' in node.component) return 'Component records are outside the M1 capture subset.';
+    if ('value' in node.paint.fills) {
+      for (const slot of node.paint.fills.value) {
+        if ('value' in slot && slot.value.kind === 'image' && 'value' in slot.value.asset) {
+          const id = slot.value.asset.value;
+          if (!assets.has(id)) return 'Image references a missing asset.';
+          usedAssets.add(id);
+        }
+      }
+    }
+  }
+  if (visited.size !== nodes.size) return 'Unreachable nodes are not allowed.';
+  if (usedAssets.size !== assets.size) return 'Unreferenced assets are not allowed.';
+  if (hasUnlinkedObservation(ir.tokens, diagnostics, ir.boards.map(board => board.id))) return 'Token observation lacks a matching diagnostic.';
+  return undefined;
+}
+
+/** Parse the size-bounded, untrusted IR wire representation, then check graph invariants. */
+export function parseIR(json: string): IRResult {
+  if (json.length > limits.irChars) return { ok: false, issue: 'IR exceeds its size limit.' };
+  let input: unknown;
+  try { input = JSON.parse(json); }
+  catch { return { ok: false, issue: 'IR is not valid JSON.' }; }
+  const result = irSchema.safeParse(input);
+  if (!result.success) {
+    const path = result.error.issues[0]?.path.join('.') || 'envelope';
+    return { ok: false, issue: `Invalid IR field: ${path}.` };
+  }
+  const issue = graphIssue(result.data);
+  return issue ? { ok: false, issue } : { ok: true, ir: result.data };
+}
