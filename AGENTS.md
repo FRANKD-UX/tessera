@@ -8,8 +8,8 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## Execution
 
-- Start with M0 (capability discovery) only. Inspect the actual Penpot version, validate documented APIs and reuse options through live probes, and publish the capability matrix, architecture decisions and blockers.
-- Do not begin M1 until the M0 evidence and any material decisions are reviewed by the maintainer.
+- M0 discovery is accepted. Read [the acceptance and M1 authorization](docs/handoffs/M0-ACCEPTANCE.md), the M0 handoff, architecture and IR before implementation.
+- Begin M1 only, preserving the disclosed capability limits. Do not begin M2 until the maintainer reviews M1 evidence.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -19,4 +19,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Produce M0 capability discovery, not a generic website. No implementation or paid inference budget is granted by this file.
+Deliver M1: packaged read-only plugin, explicit selection, typed IR and validation, real Penpot capture, and reproducible evidence. No broad repeated discovery, production React export, or new paid budget is granted by this file.
