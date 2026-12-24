@@ -1,0 +1,65 @@
+v22.23.4
+10.9.9
+Google Chrome 159.0.8154.112
+
+up to date in 476ms
+
+added 148 packages in 2s
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 .
+
+
+ Test Files  3 passed (3)
+      Tests  25 passed (25)
+   Start at  15:07:27
+   Duration  1.03s (transform 43%, tests 29%, import 27%, worker 2%)
+
+
+> build
+> npm run build --workspace @tessera/plugin
+
+
+> @tessera/plugin@0.1.0 build
+> vite build && vite build --config vite.host.config.ts
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 132 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.54 kB │ gzip:   0.33 kB
+dist/assets/index-DeewlGlO.css    1.71 kB │ gzip:   0.67 kB
+dist/assets/index-DB-KiREC.js   428.46 kB │ gzip: 152.57 kB
+
+✓ built in 4.64s
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 536ms of the 4.6s build (12%).
+
+  total  %build  calls  avg  max  callback
+      -       -      8    -    -  plugin vite:asset · load
+
+A "-" means calls of that hook overlapped, so their times include other work.
+To see how much CPU time that hook uses, run the build with `node --cpu-prof`.
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 109 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/plugin.js  118.88 kB │ gzip: 36.36 kB
+
+✓ built in 61ms
+found 0 vulnerabilities
