@@ -1,0 +1,33 @@
+Actual partial download with permission withheld packaged no images and diagnosed all three omitted paints.
+Two actual plugin downloads were byte-identical: f04f5e28bfd17b70a627d29b9bbe0f48975a321986e19e768acc3788f442d60c.
+Read-only Penpot probe captured the selected board at 1× as the visual reference.
+The approved original PNG and JPEG bytes match the supplied artwork. Three painted images share two packaged raster files.
+unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.
+npm install in the clean extraction: exit 0.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.
+npm run build: exit 0.
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 18 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-16591cdb14003eabf1dcc45bc6c9b8bc431294609a987ce46ff7437be1248f4f-BHkXzrjX.png    8.24 kB
+dist/assets/image-a7a6dc283f53286cd3c722fc405e036ace7aa37f74b41c26a5dbe93859819404-BRZmBePz.jpg   13.40 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/index-BRQeBIM9.css                                                                     4.89 kB │ gzip:  0.95 kB
+dist/assets/index-CYIyZWw6.js                                                                    224.18 kB │ gzip: 69.42 kB
+
+✓ built in 343ms
+npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.
+dev: 444/389300 differing pixels; maximum key geometry deviation 1.1368683772161603e-13 CSS px.
+production: 444/389300 differing pixels; maximum key geometry deviation 1.1368683772161603e-13 CSS px.

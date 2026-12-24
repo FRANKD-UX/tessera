@@ -44,7 +44,7 @@ Evidence and open fidelity cases: [M1 stakeholder review](handoffs/M1-STAKEHOLDE
 
 The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md), [typography follow-up](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) and [acceptance record](handoffs/M2-ACCEPTANCE.md) record the evidence and scope. Only M3.1 is authorized.
 
-## M3.1 implementation decisions — pending stakeholder acceptance
+## M3.1 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -52,4 +52,14 @@ The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md), [typography foll
 | **M3.1-02 — Consent and deduplication** | The original authoring record stays `unconfirmed`. Preflight requires explicit ownership or redistribution attestation for each captured source digest. Normalize known non-rendering metadata, then deduplicate packaged bytes and name files by their packaged SHA-256 and verified extension. Changing consent invalidates the pending ZIP and partial-output acknowledgment. |
 | **M3.1-03 — Geometry limit** | Preserve natural and proportionally scaled rectangular fills with full aspect and 100% fill opacity. Penpot does not expose general crop metadata; incompatible geometry is omitted with a source-linked warning. The browser gets local image resources with no Penpot connection. |
 
-See the [M3.1 stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md). M3.2 and M4 remain gated.
+See the [M3.1 stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md) and [acceptance record](handoffs/M3.1-ACCEPTANCE.md). Only M3.2 is now authorized.
+
+## M3.2 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M3.2-01 — Public range capture** | Use bounded UTF-16 range reads to recover styled runs and paragraph properties. Validate exact character partitions in optional IR v1 rich text. Diagnose unsupported transforms, directions, fills, missing styles and range limits. |
+| **M3.2-02 — Editable browser flow** | Keep natural wrapping with React paragraphs, DOM runs and CSS Modules. The simple path retains M2.1. For richer WebGL text, apply observed numeric baseline geometry from the public shape export where recognized; no SVG or raster text ships. |
+| **M3.2-03 — Licensed fonts** | Package checksum-verified catalog faces only, with their OFL notices. Other fonts fall back with a diagnostic. The licensed static Work Sans edition used for a custom matching family is disclosed. |
+
+See the [M3.2 report](handoffs/M3.2-ADVANCED-TYPOGRAPHY.md). M3.3 and M4 remain gated.

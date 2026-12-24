@@ -1,0 +1,431 @@
+{
+  "width": 880,
+  "height": 620,
+  "threshold": 0.1,
+  "includeAA": true,
+  "differingPixels": 4590,
+  "differingPercent": 0.841275659824047,
+  "maxGeometryDeviationCssPx": 0.21875154972076416,
+  "pixelGatePercent": 1,
+  "geometryGateCssPx": 2,
+  "fontLoaded": true,
+  "images": [
+    [
+      248,
+      140
+    ],
+    [
+      248,
+      130
+    ]
+  ],
+  "geometry": [
+    {
+      "name": "Board",
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 880,
+        "height": 620
+      },
+      "actual": {
+        "x": 0,
+        "y": 0,
+        "width": 880,
+        "height": 620
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ridge",
+      "expected": {
+        "x": 352,
+        "y": 82,
+        "width": 496,
+        "height": 280
+      },
+      "actual": {
+        "x": 352,
+        "y": 82,
+        "width": 496,
+        "height": 280
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 36,
+        "y": 62,
+        "width": 812,
+        "height": 2
+      },
+      "actual": {
+        "x": 36,
+        "y": 62,
+        "width": 812,
+        "height": 2
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 476,
+        "y": 399,
+        "width": 372,
+        "height": 162
+      },
+      "actual": {
+        "x": 476,
+        "y": 399,
+        "width": 372,
+        "height": 162
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Rectangle",
+      "expected": {
+        "x": 36,
+        "y": 581,
+        "width": 812,
+        "height": 2
+      },
+      "actual": {
+        "x": 36,
+        "y": 581,
+        "width": 812,
+        "height": 2
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "IN TRANSIT",
+      "expected": {
+        "x": 35.99999922513962,
+        "y": 20,
+        "width": 128.99999499320984,
+        "height": 28
+      },
+      "actual": {
+        "x": 36,
+        "y": 20,
+        "width": 129,
+        "height": 28
+      },
+      "maxDeviationCssPx": 0.0000050067901611328125
+    },
+    {
+      "name": "AN ALPINE EDITORIAL",
+      "expected": {
+        "x": 274,
+        "y": 26,
+        "width": 284,
+        "height": 22
+      },
+      "actual": {
+        "x": 274,
+        "y": 26,
+        "width": 284,
+        "height": 22
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "VOL. 02  /  DOLOMITES",
+      "expected": {
+        "x": 694,
+        "y": 27,
+        "width": 154,
+        "height": 21
+      },
+      "actual": {
+        "x": 694,
+        "y": 27,
+        "width": 154,
+        "height": 21
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "THE LONG READ",
+      "expected": {
+        "x": 36,
+        "y": 91,
+        "width": 255,
+        "height": 23
+      },
+      "actual": {
+        "x": 36,
+        "y": 91,
+        "width": 255,
+        "height": 23
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The quiet",
+      "expected": {
+        "x": 34,
+        "y": 117,
+        "width": 296.99999999999994,
+        "height": 77
+      },
+      "actual": {
+        "x": 34,
+        "y": 117,
+        "width": 297,
+        "height": 77
+      },
+      "maxDeviationCssPx": 5.684341886080802e-14
+    },
+    {
+      "name": "ascent.",
+      "expected": {
+        "x": 34,
+        "y": 185,
+        "width": 296.99999999999994,
+        "height": 76
+      },
+      "actual": {
+        "x": 34,
+        "y": 185,
+        "width": 297,
+        "height": 76
+      },
+      "maxDeviationCssPx": 5.684341886080802e-14
+    },
+    {
+      "name": "On foot, before the valley wakes.",
+      "expected": {
+        "x": 36,
+        "y": 276,
+        "width": 295.00000000000006,
+        "height": 34
+      },
+      "actual": {
+        "x": 36,
+        "y": 276,
+        "width": 295,
+        "height": 34
+      },
+      "maxDeviationCssPx": 5.684341886080802e-14
+    },
+    {
+      "name": "TRE CIME DI LAVAREDO  /  ITALY",
+      "expected": {
+        "x": 352,
+        "y": 369,
+        "width": 496,
+        "height": 30
+      },
+      "actual": {
+        "x": 352,
+        "y": 369,
+        "width": 496,
+        "height": 30
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD NOTES",
+      "expected": {
+        "x": 636,
+        "y": 420,
+        "width": 186,
+        "height": 34
+      },
+      "actual": {
+        "x": 636,
+        "y": 420,
+        "width": 186,
+        "height": 34
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "A moment at the lake",
+      "expected": {
+        "x": 635,
+        "y": 452,
+        "width": 187,
+        "height": 28
+      },
+      "actual": {
+        "x": 635,
+        "y": 452,
+        "width": 187,
+        "height": 28
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Braies, in the morning mist",
+      "expected": {
+        "x": 496,
+        "y": 497,
+        "width": 305,
+        "height": 21
+      },
+      "actual": {
+        "x": 496,
+        "y": 497,
+        "width": 305,
+        "height": 21
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Photographs: Daniele Bonaldo and Walter799  /  CC BY-SA 4.0",
+      "expected": {
+        "x": 36,
+        "y": 593,
+        "width": 600,
+        "height": 27
+      },
+      "actual": {
+        "x": 36,
+        "y": 593,
+        "width": 600,
+        "height": 27
+      },
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD JOURNAL  /  02",
+      "expected": {
+        "x": 708,
+        "y": 593,
+        "width": 140.0000000000001,
+        "height": 14
+      },
+      "actual": {
+        "x": 708,
+        "y": 593,
+        "width": 140,
+        "height": 14
+      },
+      "maxDeviationCssPx": 1.1368683772161603e-13
+    },
+    {
+      "name": "Before sunrise, the valley lies quiet. A thin line of gold catches the first ridge, then the pale stone begins to glow. We stop to listen before the trail turns into the open.\nAbove the lake, the route is unhurried. The air smells of pine and cold water, and every bend opens a di",
+      "expected": {
+        "x": 36,
+        "y": 395.9999895095825,
+        "width": 419,
+        "height": 120.99999845027924
+      },
+      "actual": {
+        "x": 36,
+        "y": 396,
+        "width": 419,
+        "height": 121.21875
+      },
+      "maxDeviationCssPx": 0.21875154972076416
+    },
+    {
+      "name": "braies",
+      "expected": {
+        "x": 496,
+        "y": 421,
+        "width": 124,
+        "height": 65
+      },
+      "actual": {
+        "x": 496,
+        "y": 421,
+        "width": 124,
+        "height": 65
+      },
+      "maxDeviationCssPx": 0
+    }
+  ],
+  "baselines": [
+    {
+      "name": "IN TRANSIT",
+      "expected": 42,
+      "actual": 42,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "AN ALPINE EDITORIAL",
+      "expected": 38,
+      "actual": 38,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "VOL. 02  /  DOLOMITES",
+      "expected": 38,
+      "actual": 38,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "THE LONG READ",
+      "expected": 103,
+      "actual": 103,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "The quiet",
+      "expected": 171,
+      "actual": 171,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "ascent.",
+      "expected": 239,
+      "actual": 239,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "On foot, before the valley wakes.",
+      "expected": 291,
+      "actual": 291,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "TRE CIME DI LAVAREDO  /  ITALY",
+      "expected": 380,
+      "actual": 380,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD NOTES",
+      "expected": 434,
+      "actual": 434,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "A moment at the lake",
+      "expected": 472,
+      "actual": 472,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Braies, in the morning mist",
+      "expected": 509,
+      "actual": 509,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Photographs: Daniele Bonaldo and Walter799  /  CC BY-SA 4.0",
+      "expected": 603,
+      "actual": 603,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "FIELD JOURNAL  /  02",
+      "expected": 603,
+      "actual": 603,
+      "maxDeviationCssPx": 0
+    },
+    {
+      "name": "Before sunrise, the valley lies quiet. A thin line of gold catches the first ridge, then the pale stone begins to glow. We stop to listen before the trail turns into the open.\nAbove the lake, the route is unhurried. The air smells of pine and cold water, and every bend opens a di",
+      "expected": 410.9999895095825,
+      "actual": 411,
+      "maxDeviationCssPx": 0.00001049041748046875
+    }
+  ],
+  "offOriginRequests": 0
+}

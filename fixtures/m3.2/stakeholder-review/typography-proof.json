@@ -1,0 +1,128 @@
+{
+  "paragraphs": 2,
+  "selectable": true,
+  "exactText": true,
+  "reference": [
+    {
+      "text": "Beforesunrise,thevalleyliesquiet.Athinlineofgoldcatches",
+      "baseline": 411
+    },
+    {
+      "text": "thefirstridge,thenthepalestonebeginstoglow.Westopto",
+      "baseline": 432
+    },
+    {
+      "text": "listenbeforethetrailturnsintotheopen.",
+      "baseline": 452
+    },
+    {
+      "text": "Abovethelake,therouteisunhurried.Theairsmellsofpine",
+      "baseline": 472
+    },
+    {
+      "text": "andcoldwater,andeverybendopensadifferentviewofthe",
+      "baseline": 492
+    },
+    {
+      "text": "mountains.",
+      "baseline": 512
+    }
+  ],
+  "actual": [
+    {
+      "text": "Beforesunrise,thevalleyliesquiet.Athinlineofgoldcatches",
+      "baseline": 411
+    },
+    {
+      "text": "thefirstridge,thenthepalestonebeginstoglow.Westopto",
+      "baseline": 431.203125
+    },
+    {
+      "text": "listenbeforethetrailturnsintotheopen.",
+      "baseline": 451.40625
+    },
+    {
+      "text": "Abovethelake,therouteisunhurried.Theairsmellsofpine",
+      "baseline": 471.609375
+    },
+    {
+      "text": "andcoldwater,andeverybendopensadifferentviewofthe",
+      "baseline": 491.8125
+    },
+    {
+      "text": "mountains.",
+      "baseline": 512.015625
+    }
+  ],
+  "styles": [
+    {
+      "text": "Before sunrise",
+      "weight": "700",
+      "style": "normal",
+      "decoration": "none",
+      "color": "rgb(52, 78, 64)",
+      "lineHeight": "20.2px",
+      "letterSpacing": "normal"
+    },
+    {
+      "text": ", ",
+      "weight": "400",
+      "style": "normal",
+      "decoration": "none",
+      "color": "rgb(52, 78, 64)",
+      "lineHeight": "20.2px",
+      "letterSpacing": "normal"
+    },
+    {
+      "text": "the valley lies quiet",
+      "weight": "400",
+      "style": "italic",
+      "decoration": "underline",
+      "color": "rgb(52, 78, 64)",
+      "lineHeight": "20.2px",
+      "letterSpacing": "normal"
+    },
+    {
+      "text": ". A thin line of gold catches the first ridge, then the pale stone begins to glow. We stop to listen before the trail turns into the open.",
+      "weight": "400",
+      "style": "normal",
+      "decoration": "none",
+      "color": "rgb(52, 78, 64)",
+      "lineHeight": "20.2px",
+      "letterSpacing": "normal"
+    },
+    {
+      "text": "Above the lake, the route is unhurried. The air smells of pine and cold water, and every bend opens a different view of the mountains.",
+      "weight": "400",
+      "style": "normal",
+      "decoration": "none",
+      "color": "rgb(52, 78, 64)",
+      "lineHeight": "20.2px",
+      "letterSpacing": "normal"
+    }
+  ],
+  "loadedFaces": [
+    {
+      "family": "Tessera Source Sans Pro",
+      "weight": "400",
+      "style": "normal"
+    },
+    {
+      "family": "Tessera Source Sans Pro",
+      "weight": "700",
+      "style": "normal"
+    },
+    {
+      "family": "Tessera Source Sans Pro",
+      "weight": "400",
+      "style": "italic"
+    },
+    {
+      "family": "Tessera Work Sans",
+      "weight": "400",
+      "style": "normal"
+    }
+  ],
+  "wrapsMatch": true,
+  "maximumBaselineDeviationCssPx": 0.796875
+}
