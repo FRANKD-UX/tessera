@@ -80,6 +80,20 @@ const typography = z.strictObject({
   letterSpacing: z.number().min(-512).max(512),
   align: z.enum(['left', 'center', 'right']),
 });
+const richRun = z.strictObject({
+  start: z.number().int().nonnegative(), end: z.number().int().positive(),
+  fontId: sourceId, fontFamily: name, fontSize: typography.shape.fontSize, fontWeight: typography.shape.fontWeight,
+  fontStyle: typography.shape.fontStyle, lineHeight: typography.shape.lineHeight, letterSpacing: typography.shape.letterSpacing,
+  color, opacity: unit, decoration: z.enum(['none', 'underline', 'line-through']),
+});
+const richText = z.strictObject({
+  grow: z.enum(['fixed', 'auto-width', 'auto-height']), verticalAlign: z.enum(['top', 'center', 'bottom']),
+  paragraphs: z.array(z.strictObject({
+    start: z.number().int().nonnegative(), end: z.number().int().nonnegative(),
+    align: z.enum(['left', 'center', 'right', 'justify']), runs: z.array(richRun).max(512),
+  })).min(1).max(128),
+  lineBaselines: z.array(z.number()).min(1).max(128).optional(),
+});
 
 const node = z.strictObject({
   id: scopedId, sourceId, name: observed(name),
@@ -102,7 +116,7 @@ const node = z.strictObject({
   }),
   text: observed(z.strictObject({
     characters: textValue, fontFamily: observed(name), typography: observed(typography).optional(),
-    layoutBounds: bounds.optional(),
+    layoutBounds: bounds.optional(), rich: richText.optional(),
   })),
   component: observed(scopedId),
 });
@@ -134,6 +148,8 @@ export type Node = z.infer<typeof node>;
 export type Fill = z.infer<typeof fill>;
 export type Asset = z.infer<typeof asset>;
 export type Diagnostic = z.infer<typeof diagnosticSchema>;
+export type RichText = z.infer<typeof richText>;
+export type RichRun = z.infer<typeof richRun>;
 
 export type IRResult = { ok: true; ir: DesignIR } | { ok: false; issue: string };
 
@@ -149,6 +165,25 @@ function hasUnlinkedObservation(root: unknown, diagnostics: Map<string, Diagnost
     pending.push(...Object.values(next));
   }
   return false;
+}
+
+function richTextIsPartitioned(text: string, rich: RichText): boolean {
+  const paragraphs = text.split('\n');
+  if (paragraphs.length !== rich.paragraphs.length || /[\r\t]/.test(text)) return false;
+  let offset = 0;
+  for (const [index, paragraph] of rich.paragraphs.entries()) {
+    const length = paragraphs[index]!.length;
+    if (paragraph.start !== offset || paragraph.end !== offset + length) return false;
+    let end = offset;
+    for (const run of paragraph.runs) {
+      if (run.start !== end || run.end <= end || run.end > paragraph.end ||
+          (/[\uD800-\uDBFF]/.test(text.charAt(run.end - 1)) && /[\uDC00-\uDFFF]/.test(text.charAt(run.end)))) return false;
+      end = run.end;
+    }
+    if (end !== paragraph.end) return false;
+    offset = paragraph.end + 1;
+  }
+  return rich.lineBaselines?.every((value, index, baselines) => index === 0 || value > baselines[index - 1]!) ?? true;
 }
 
 function graphIssue(ir: DesignIR): string | undefined {
@@ -192,6 +227,8 @@ function graphIssue(ir: DesignIR): string | undefined {
       pending.push({ id: childId, depth: next.depth + 1 });
     }
     if (hasUnlinkedObservation(node, diagnostics, [node.id])) return 'Node observation lacks a matching diagnostic.';
+    if ('value' in node.text && node.text.value.rich &&
+        (node.type !== 'text' || !richTextIsPartitioned(node.text.value.characters, node.text.value.rich))) return 'Invalid rich text ranges.';
     if ('value' in node.component) return 'Component records are outside the M1 capture subset.';
     if ('value' in node.paint.fills) {
       for (const slot of node.paint.fills.value) {

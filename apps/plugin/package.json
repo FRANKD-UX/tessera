@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@tessera/assets": "0.3.1",
-    "@tessera/exporter": "0.3.1",
+    "@tessera/exporter": "0.3.2",
     "@tessera/ir": "0.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",

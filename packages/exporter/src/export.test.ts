@@ -133,6 +133,39 @@ describe('editable source and project ZIP', () => {
     expect(prepare().diagnostics.some(item => item.code === 'TEXT_BASELINE_UNVERIFIED')).toBe(false);
   });
 
+  it('packages mixed editable paragraphs, exact licensed faces, and run styling without external URLs', () => {
+    const ir = selectBoard(0);
+    ir.sourceRenderer = 'wasm';
+    const text = ir.nodes.find(node => node.type === 'text')!.text;
+    if (!('value' in text)) throw new Error('Fixture does not contain text');
+    text.value.characters = 'Bold italic\nWork Sans';
+    const format = { fontId: 'sourcesanspro', fontFamily: 'sourcesanspro', fontWeight: 400, fontStyle: 'normal',
+      fontSize: 16, lineHeight: 1.25, letterSpacing: 0.5, color: '#8a5a37', opacity: 1, decoration: 'none' } as const;
+    text.value.rich = { grow: 'auto-height', verticalAlign: 'center', lineBaselines: [15, 35], paragraphs: [
+      { start: 0, end: 11, align: 'left', runs: [
+        { ...format, start: 0, end: 5, fontWeight: 700 },
+        { ...format, start: 5, end: 11, fontStyle: 'italic', decoration: 'underline', color: '#304d40' },
+      ] },
+      { start: 12, end: 21, align: 'right', runs: [{ ...format, start: 12, end: 21, fontId: 'gfont-work-sans', fontFamily: 'Work Sans' }] },
+    ] };
+    const prepared = prepareExport(JSON.stringify(ir), []);
+    const source = String(prepared.files.get('src/components/layers.tsx'));
+    const css = String([...prepared.files].find(([path]) => path.endsWith('.module.css'))?.[1]);
+    expect(source).toContain('<TextFlow');
+    expect(source).toContain('{"italic"}');
+    expect(css).toContain('text-decoration: underline');
+    expect(css).toContain('color: #304d40');
+    expect(css).toContain('letter-spacing: 0.5px');
+    expect(css).toContain('justify-content: center');
+    expect(css).toContain('text-align: right');
+    expect(css).not.toMatch(/https?:\/\//);
+    for (const name of ['src/assets/WorkSans-Regular.woff', 'src/assets/sourcesanspro-bold.woff', 'src/assets/sourcesanspro-italic.woff', 'licenses/ofl-worksans.txt']) {
+      expect(prepared.files.has(name)).toBe(true);
+    }
+    text.value.rich.paragraphs[1]!.runs[0]!.start = 13;
+    expect(() => prepareExport(JSON.stringify(ir), [])).toThrow('Invalid rich text ranges');
+  });
+
   it('does not choose a board implicitly, and blocks unsafe or colliding output paths', () => {
     const multiple = prepareExport(JSON.stringify(captured), [attachment]);
     expect(multiple.diagnostics).toContainEqual(expect.objectContaining({ code: 'ONE_BOARD', severity: 'fatal' }));

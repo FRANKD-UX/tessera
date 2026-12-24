@@ -1,8 +1,10 @@
-import type { DesignIR, Diagnostic, Node } from '@tessera/ir';
+import type { DesignIR, Diagnostic, Node, RichText } from '@tessera/ir';
 import { singleLineBaseline } from './typography';
+import { fontFace, fontFaces } from './fonts';
+import type { FontFace } from './fonts';
+import { textFlowComponent } from './text-flow';
 
-export const compilerVersion = '0.3.1';
-export const fontFile = 'sourcesanspro-regular.woff';
+export const compilerVersion = '0.3.2';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -10,6 +12,7 @@ export type FilePlan = {
   sourceMap: Record<string, string>;
   images: string[];
   usesFont: boolean;
+  fonts: FontFace[];
   diagnostics: Diagnostic[];
 };
 type Report = (nodeId: string, code: string, path: string, reason: string, resolution: string, severity?: Diagnostic['severity']) => void;
@@ -104,9 +107,49 @@ function rule(selector: string, declarations: string[]) {
   return `.${selector} {\n${declarations.map(declaration => `  ${declaration};`).join('\n')}\n}`;
 }
 
+function renderRich(node: Node, characters: string, rich: RichText, selector: string, rules: string[], fonts: Set<FontFace>, report: Report) {
+  const baselines = rich.lineBaselines;
+  const first = baselines?.[0];
+  const steps = baselines && baselines.length > 1 ? baselines.slice(1).map((value, index) => value - baselines[index]!) : [];
+  const runs = rich.paragraphs.flatMap(paragraph => paragraph.runs);
+  const sharedHeight = runs[0] && runs.every(run => run.fontSize * run.lineHeight === runs[0]!.fontSize * runs[0]!.lineHeight);
+  const mean = steps.length ? steps.reduce((total, step) => total + step, 0) / steps.length : undefined;
+  const snappedHeight = sharedHeight && mean && steps.every(step => Math.abs(step - mean) <= 1) ? mean : undefined;
+  if (steps.length && !snappedHeight) report(node.id, 'TEXT_LINE_ADVANCE', 'text.rich', 'Line advances vary in the reference; authored line heights use browser flow.', 'Review this text at the authored width.');
+  let runIndex = 0;
+  const paragraphs = rich.paragraphs.map((paragraph, index) => {
+    const key = `${selector}Paragraph${index}`;
+    const spans = paragraph.runs.map(run => {
+      const name = `${selector}Run${runIndex++}`;
+      const face = fontFace(run);
+      if (face) fonts.add(face);
+      rules.push(rule(name, [
+        `font-family: ${face ? `"${face.family}", sans-serif` : 'sans-serif'}`, `font-size: ${run.fontSize}px`, `font-weight: ${run.fontWeight}`,
+        `font-style: ${run.fontStyle}`, `line-height: ${snappedHeight === undefined ? run.lineHeight : `${snappedHeight}px`}`,
+        `letter-spacing: ${run.letterSpacing}px`, `text-decoration: ${run.decoration}`, `color: ${withOpacity(run.color, run.opacity)}`,
+      ]));
+      return `<span className={styles.${name}}>{${stringLiteral(characters.slice(run.start, run.end))}}</span>`;
+    });
+    const style = paragraph.runs[0] ?? runs[0];
+    const face = style && fontFace(style);
+    rules.push(rule(key, [`text-align: ${paragraph.align}`, ...(style ? [`font-size: ${style.fontSize}px`,
+      `font-family: ${face ? `"${face.family}", sans-serif` : 'sans-serif'}`,
+      `font-weight: ${style.fontWeight}`, `font-style: ${style.fontStyle}`,
+      `line-height: ${snappedHeight === undefined ? style.lineHeight : `${snappedHeight}px`}`] : [])]));
+    const marker = index === 0 && first !== undefined ? '<span aria-hidden="true" data-text-baseline className={styles.baselineMarker} />' : '';
+    return `<p className={styles.${key}}>${marker}${spans.join('') || '<br />'}</p>`;
+  });
+  if (runs.some(run => !fontFace(run))) report(node.id, 'FONT_NOT_PACKAGED', 'text.rich.paragraphs', 'One or more exact faces are outside the licensed font catalog; local fallback is used.', 'Review the affected browser text.');
+  if (runs.some(run => { const face = fontFace(run); return face && face.id !== run.fontId; })) {
+    report(node.id, 'FONT_LOCAL_EDITION', 'text.rich.paragraphs', 'A custom Work Sans Regular run uses the licensed local edition, not the uploaded font bytes.', 'Verify that the local edition matches the authored face.');
+  }
+  if (rich.paragraphs.some(paragraph => !paragraph.runs.length)) report(node.id, 'TEXT_EMPTY_PARAGRAPH', 'text.rich.paragraphs', 'An empty paragraph uses the adjacent text metrics in the browser.', 'Verify the empty paragraph spacing.');
+  return `<TextFlow className={styles.richFlow}${first === undefined ? '' : ` baseline={${first}}`}>${paragraphs.join('\n      ')}</TextFlow>`;
+}
+
 /** Lower a validated IR and prequalified asset references without any host, browser, filesystem or network access. */
 export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): FilePlan {
-  const plan: FilePlan = { files: {}, sourceMap: {}, images: [], usesFont: false, diagnostics: [...ir.diagnostics] };
+  const plan: FilePlan = { files: {}, sourceMap: {}, images: [], usesFont: false, fonts: [], diagnostics: [...ir.diagnostics] };
   const report: Report = (id, code, path, reason, resolution, severity = 'warning') => {
     plan.diagnostics.push({ id: `export:${id}:${code}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
   };
@@ -130,6 +173,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const layerNames = new Map<string, string>();
   let counter = 0;
   let usesBaseline = false;
+  let usesRichText = false;
+  const fonts = new Set<FontFace>();
   const hasWebglBaselines = ir.sourceVersion === '2.20.0' && ir.sourceRenderer === 'wasm';
 
   report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
@@ -140,7 +185,16 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const component = `Layer${index}`;
     const supported = ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
     const size = parent ? node.geometry.pageBounds : board;
-    const declarations = [parent ? 'position: absolute' : 'position: relative', `width: ${size.width}px`, `height: ${size.height}px`];
+    const text = node.type === 'text' ? observation(node.text) : undefined;
+    const rich = text?.rich;
+    const declarations = [parent ? 'position: absolute' : 'position: relative',
+      rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${size.width}px`,
+      rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${size.height}px`];
+    if (rich?.grow === 'auto-width') declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
+    if (rich) {
+      const position = { top: 'flex-start', center: 'center', bottom: 'flex-end' }[rich.verticalAlign];
+      declarations.push('display: flex', 'flex-direction: column', `justify-content: ${position}`);
+    }
     if (parent) {
       const measured = position(node, parent, report);
       declarations.push(`left: ${measured.x}px`, `top: ${measured.y}px`);
@@ -160,11 +214,10 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     else if (radii?.some(radius => radius > 0)) declarations.push(`border-radius: ${radii.map(radius => `${radius}px`).join(' ')}`);
     if (!supported) report(node.id, 'SHAPE_FALLBACK', 'type', 'The layer is represented by an unpainted wrapper at its measured position.', 'Qualify the original shape before relying on this export.');
     const paint = supported ? renderPaint(node, declarations, images, report) : undefined;
-    const text = node.type === 'text' ? observation(node.text) : undefined;
-    const typography = node.type === 'text' ? renderText(node, declarations, report) : undefined;
+    const typography = node.type === 'text' && !rich ? renderText(node, declarations, report) : undefined;
     let baseline: number | undefined;
     if (typography) {
-      plan.usesFont = true;
+      fonts.add(fontFaces[0]);
       const bounds = text?.layoutBounds;
       if (hasWebglBaselines && text?.characters.trim()) {
         if (!transformed && bounds && bounds.width <= size.width + 0.02 && node.children.length === 0) {
@@ -184,10 +237,12 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const image = paint ? `<img className={styles.imageFill} alt="" src={new URL('../assets/${paint}', import.meta.url).href} />` : '';
     if (paint) usedImages.add(paint);
     const literal = text ? `{${stringLiteral(text.characters)}}` : '';
-    const editableText = baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
+    if (rich) usesRichText = true;
+    const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, report)
+      : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
     const contents = [image, editableText,
       ...node.children.map(id => renderNode(nodes.get(id)!, node))].filter(Boolean);
-    const tag = parent ? node.type === 'text' && node.children.length === 0 ? 'p' : 'div' : 'main';
+    const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
     const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
     if (!parent) return jsx;
@@ -200,10 +255,13 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const pageLayers = root.children.map(id => layerNames.get(id)!);
   const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
   plan.files[pagePath] = `${cssImport}${pageImports}\n\nexport default function BoardPage() {\n  return (\n${view}\n  );\n}\n`;
-  if (layerSource.length) plan.files[layerPath] = `${cssImport}\n\n${layerSource.join('\n\n')}\n`;
+  const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
+  if (layerSource.length) plan.files[layerPath] = `${cssImport}${richImport}\n\n${layerSource.join('\n\n')}\n`;
+  if (usesRichText) plan.files['src/components/TextFlow.tsx'] = textFlowComponent;
   const base = ':global(body) { margin: 0; }\n:global(p) { margin: 0; }';
-  const font = plan.usesFont
-    ? `\n\n@font-face {\n  font-family: "Tessera Source Sans Pro";\n  src: url('../assets/${fontFile}') format('woff');\n  font-style: normal;\n  font-weight: 400;\n  font-display: block;\n}` : '';
+  plan.fonts = fontFaces.filter(face => fonts.has(face));
+  plan.usesFont = plan.fonts.length > 0;
+  const font = plan.fonts.map(face => `\n\n@font-face {\n  font-family: "${face.family}";\n  src: url('../assets/${face.file}') format('woff');\n  font-style: ${face.style};\n  font-weight: ${face.weight};\n  font-display: block;\n}`).join('');
   const image = usedImages.size ? '\n\n.imageFill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; border-radius: inherit; }' : '';
   // Anchor the child's alphabetic edge without moving the authored layer box. The identity filter
   // composites this run without LCD color fringes, using the browser's normal glyph hinting.
@@ -219,7 +277,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     filter: opacity(1);
   }
 }` : '';
-  plan.files[cssPath] = `${base}${font}${image}${baselineCss}\n\n${layerRules.join('\n\n')}\n`;
+  const flow = usesRichText ? '\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }' : '';
+  plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}\n\n${layerRules.join('\n\n')}\n`;
   plan.files['src/App.tsx'] = `import BoardPage from './pages/${stem}';\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
   plan.sourceMap[board.id] = pagePath;
   plan.images = [...usedImages].sort();

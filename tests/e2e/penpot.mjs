@@ -7,7 +7,8 @@ import { chromium } from 'playwright';
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const profile = process.env.TESSERA_CHROME_PROFILE;
 const evidence = process.env.TESSERA_EVIDENCE_DIR;
-assert(workspace && profile && evidence, 'Set TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE, and TESSERA_EVIDENCE_DIR for a synthetic file.');
+const cdp = process.env.TESSERA_CDP_URL;
+assert(workspace && (profile || cdp) && evidence, 'Set TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE (or TESSERA_CDP_URL), and TESSERA_EVIDENCE_DIR for a synthetic file.');
 const hostOrigin = new URL(workspace).origin;
 assert(['localhost', '127.0.0.1'].includes(new URL(workspace).hostname), 'Use a loopback Penpot qualification instance.');
 const manifestURL = 'http://localhost:19003/manifest.json';
@@ -18,12 +19,13 @@ assert.equal(boardNames.length, 2);
 const nonBoardLabel = process.env.TESSERA_NON_BOARD_LABEL || 'Ellipse';
 const expectedPng = createHash('sha256').update(await readFile(new URL('../../fixtures/m1/source-image.png', import.meta.url))).digest('hex');
 
-const context = await chromium.launchPersistentContext(profile, {
+const attached = cdp ? await chromium.connectOverCDP(cdp) : undefined;
+const context = attached ? attached.contexts()[0] : await chromium.launchPersistentContext(profile, {
   executablePath: process.env.CHROME_BIN || undefined,
   headless: true, viewport: { width: 1440, height: 980 },
   args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
 });
-const page = context.pages()[0];
+const page = attached ? await context.newPage() : context.pages()[0];
 page.setDefaultTimeout(25_000);
 const findings = [];
 const log = message => { findings.push(message); console.log(message); };
@@ -176,5 +178,8 @@ try {
   }
   throw error;
 } finally {
-  await context.close();
+  if (attached) {
+    await page.close();
+    await attached.close();
+  } else await context.close();
 }

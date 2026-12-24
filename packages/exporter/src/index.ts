@@ -1,12 +1,12 @@
 import { digest, imageForPackaging, inspectImage } from '@tessera/assets';
-import { compilerVersion, compile, fontFile } from '@tessera/compiler';
-import type { LocalImage } from '@tessera/compiler';
+import { compilerVersion, compile } from '@tessera/compiler';
+import type { FilePlan, LocalImage } from '@tessera/compiler';
 import { limits, parseIR } from '@tessera/ir';
 import type { Diagnostic } from '@tessera/ir';
 import { strToU8, zipSync } from 'fflate';
 import type { Zippable } from 'fflate';
-import fontData from '../assets/sourcesanspro-regular.woff?inline';
 import ofl from '../assets/ofl-sourcesanspro.txt?raw';
+import workSansOfl from '../assets/ofl-worksans.txt?raw';
 import indexHtml from '../template/index.html?raw';
 import main from '../template/main.tsx?raw';
 import packageLock from '../template/package-lock.json?raw';
@@ -24,16 +24,18 @@ export type PreparedExport = {
   blocked: boolean;
 };
 
-const fontDigest = '9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2';
+const fonts = import.meta.glob<string>('../assets/*.woff', { query: '?inline', eager: true, import: 'default' });
+const fontNotices = { 'ofl-sourcesanspro.txt': ofl, 'ofl-worksans.txt': workSansOfl };
 const json = (data: unknown) => `${JSON.stringify(data, null, 2)}\n`;
 const sortByKey = ([a]: readonly [string, unknown], [b]: readonly [string, unknown]) => a < b ? -1 : a > b ? 1 : 0;
 
-function readFont(): Uint8Array<ArrayBuffer> {
+function readFont(face: FilePlan['fonts'][number]): Uint8Array<ArrayBuffer> {
+  const fontData = fonts[`../assets/${face.file}`] ?? '';
   const prefix = 'base64,';
   const split = fontData.indexOf(prefix);
   if (split < 0) throw new Error('The qualified local font could not be read.');
   const bytes = Uint8Array.from(atob(fontData.slice(split + prefix.length)), character => character.charCodeAt(0));
-  if (digest(bytes) !== fontDigest) throw new Error('The qualified local font does not match its published checksum.');
+  if (digest(bytes) !== face.sha256) throw new Error('A qualified local font does not match its published checksum.');
   return bytes;
 }
 
@@ -92,11 +94,12 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   if (plan.images.length) {
     files.set('licenses/image-permissions.txt', 'Image inclusion decisions are recorded by source SHA-256 in export-manifest.json.\nThe exporter confirmed the bytes and recorded the user’s ownership or redistribution attestation. This is not independent proof or a license grant. Supply any required attribution or asset license notices before redistribution.\n');
   }
-  if (plan.usesFont) {
-    const path = `src/assets/${fontFile}`;
-    files.set(path, readFont());
-    files.set('licenses/ofl-sourcesanspro.txt', ofl);
-    includedAssets.push({ path, sha256: fontDigest, rights: 'SIL Open Font License 1.1', notice: 'licenses/ofl-sourcesanspro.txt' });
+  for (const face of plan.fonts) {
+    const path = `src/assets/${face.file}`;
+    const notice = `licenses/${face.notice}`;
+    files.set(path, readFont(face));
+    files.set(notice, fontNotices[face.notice]);
+    includedAssets.push({ path, sha256: face.sha256, rights: 'SIL Open Font License 1.1', notice });
   }
   files.set('export-manifest.json', json({
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,

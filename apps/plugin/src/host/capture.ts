@@ -6,6 +6,7 @@ import { payloadSchema } from '../protocol';
 import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
 import type { ReadSelection } from './selection';
 import type { CaptureJob } from './job';
+import { readRichText, readSvgBaselines, textNumber } from './rich-text';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -50,20 +51,10 @@ function readFill(fill: PenpotFill, index: number, id: string, media: Images, re
   return unsupported(report(id, 'FILL_UNSUPPORTED', path, 'This paint slot uses an unsupported gradient or fill value.', 'Keep this paint as a qualification case for the next fidelity milestone.'));
 }
 
-function textNumber(raw: unknown, allowPixels: boolean): number {
-  if (typeof raw === 'number') return raw;
-  if (typeof raw !== 'string') return Number.NaN;
-  const trimmed = raw.trim();
-  const numeric = allowPixels ? trimmed.replace(/px$/, '') : trimmed;
-  return /^-?(?:\d+\.?\d*|\.\d+)$/.test(numeric) ? Number(numeric) : Number.NaN;
-}
-
 function readText(shape: Text, id: string, report: Report): Node['text'] {
   const characters = shape.characters;
   if (characters.length > limits.text) throw new CaptureError('limit');
-  const fontFamily = shape.fontFamily === 'mixed'
-    ? unsupported(report(id, 'MIXED_FONT', 'text.fontFamily', 'Text has multiple font families.', 'Qualify styled ranges to preserve the original families.'))
-    : optional(shape.fontFamily);
+  const fontFamily = shape.fontFamily === 'mixed' ? absent() : optional(shape.fontFamily);
   const fontSize = textNumber(shape.fontSize ?? '', true);
   const fontWeight = textNumber(shape.fontWeight ?? '', false);
   const lineHeight = textNumber(shape.lineHeight ?? '', false);
@@ -73,19 +64,23 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
   const plainText = [null, undefined, 'none'].includes(shape.textDecoration) &&
     [null, undefined, 'none'].includes(shape.textTransform) && [null, undefined, 'ltr'].includes(shape.direction) &&
     [null, undefined, 'top'].includes(shape.verticalAlign);
-  if (singleLine && plainText && sourceId.safeParse(fontId).success &&
-      (fontStyle === 'normal' || fontStyle === 'italic') && (align === 'left' || align === 'center' || align === 'right') &&
-      fontSize > 0 && fontSize <= 512 && Number.isInteger(fontWeight) && fontWeight >= 1 && fontWeight <= 1000 &&
-      lineHeight > 0 && lineHeight <= 20 && Math.abs(letterSpacing) <= 512) {
-    const measured = shape.textBounds;
-    const layoutBounds = measured && [measured.x, measured.y, measured.width, measured.height].every(Number.isFinite) &&
-      measured.width >= 0 && measured.height >= 0
-      ? { x: measured.x, y: measured.y, width: measured.width, height: measured.height } : undefined;
+  const measured = shape.textBounds;
+  const layoutBounds = measured && [measured.x, measured.y, measured.width, measured.height].every(Number.isFinite) &&
+    measured.width >= 0 && measured.height >= 0
+    ? { x: measured.x, y: measured.y, width: measured.width, height: measured.height } : undefined;
+  if (singleLine && plainText && fontId === 'sourcesanspro' && shape.fontFamily === 'sourcesanspro' &&
+      fontStyle === 'normal' && fontWeight === 400 && (align === 'left' || align === 'center' || align === 'right') &&
+      fontSize > 0 && fontSize <= 512 && lineHeight > 0 && lineHeight <= 20 && Math.abs(letterSpacing) <= 512 &&
+      (shape.growType == null || shape.growType === 'fixed')) {
     return value({ characters, fontFamily, typography: value({ fontId, fontSize, fontWeight, fontStyle, lineHeight, letterSpacing, align }), layoutBounds });
   }
+  try {
+    const rich = readRichText(shape, characters);
+    if (rich) return value({ characters, fontFamily, layoutBounds, rich });
+  } catch { /* Some aggregate range getters can fail on mixed properties, so retain editable fallback text. */ }
   return value({ characters, fontFamily, typography: unsupported(report(
-    id, 'TEXT_PARTIAL', 'text.typography', 'Uniform and uncomplicated single-line metrics could not be established for this text.',
-    'Use a single uniformly formatted line for M2 or accept the plain-text fallback.',
+    id, 'TEXT_PARTIAL', 'text.typography', 'The public text ranges could not capture all styles, alignment, or text within the supported limits.',
+    'Review the original typography or accept the editable plain-text fallback.',
   )) });
 }
 
@@ -96,7 +91,8 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
     report(id, 'SHAPE_DETAILS', 'type', 'Only the shape hierarchy and basic styling are captured for this shape.', 'Qualify its geometry or vector asset in a later milestone.');
   }
   const bounds = shape.bounds;
-  const fills = shape.fills;
+  const text = shape.type === 'text' ? readText(shape, id, report) : absent();
+  const fills = 'value' in text && text.value.rich ? undefined : shape.fills;
   if (Array.isArray(fills) && fills.length > limits.paints) throw new CaptureError('limit');
   const effect = shape.shadows?.length || shape.blur || shape.backgroundBlur || (shape.blendMode && shape.blendMode !== 'normal');
   if (effect) report(id, 'PAINT_EFFECTS', 'paint.effects', 'Shadow, blur or non-normal blend is outside the M1 paint subset.', 'Qualify the effect before using this capture for visual output.');
@@ -143,7 +139,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       cornerRadii: radii.every(Number.isFinite) ? value(radii) : absent(),
       clipContent: shape.type === 'board' ? optional(shape.clipContent) : absent(),
     },
-    text: shape.type === 'text' ? readText(shape, id, report) : absent(),
+    text,
     component: shape.isComponentInstance() ? unsupported(report(id, 'COMPONENT', 'component', 'A component relationship exists but its definition and override provenance are not captured.', 'Qualify component identity, variants and overrides before code generation.')) : absent(),
   };
 }
@@ -257,6 +253,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   };
   const media: Images = new Map();
   const nodes: Node[] = [];
+  const richShapes: { shape: Text; node: Node }[] = [];
   const visited = new Set<string>();
   const fontSafe = new Set<string>();
   const boardRoots = [...selection.boards].sort(compareIds);
@@ -279,7 +276,9 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
       if (shape.type === 'text' && (shape.fontId !== 'sourcesanspro' || shape.fontFamily !== 'sourcesanspro')) {
         onlyBundledFonts = false;
       }
-      nodes.push(readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, report));
+      const node = readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, report);
+      nodes.push(node);
+      if (shape.type === 'text' && 'value' in node.text && node.text.value.rich) richShapes.push({ shape, node });
       for (const child of [...children].reverse()) {
         if (child.parent?.id !== shape.id) throw new CaptureError('stale-selection');
         pending.push({ shape: child, parent: id, depth: depth + 1 });
@@ -295,6 +294,19 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   await pause();
   progress('assets', 0);
   const { assets, bytes } = await resolveAssets(media, request, job, report, progress);
+  for (const [index, { shape, node }] of richShapes.entries()) {
+    job.throwIfCancelled();
+    if (!('value' in node.text) || !node.text.value.rich) continue;
+    const { characters, rich } = node.text.value;
+    if (sourceRenderer === 'wasm' && index < 8 && !shape.rotation && !shape.flipX && !shape.flipY) {
+      try {
+        const svg = await waitFor(shape.export({ type: 'svg', scale: 1 }), job);
+        rich.lineBaselines = readSvgBaselines(svg, characters);
+      } catch { job.throwIfCancelled(); }
+    }
+    if (!rich.lineBaselines) report(node.id, 'TEXT_LAYOUT_UNVERIFIED', 'text.rich.lineBaselines',
+      'Native line baselines were unavailable for this text; browser text flow will be used.', 'Review wrapping and positioning in the browser.');
+  }
   const native = request.options.native ? await nativeEvidence(host, selection, request, fontSafe, sourceRenderer, job, report, progress) : [];
   progress('validate', 0);
   await pause();

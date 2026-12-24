@@ -1,5 +1,9 @@
-# Qualified local font asset
+# Qualified local font assets
 
 `sourcesanspro-regular.woff` is the unmodified 29,836-byte Adobe **Source Sans Pro Regular**, version **1.050**, served by Penpot 2.20.0 at its public `/fonts/sourcesanspro-regular.woff` path. It is the exact regular face identified by the M1 native CSS and rendered by the M2 synthetic fixture. SHA-256: `9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2`.
 
 The binary's SFNT name record 13 includes the Adobe 2010/2012 copyright notice, reserved name `Source`, and the complete **SIL Open Font License 1.1**. [`ofl-sourcesanspro.txt`](ofl-sourcesanspro.txt) reproduces that record (normalized line endings), and the exporter includes it beside the license manifest whenever the font is shipped. The WOFF bytes are unchanged; the CSS family alias does not rename the font file. This permission does not extend to other Penpot fonts or designs.
+
+M3.2 adds the matching Adobe Source Sans Pro 1.050 Bold (`730d590a565d9535f85f95aaf9da0544c774c77e2460507498d7050af9063ad9`), Italic (`c372f94dc07260e28c4a08fde540dda89aeb16a23772d02603222612b1163176`), and Bold Italic (`0faad7d7bdff7966669399ae467b7e69354f836fa17a5b137d4a79c3a0fd32a5`) WOFFs. They were obtained from the same public Penpot font bundle and carry the same OFL notice.
+
+`WorkSans-Regular.woff` is the unmodified **Work Sans Regular 2.010** from that bundle. Its embedded notice identifies the 2019 Work Sans Project Authors and OFL 1.1; [`ofl-worksans.txt`](ofl-worksans.txt) is the [upstream license](https://github.com/weiweihuanghuang/Work-Sans/blob/master/OFL.txt) with exactly that copyright. SHA-256: `6f8cccb681883c31e065c7d32773821431c90499d8b6d957c441cd16c8959cf6`. The same WOFF was uploaded through the disposable Penpot team's normal font UI for the live fixture. Tessera packages the licensed edition only; a matching custom family is diagnosed because the plugin does not compare arbitrary uploaded font bytes.

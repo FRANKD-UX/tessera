@@ -12,13 +12,14 @@ import { PNG } from 'pngjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const profile = process.env.TESSERA_CHROME_PROFILE;
+const cdp = process.env.TESSERA_CDP_URL;
 const evidence = process.env.TESSERA_EVIDENCE_DIR;
 const chrome = process.env.CHROME_BIN;
 const boardName = process.env.TESSERA_BOARD_LABEL || 'Board';
 const fieldnotes = process.env.TESSERA_VISUAL_FIXTURE === 'fieldnotes';
 const assetFixture = process.env.TESSERA_VISUAL_FIXTURE === 'assets';
 const expectedText = process.env.TESSERA_EXPECTED_TEXT || (fieldnotes ? 'Take the' : assetFixture ? 'Morning field guide' : 'Tessera M2');
-assert(workspace && profile && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE and TESSERA_EVIDENCE_DIR.');
+assert(workspace && (profile || cdp) && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE (or TESSERA_CDP_URL) and TESSERA_EVIDENCE_DIR.');
 assert.equal(new URL(workspace).origin, 'http://localhost:19001', 'This fixture harness expects the local qualified Penpot origin.');
 await mkdir(evidence, { recursive: true });
 const logLines = [];
@@ -27,12 +28,13 @@ const sha256 = data => createHash('sha256').update(data).digest('hex');
 const run = promisify(execFile);
 
 async function getExports() {
-  const context = await chromium.launchPersistentContext(profile, {
+  const attached = cdp ? await chromium.connectOverCDP(cdp) : undefined;
+  const context = attached ? attached.contexts()[0] : await chromium.launchPersistentContext(profile, {
     executablePath: chrome, headless: true, acceptDownloads: true,
     viewport: { width: 1440, height: 960 }, deviceScaleFactor: 1,
     args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
   });
-  const page = context.pages()[0];
+  const page = attached ? await context.newPage() : context.pages()[0];
   page.setDefaultTimeout(30_000);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -159,7 +161,10 @@ async function getExports() {
     }
     throw error;
   } finally {
-    await context.close();
+    if (attached) {
+      await page.close();
+      await attached.close();
+    } else await context.close();
   }
 }
 
