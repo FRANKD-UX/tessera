@@ -7,8 +7,10 @@ import { hasTransform, maskRadii, renderEffects, renderSvgPaint, simpleTransform
 import { observation, stringLiteral, withOpacity, withTokenOpacity } from './style-values';
 import { compileTokens } from './tokens';
 import type { PropertyToken } from './tokens';
+import { emitComponents } from './component-emission';
+import type { Layer } from './component-emission';
 
-export const compilerVersion = '0.3.4';
+export const compilerVersion = '0.3.5';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -182,8 +184,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const layerPath = 'src/components/layers.tsx';
   const cssPath = `src/styles/${stem}.module.css`;
   const cssImport = `import styles from '../styles/${stem}.module.css';`;
-  const layerSource: string[] = [];
-  const layerRules: string[] = [];
+  const layerSource = new Map<string, string>();
+  const lowered = new Map<string, Layer>();
   const usedImages = new Set<string>();
   const layerNames = new Map<string, string>();
   let counter = 0;
@@ -199,6 +201,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
 
   function renderNode(node: Node, parent?: Node, maskSource = false): string {
+    const layerRules: string[] = [];
     const index = counter++;
     const selector = `layer${index}`;
     const component = `Layer${index}`;
@@ -313,24 +316,35 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (rich) usesRichText = true;
     const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, report)
       : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
+    const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
+    lowered.set(node.id, { node, selector, functionName: component, tag, declarations, rules: layerRules,
+      image: paint, text: text?.characters, baseline: baseline !== undefined, inset, complex: Boolean(rich || svg?.markup || clipRadii) });
     const contents = [image, svg?.markup, inset ? `<div aria-hidden="true" className={styles.${inset.selector}} />` : '', editableText,
       ...node.children.map(id => renderNode(nodes.get(id)!, node, Boolean(clipRadii && id === firstChild?.id)))].filter(Boolean);
-    const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
     const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
     if (!parent) return `${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );`;
     layerNames.set(node.id, component);
-    layerSource.push(`export function ${component}() {\n${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );\n}`);
+    layerSource.set(node.id, `export function ${component}() {\n${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );\n}`);
     return `<${component} />`;
   }
 
   const view = renderNode(root);
+  const reusable = emitComponents(ir, lowered, cssPath, report);
+  Object.assign(plan.files, reusable.files);
+  Object.assign(plan.sourceMap, reusable.sourceMap);
+  if (reusable.evidence.length) visualFeatures.add('definition-backed reusable React components');
+  const renderedLayers = [...layerSource].flatMap(([id, source]) => reusable.discarded.has(id) ? [] : [reusable.replaced.get(id) ?? source]);
+  const layerRules = [...lowered].flatMap(([id, layer]) => reusable.sourceMap[id] ? [] : layer.rules);
   const pageLayers = root.children.map(id => layerNames.get(id)!);
   const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
   const reactImport = `import { useId } from 'react';\n`;
   plan.files[pagePath] = `${pageGradient ? reactImport : ''}${cssImport}${pageImports}\n\nexport default function BoardPage() {\n${view}\n}\n`;
   const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
-  if (layerSource.length) plan.files[layerPath] = `${layerGradient ? reactImport : ''}${cssImport}${richImport}\n\n${layerSource.join('\n\n')}\n`;
+  if (renderedLayers.length) {
+    const imports = reusable.imports.length ? `\n${reusable.imports.join('\n')}` : '';
+    plan.files[layerPath] = `${layerGradient ? reactImport : ''}${cssImport}${richImport}${imports}\n\n${renderedLayers.join('\n\n')}\n`;
+  }
   if (usesRichText) plan.files['src/components/TextFlow.tsx'] = textFlowComponent;
   const base = ':global(body) { margin: 0; }\n:global(p) { margin: 0; }';
   plan.fonts = fontFaces.filter(face => fonts.has(face));

@@ -1,6 +1,6 @@
 import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
 import { assetId, boardId, gradientSchema, limits, nodeId, parseIR, pathDataSchema, sourceId } from '@tessera/ir';
-import type { Asset, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
+import type { Asset, ComponentRecord, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
 import { digest, imageMimes, inspectImage, safeDimensions } from '@tessera/assets';
 import { payloadSchema } from '../protocol';
 import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
@@ -9,6 +9,7 @@ import type { CaptureJob } from './job';
 import { readRichText, readSvgBaselines, textNumber } from './rich-text';
 import { readEffects } from './effects';
 import { readBindings, readCatalog } from './tokens';
+import { readComponent } from './components';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -94,7 +95,8 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
   )) });
 }
 
-function readNode(shape: Shape, id: string, parent: string | null, children: string[], media: Images, report: Report): Node {
+function readNode(shape: Shape, id: string, parent: string | null, children: string[], media: Images,
+  components: Map<string, ComponentRecord>, report: Report): Node {
   const allowed = ['board', 'group', 'boolean', 'rectangle', 'path', 'text', 'ellipse', 'svg-raw', 'image'];
   const type = allowed.includes(shape.type) ? shape.type : 'unknown';
   if (type === 'unknown' || type === 'svg-raw') {
@@ -154,7 +156,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       ...effects,
     },
     text, tokenBindings: readBindings(shape, (code, path, reason, resolution) => report(id, code, path, reason, resolution)),
-    component: shape.isComponentInstance() ? unsupported(report(id, 'COMPONENT', 'component', 'A component relationship exists but its definition and override provenance are not captured.', 'Qualify component identity, variants and overrides before code generation.')) : absent(),
+    ...readComponent(shape, components, (code, path, reason, resolution, loss) => report(id, code, path, reason, resolution, loss)),
   };
 }
 
@@ -266,6 +268,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
     return diagnosticId;
   };
   const media: Images = new Map();
+  const components = new Map<string, ComponentRecord>();
   const nodes: Node[] = [];
   const richShapes: { shape: Text; node: Node }[] = [];
   const visited = new Set<string>();
@@ -290,7 +293,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
       if (shape.type === 'text' && (shape.fontId !== 'sourcesanspro' || shape.fontFamily !== 'sourcesanspro')) {
         onlyBundledFonts = false;
       }
-      const node = readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, report);
+      const node = readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, components, report);
       nodes.push(node);
       if (shape.type === 'text' && 'value' in node.text && node.text.value.rich) richShapes.push({ shape, node });
       for (const child of [...children].reverse()) {
@@ -330,7 +333,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   }
   const ir: DesignIR = {
     schemaVersion: 1, sourceVersion: host.version, source: scope, sourceRenderer,
-    boards, nodes, components: [], tokens, assets, interactions: [], diagnostics: diagnostics.sort(compareIds),
+    boards, nodes, components: [...components.values()].sort(compareIds), tokens, assets, interactions: [], diagnostics: diagnostics.sort(compareIds),
   };
   const payload = { irJson: JSON.stringify(ir, null, 2), bytes, native };
   if (!parseIR(payload.irJson).ok || !payloadSchema.safeParse(payload).success) throw new CaptureError('capture-failed');

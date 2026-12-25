@@ -1,6 +1,9 @@
 import { z } from 'zod';
 import { imageMimes, maxImageDimension, safeDimensions } from '@tessera/assets';
 import { tokenBindingsSchema, tokenCatalogSchema } from './tokens';
+import { componentPartSchema, componentRecordSchema } from './components';
+export { componentKey, componentRecordSchema, variantKey } from './components';
+export type { ComponentRecord } from './components';
 export { tokenBindingsSchema, tokenCatalogSchema, tokenLimits, tokenValueSchema } from './tokens';
 export type { TokenCatalog, TokenDefinition } from './tokens';
 
@@ -155,6 +158,7 @@ const node = z.strictObject({
     layoutBounds: bounds.optional(), rich: richText.optional(),
   })),
   component: observed(scopedId),
+  componentPart: componentPartSchema.optional(),
   tokenBindings: observed(tokenBindingsSchema).optional(),
 });
 
@@ -173,7 +177,7 @@ export const irSchema = z.strictObject({
     id: scopedId, root: scopedId, pageId: sourceId, width: length.positive(), height: length.positive(),
   })).min(1).max(limits.boards),
   nodes: z.array(node).min(1).max(limits.nodes),
-  components: z.tuple([]),
+  components: z.array(componentRecordSchema).max(limits.nodes),
   tokens: z.strictObject({ catalog: observed(z.union([z.tuple([]), tokenCatalogSchema])) }),
   assets: z.array(asset).max(limits.assets),
   interactions: z.tuple([]),
@@ -229,15 +233,16 @@ function graphIssue(ir: DesignIR): string | undefined {
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
   const assets = new Map(ir.assets.map(asset => [asset.id, asset]));
   const diagnostics = new Map(ir.diagnostics.map(diagnostic => [diagnostic.id, diagnostic]));
-  if (nodes.size !== ir.nodes.length || assets.size !== ir.assets.length || diagnostics.size !== ir.diagnostics.length) {
-    return 'Duplicate node, asset or diagnostic ID.';
+  const components = new Map(ir.components.map(component => [component.id, component]));
+  if (nodes.size !== ir.nodes.length || assets.size !== ir.assets.length || diagnostics.size !== ir.diagnostics.length || components.size !== ir.components.length) {
+    return 'Duplicate node, asset, component or diagnostic ID.';
   }
   if (ir.assets.some(asset => asset.id !== assetId(scope.fileId, asset.sourceId)) ||
       ir.assets.reduce((size, asset) => size + asset.size, 0) > limits.totalAssetBytes) {
     return 'Invalid asset identity or total size.';
   }
   const roots = new Set<string>();
-  const pending: { id: string; depth: number }[] = [];
+  const pending: { id: string; depth: number; componentId?: string }[] = [];
   for (const board of ir.boards) {
     const root = nodes.get(board.root);
     if (root?.type !== 'board' || root.parent !== null || board.id !== boardId(scope, root.sourceId) ||
@@ -262,12 +267,17 @@ function graphIssue(ir: DesignIR): string | undefined {
       const child = nodes.get(childId);
       if (child?.parent !== node.id || indices.has(child.sourceIndex)) return 'Child/parent references or sibling indices disagree.';
       indices.add(child.sourceIndex);
-      pending.push({ id: childId, depth: next.depth + 1 });
+      pending.push({ id: childId, depth: next.depth + 1, componentId: 'value' in node.component ? node.component.value : undefined });
     }
     if (hasUnlinkedObservation(node, diagnostics, [node.id])) return 'Node observation lacks a matching diagnostic.';
     if ('value' in node.text && node.text.value.rich &&
         (node.type !== 'text' || !richTextIsPartitioned(node.text.value.characters, node.text.value.rich))) return 'Invalid rich text ranges.';
-    if ('value' in node.component) return 'Component records are outside the M1 capture subset.';
+    if ('value' in node.component) {
+      const definition = components.get(node.component.value);
+      const part = node.componentPart;
+      if (!definition || !part || (!part.head && next.componentId !== definition.id) ||
+          (part.head && part.referenceId && part.referenceId !== definition.mainShapeId)) return 'Invalid component or counterpart reference.';
+    } else if (node.componentPart) return 'Component counterpart lacks a component record.';
     if ('value' in node.paint.fills) {
       for (const slot of node.paint.fills.value) {
         if ('value' in slot && slot.value.kind === 'image' && 'value' in slot.value.asset) {

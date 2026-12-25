@@ -80,7 +80,7 @@ export function renderSvgPaint(node: Node, size: { width: number; height: number
 
 export function renderEffects(node: Node, declarations: string[], selector: string, webgl: boolean,
   features: Set<string>, token: PropertyToken, report: EffectFinding) {
-  const surface = node.type === 'rectangle' || node.type === 'ellipse';
+  const surface = node.type === 'rectangle' || node.type === 'ellipse' || node.type === 'board';
   const fill = observation(observation(node.paint.fills)?.[0]);
   const paintedSurface = surface && (fill?.kind === 'solid' || fill?.kind === 'gradient');
   const inset: string[] = [];
@@ -98,8 +98,9 @@ export function renderEffects(node: Node, declarations: string[], selector: stri
     report('STROKE_GEOMETRY', 'paint.strokes', 'Only one inner stroke on a rectangular or elliptical surface is emitted.');
   }
   const shadows = (node.paint.shadows ?? []).flatMap(slot => 'value' in slot ? [slot.value] : []);
-  if (shadows.length && (!paintedSurface || !webgl || node.children.length)) {
-    report('SHADOW_GEOMETRY', 'paint.shadows', 'Shadows are qualified on filled WebGL rectangle or ellipse layers.');
+  if (shadows.length && (!paintedSurface || !webgl || node.children.length && node.type !== 'board' ||
+      node.type === 'board' && shadows.some(shadow => shadow.style !== 'drop-shadow'))) {
+    report('SHADOW_GEOMETRY', 'paint.shadows', 'Surface shadows require a filled WebGL leaf, or a filled board with outer shadows only.');
   } else {
     for (const shadow of shadows) {
       const size = `${shadow.offsetX}px ${shadow.offsetY}px ${2 * sigma(shadow.blur)}px ${shadow.spread}px`;

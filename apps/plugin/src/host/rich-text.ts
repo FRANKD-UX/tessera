@@ -35,7 +35,8 @@ function readStyle(range: TextRange): Omit<RichRun, 'start' | 'end'> | undefined
 // Public TextRange reads are explicit and bounded. Split only where the aggregate style is mixed.
 export function readRichText(shape: Text, characters: string): RichText | undefined {
   const grow = shape.growType;
-  const verticalAlign = shape.verticalAlign;
+  // Penpot omits the property for the renderer's default top alignment.
+  const verticalAlign = shape.verticalAlign ?? 'top';
   if (characters.length > 2048 || /[\r\t]/.test(characters) ||
       (grow !== 'fixed' && grow !== 'auto-width' && grow !== 'auto-height') ||
       (verticalAlign !== 'top' && verticalAlign !== 'center' && verticalAlign !== 'bottom')) return undefined;
