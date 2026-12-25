@@ -180,7 +180,14 @@ async function getExports() {
       native = { 'reference.png': await readFile(join(directory, 'penpot.png')), 'reference.svg': await readFile(join(directory, 'penpot.svg')) };
     } else {
       const source = (await openPlugin(19002)).contentFrame();
-      await source.getByRole('button', { name: 'Run read-only probe' }).dispatchEvent('click');
+      const runProbe = source.getByRole('button', { name: 'Run read-only probe' });
+      await runProbe.evaluate(async button => {
+        if (!button.onclick && document.readyState !== 'complete') {
+          await new Promise(loaded => window.addEventListener('load', loaded, { once: true }));
+        }
+        if (!button.onclick) throw new Error('The reference probe UI did not load its script.');
+      });
+      await runProbe.dispatchEvent('click');
       native = unzipSync((await download(source.getByRole('button', { name: 'Download evidence ZIP', disabled: false }))).bytes);
       const details = JSON.parse(strFromU8(native['probe.json']));
       assert.equal(details.tree.board, boardName);
