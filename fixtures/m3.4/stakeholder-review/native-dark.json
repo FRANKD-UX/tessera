@@ -1,0 +1,1296 @@
+{
+  "baselines": [
+    [
+      "AUREL",
+      53
+    ],
+    [
+      "CAPITAL INTELLIGENCE",
+      86
+    ],
+    [
+      "WORKSPACE",
+      148
+    ],
+    [
+      "Overview",
+      183
+    ],
+    [
+      "Holdings",
+      234
+    ],
+    [
+      "Performance",
+      277
+    ],
+    [
+      "Risk monitor",
+      320
+    ],
+    [
+      "Reports",
+      363
+    ],
+    [
+      "Aurel Research",
+      750
+    ],
+    [
+      "Synthetic portfolio",
+      772
+    ],
+    [
+      "RESEARCH / PORTFOLIO",
+      41
+    ],
+    [
+      "Portfolio overview",
+      84
+    ],
+    [
+      "Performance and allocation across the model portfolio.",
+      118
+    ],
+    [
+      "01 JUN — 30 JUN",
+      88
+    ],
+    [
+      "Net asset value",
+      180
+    ],
+    [
+      "$24.86M",
+      215
+    ],
+    [
+      "+4.82% this month",
+      240
+    ],
+    [
+      "Daily return",
+      180
+    ],
+    [
+      "+0.74%",
+      215
+    ],
+    [
+      "+0.31% vs. benchmark",
+      240
+    ],
+    [
+      "Net exposure",
+      180
+    ],
+    [
+      "68.2%",
+      215
+    ],
+    [
+      "12 positions",
+      240
+    ],
+    [
+      "Volatility",
+      180
+    ],
+    [
+      "9.40%",
+      215
+    ],
+    [
+      "30-day annualized",
+      240
+    ],
+    [
+      "Portfolio performance",
+      324
+    ],
+    [
+      "Net asset value / indexed to 100",
+      355
+    ],
+    [
+      "MODEL",
+      323
+    ],
+    [
+      "112",
+      383
+    ],
+    [
+      "108",
+      429
+    ],
+    [
+      "104",
+      475
+    ],
+    [
+      "100",
+      521
+    ],
+    [
+      "01 JUN",
+      552
+    ],
+    [
+      "08 JUN",
+      552
+    ],
+    [
+      "15 JUN",
+      552
+    ],
+    [
+      "22 JUN",
+      552
+    ],
+    [
+      "30 JUN",
+      552
+    ],
+    [
+      "Asset allocation",
+      324
+    ],
+    [
+      "By market value",
+      355
+    ],
+    [
+      "Global equities",
+      388
+    ],
+    [
+      "52%",
+      388
+    ],
+    [
+      "Fixed income",
+      433
+    ],
+    [
+      "29%",
+      433
+    ],
+    [
+      "Alternatives",
+      478
+    ],
+    [
+      "13%",
+      478
+    ],
+    [
+      "Cash",
+      523
+    ],
+    [
+      "6%",
+      523
+    ],
+    [
+      "Top holdings",
+      636
+    ],
+    [
+      "INSTRUMENT",
+      661
+    ],
+    [
+      "ASSET CLASS",
+      661
+    ],
+    [
+      "WEIGHT",
+      661
+    ],
+    [
+      "1M RETURN",
+      661
+    ],
+    [
+      "Atlas Global Equity",
+      694
+    ],
+    [
+      "Equity",
+      694
+    ],
+    [
+      "18.4%",
+      694
+    ],
+    [
+      "+5.12%",
+      694
+    ],
+    [
+      "Meridian Treasury Fund",
+      728
+    ],
+    [
+      "Fixed income",
+      728
+    ],
+    [
+      "14.1%",
+      728
+    ],
+    [
+      "+1.44%",
+      728
+    ]
+  ],
+  "observation": {
+    "version": "2.20.0",
+    "board": "AUREL — Portfolio overview",
+    "canvas": "#0e1523",
+    "renderer": [
+      "components/v2",
+      "design-tokens/v1",
+      "fdata/objects-map",
+      "fdata/path-data",
+      "fdata/shape-data-type",
+      "layout/grid",
+      "plugins/runtime",
+      "render-wasm/v1",
+      "styles/v2",
+      "text-editor-wasm/v1",
+      "text-editor-wasm/v1-html-paste",
+      "text-editor/v2",
+      "tokens/numeric-input",
+      "variants/v1"
+    ],
+    "sets": [
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a52cf0096",
+        "name": "AUREL/Foundation",
+        "active": true,
+        "tokens": [
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53771b91",
+            "name": "semantic.canvas",
+            "type": "color",
+            "value": "{palette.canvas}",
+            "resolved": "#0E1523"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5378a32f",
+            "name": "semantic.sidebar",
+            "type": "color",
+            "value": "{palette.sidebar}",
+            "resolved": "#121D2C"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a537a56ff",
+            "name": "semantic.panel",
+            "type": "color",
+            "value": "{palette.panel}",
+            "resolved": "#182436"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a537c6610",
+            "name": "semantic.text",
+            "type": "color",
+            "value": "{palette.text}",
+            "resolved": "#F1F5FC"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a537df413",
+            "name": "semantic.muted",
+            "type": "color",
+            "value": "{palette.muted}",
+            "resolved": "#B6C4D7"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a537f81c6",
+            "name": "semantic.line",
+            "type": "color",
+            "value": "{palette.line}",
+            "resolved": "#283A51"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53817fa7",
+            "name": "semantic.accent",
+            "type": "color",
+            "value": "{palette.accent}",
+            "resolved": "#63DABD"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53834009",
+            "name": "semantic.selected",
+            "type": "color",
+            "value": "{palette.selected}",
+            "resolved": "#204135"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53857e41",
+            "name": "semantic.positive",
+            "type": "color",
+            "value": "{palette.positive}",
+            "resolved": "#72E0B6"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a538702cf",
+            "name": "semantic.highlight",
+            "type": "color",
+            "value": "{semantic.accent}",
+            "resolved": "#63DABD"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a538928d1",
+            "name": "shape.panel-radius",
+            "type": "borderRadius",
+            "value": "16",
+            "resolved": 16
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a538ac4f3",
+            "name": "type.label",
+            "type": "fontSizes",
+            "value": "14",
+            "resolved": 14
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a538c8621",
+            "name": "space.panel-padding",
+            "type": "spacing",
+            "value": "24",
+            "resolved": 24
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a538e8916",
+            "name": "space.dashboard-gutter",
+            "type": "spacing",
+            "value": "{space.panel-padding}",
+            "resolved": 24
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5390bdb8",
+            "name": "stroke.divider",
+            "type": "borderWidth",
+            "value": "1",
+            "resolved": 1
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53937daa",
+            "name": "opacity.secondary",
+            "type": "opacity",
+            "value": "0.78",
+            "resolved": 0.78
+          }
+        ]
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a52d5198f",
+        "name": "AUREL/Light palette",
+        "active": true,
+        "tokens": [
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53158bf5",
+            "name": "palette.canvas",
+            "type": "color",
+            "value": "#EEF2F6",
+            "resolved": "#0E1523"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5358ea77",
+            "name": "palette.sidebar",
+            "type": "color",
+            "value": "#F9FAFC",
+            "resolved": "#121D2C"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a535cb8e4",
+            "name": "palette.panel",
+            "type": "color",
+            "value": "#FFFFFF",
+            "resolved": "#182436"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53600c19",
+            "name": "palette.text",
+            "type": "color",
+            "value": "#172538",
+            "resolved": "#F1F5FC"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5363e039",
+            "name": "palette.muted",
+            "type": "color",
+            "value": "#4B5C71",
+            "resolved": "#B6C4D7"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53676b3c",
+            "name": "palette.line",
+            "type": "color",
+            "value": "#DCE4EC",
+            "resolved": "#283A51"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a536b1871",
+            "name": "palette.accent",
+            "type": "color",
+            "value": "#126957",
+            "resolved": "#63DABD"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a536e3409",
+            "name": "palette.selected",
+            "type": "color",
+            "value": "#E0F0EB",
+            "resolved": "#204135"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5371f340",
+            "name": "palette.positive",
+            "type": "color",
+            "value": "#156F54",
+            "resolved": "#72E0B6"
+          }
+        ]
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a52dd2e27",
+        "name": "AUREL/Dark overrides",
+        "active": true,
+        "tokens": [
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5356c159",
+            "name": "palette.canvas",
+            "type": "color",
+            "value": "#0E1523",
+            "resolved": "#0E1523"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a535a8ad8",
+            "name": "palette.sidebar",
+            "type": "color",
+            "value": "#121D2C",
+            "resolved": "#121D2C"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a535e5bb7",
+            "name": "palette.panel",
+            "type": "color",
+            "value": "#182436",
+            "resolved": "#182436"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53619600",
+            "name": "palette.text",
+            "type": "color",
+            "value": "#F1F5FC",
+            "resolved": "#F1F5FC"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5365aaa0",
+            "name": "palette.muted",
+            "type": "color",
+            "value": "#B6C4D7",
+            "resolved": "#B6C4D7"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a53699d17",
+            "name": "palette.line",
+            "type": "color",
+            "value": "#283A51",
+            "resolved": "#283A51"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a536c94f8",
+            "name": "palette.accent",
+            "type": "color",
+            "value": "#63DABD",
+            "resolved": "#63DABD"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a536fc092",
+            "name": "palette.selected",
+            "type": "color",
+            "value": "#204135",
+            "resolved": "#204135"
+          },
+          {
+            "id": "aa5cd42d-1f99-80aa-8009-269a5373db55",
+            "name": "palette.positive",
+            "type": "color",
+            "value": "#72E0B6",
+            "resolved": "#72E0B6"
+          }
+        ]
+      }
+    ],
+    "themes": [
+      {
+        "name": "Light",
+        "group": "AUREL appearance",
+        "id": "aa5cd42d-1f99-80aa-8009-269a52e58a9f",
+        "active": false,
+        "setIds": [
+          "aa5cd42d-1f99-80aa-8009-269a52cf0096",
+          "aa5cd42d-1f99-80aa-8009-269a52d5198f"
+        ]
+      },
+      {
+        "name": "Dark",
+        "group": "AUREL appearance",
+        "id": "aa5cd42d-1f99-80aa-8009-269a52e87e3f",
+        "active": true,
+        "setIds": [
+          "aa5cd42d-1f99-80aa-8009-269a52cf0096",
+          "aa5cd42d-1f99-80aa-8009-269a52d5198f",
+          "aa5cd42d-1f99-80aa-8009-269a52dd2e27"
+        ]
+      }
+    ],
+    "bindings": [
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53954b98",
+        "name": "AUREL — Portfolio overview",
+        "tokens": {
+          "fill": "semantic.canvas"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53b783c8",
+        "name": "Navigation background",
+        "tokens": {
+          "fill": "semantic.sidebar"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53c380c6",
+        "name": "Sidebar rule",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53cc9427",
+        "name": "AUREL brand mark",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53d63e51",
+        "name": "AUREL",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53e7c1c1",
+        "name": "CAPITAL INTELLIGENCE",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a53f57ee9",
+        "name": "WORKSPACE",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54043820",
+        "name": "Selected navigation",
+        "tokens": {
+          "fill": "semantic.selected"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a540d311d",
+        "name": "Navigation caret",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5416453a",
+        "name": "Overview",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5424e88f",
+        "name": "Holdings",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5434334f",
+        "name": "Performance",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54425846",
+        "name": "Risk monitor",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a545038dc",
+        "name": "Reports",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a545e12ef",
+        "name": "Navigation footer rule",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5465779e",
+        "name": "Aurel Research",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a547260db",
+        "name": "Synthetic portfolio",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54800e30",
+        "name": "RESEARCH / PORTFOLIO",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a548d4ea0",
+        "name": "Portfolio overview",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a549b0882",
+        "name": "Performance and allocation across the model portfolio.",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54a9a74a",
+        "name": "Date range control",
+        "tokens": {
+          "fill": "semantic.panel"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54b16b2c",
+        "name": "01 JUN — 30 JUN",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54bbee9d",
+        "name": "Net asset value card",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54c61af3",
+        "name": "Net asset value",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54d12cbf",
+        "name": "$24.86M",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54dd8636",
+        "name": "+4.82% this month",
+        "tokens": {
+          "fill": "semantic.positive"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54eca9fb",
+        "name": "Daily return card",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a54f5dd83",
+        "name": "Daily return",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a550321d6",
+        "name": "+0.74%",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55121179",
+        "name": "+0.31% vs. benchmark",
+        "tokens": {
+          "fill": "semantic.positive"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a551f7f9d",
+        "name": "Net exposure card",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55291558",
+        "name": "Net exposure",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55357eaf",
+        "name": "68.2%",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55425d17",
+        "name": "12 positions",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a554f3b94",
+        "name": "Volatility card",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5559d3d1",
+        "name": "Volatility",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5564b21c",
+        "name": "9.40%",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5570da26",
+        "name": "30-day annualized",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a557d93a2",
+        "name": "Performance panel",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a558deef8",
+        "name": "Portfolio performance",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a559b9ab3",
+        "name": "Net asset value / indexed to 100",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55b832d3",
+        "name": "Chart legend mark",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a55f588cd",
+        "name": "MODEL",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a561bf045",
+        "name": "112",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a562b27c6",
+        "name": "Chart grid 112",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56335b0f",
+        "name": "108",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56416c23",
+        "name": "Chart grid 108",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5649c4ab",
+        "name": "104",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a565a6fbe",
+        "name": "Chart grid 104",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56626e36",
+        "name": "100",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56701c74",
+        "name": "Chart grid 100",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56806e78",
+        "name": "Performance vector line",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56885cd7",
+        "name": "01 JUN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5696c957",
+        "name": "08 JUN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56a4a62d",
+        "name": "15 JUN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56b36129",
+        "name": "22 JUN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56c17657",
+        "name": "30 JUN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56ce5db2",
+        "name": "Allocation panel",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56d78335",
+        "name": "Asset allocation",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56e469b8",
+        "name": "By market value",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56ef27ea",
+        "name": "Global equities",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a56fb7269",
+        "name": "52%",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5706f237",
+        "name": "Global equities track",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a570fc55b",
+        "name": "Global equities allocation bar",
+        "tokens": {
+          "fill": "semantic.highlight"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5717e490",
+        "name": "Fixed income",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5723ba68",
+        "name": "29%",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a572eef40",
+        "name": "Fixed income track",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5736bfd0",
+        "name": "Fixed income allocation bar",
+        "tokens": {
+          "fill": "semantic.highlight",
+          "opacity": "opacity.secondary"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a573f2097",
+        "name": "Alternatives",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a574b413e",
+        "name": "13%",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5756842f",
+        "name": "Alternatives track",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a575f1aed",
+        "name": "Alternatives allocation bar",
+        "tokens": {
+          "fill": "semantic.highlight",
+          "opacity": "opacity.secondary"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5766f316",
+        "name": "Cash",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57722525",
+        "name": "6%",
+        "tokens": {
+          "fill": "semantic.muted",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a577d722f",
+        "name": "Cash track",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5785f757",
+        "name": "Cash allocation bar",
+        "tokens": {
+          "fill": "semantic.highlight",
+          "opacity": "opacity.secondary"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a578d7a02",
+        "name": "Holdings panel",
+        "tokens": {
+          "strokeWidthLeft": "stroke.divider",
+          "borderRadiusBottomRight": "shape.panel-radius",
+          "strokeWidthRight": "stroke.divider",
+          "strokeColor": "semantic.line",
+          "fill": "semantic.panel",
+          "borderRadiusTopRight": "shape.panel-radius",
+          "strokeWidthTop": "stroke.divider",
+          "strokeWidth": "stroke.divider",
+          "strokeWidthBottom": "stroke.divider",
+          "borderRadiusBottomLeft": "shape.panel-radius",
+          "borderRadiusTopLeft": "shape.panel-radius"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a579701cc",
+        "name": "Top holdings",
+        "tokens": {
+          "fill": "semantic.text"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57a3158e",
+        "name": "INSTRUMENT",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57af7430",
+        "name": "ASSET CLASS",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57bc0db7",
+        "name": "WEIGHT",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57cc7f2b",
+        "name": "1M RETURN",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57d9ac64",
+        "name": "Holdings header divider",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57e0ea3d",
+        "name": "Atlas Global Equity",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57eba7f5",
+        "name": "Equity",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a57f64cbd",
+        "name": "18.4%",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a58013d11",
+        "name": "+5.12%",
+        "tokens": {
+          "fontSize": "type.label",
+          "fill": "semantic.positive"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a580d149a",
+        "name": "Meridian Treasury Fund",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5817fcf0",
+        "name": "Fixed income",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5822a71a",
+        "name": "14.1%",
+        "tokens": {
+          "fill": "semantic.text",
+          "fontSize": "type.label"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a582dc025",
+        "name": "+1.44%",
+        "tokens": {
+          "fontSize": "type.label",
+          "fill": "semantic.positive"
+        }
+      },
+      {
+        "id": "aa5cd42d-1f99-80aa-8009-269a5838ef9d",
+        "name": "Holdings row divider",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      }
+    ]
+  },
+  "sha256": "ea7105339eb54ff01b87459f21b23bfa4414be5f570633a39de9fc6565bcf5d4"
+}

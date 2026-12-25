@@ -1,0 +1,27 @@
+Captured distinct native 1200 × 800 light and dark PNGs at 1×.
+Two packaged-plugin downloads matched: 92ef54429ff6f86eaf8754d0ac062a4410bf961da9b02a14003d3facca3e9a1c
+added 24 packages, and audited 25 packages in 4s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 20 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff   29.83 kB
+dist/assets/index--wctftiN.css                    39.91 kB │ gzip:  3.23 kB
+dist/assets/index-BD6mO7sA.js                    247.05 kB │ gzip: 72.57 kB
+
+✓ built in 598ms
+development light: 4753/960000 differing pixels; 0.01562073754098492 CSS px maximum geometry delta.
+development dark: 1101/960000 differing pixels; 0.01562073754098492 CSS px maximum geometry delta.
+production light: 4753/960000 differing pixels; 0.000026702880859375 CSS px maximum geometry delta.
+production dark: 1101/960000 differing pixels; 0.000026702880859375 CSS px maximum geometry delta.
+Review app: http://127.0.0.1:19017; the Penpot source and Tessera panel are open in the authenticated Chrome session.

@@ -1,0 +1,802 @@
+{
+  "dev": {
+    "width": 850,
+    "height": 458,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 416,
+    "differingFraction": 0.001068584639095813,
+    "maxGeometryDeviationCssPx": 1.1368683772161603e-13,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 850,
+          "height": 458
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 850,
+          "height": 458
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 38,
+          "y": 96,
+          "width": 774.0000000000001,
+          "height": 2
+        },
+        "actual": {
+          "x": 38,
+          "y": 96,
+          "width": 774,
+          "height": 2
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 425,
+          "y": 111.00000000000006,
+          "width": 387,
+          "height": 135
+        },
+        "actual": {
+          "x": 425,
+          "y": 111,
+          "width": 387,
+          "height": 135
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 425,
+          "y": 260,
+          "width": 387,
+          "height": 156
+        },
+        "actual": {
+          "x": 425,
+          "y": 260,
+          "width": 387,
+          "height": 156
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 38,
+          "y": 416,
+          "width": 774.0000000000001,
+          "height": 8
+        },
+        "actual": {
+          "x": 38,
+          "y": 416,
+          "width": 774,
+          "height": 8
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "NORTHLINE",
+        "expected": {
+          "x": 38,
+          "y": 15,
+          "width": 300,
+          "height": 25
+        },
+        "actual": {
+          "x": 38,
+          "y": 15,
+          "width": 300,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Morning field guide",
+        "expected": {
+          "x": 38,
+          "y": 39,
+          "width": 570,
+          "height": 56.99999999999997
+        },
+        "actual": {
+          "x": 38,
+          "y": 39,
+          "width": 570,
+          "height": 57
+        },
+        "maxDeviationCssPx": 2.842170943040401e-14
+      },
+      {
+        "name": "FIELD STUDIES / 03",
+        "expected": {
+          "x": 658,
+          "y": 54,
+          "width": 154,
+          "height": 14
+        },
+        "actual": {
+          "x": 658,
+          "y": 54,
+          "width": 154,
+          "height": 14
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Dawn ridge",
+        "expected": {
+          "x": 38,
+          "y": 350,
+          "width": 350,
+          "height": 38
+        },
+        "actual": {
+          "x": 38,
+          "y": 350,
+          "width": 350,
+          "height": 38
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A warm start above the tree line.",
+        "expected": {
+          "x": 38,
+          "y": 387,
+          "width": 372,
+          "height": 29
+        },
+        "actual": {
+          "x": 38,
+          "y": 387,
+          "width": 372,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "River study",
+        "expected": {
+          "x": 600,
+          "y": 131,
+          "width": 212,
+          "height": 26
+        },
+        "actual": {
+          "x": 600,
+          "y": 131,
+          "width": 212,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A quieter turn.",
+        "expected": {
+          "x": 600,
+          "y": 168,
+          "width": 212,
+          "height": 22
+        },
+        "actual": {
+          "x": 600,
+          "y": 168,
+          "width": 212,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Detail study",
+        "expected": {
+          "x": 631,
+          "y": 286,
+          "width": 181,
+          "height": 27.999999999999943
+        },
+        "actual": {
+          "x": 631,
+          "y": 286,
+          "width": 181,
+          "height": 28
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "The same view, closer.",
+        "expected": {
+          "x": 631,
+          "y": 325,
+          "width": 181,
+          "height": 25
+        },
+        "actual": {
+          "x": 631,
+          "y": 325,
+          "width": 181,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LOCAL IMAGE STUDIES",
+        "expected": {
+          "x": 38,
+          "y": 433,
+          "width": 300,
+          "height": 25
+        },
+        "actual": {
+          "x": 38,
+          "y": 433,
+          "width": 300,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NORTHLINE EDITORIAL / VOL. 01",
+        "expected": {
+          "x": 646,
+          "y": 433,
+          "width": 166,
+          "height": 25
+        },
+        "actual": {
+          "x": 646,
+          "y": 433,
+          "width": 166,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "dawn-ridge",
+        "expected": {
+          "x": 38,
+          "y": 111,
+          "width": 360,
+          "height": 232
+        },
+        "actual": {
+          "x": 38,
+          "y": 111,
+          "width": 360,
+          "height": 232
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "river-study",
+        "expected": {
+          "x": 438,
+          "y": 126,
+          "width": 144,
+          "height": 96
+        },
+        "actual": {
+          "x": 438,
+          "y": 126,
+          "width": 144,
+          "height": 96
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "river-study",
+        "expected": {
+          "x": 438,
+          "y": 278,
+          "width": 180,
+          "height": 120
+        },
+        "actual": {
+          "x": 438,
+          "y": 278,
+          "width": 180,
+          "height": 120
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "NORTHLINE",
+        "expected": 27,
+        "actual": 27,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Morning field guide",
+        "expected": 75,
+        "actual": 75,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD STUDIES / 03",
+        "expected": 67,
+        "actual": 67,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Dawn ridge",
+        "expected": 376,
+        "actual": 376,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A warm start above the tree line.",
+        "expected": 402,
+        "actual": 402,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "River study",
+        "expected": 151,
+        "actual": 151,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A quieter turn.",
+        "expected": 182,
+        "actual": 182,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Detail study",
+        "expected": 306,
+        "actual": 306,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The same view, closer.",
+        "expected": 339,
+        "actual": 339,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LOCAL IMAGE STUDIES",
+        "expected": 443,
+        "actual": 443,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NORTHLINE EDITORIAL / VOL. 01",
+        "expected": 443,
+        "actual": 443,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        360,
+        232
+      ],
+      [
+        144,
+        96
+      ],
+      [
+        144,
+        96
+      ]
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  },
+  "production": {
+    "width": 850,
+    "height": 458,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 416,
+    "differingFraction": 0.001068584639095813,
+    "maxGeometryDeviationCssPx": 1.1368683772161603e-13,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 850,
+          "height": 458
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 850,
+          "height": 458
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 38,
+          "y": 96,
+          "width": 774.0000000000001,
+          "height": 2
+        },
+        "actual": {
+          "x": 38,
+          "y": 96,
+          "width": 774,
+          "height": 2
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 425,
+          "y": 111.00000000000006,
+          "width": 387,
+          "height": 135
+        },
+        "actual": {
+          "x": 425,
+          "y": 111,
+          "width": 387,
+          "height": 135
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 425,
+          "y": 260,
+          "width": 387,
+          "height": 156
+        },
+        "actual": {
+          "x": 425,
+          "y": 260,
+          "width": 387,
+          "height": 156
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 38,
+          "y": 416,
+          "width": 774.0000000000001,
+          "height": 8
+        },
+        "actual": {
+          "x": 38,
+          "y": 416,
+          "width": 774,
+          "height": 8
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "NORTHLINE",
+        "expected": {
+          "x": 38,
+          "y": 15,
+          "width": 300,
+          "height": 25
+        },
+        "actual": {
+          "x": 38,
+          "y": 15,
+          "width": 300,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Morning field guide",
+        "expected": {
+          "x": 38,
+          "y": 39,
+          "width": 570,
+          "height": 56.99999999999997
+        },
+        "actual": {
+          "x": 38,
+          "y": 39,
+          "width": 570,
+          "height": 57
+        },
+        "maxDeviationCssPx": 2.842170943040401e-14
+      },
+      {
+        "name": "FIELD STUDIES / 03",
+        "expected": {
+          "x": 658,
+          "y": 54,
+          "width": 154,
+          "height": 14
+        },
+        "actual": {
+          "x": 658,
+          "y": 54,
+          "width": 154,
+          "height": 14
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Dawn ridge",
+        "expected": {
+          "x": 38,
+          "y": 350,
+          "width": 350,
+          "height": 38
+        },
+        "actual": {
+          "x": 38,
+          "y": 350,
+          "width": 350,
+          "height": 38
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A warm start above the tree line.",
+        "expected": {
+          "x": 38,
+          "y": 387,
+          "width": 372,
+          "height": 29
+        },
+        "actual": {
+          "x": 38,
+          "y": 387,
+          "width": 372,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "River study",
+        "expected": {
+          "x": 600,
+          "y": 131,
+          "width": 212,
+          "height": 26
+        },
+        "actual": {
+          "x": 600,
+          "y": 131,
+          "width": 212,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A quieter turn.",
+        "expected": {
+          "x": 600,
+          "y": 168,
+          "width": 212,
+          "height": 22
+        },
+        "actual": {
+          "x": 600,
+          "y": 168,
+          "width": 212,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Detail study",
+        "expected": {
+          "x": 631,
+          "y": 286,
+          "width": 181,
+          "height": 27.999999999999943
+        },
+        "actual": {
+          "x": 631,
+          "y": 286,
+          "width": 181,
+          "height": 28
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "The same view, closer.",
+        "expected": {
+          "x": 631,
+          "y": 325,
+          "width": 181,
+          "height": 25
+        },
+        "actual": {
+          "x": 631,
+          "y": 325,
+          "width": 181,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LOCAL IMAGE STUDIES",
+        "expected": {
+          "x": 38,
+          "y": 433,
+          "width": 300,
+          "height": 25
+        },
+        "actual": {
+          "x": 38,
+          "y": 433,
+          "width": 300,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NORTHLINE EDITORIAL / VOL. 01",
+        "expected": {
+          "x": 646,
+          "y": 433,
+          "width": 166,
+          "height": 25
+        },
+        "actual": {
+          "x": 646,
+          "y": 433,
+          "width": 166,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "dawn-ridge",
+        "expected": {
+          "x": 38,
+          "y": 111,
+          "width": 360,
+          "height": 232
+        },
+        "actual": {
+          "x": 38,
+          "y": 111,
+          "width": 360,
+          "height": 232
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "river-study",
+        "expected": {
+          "x": 438,
+          "y": 126,
+          "width": 144,
+          "height": 96
+        },
+        "actual": {
+          "x": 438,
+          "y": 126,
+          "width": 144,
+          "height": 96
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "river-study",
+        "expected": {
+          "x": 438,
+          "y": 278,
+          "width": 180,
+          "height": 120
+        },
+        "actual": {
+          "x": 438,
+          "y": 278,
+          "width": 180,
+          "height": 120
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "NORTHLINE",
+        "expected": 27,
+        "actual": 27,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Morning field guide",
+        "expected": 75,
+        "actual": 75,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD STUDIES / 03",
+        "expected": 67,
+        "actual": 67,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Dawn ridge",
+        "expected": 376,
+        "actual": 376,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A warm start above the tree line.",
+        "expected": 402,
+        "actual": 402,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "River study",
+        "expected": 151,
+        "actual": 151,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "A quieter turn.",
+        "expected": 182,
+        "actual": 182,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Detail study",
+        "expected": 306,
+        "actual": 306,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The same view, closer.",
+        "expected": 339,
+        "actual": 339,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LOCAL IMAGE STUDIES",
+        "expected": 443,
+        "actual": 443,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NORTHLINE EDITORIAL / VOL. 01",
+        "expected": 443,
+        "actual": 443,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        360,
+        232
+      ],
+      [
+        144,
+        96
+      ],
+      [
+        144,
+        96
+      ]
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  }
+}

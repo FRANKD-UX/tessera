@@ -1,0 +1,53 @@
+Downloaded through Tessera: c3e1980bc21ddf5b7ae25ebed82c378e92dc10b5cbfd527b74e5c8b39a72011c
+
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 21 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-1cc63dd4c6c0dacba7f68a05c4add2fc60e8f77b7b760f289b41ac39078bdcea-rCawHDUt.jpg   16.32 kB
+dist/assets/image-9a0dded020b6541ddfea5d4229545b6444e25ad4d2012611c1209b08f5ae967d-DVX90Puh.jpg   28.01 kB
+dist/assets/sourcesanspro-bold-B-fdYBdH.woff                                                      29.53 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/sourcesanspro-italic-DYmFhL8H.woff                                                    31.35 kB
+dist/assets/WorkSans-Regular-5gIcoRnR.woff                                                        98.80 kB
+dist/assets/index-xL8VGzLk.css                                                                     8.05 kB │ gzip:  1.46 kB
+dist/assets/index-fX0GoBVd.js                                                                    226.82 kB │ gzip: 70.27 kB
+
+✓ built in 248ms
+Comparison: {
+  width: 880,
+  height: 620,
+  differingPixels: 4590,
+  differingPercent: 0.841275659824047,
+  maxGeometryDeviationCssPx: 0.21875154972076416,
+  loaded: [ [ 248, 140 ], [ 248, 130 ] ],
+  baselines: 14
+}
+Saved Penpot, Tessera and standalone evidence from one reusable tab.
+{
+  wrapsMatch: true,
+  baselineDeviation: 0.796875,
+  selectable: true,
+  exactText: true,
+  styles: [
+    [ '700', 'normal', 'none', 'rgb(52, 78, 64)' ],
+    [ '400', 'normal', 'none', 'rgb(52, 78, 64)' ],
+    [ '400', 'italic', 'underline', 'rgb(52, 78, 64)' ],
+    [ '400', 'normal', 'none', 'rgb(52, 78, 64)' ],
+    [ '400', 'normal', 'none', 'rgb(52, 78, 64)' ]
+  ]
+}
+true
+true

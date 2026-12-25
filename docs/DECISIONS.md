@@ -74,10 +74,12 @@ See the [M3.2 report](handoffs/M3.2-ADVANCED-TYPOGRAPHY.md) and [acceptance](han
 
 See the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and [acceptance record](handoffs/M3.3-ACCEPTANCE.md).
 
-## M3.4 implementation decisions
+## M3.4 implementation decisions — pending stakeholder acceptance
 
 | Decision | Implemented boundary |
 | --- | --- |
 | **M3.4-01 — Capture by public identity** | Read effective `library.local.tokens`, library provenance, set order, active flags and named theme membership, plus `Shape.tokens` name-based bindings. Add `library:read` alongside content read and browser downloads. The production plugin does not activate themes or write token data. |
 | **M3.4-02 — Resolve authored configurations** | Resolve the captured active sets first. Each alternate uses the named theme with the captured active themes from other groups. Later catalog sets take precedence. Resolve exact aliases with cycle/type/value checks and retain raw definitions and binding provenance in `tokens.json`. Preserve an unsupported binding's captured literal with a warning. |
 | **M3.4-03 — Editable theme output** | Emit shared CSS custom properties and configuration overrides in `src/design-system/`. CSS variables retain alias chains on the same theme scope. A local preview selector switches authored configurations independently of Penpot. Unsupported values do not enter generated CSS. |
+
+See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) for evidence and limits. M3.5 remains gated.
