@@ -97,6 +97,27 @@ describe('scoped capture and IR validation', () => {
     expect(validateResult(result, request)).toMatchObject({ ir });
   });
 
+  it('retains a validated editable path and links unsupported paint slots to their source', async () => {
+    const sample = fixture();
+    const d = 'M0,0C10,0,10,30,30,30L0,10Z';
+    Object.assign(sample.secondChild, {
+      type: 'path', d,
+      fills: [{ fillColorGradient: { type: 'linear', startX: 0, startY: 0, endX: 1, endY: 1, width: 1,
+        stops: [{ color: '#000000', opacity: 1, offset: 1 }, { color: '#ffffff', opacity: 0, offset: 0 }] } }],
+      strokes: [{ strokeColor: '#ffffff', strokeWidth: 2, strokeStyle: 'dashed', strokeAlignment: 'center' }],
+      blur: { value: 4, hidden: true },
+    });
+    const job = await run(sample);
+    const ir = parse(job.irJson);
+    const path = ir.nodes[2]!;
+    expect(path.geometry.pathData).toEqual({ state: 'value', value: d });
+    expect(path.paint.blur).toBeUndefined();
+    for (const code of ['FILL_UNSUPPORTED', 'STROKE_UNSUPPORTED']) {
+      expect(ir.diagnostics).toContainEqual(expect.objectContaining({ code, sourceIds: [path.id], fidelityLoss: true }));
+    }
+    expect(parseIR(job.irJson.replace(d, 'M0,0L1e999,1Z')).ok).toBe(false);
+  });
+
   it('orders explicit board roots deterministically without including other boards', async () => {
     const sample = fixture();
     sample.raw.selection = [sample.second, sample.first];

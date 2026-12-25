@@ -3,8 +3,10 @@ import { singleLineBaseline } from './typography';
 import { fontFace, fontFaces } from './fonts';
 import type { FontFace } from './fonts';
 import { textFlowComponent } from './text-flow';
+import { hasTransform, maskRadii, renderEffects, renderSvgPaint, simpleTransform } from './effects';
+import { observation, stringLiteral, withOpacity } from './style-values';
 
-export const compilerVersion = '0.3.2';
+export const compilerVersion = '0.3.3';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -14,32 +16,35 @@ export type FilePlan = {
   usesFont: boolean;
   fonts: FontFace[];
   diagnostics: Diagnostic[];
+  visualFeatures: string[];
 };
 type Report = (nodeId: string, code: string, path: string, reason: string, resolution: string, severity?: Diagnostic['severity']) => void;
-
-function observation<T>(field: { value: T } | { state: string } | undefined): T | undefined {
-  return field && 'value' in field ? field.value : undefined;
-}
-
-function stringLiteral(value: string) {
-  return JSON.stringify(value).replaceAll('<', '\\u003c').replaceAll('\u2028', '\\u2028').replaceAll('\u2029', '\\u2029');
-}
 
 function boardFile(shape: Node) {
   const label = (observation(shape.name) ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 36);
   return `board-${label || 'untitled'}-${shape.sourceId.toLowerCase()}`;
 }
 
-function withOpacity(hex: string, opacity: number) {
-  if (opacity === 1) return hex;
-  const [r, g, b, a = 255] = hex.slice(1).match(/../g)!.map(pair => Number.parseInt(pair, 16));
-  return `rgba(${r}, ${g}, ${b}, ${(a / 255) * opacity})`;
+function opaqueFillColor(node: Node) {
+  const fills = observation(node.paint.fills);
+  const fill = observation(fills?.[0]);
+  if (fills?.length === 1 && fill?.kind === 'solid' && observation(fill.opacity) === 1 &&
+      /^#[0-9a-f]{6}(?:ff)?$/i.test(fill.color)) return fill.color;
+  return undefined;
+}
+
+function luminance(hex: string) {
+  const [red, green, blue] = hex.slice(1, 7).match(/../g)!.map(pair => {
+    const channel = Number.parseInt(pair, 16) / 255;
+    return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * red! + 0.7152 * green! + 0.0722 * blue!;
 }
 
 function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<string, LocalImage>, report: Report) {
   const fills = observation(node.paint.fills);
   if (!fills?.length) return undefined;
-  if (fills.length > 1) report(node.id, 'PAINT_LAYERS', 'paint.fills', 'M2 emits only the first paint slot.', 'Review overlapping paint in Penpot before using the partial export.');
+  if (fills.length > 1) report(node.id, 'PAINT_LAYERS', 'paint.fills', 'This shape or image stack can emit only its first paint slot.', 'Review overlapping paint in Penpot before using the partial export.');
   const fill = observation(fills[0]);
   if (!fill) return undefined; // The captured observation carries its own diagnostic.
   const opacity = observation(fill.opacity);
@@ -49,6 +54,10 @@ function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<str
   }
   if (fill.kind === 'solid') {
     declarations.push(`${node.type === 'text' ? 'color' : 'background-color'}: ${withOpacity(fill.color, opacity)}`);
+    return undefined;
+  }
+  if (fill.kind === 'gradient') {
+    report(node.id, 'GRADIENT_GEOMETRY', 'paint.fills.0', 'This gradient is outside the supported vector and surface cases.', 'Review the original gradient in Penpot.');
     return undefined;
   }
   const id = observation(fill.asset);
@@ -149,9 +158,9 @@ function renderRich(node: Node, characters: string, rich: RichText, selector: st
 
 /** Lower a validated IR and prequalified asset references without any host, browser, filesystem or network access. */
 export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): FilePlan {
-  const plan: FilePlan = { files: {}, sourceMap: {}, images: [], usesFont: false, fonts: [], diagnostics: [...ir.diagnostics] };
+  const plan: FilePlan = { files: {}, sourceMap: {}, images: [], usesFont: false, fonts: [], diagnostics: [...ir.diagnostics], visualFeatures: [] };
   const report: Report = (id, code, path, reason, resolution, severity = 'warning') => {
-    plan.diagnostics.push({ id: `export:${id}:${code}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
+    plan.diagnostics.push({ id: `export:${id}:${code}:${path}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
   };
   const board = ir.boards[0]!;
   if (ir.boards.length !== 1) {
@@ -162,6 +171,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
 
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
   const root = nodes.get(board.root)!;
+  const background = opaqueFillColor(root);
+  const darkBoard = background !== undefined && luminance(background) <= 0.1;
   const stem = boardFile(root);
   const pagePath = `src/pages/${stem}.tsx`;
   const layerPath = 'src/components/layers.tsx';
@@ -174,17 +185,25 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   let counter = 0;
   let usesBaseline = false;
   let usesRichText = false;
+  let usesSvgPaint = false;
+  let pageGradient = false;
+  let layerGradient = false;
+  const visualFeatures = new Set<string>();
   const fonts = new Set<FontFace>();
   const hasWebglBaselines = ir.sourceVersion === '2.20.0' && ir.sourceRenderer === 'wasm';
 
   report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
 
-  function renderNode(node: Node, parent?: Node): string {
+  function renderNode(node: Node, parent?: Node, maskSource = false): string {
     const index = counter++;
     const selector = `layer${index}`;
     const component = `Layer${index}`;
-    const supported = ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
-    const size = parent ? node.geometry.pageBounds : board;
+    const transformed = hasTransform(node);
+    const rotate = simpleTransform(node, parent);
+    const vector = node.type === 'path' && !transformed && !node.children.length ? observation(node.geometry.pathData) : undefined;
+    const supported = vector || ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
+    const size = rotate ? node.geometry.localSize! : parent ? node.geometry.pageBounds : board;
+    const effectFinding = (code: string, path: string, reason: string) => report(node.id, code, path, reason, 'Review the original effect in Penpot.');
     const text = node.type === 'text' ? observation(node.text) : undefined;
     const rich = text?.rich;
     const declarations = [parent ? 'position: absolute' : 'position: relative',
@@ -197,23 +216,46 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     }
     if (parent) {
       const measured = position(node, parent, report);
-      declarations.push(`left: ${measured.x}px`, `top: ${measured.y}px`);
+      const x = measured.x + (rotate ? (node.geometry.pageBounds.width - size.width) / 2 : 0);
+      const y = measured.y + (rotate ? (node.geometry.pageBounds.height - size.height) / 2 : 0);
+      declarations.push(`left: ${x}px`, `top: ${y}px`);
     }
     if (node.layout.state !== 'absent') report(node.id, 'FIXED_PLACEMENT_FALLBACK', 'layout', 'Authored layout behavior is replaced by measured fixed placement.', 'Review the static result; flex and grid behavior are not emitted in M2.');
-    const transformed = observation(node.geometry.rotation) || observation(node.geometry.flipX) ||
-      observation(node.geometry.flipY) || observation(node.geometry.matrix);
-    if (transformed) {
+    if (rotate) {
+      declarations.push(`transform: rotate(${observation(node.geometry.rotation)}deg)`);
+      visualFeatures.add('simple surface rotation');
+    }
+    else if (transformed) {
       report(node.id, 'TRANSFORM_FALLBACK', 'geometry', 'The authored transform was not applied to the measured bounds.', 'Use an untransformed layer or review the partial export.');
     }
-    if (observation(node.visible) === false) declarations.push('display: none');
+    if (observation(node.visible) === false || maskSource) declarations.push('display: none');
     const opacity = observation(node.paint.opacity);
     if (opacity !== undefined && opacity !== 1) declarations.push(`opacity: ${opacity}`);
-    if (observation(node.paint.clipContent)) declarations.push('overflow: hidden');
-    const radii = observation(node.paint.cornerRadii);
+    const firstChild = nodes.get(node.children[0] ?? '');
+    const masked = observation(node.paint.mask);
+    const clipRadii = masked && !transformed ? maskRadii(node, firstChild) : undefined;
+    if (clipRadii) visualFeatures.add('opaque rectangular mask clips');
+    if (masked && !clipRadii) effectFinding('MASK_GEOMETRY', 'paint.mask', 'Only a first opaque rounded rectangle matching the mask group is emitted as a clip.');
+    if (observation(node.paint.clipContent) || clipRadii) declarations.push('overflow: hidden');
+    const radii = clipRadii ?? observation(node.paint.cornerRadii);
     if (node.type === 'ellipse') declarations.push('border-radius: 50%');
     else if (radii?.some(radius => radius > 0)) declarations.push(`border-radius: ${radii.map(radius => `${radius}px`).join(' ')}`);
     if (!supported) report(node.id, 'SHAPE_FALLBACK', 'type', 'The layer is represented by an unpainted wrapper at its measured position.', 'Qualify the original shape before relying on this export.');
-    const paint = supported ? renderPaint(node, declarations, images, report) : undefined;
+    const fills = observation(node.paint.fills)?.map(observation) ?? [];
+    const svgSurface = ['board', 'rectangle', 'ellipse'].includes(node.type) && !fills.some(fill => fill?.kind === 'image') &&
+      (fills.length > 1 || fills.some(fill => fill?.kind === 'gradient'));
+    const svg = vector || svgSurface ? renderSvgPaint(node, size, vector, fills, effectFinding) : undefined;
+    if (svg?.markup) usesSvgPaint = true;
+    if (svg?.usesGradient) {
+      if (parent) layerGradient = true;
+      else pageGradient = true;
+      visualFeatures.add('editable linear and radial gradient paint');
+    }
+    if (svg?.markup && vector) visualFeatures.add('editable SVG paths');
+    if (svg?.markup && fills.length > 1) visualFeatures.add('ordered solid and gradient fill stacks');
+    if (vector && fills.some(fill => fill?.kind === 'image')) effectFinding('VECTOR_IMAGE_FILL', 'paint.fills', 'Vector image fills are omitted.');
+    const paint = supported && !svg ? renderPaint(node, declarations, images, report) : undefined;
+    const inset = renderEffects(node, declarations, selector, hasWebglBaselines, visualFeatures, effectFinding);
     const typography = node.type === 'text' && !rich ? renderText(node, declarations, report) : undefined;
     let baseline: number | undefined;
     if (typography) {
@@ -227,11 +269,16 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
           report(node.id, 'TEXT_BASELINE_UNVERIFIED', 'text.layoutBounds', 'A single WebGL text line could not be verified. Browser line positioning is preserved.', 'Review wrapped or transformed text in the partial export.');
         } else {
           declarations.push(`--tessera-baseline: ${baseline}px`);
+          // Chrome's composited light glyph edges are softer than the Penpot WebGL reference.
+          // Overlap the same ink at zero offset to increase edge coverage without changing glyph geometry.
+          const ink = opaqueFillColor(node);
+          if (darkBoard && ink && luminance(ink) >= 0.45) declarations.push('--tessera-glyph-coverage: 0 0 currentColor');
           usesBaseline = true;
         }
       }
     }
     layerRules.push(rule(selector, declarations));
+    if (inset) layerRules.push(rule(inset.selector, inset.declarations));
     plan.sourceMap[node.id] = parent ? layerPath : pagePath;
 
     const image = paint ? `<img className={styles.imageFill} alt="" src={new URL('../assets/${paint}', import.meta.url).href} />` : '';
@@ -240,23 +287,24 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (rich) usesRichText = true;
     const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, report)
       : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
-    const contents = [image, editableText,
-      ...node.children.map(id => renderNode(nodes.get(id)!, node))].filter(Boolean);
+    const contents = [image, svg?.markup, inset ? `<div aria-hidden="true" className={styles.${inset.selector}} />` : '', editableText,
+      ...node.children.map(id => renderNode(nodes.get(id)!, node, Boolean(clipRadii && id === firstChild?.id)))].filter(Boolean);
     const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
     const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
-    if (!parent) return jsx;
+    if (!parent) return `${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );`;
     layerNames.set(node.id, component);
-    layerSource.push(`export function ${component}() {\n  return (\n${jsx}\n  );\n}`);
+    layerSource.push(`export function ${component}() {\n${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );\n}`);
     return `<${component} />`;
   }
 
   const view = renderNode(root);
   const pageLayers = root.children.map(id => layerNames.get(id)!);
   const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
-  plan.files[pagePath] = `${cssImport}${pageImports}\n\nexport default function BoardPage() {\n  return (\n${view}\n  );\n}\n`;
+  const reactImport = `import { useId } from 'react';\n`;
+  plan.files[pagePath] = `${pageGradient ? reactImport : ''}${cssImport}${pageImports}\n\nexport default function BoardPage() {\n${view}\n}\n`;
   const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
-  if (layerSource.length) plan.files[layerPath] = `${cssImport}${richImport}\n\n${layerSource.join('\n\n')}\n`;
+  if (layerSource.length) plan.files[layerPath] = `${layerGradient ? reactImport : ''}${cssImport}${richImport}\n\n${layerSource.join('\n\n')}\n`;
   if (usesRichText) plan.files['src/components/TextFlow.tsx'] = textFlowComponent;
   const base = ':global(body) { margin: 0; }\n:global(p) { margin: 0; }';
   plan.fonts = fontFaces.filter(face => fonts.has(face));
@@ -275,12 +323,15 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     white-space: pre;
     text-rendering: auto;
     filter: opacity(1);
+    text-shadow: var(--tessera-glyph-coverage, none);
   }
 }` : '';
   const flow = usesRichText ? '\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }' : '';
-  plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}\n\n${layerRules.join('\n\n')}\n`;
+  const svgPaint = usesSvgPaint ? '\n\n.surfacePaint, .vectorPaint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }\n.surfacePaint { border-radius: inherit; }\n.vectorPaint { overflow: visible; }' : '';
+  plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}${svgPaint}\n\n${layerRules.join('\n\n')}\n`;
   plan.files['src/App.tsx'] = `import BoardPage from './pages/${stem}';\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
   plan.sourceMap[board.id] = pagePath;
   plan.images = [...usedImages].sort();
+  plan.visualFeatures = [...visualFeatures].sort();
   return plan;
 }

@@ -63,7 +63,32 @@ const imageFill = z.strictObject({
   kind: z.literal('image'), asset: observed(scopedId), opacity: observed(unit),
   crop: observed(z.strictObject({ x: z.number(), y: z.number(), width: length, height: length })),
 });
-const fill = observed(z.discriminatedUnion('kind', [solidFill, imageFill]));
+const effectLength = z.number().min(0).max(4096);
+const effectOffset = z.number().min(-16384).max(16384);
+const gradientCoordinate = z.number().min(-16).max(16);
+export const gradientSchema = z.strictObject({
+  kind: z.literal('gradient'), type: z.enum(['linear', 'radial']), opacity: observed(unit),
+  startX: gradientCoordinate, startY: gradientCoordinate, endX: gradientCoordinate, endY: gradientCoordinate,
+  width: gradientCoordinate.positive(),
+  stops: z.array(z.strictObject({ color, opacity: unit, offset: unit })).min(2).max(32),
+}).refine(gradient => (gradient.startX !== gradient.endX || gradient.startY !== gradient.endY) &&
+  gradient.stops.every((stop, index) => index === 0 || stop.offset >= gradient.stops[index - 1]!.offset));
+const fill = observed(z.discriminatedUnion('kind', [solidFill, imageFill, gradientSchema]));
+export const strokeSchema = z.strictObject({
+  color, opacity: unit, width: effectLength, alignment: z.enum(['inner', 'center']),
+});
+export const shadowSchema = z.strictObject({
+  style: z.enum(['drop-shadow', 'inner-shadow']), color, opacity: unit,
+  offsetX: effectOffset, offsetY: effectOffset, blur: effectLength, spread: effectLength,
+});
+export const blendSchema = z.enum(['multiply', 'screen', 'overlay', 'darken', 'lighten', 'color-dodge', 'color-burn',
+  'hard-light', 'soft-light', 'difference', 'exclusion', 'hue', 'saturation', 'color', 'luminosity']);
+// Public d uses absolute M/L/C/Z with comma-separated coordinates. Allow only this geometry, never markup or attributes.
+const pathNumber = '[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[eE][+-]?\\d+)?';
+const pathPoint = `${pathNumber},${pathNumber}`;
+const pathGrammar = new RegExp(`^(?:M${pathPoint}(?:(?:L${pathPoint})|(?:C${pathPoint},${pathPoint},${pathPoint}))*Z?)+$`);
+export const pathDataSchema = z.string().max(16_384).refine(data => pathGrammar.test(data) &&
+  data.match(new RegExp(pathNumber, 'g'))!.every(value => Math.abs(Number(value)) <= 1_000_000));
 const layout = z.strictObject({
   kind: z.literal('flex'),
   direction: z.enum(['row', 'row-reverse', 'column', 'column-reverse']),
@@ -106,6 +131,8 @@ const node = z.strictObject({
     parentPosition: observed(z.strictObject({ x: z.number(), y: z.number() })),
     rotation: observed(z.number()), flipX: observed(z.boolean()), flipY: observed(z.boolean()),
     matrix: observed(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number(), z.number()])),
+    localSize: z.strictObject({ width: length, height: length }).optional(),
+    pathData: observed(pathDataSchema).optional(),
   }),
   visible: observed(z.boolean()),
   layout: observed(layout),
@@ -113,6 +140,12 @@ const node = z.strictObject({
     opacity: observed(unit), fills: observed(z.array(fill).max(limits.paints)),
     cornerRadii: observed(z.tuple([length, length, length, length])),
     clipContent: observed(z.boolean()),
+    strokes: z.array(observed(strokeSchema)).max(limits.paints).optional(),
+    shadows: z.array(observed(shadowSchema)).max(limits.paints).optional(),
+    blur: observed(effectLength).optional(),
+    backgroundBlur: observed(effectLength).optional(),
+    blend: observed(blendSchema).optional(),
+    mask: observed(z.literal(true)).optional(),
   }),
   text: observed(z.strictObject({
     characters: textValue, fontFamily: observed(name), typography: observed(typography).optional(),

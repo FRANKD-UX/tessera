@@ -1,5 +1,5 @@
 import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
-import { assetId, boardId, limits, nodeId, parseIR, sourceId } from '@tessera/ir';
+import { assetId, boardId, gradientSchema, limits, nodeId, parseIR, pathDataSchema, sourceId } from '@tessera/ir';
 import type { Asset, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
 import { digest, imageMimes, inspectImage, safeDimensions } from '@tessera/assets';
 import { payloadSchema } from '../protocol';
@@ -7,6 +7,7 @@ import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
 import type { ReadSelection } from './selection';
 import type { CaptureJob } from './job';
 import { readRichText, readSvgBaselines, textNumber } from './rich-text';
+import { readEffects } from './effects';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -30,7 +31,7 @@ type Images = Map<string, { source: ImageData; uses: Use[] }>;
 
 function readFill(fill: PenpotFill, index: number, id: string, media: Images, report: Report): Fill {
   const path = `paint.fills.${index}`;
-  const opacity = fill.fillOpacity === undefined ? sourceDefault(1) : value(fill.fillOpacity);
+  const opacity = fill.fillOpacity == null ? sourceDefault(1) : value(fill.fillOpacity);
   if (fill.fillColorRefId || fill.fillColorRefFile) {
     report(id, 'COLOR_LINK', `${path}.link`, 'Linked paint identity is not captured.', 'Review the captured literal before exporting.');
   }
@@ -48,7 +49,15 @@ function readFill(fill: PenpotFill, index: number, id: string, media: Images, re
   if (fill.fillColor && /^#[0-9a-f]{6}(?:[0-9a-f]{2})?$/i.test(fill.fillColor) && !fill.fillColorGradient) {
     return value({ kind: 'solid', color: fill.fillColor, opacity });
   }
-  return unsupported(report(id, 'FILL_UNSUPPORTED', path, 'This paint slot uses an unsupported gradient or fill value.', 'Keep this paint as a qualification case for the next fidelity milestone.'));
+  const gradient = fill.fillColorGradient;
+  if (gradient && !fill.fillImage && Array.isArray(gradient.stops) && gradient.stops.length <= 32) {
+    const parsed = gradientSchema.safeParse({ kind: 'gradient', type: gradient.type, opacity,
+      startX: gradient.startX, startY: gradient.startY, endX: gradient.endX, endY: gradient.endY, width: gradient.width,
+      stops: gradient.stops.map(stop => ({ color: stop.color, opacity: stop.opacity, offset: stop.offset })),
+    });
+    if (parsed.success) return value(parsed.data);
+  }
+  return unsupported(report(id, 'FILL_UNSUPPORTED', path, 'This paint slot uses an unsupported gradient or fill value.', 'Review the authored paint in Penpot.'));
 }
 
 function readText(shape: Text, id: string, report: Report): Node['text'] {
@@ -87,17 +96,20 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
 function readNode(shape: Shape, id: string, parent: string | null, children: string[], media: Images, report: Report): Node {
   const allowed = ['board', 'group', 'boolean', 'rectangle', 'path', 'text', 'ellipse', 'svg-raw', 'image'];
   const type = allowed.includes(shape.type) ? shape.type : 'unknown';
-  if (type === 'unknown' || type === 'boolean' || type === 'path' || type === 'svg-raw') {
+  if (type === 'unknown' || type === 'svg-raw') {
     report(id, 'SHAPE_DETAILS', 'type', 'Only the shape hierarchy and basic styling are captured for this shape.', 'Qualify its geometry or vector asset in a later milestone.');
   }
   const bounds = shape.bounds;
   const text = shape.type === 'text' ? readText(shape, id, report) : absent();
   const fills = 'value' in text && text.value.rich ? undefined : shape.fills;
   if (Array.isArray(fills) && fills.length > limits.paints) throw new CaptureError('limit');
-  const effect = shape.shadows?.length || shape.blur || shape.backgroundBlur || (shape.blendMode && shape.blendMode !== 'normal');
-  if (effect) report(id, 'PAINT_EFFECTS', 'paint.effects', 'Shadow, blur or non-normal blend is outside the M1 paint subset.', 'Qualify the effect before using this capture for visual output.');
-  if (shape.strokes?.length) report(id, 'STROKES', 'paint.strokes', 'Stroke attributes are not captured in M1.', 'Review stroke geometry and paint in a later fidelity fixture.');
-  if (shape.type === 'group' && shape.isMask()) report(id, 'MASK', 'paint.mask', 'Group mask semantics are not captured.', 'Qualify the mask independently before export.');
+  if ((shape.strokes?.length ?? 0) > limits.paints || (shape.shadows?.length ?? 0) > limits.paints) throw new CaptureError('limit');
+  const effects = readEffects(shape, (code, path, reason) => report(id, code, path, reason, 'Review the original effect in Penpot.'));
+  const localSize = [shape.width, shape.height].every(size => Number.isFinite(size) && size > 0)
+    ? { width: shape.width, height: shape.height } : undefined;
+  const vector = shape.type === 'path' || shape.type === 'boolean' ? pathDataSchema.safeParse(shape.d) : undefined;
+  const pathData = vector?.success ? value(vector.data) : vector ? unsupported(report(id, 'VECTOR_GEOMETRY', 'geometry.pathData',
+    'The vector is outside the supported absolute move, line, cubic and close commands.', 'Review the original vector in Penpot.')) : undefined;
   if (shape.fixedWhenScrolling) report(id, 'SCROLL_FIXED', 'layout.fixed', 'Fixed scrolling behavior is not captured.', 'Review this node with the prototype behavior fixtures.');
   if (shape.interactions?.length) report(id, 'INTERACTIONS', 'interactions', 'Authored prototype interactions are present but not captured in M1.', 'Qualify the behavior separately before compiling it.');
   if (shape.tokens && Object.keys(shape.tokens).length) report(id, 'TOKEN_BINDINGS', 'tokens.bindings', 'Only effective paint values are captured; authored token bindings are not.', 'Qualify theme and property bindings before token emission.');
@@ -121,7 +133,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
   const radii: [number, number, number, number] = [
     shape.borderRadiusTopLeft, shape.borderRadiusTopRight, shape.borderRadiusBottomRight, shape.borderRadiusBottomLeft,
   ];
-  const matrix = unavailable(report(id, 'AFFINE_MATRIX', 'geometry.matrix', 'The public API exposes rotation and flips but no raw affine matrix.', 'Use qualified native evidence for complex transforms.', Boolean(shape.rotation || shape.flipX || shape.flipY)));
+  const matrix = unavailable(report(id, 'AFFINE_MATRIX', 'geometry.matrix', 'The public API exposes rotation and flips but no raw affine matrix.', 'Use qualified native evidence for complex transforms.', false));
   return {
     id, sourceId: shape.id, type, parent, children, sourceIndex: shape.parentIndex,
     name: shape.name.length <= limits.name ? value(shape.name) : unsupported(report(id, 'NAME_LIMIT', 'name', 'The shape name exceeds the capture limit.', 'Shorten the source label and retry.', false)),
@@ -129,6 +141,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       pageBounds: { x: bounds.x, y: bounds.y, width: bounds.width, height: bounds.height },
       parentPosition: parent ? value({ x: shape.parentX, y: shape.parentY }) : absent(),
       rotation: optional(shape.rotation), flipX: optional(shape.flipX), flipY: optional(shape.flipY), matrix,
+      localSize, pathData,
     },
     visible: optional(shape.visible), layout,
     paint: {
@@ -138,6 +151,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
         : absent(),
       cornerRadii: radii.every(Number.isFinite) ? value(radii) : absent(),
       clipContent: shape.type === 'board' ? optional(shape.clipContent) : absent(),
+      ...effects,
     },
     text,
     component: shape.isComponentInstance() ? unsupported(report(id, 'COMPONENT', 'component', 'A component relationship exists but its definition and override provenance are not captured.', 'Qualify component identity, variants and overrides before code generation.')) : absent(),

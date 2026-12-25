@@ -18,7 +18,8 @@ const chrome = process.env.CHROME_BIN;
 const boardName = process.env.TESSERA_BOARD_LABEL || 'Board';
 const fieldnotes = process.env.TESSERA_VISUAL_FIXTURE === 'fieldnotes';
 const assetFixture = process.env.TESSERA_VISUAL_FIXTURE === 'assets';
-const expectedText = process.env.TESSERA_EXPECTED_TEXT || (fieldnotes ? 'Take the' : assetFixture ? 'Morning field guide' : 'Tessera M2');
+const effectsFixture = process.env.TESSERA_VISUAL_FIXTURE === 'effects';
+const expectedText = process.env.TESSERA_EXPECTED_TEXT || (effectsFixture ? 'See the signal.' : fieldnotes ? 'Take the' : assetFixture ? 'Morning field guide' : 'Tessera M2');
 assert(workspace && (profile || cdp) && evidence, 'Set the synthetic TESSERA_WORKSPACE_URL, TESSERA_CHROME_PROFILE (or TESSERA_CDP_URL) and TESSERA_EVIDENCE_DIR.');
 assert.equal(new URL(workspace).origin, 'http://localhost:19001', 'This fixture harness expects the local qualified Penpot origin.');
 await mkdir(evidence, { recursive: true });
@@ -98,8 +99,8 @@ async function getExports() {
       await build.waitFor();
       assert(await build.isDisabled(), 'A partial capture must require acknowledgment');
       const decisions = plugin.getByTestId('image-permission');
-      assert.equal(await decisions.count(), assetFixture ? 2 : 1);
-      assert((await plugin.locator('section').filter({ has: plugin.getByRole('heading', { name: 'React project export' }) }).textContent()).includes('IMAGE_NOT_APPROVED'));
+      assert.equal(await decisions.count(), effectsFixture ? 0 : assetFixture ? 2 : 1);
+      if (!effectsFixture) assert((await plugin.locator('section').filter({ has: plugin.getByRole('heading', { name: 'React project export' }) }).textContent()).includes('IMAGE_NOT_APPROVED'));
       if (assetFixture && !verifiedWithholding) {
         const withheld = unzipSync((await downloadZip()).bytes);
         assert(!Object.keys(withheld).some(path => /\.(?:png|jpg)$/.test(path)));
@@ -136,7 +137,7 @@ async function getExports() {
     assert.deepEqual(details.tree.selection, ['board']);
     assert.equal(details.tree.width, ir.boards[0].width);
     assert.equal(details.tree.height, ir.boards[0].height);
-    assert.equal(details.tree.children.length, ir.nodes.length - 1);
+    assert.equal(details.tree.children.length, ir.nodes.find(node => node.id === ir.boards[0].root).children.length);
     const nativeBaselines = await page.evaluate(svg => {
       const dom = new DOMParser().parseFromString(svg, 'image/svg+xml');
       return [...dom.querySelectorAll('text')].map(text => {
@@ -237,7 +238,15 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       return {
         dimensions: [...document.querySelectorAll('[data-source-id]')].map(element => {
           const { x, y, width, height } = element.getBoundingClientRect();
-          return { id: element.dataset.sourceId, x, y, width, height };
+          const style = getComputedStyle(element);
+          return { id: element.dataset.sourceId, x, y, width, height, display: style.display, overflow: style.overflow,
+            filter: style.filter, backdrop: style.backdropFilter, blend: style.mixBlendMode, transform: style.transform,
+            shadow: style.boxShadow, radius: [style.borderTopLeftRadius, style.borderTopRightRadius,
+              style.borderBottomRightRadius, style.borderBottomLeftRadius],
+            innerPaint: [...element.children].filter(child => child.getAttribute('aria-hidden') === 'true')
+              .map(child => getComputedStyle(child).boxShadow).filter(shadow => shadow !== 'none'),
+            vectors: element.querySelectorAll(':scope > svg path').length,
+            gradients: element.querySelectorAll(':scope > svg defs > *').length };
         }),
         images: [...document.images].map(image => ({
           width: image.naturalWidth, height: image.naturalHeight, src: image.currentSrc,
@@ -253,7 +262,7 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       assert.deepEqual(naturalSizes, [[360, 232], [144, 96], [144, 96]]);
       assert.equal(new Set(metrics.images.map(image => image.src)).size, 2);
       assert.deepEqual(metrics.images.map(image => [image.displayedWidth, image.displayedHeight]), [[360, 232], [144, 96], [180, 120]]);
-    } else assert.deepEqual(naturalSizes, [[16, 16]]);
+    } else assert.deepEqual(naturalSizes, effectsFixture ? [] : [[16, 16]]);
     assert(metrics.font.includes('Tessera Source Sans Pro'));
     assert(metrics.loadedFont, 'The local font must be loaded, not just declared');
     assert.deepEqual(blocked, []);
@@ -266,11 +275,53 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
     const keyed = new Map(metrics.dimensions.map(box => [box.id, box]));
     assert.equal(keyed.size, ir.nodes.length);
     const root = ir.nodes.find(node => node.id === ir.boards[0].root);
-    const geometry = ir.nodes.map(node => {
-      assert(node === root || node.parent === root.id, 'Fixture requires flat authored layers.');
+    const layers = new Map(ir.nodes.map(node => [node.name.value, keyed.get(node.id)]));
+    const effectProof = effectsFixture ? {
+      glass: layers.get('Glass navigation').backdrop,
+      layeredGradients: layers.get('Hero layered gradients').gradients,
+      shadow: layers.get('Console drop and inner shadows').shadow,
+      innerPaint: layers.get('Console drop and inner shadows').innerPaint,
+      layerBlur: layers.get('Atmospheric layer blur').filter,
+      radius: layers.get('Interface card independent radii').radius,
+      blend: layers.get('Screen blend badge').blend,
+      transform: layers.get('Rotated surface tile').transform,
+      maskClip: layers.get('Coverage rectangular mask').overflow,
+      maskSource: layers.get('Opaque rounded mask source').display,
+      pathElements: layers.get('Vector telemetry trace').vectors,
+      boardClip: keyed.get(root.id).overflow,
+    } : undefined;
+    if (effectProof) {
+      assert.match(effectProof.glass, /^blur\(/);
+      assert.equal(effectProof.layeredGradients, 2);
+      assert.notEqual(effectProof.shadow, 'none');
+      assert.match(effectProof.layerBlur, /^blur\(/);
+      assert.deepEqual(effectProof.radius, ['20px', '8px', '19px', '8px']);
+      assert.match(effectProof.innerPaint.join(' '), /inset/);
+      assert.equal(effectProof.blend, 'screen');
+      assert.match(effectProof.transform, /^matrix\(/);
+      assert.equal(effectProof.maskClip, 'hidden');
+      assert.equal(effectProof.maskSource, 'none');
+      assert.equal(effectProof.pathElements, 2);
+      assert.equal(effectProof.boardClip, 'hidden');
+      const rgba = (image, x, y) => [...image.data.subarray(4 * (y * width + x), 4 * (y * width + x) + 4)];
+      effectProof.samples = [
+        ['navigation glass', 45, 22], ['hero gradient', 700, 105], ['inner shadow', 524, 150],
+        ['outer shadow', 525, 280], ['blurred atmosphere', 75, 387], ['first masked fill', 620, 420],
+        ['overlapping masked fill', 665, 425], ['screen blend', 407, 425], ['rotated tile', 350, 428],
+      ].map(([name, x, y]) => {
+        const penpot = rgba(original, x, y);
+        const react = rgba(actual, x, y);
+        const maxChannelDelta = Math.max(...penpot.map((value, index) => Math.abs(value - react[index])));
+        assert(maxChannelDelta <= 8, `Unexpected color at the ${name} sample`);
+        return { name, x, y, penpot, react, maxChannelDelta };
+      });
+    }
+    const geometry = ir.nodes.filter(node => keyed.get(node.id).display !== 'none').map(node => {
+      const { x, y, width: w, height: h } = node.geometry.pageBounds;
       const expected = node === root ? { x: 0, y: 0, width, height } : {
-        x: node.geometry.parentPosition.value.x, y: node.geometry.parentPosition.value.y,
-        width: node.geometry.pageBounds.width, height: node.geometry.pageBounds.height,
+        x: effectsFixture ? x - root.geometry.pageBounds.x : node.geometry.parentPosition.value.x,
+        y: effectsFixture ? y - root.geometry.pageBounds.y : node.geometry.parentPosition.value.y,
+        width: w, height: h,
       };
       const box = keyed.get(node.id);
       const max = Math.max(...Object.keys(expected).map(key => Math.abs(expected[key] - box[key])));
@@ -287,7 +338,7 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       return { name: label, expected, actual, maxDeviationCssPx: Math.abs(expected - actual) };
     });
     const imageInk = ['red PNG swatch', (r, g, b) => r === 255 && g === 0 && b === 0];
-    const inkFeatures = assetFixture ? [] : fieldnotes ? [imageInk] : [
+    const inkFeatures = assetFixture || effectsFixture ? [] : fieldnotes ? [imageInk] : [
       ['gray rectangle', (r, g, b) => r === 177 && g === 178 && b === 181],
       imageInk,
       ['text ink below RGB 100', (r, g, b) => r < 100 && g < 100 && b < 100],
@@ -301,7 +352,7 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
     return { width, height, threshold: 0.1, includeAA: true, differingPixels: changed,
       differingFraction: changed / (width * height),
       maxGeometryDeviationCssPx: Math.max(...[...geometry, ...paintedGeometry, ...textBaselines].map(item => item.maxDeviationCssPx)),
-      geometry, paintedGeometry, textBaselines, localImages: naturalSizes,
+      geometry, paintedGeometry, textBaselines, localImages: naturalSizes, effectProof,
       offOriginRequests: blocked.length, browserErrors: issues.length };
   } finally {
     await context.close();
@@ -314,9 +365,15 @@ const manifest = JSON.parse(strFromU8(entries['export-manifest.json']));
 assert.equal(manifest.partial, true);
 assert.equal(manifest.boards.length, 1);
 const images = manifest.assets.filter(asset => asset.mime);
-assert.equal(images.length, assetFixture ? 2 : 1);
+assert.equal(images.length, effectsFixture ? 0 : assetFixture ? 2 : 1);
 assert(manifest.assets.some(asset => asset.rights === 'SIL Open Font License 1.1'));
 assert(images.every(asset => asset.rights === 'User-confirmed image permissions' && asset.sources.every(source => source.permission === 'owned')));
+if (effectsFixture) {
+  const warnings = JSON.parse(strFromU8(entries['export-diagnostics.json'])).diagnostics.filter(item => item.fidelityLoss);
+  assert.deepEqual([...new Set(warnings.map(item => item.code))].sort(), ['LAYOUT_CONSTRAINTS', 'TOKEN_CATALOG']);
+  assert(manifest.features.includes('editable SVG paths'));
+  assert(manifest.features.includes('opaque rectangular mask clips'));
+}
 if (assetFixture) {
   assert.deepEqual(images.map(image => image.mime).sort(), ['image/jpeg', 'image/png']);
   for (const name of ['dawn-ridge.jpg', 'river-study.png']) {
@@ -330,8 +387,8 @@ for (const asset of manifest.assets) {
   assert(entries[asset.notice]);
 }
 const stage = await mkdtemp(join(tmpdir(), 'tessera-m2-installed-'));
-// Match the headed Chrome used to produce the Fieldnotes stakeholder reference comparison.
-const browser = await chromium.launch({ executablePath: chrome, headless: !fieldnotes });
+// Use the headed Chrome configuration for the stakeholder landing-page comparisons.
+const browser = await chromium.launch({ executablePath: chrome, headless: !(fieldnotes || effectsFixture) });
 const servers = [];
 try {
   await run('unzip', ['-q', join(evidence, 'tessera-react-project.zip'), '-d', stage]);

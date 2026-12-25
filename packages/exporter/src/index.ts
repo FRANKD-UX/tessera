@@ -105,6 +105,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
     boards: ir.boards, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
     features: ['single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
+      ...plan.visualFeatures,
       ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['permission-confirmed local raster images'] : [])],
     assets: includedAssets,
     warnings: diagnostics.filter(diagnostic => diagnostic.severity === 'warning').map(diagnostic => diagnostic.code),
