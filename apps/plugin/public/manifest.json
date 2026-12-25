@@ -3,5 +3,5 @@
   "description": "Capture a selected Penpot board and download editable React source",
   "code": "plugin.js",
   "version": 2,
-  "permissions": ["content:read", "allow:downloads"]
+  "permissions": ["content:read", "library:read", "allow:downloads"]
 }

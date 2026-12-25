@@ -11,3 +11,8 @@ export function withOpacity(hex: string, opacity: number) {
   const [r, g, b, a = 255] = hex.slice(1).match(/../g)!.map(pair => Number.parseInt(pair, 16));
   return `rgba(${r}, ${g}, ${b}, ${(a / 255) * opacity})`;
 }
+
+export function withTokenOpacity(color: string, opacity: number) {
+  if (opacity === 1) return color;
+  return color.startsWith('var(') ? `color-mix(in srgb, ${color} ${100 * opacity}%, transparent)` : withOpacity(color, opacity);
+}

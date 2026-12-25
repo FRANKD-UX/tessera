@@ -1,5 +1,6 @@
 import type { Fill, Node } from '@tessera/ir';
-import { observation, stringLiteral, withOpacity } from './style-values';
+import { observation, stringLiteral, withOpacity, withTokenOpacity } from './style-values';
+import type { PropertyToken } from './tokens';
 
 type Paint = Extract<Fill, { value: unknown }>['value'];
 type Gradient = Extract<Paint, { kind: 'gradient' }>;
@@ -32,7 +33,7 @@ function svgGradient(fill: Gradient, id: string, width: number, height: number, 
 }
 
 export function renderSvgPaint(node: Node, size: { width: number; height: number }, vector: string | undefined,
-  fills: (Paint | undefined)[], report: EffectFinding) {
+  fills: (Paint | undefined)[], token: PropertyToken, report: EffectFinding) {
   const { width, height } = size;
   if (width <= 0 || height <= 0) {
     report('SVG_PAINT_GEOMETRY', 'paint.fills', 'Vector or layered paint needs a positive viewport.');
@@ -50,7 +51,10 @@ export function renderSvgPaint(node: Node, size: { width: number; height: number
       report('SVG_PAINT_OPACITY', `paint.fills.${index}.opacity`, 'Paint opacity is unavailable.');
       continue;
     }
-    if (fill.kind === 'solid') items.unshift(`${shape} fill="${withOpacity(fill.color, opacity)}" />`);
+    if (fill.kind === 'solid') {
+      const color = index === 0 ? token('fill', fill.color, 'color') : fill.color;
+      items.unshift(`${shape} fill="${withTokenOpacity(color, opacity)}" />`);
+    }
     else {
       const id = `paintId + '-${index}'`;
       defs.push(svgGradient(fill, id, width, height, vector ? x : 0, vector ? y : 0));
@@ -58,14 +62,16 @@ export function renderSvgPaint(node: Node, size: { width: number; height: number
     }
   }
   if (vector) {
-    for (const slot of [...node.paint.strokes ?? []].reverse()) {
+    for (const [index, slot] of [...(node.paint.strokes ?? []).entries()].reverse()) {
       const stroke = observation(slot);
       if (!stroke) continue;
       if (stroke.alignment !== 'center') {
         report('VECTOR_STROKE', 'paint.strokes', 'Only centered solid vector strokes are emitted.');
         continue;
       }
-      items.push(`${pathElement} fill="none" stroke="${withOpacity(stroke.color, stroke.opacity)}" strokeWidth={${stroke.width}} />`);
+      const color = index === 0 ? token('strokeColor', stroke.color, 'color') : stroke.color;
+      const width = index === 0 ? token('strokeWidth', `${stroke.width}px`, 'dimension', 'borderWidth') : `${stroke.width}px`;
+      items.push(`${pathElement} fill="none" stroke="${withTokenOpacity(color, stroke.opacity)}" strokeWidth="${width}" />`);
     }
   }
   const definitions = defs.length ? `<defs>${defs.join('')}</defs>` : '';
@@ -73,7 +79,7 @@ export function renderSvgPaint(node: Node, size: { width: number; height: number
 }
 
 export function renderEffects(node: Node, declarations: string[], selector: string, webgl: boolean,
-  features: Set<string>, report: EffectFinding) {
+  features: Set<string>, token: PropertyToken, report: EffectFinding) {
   const surface = node.type === 'rectangle' || node.type === 'ellipse';
   const fill = observation(observation(node.paint.fills)?.[0]);
   const paintedSurface = surface && (fill?.kind === 'solid' || fill?.kind === 'gradient');
@@ -83,7 +89,9 @@ export function renderEffects(node: Node, declarations: string[], selector: stri
   const strokes = (node.paint.strokes ?? []).flatMap(slot => 'value' in slot ? [slot.value] : []);
   if (surface && strokes.every(stroke => stroke.alignment === 'inner') && strokes.length <= 1) {
     for (const stroke of strokes) {
-      inset.push(`inset 0 0 0 ${stroke.width}px ${withOpacity(stroke.color, stroke.opacity)}`);
+      const color = token('strokeColor', stroke.color, 'color');
+      const width = token('strokeWidth', `${stroke.width}px`, 'dimension', 'borderWidth');
+      inset.push(`inset 0 0 0 ${width} ${withTokenOpacity(color, stroke.opacity)}`);
       features.add('uniform solid inner surface stroke');
     }
   } else if (strokes.length && !(node.type === 'path' && observation(node.geometry.pathData) && !hasTransform(node))) {
@@ -101,7 +109,10 @@ export function renderEffects(node: Node, declarations: string[], selector: stri
       features.add(`${shadow.style} on filled surfaces`);
     }
   }
-  if (outer.length) declarations.push(`box-shadow: ${outer.join(', ')}`);
+  if (outer.length) {
+    const value = outer.join(', ');
+    declarations.push(`box-shadow: ${shadows.every(shadow => shadow.style === 'drop-shadow') ? token('shadow', value, 'shadow') : value}`);
+  }
   const blur = observation(node.paint.blur);
   const backgroundBlur = observation(node.paint.backgroundBlur);
   if (blur) {

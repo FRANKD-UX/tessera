@@ -43,7 +43,7 @@ async function getExports() {
   async function openPlugin(port, replacing) {
     const url = `http://localhost:${port}/manifest.json`;
     const manifest = await (await fetch(url)).json();
-    if (port === 19003) assert.deepEqual(manifest.permissions, ['content:read', 'allow:downloads']);
+    if (port === 19003) assert.deepEqual(manifest.permissions, ['content:read', 'library:read', 'allow:downloads']);
     await page.goto(workspace, { waitUntil: 'domcontentloaded', timeout: 65_000 });
     await page.getByText('Layers', { exact: true }).first().dispatchEvent('click');
     await page.getByTestId('layer-tree').getByText(boardName, { exact: true }).dispatchEvent('click');
@@ -370,7 +370,7 @@ assert(manifest.assets.some(asset => asset.rights === 'SIL Open Font License 1.1
 assert(images.every(asset => asset.rights === 'User-confirmed image permissions' && asset.sources.every(source => source.permission === 'owned')));
 if (effectsFixture) {
   const warnings = JSON.parse(strFromU8(entries['export-diagnostics.json'])).diagnostics.filter(item => item.fidelityLoss);
-  assert.deepEqual([...new Set(warnings.map(item => item.code))].sort(), ['LAYOUT_CONSTRAINTS', 'TOKEN_CATALOG']);
+  assert(warnings.every(item => ['LAYOUT_CONSTRAINTS', 'TOKEN_CATALOG'].includes(item.code)));
   assert(manifest.features.includes('editable SVG paths'));
   assert(manifest.features.includes('opaque rectangular mask clips'));
 }

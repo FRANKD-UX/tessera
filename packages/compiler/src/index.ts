@@ -1,12 +1,14 @@
 import type { DesignIR, Diagnostic, Node, RichText } from '@tessera/ir';
-import { singleLineBaseline } from './typography';
+import { singleLineBaseline, webglBaselineScale } from './typography';
 import { fontFace, fontFaces } from './fonts';
 import type { FontFace } from './fonts';
 import { textFlowComponent } from './text-flow';
 import { hasTransform, maskRadii, renderEffects, renderSvgPaint, simpleTransform } from './effects';
-import { observation, stringLiteral, withOpacity } from './style-values';
+import { observation, stringLiteral, withOpacity, withTokenOpacity } from './style-values';
+import { compileTokens } from './tokens';
+import type { PropertyToken } from './tokens';
 
-export const compilerVersion = '0.3.3';
+export const compilerVersion = '0.3.4';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -41,7 +43,7 @@ function luminance(hex: string) {
   return 0.2126 * red! + 0.7152 * green! + 0.0722 * blue!;
 }
 
-function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<string, LocalImage>, report: Report) {
+function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<string, LocalImage>, token: PropertyToken, report: Report) {
   const fills = observation(node.paint.fills);
   if (!fills?.length) return undefined;
   if (fills.length > 1) report(node.id, 'PAINT_LAYERS', 'paint.fills', 'This shape or image stack can emit only its first paint slot.', 'Review overlapping paint in Penpot before using the partial export.');
@@ -53,7 +55,7 @@ function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<str
     return undefined;
   }
   if (fill.kind === 'solid') {
-    declarations.push(`${node.type === 'text' ? 'color' : 'background-color'}: ${withOpacity(fill.color, opacity)}`);
+    declarations.push(`${node.type === 'text' ? 'color' : 'background-color'}: ${withTokenOpacity(token('fill', fill.color, 'color'), opacity)}`);
     return undefined;
   }
   if (fill.kind === 'gradient') {
@@ -89,19 +91,20 @@ function renderPaint(node: Node, declarations: string[], images: ReadonlyMap<str
   return image.file;
 }
 
-function renderText(node: Node, declarations: string[], report: Report) {
+function renderText(node: Node, declarations: string[], fontSize: string, token: PropertyToken, report: Report) {
   const text = observation(node.text);
   if (!text) return undefined;
   const typography = observation(text.typography);
   if (!typography || typography.fontId !== 'sourcesanspro' || observation(text.fontFamily) !== 'sourcesanspro' ||
-      typography.fontStyle !== 'normal' || typography.fontWeight !== 400 || !/^[ -~]*$/.test(text.characters)) {
+      typography.fontStyle !== 'normal' || typography.fontWeight !== 400 || !/^[ -~\u2010-\u2015\u2018-\u201d\u2022\u2026]*$/.test(text.characters)) {
     report(node.id, 'TEXT_FALLBACK', 'text.typography', 'The uniform bundled Source Sans Pro Regular path does not cover this text. Characters remain editable with browser typography.', 'Use the bundled regular face and simple Latin text or set the type styling in the exported source.');
     declarations.push('white-space: pre-wrap');
     return undefined;
   }
   declarations.push('font-family: "Tessera Source Sans Pro", sans-serif',
-    `font-size: ${typography.fontSize}px`, `line-height: ${typography.lineHeight}`, `letter-spacing: ${typography.letterSpacing}px`,
-    `text-align: ${typography.align}`, 'font-weight: 400', 'font-style: normal', 'text-rendering: geometricPrecision', 'white-space: break-spaces');
+    `font-size: ${fontSize}`, `line-height: ${typography.lineHeight}`, `letter-spacing: ${token('letterSpacing', `${typography.letterSpacing}px`, 'letterSpacing')}`,
+    `text-align: ${typography.align}`, 'font-weight: 400',
+    'font-style: normal', 'text-rendering: geometricPrecision', 'white-space: break-spaces');
   return typography;
 }
 
@@ -173,6 +176,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const root = nodes.get(board.root)!;
   const background = opaqueFillColor(root);
   const darkBoard = background !== undefined && luminance(background) <= 0.1;
+  const tokens = compileTokens(ir, report);
   const stem = boardFile(root);
   const pagePath = `src/pages/${stem}.tsx`;
   const layerPath = 'src/components/layers.tsx';
@@ -206,9 +210,14 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const effectFinding = (code: string, path: string, reason: string) => report(node.id, code, path, reason, 'Review the original effect in Penpot.');
     const text = node.type === 'text' ? observation(node.text) : undefined;
     const rich = text?.rich;
+    const binding = tokens.properties(node);
+    const token = binding.get;
+    const resizable = parent && !transformed && !node.children.length && (node.type === 'rectangle' || node.type === 'ellipse');
+    const width = resizable ? token('width', `${size.width}px`, 'sizing', 'dimension') : `${size.width}px`;
+    const height = resizable ? token('height', `${size.height}px`, 'sizing', 'dimension') : `${size.height}px`;
     const declarations = [parent ? 'position: absolute' : 'position: relative',
-      rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${size.width}px`,
-      rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${size.height}px`];
+      rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${width}`,
+      rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${height}`];
     if (rich?.grow === 'auto-width') declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
     if (rich) {
       const position = { top: 'flex-start', center: 'center', bottom: 'flex-end' }[rich.verticalAlign];
@@ -230,7 +239,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     }
     if (observation(node.visible) === false || maskSource) declarations.push('display: none');
     const opacity = observation(node.paint.opacity);
-    if (opacity !== undefined && opacity !== 1) declarations.push(`opacity: ${opacity}`);
+    const opacityValue = token('opacity', String(opacity ?? 1), 'opacity');
+    if (opacityValue !== '1') declarations.push(`opacity: ${opacityValue}`);
     const firstChild = nodes.get(node.children[0] ?? '');
     const masked = observation(node.paint.mask);
     const clipRadii = masked && !transformed ? maskRadii(node, firstChild) : undefined;
@@ -239,12 +249,16 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (observation(node.paint.clipContent) || clipRadii) declarations.push('overflow: hidden');
     const radii = clipRadii ?? observation(node.paint.cornerRadii);
     if (node.type === 'ellipse') declarations.push('border-radius: 50%');
-    else if (radii?.some(radius => radius > 0)) declarations.push(`border-radius: ${radii.map(radius => `${radius}px`).join(' ')}`);
+    else if (radii) {
+      const corners = ['borderRadiusTopLeft', 'borderRadiusTopRight', 'borderRadiusBottomRight', 'borderRadiusBottomLeft'];
+      const values = radii.map((radius, i) => clipRadii ? `${radius}px` : token(corners[i]!, `${radius}px`, 'borderRadius'));
+      if (values.some(radius => radius !== '0px')) declarations.push(`border-radius: ${values.join(' ')}`);
+    }
     if (!supported) report(node.id, 'SHAPE_FALLBACK', 'type', 'The layer is represented by an unpainted wrapper at its measured position.', 'Qualify the original shape before relying on this export.');
     const fills = observation(node.paint.fills)?.map(observation) ?? [];
     const svgSurface = ['board', 'rectangle', 'ellipse'].includes(node.type) && !fills.some(fill => fill?.kind === 'image') &&
       (fills.length > 1 || fills.some(fill => fill?.kind === 'gradient'));
-    const svg = vector || svgSurface ? renderSvgPaint(node, size, vector, fills, effectFinding) : undefined;
+    const svg = vector || svgSurface ? renderSvgPaint(node, size, vector, fills, token, effectFinding) : undefined;
     if (svg?.markup) usesSvgPaint = true;
     if (svg?.usesGradient) {
       if (parent) layerGradient = true;
@@ -254,9 +268,11 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (svg?.markup && vector) visualFeatures.add('editable SVG paths');
     if (svg?.markup && fills.length > 1) visualFeatures.add('ordered solid and gradient fill stacks');
     if (vector && fills.some(fill => fill?.kind === 'image')) effectFinding('VECTOR_IMAGE_FILL', 'paint.fills', 'Vector image fills are omitted.');
-    const paint = supported && !svg ? renderPaint(node, declarations, images, report) : undefined;
-    const inset = renderEffects(node, declarations, selector, hasWebglBaselines, visualFeatures, effectFinding);
-    const typography = node.type === 'text' && !rich ? renderText(node, declarations, report) : undefined;
+    const paint = supported && !svg ? renderPaint(node, declarations, images, token, report) : undefined;
+    const inset = renderEffects(node, declarations, selector, hasWebglBaselines, visualFeatures, token, effectFinding);
+    const simple = observation(text?.typography);
+    const fontSize = simple ? token('fontSize', `${simple.fontSize}px`, 'fontSizes') : '';
+    const typography = node.type === 'text' && !rich ? renderText(node, declarations, fontSize, token, report) : undefined;
     let baseline: number | undefined;
     if (typography) {
       fonts.add(fontFaces[0]);
@@ -268,15 +284,25 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
         if (baseline === undefined) {
           report(node.id, 'TEXT_BASELINE_UNVERIFIED', 'text.layoutBounds', 'A single WebGL text line could not be verified. Browser line positioning is preserved.', 'Review wrapped or transformed text in the partial export.');
         } else {
-          declarations.push(`--tessera-baseline: ${baseline}px`);
+          const scale = webglBaselineScale(typography.lineHeight);
+          const anchor = fontSize.startsWith('var(') ? `round(nearest, calc(${fontSize} * ${scale}), 1px)` : `${baseline}px`;
+          declarations.push(`--tessera-baseline: ${anchor}`);
           // Chrome's composited light glyph edges are softer than the Penpot WebGL reference.
           // Overlap the same ink at zero offset to increase edge coverage without changing glyph geometry.
           const ink = opaqueFillColor(node);
-          if (darkBoard && ink && luminance(ink) >= 0.45) declarations.push('--tessera-glyph-coverage: 0 0 currentColor');
+          if (ink && background && tokens.themeCount > 1) {
+            for (const context of tokens.contexts) {
+              if (luminance(tokens.appearance(root, 'fill', background, context)) <= 0.1 &&
+                  luminance(tokens.appearance(node, 'fill', ink, context)) >= 0.45) {
+                layerRules.push(`:global([data-tessera-theme="${context.key}"]) .${selector} { --tessera-glyph-coverage: 0 0 currentColor; }`);
+              }
+            }
+          } else if (darkBoard && ink && luminance(ink) >= 0.45) declarations.push('--tessera-glyph-coverage: 0 0 currentColor');
           usesBaseline = true;
         }
       }
     }
+    binding.finish();
     layerRules.push(rule(selector, declarations));
     if (inset) layerRules.push(rule(inset.selector, inset.declarations));
     plan.sourceMap[node.id] = parent ? layerPath : pagePath;
@@ -329,7 +355,10 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const flow = usesRichText ? '\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }' : '';
   const svgPaint = usesSvgPaint ? '\n\n.surfacePaint, .vectorPaint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }\n.surfacePaint { border-radius: inherit; }\n.vectorPaint { overflow: visible; }' : '';
   plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}${svgPaint}\n\n${layerRules.join('\n\n')}\n`;
-  plan.files['src/App.tsx'] = `import BoardPage from './pages/${stem}';\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
+  Object.assign(plan.files, tokens.files());
+  plan.files['src/App.tsx'] = tokens.app(stem);
+  if (tokens.available) visualFeatures.add('authored design token aliases and bindings');
+  if (tokens.themeCount > 1) visualFeatures.add('authored theme presets');
   plan.sourceMap[board.id] = pagePath;
   plan.images = [...usedImages].sort();
   plan.visualFeatures = [...visualFeatures].sort();

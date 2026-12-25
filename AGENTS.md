@@ -19,4 +19,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Deliver M3.4 Design Tokens and Themes, including the AUREL financial analytics dashboard and live light/dark theme qualification. Obtain the milestone specification before implementing. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Deliver [M3.4 Design Tokens and Themes](docs/specifications/M3.4-DESIGN-TOKENS-AND-THEMES.md), including the AUREL financial analytics dashboard and live light/dark theme qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.

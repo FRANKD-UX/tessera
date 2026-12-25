@@ -1,6 +1,6 @@
 # Project status
 
-**Current milestone:** M3.4 — design tokens and themes, authorized; awaiting the milestone specification.
+**Current milestone:** M3.4 — design tokens and themes, implementation and live qualification in progress.
 
 | Milestone | Status |
 |---|---|
@@ -12,4 +12,4 @@
 | M5 — Hardening | Planned |
 | M6 — Packaged qualification | Planned |
 
-M3.4 covers the AUREL financial analytics dashboard and live light/dark theme qualification. Implementation awaits Frank's milestone specification. Preserve the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and follow the [engineering specification](ENGINEERING-SPEC.md) for acceptance gates.
+The [M3.4 specification](specifications/M3.4-DESIGN-TOKENS-AND-THEMES.md) covers the AUREL financial analytics dashboard and live light/dark theme qualification. Preserve the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and follow the [engineering specification](ENGINEERING-SPEC.md) for acceptance gates.

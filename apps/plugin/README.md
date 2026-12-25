@@ -8,7 +8,7 @@ npm run build
 npm run preview
 ```
 
-Open the design in `http://localhost:19001`. Install `http://localhost:19003/manifest.json` from **Plugins → Plugins manager**. If the old Tessera M1 manifest is installed at that URL, remove that entry first so Penpot requests the new permissions. The consent dialog should list content read access and browser downloads.
+Open the design in `http://localhost:19001`. Install `http://localhost:19003/manifest.json` from **Plugins → Plugins manager**. If an earlier Tessera manifest is installed at that URL, remove that entry first so Penpot requests the new permissions. The consent dialog should list content read, library read and browser downloads.
 
 1. Open **Tessera M2** and select exactly one authored board. Enable **Read Penpot-hosted image fills** if the export should include images.
 2. Click **Capture selected boards**. For each different image you want to include, confirm ownership or redistribution permission. Review the export findings and acknowledge any partial export. Changing image permissions invalidates any previously prepared ZIP.

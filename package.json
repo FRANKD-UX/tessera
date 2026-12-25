@@ -11,7 +11,8 @@
     "build": "npm run build --workspace @tessera/plugin",
     "preview": "npm run preview --workspace @tessera/plugin",
     "test:penpot": "node tests/e2e/penpot.mjs",
-    "test:export": "node tests/e2e/export.mjs"
+    "test:export": "node tests/e2e/export.mjs",
+    "test:themes": "node tests/e2e/themes.mjs"
   },
   "devDependencies": {
     "@types/node": "22.20.8",

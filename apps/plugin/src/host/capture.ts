@@ -8,6 +8,7 @@ import type { ReadSelection } from './selection';
 import type { CaptureJob } from './job';
 import { readRichText, readSvgBaselines, textNumber } from './rich-text';
 import { readEffects } from './effects';
+import { readBindings, readCatalog } from './tokens';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -112,7 +113,6 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
     'The vector is outside the supported absolute move, line, cubic and close commands.', 'Review the original vector in Penpot.')) : undefined;
   if (shape.fixedWhenScrolling) report(id, 'SCROLL_FIXED', 'layout.fixed', 'Fixed scrolling behavior is not captured.', 'Review this node with the prototype behavior fixtures.');
   if (shape.interactions?.length) report(id, 'INTERACTIONS', 'interactions', 'Authored prototype interactions are present but not captured in M1.', 'Qualify the behavior separately before compiling it.');
-  if (shape.tokens && Object.keys(shape.tokens).length) report(id, 'TOKEN_BINDINGS', 'tokens.bindings', 'Only effective paint values are captured; authored token bindings are not.', 'Qualify theme and property bindings before token emission.');
 
   let layout: Node['layout'] = absent();
   if (shape.type === 'board' && shape.flex) {
@@ -153,7 +153,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       clipContent: shape.type === 'board' ? optional(shape.clipContent) : absent(),
       ...effects,
     },
-    text,
+    text, tokenBindings: readBindings(shape, (code, path, reason, resolution) => report(id, code, path, reason, resolution)),
     component: shape.isComponentInstance() ? unsupported(report(id, 'COMPONENT', 'component', 'A component relationship exists but its definition and override provenance are not captured.', 'Qualify component identity, variants and overrides before code generation.')) : absent(),
   };
 }
@@ -272,7 +272,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   const fontSafe = new Set<string>();
   const boardRoots = [...selection.boards].sort(compareIds);
   const boards = boardRoots.map(board => ({ id: boardId(scope, board.id), root: nodeId(scope, board.id), pageId: scope.pageId, width: board.width, height: board.height }));
-  const tokens = { catalog: unsupported(report(boards[0]!.id, 'TOKEN_CATALOG', 'tokens.catalog', 'M1 does not read the file or library token catalog.', 'Qualify theme precedence and bindings before emitting CSS custom properties.')) };
+  const tokens = readCatalog(host, (code, path, reason, resolution) => report(boards[0]!.id, code, path, reason, resolution));
   progress('nodes', 0);
   for (const board of boardRoots) {
     let onlyBundledFonts = true;

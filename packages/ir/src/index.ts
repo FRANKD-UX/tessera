@@ -1,5 +1,8 @@
 import { z } from 'zod';
 import { imageMimes, maxImageDimension, safeDimensions } from '@tessera/assets';
+import { tokenBindingsSchema, tokenCatalogSchema } from './tokens';
+export { tokenBindingsSchema, tokenCatalogSchema, tokenLimits, tokenValueSchema } from './tokens';
+export type { TokenCatalog, TokenDefinition } from './tokens';
 
 export const limits = {
   boards: 16,
@@ -152,6 +155,7 @@ const node = z.strictObject({
     layoutBounds: bounds.optional(), rich: richText.optional(),
   })),
   component: observed(scopedId),
+  tokenBindings: observed(tokenBindingsSchema).optional(),
 });
 
 const asset = z.strictObject({
@@ -170,7 +174,7 @@ export const irSchema = z.strictObject({
   })).min(1).max(limits.boards),
   nodes: z.array(node).min(1).max(limits.nodes),
   components: z.tuple([]),
-  tokens: z.strictObject({ catalog: observed(z.tuple([])) }),
+  tokens: z.strictObject({ catalog: observed(z.union([z.tuple([]), tokenCatalogSchema])) }),
   assets: z.array(asset).max(limits.assets),
   interactions: z.tuple([]),
   diagnostics: z.array(diagnosticSchema).max(limits.diagnostics),
@@ -191,7 +195,8 @@ function hasUnlinkedObservation(root: unknown, diagnostics: Map<string, Diagnost
   while (pending.length > 0) {
     const next = pending.pop();
     if (typeof next !== 'object' || next === null) continue;
-    if ('diagnosticId' in next && typeof next.diagnosticId === 'string') {
+    if ('state' in next && (next.state === 'unavailable' || next.state === 'unsupported') &&
+        'diagnosticId' in next && typeof next.diagnosticId === 'string') {
       const diagnostic = diagnostics.get(next.diagnosticId);
       if (!diagnostic?.sourceIds.some(id => sources.includes(id))) return true;
     }
