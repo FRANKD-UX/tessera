@@ -26,6 +26,7 @@ const browser = await chromium.connectOverCDP(cdp, { timeout: 60_000 });
 const context = browser.contexts()[0];
 const servers = [];
 let keep = false;
+const networks = new WeakMap();
 async function visit(page) {
   await page.bringToFront();
   await page.goto(workspace, { waitUntil: 'commit', timeout: 60_000 });
@@ -150,19 +151,25 @@ function server(stage, command, port) {
 }
 
 async function blockedPage(target, origin) {
-  const blocked = [];
-  const errors = [];
+  let network = networks.get(target);
+  if (!network) {
+    network = { origin, blocked: [], errors: [] };
+    networks.set(target, network);
+    target.on('pageerror', error => network.errors.push(error.message));
+    await target.route('**/*', route => {
+      const host = new URL(route.request().url()).origin;
+      if (host === network.origin) return route.continue();
+      network.blocked.push(host); return route.abort();
+    });
+    await target.routeWebSocket(/.*/, ws => {
+      if (new URL(ws.url()).host === new URL(network.origin).host) return ws.connectToServer();
+      network.blocked.push(new URL(ws.url()).origin); return ws.close();
+    });
+  }
+  network.origin = origin;
+  network.blocked = [];
+  network.errors = [];
   await target.setViewportSize({ width: 1240, height: 930 });
-  target.on('pageerror', error => errors.push(error.message));
-  await target.route('**/*', route => {
-    const host = new URL(route.request().url()).origin;
-    if (host === origin) return route.continue();
-    blocked.push(host); return route.abort();
-  });
-  await target.routeWebSocket(/.*/, ws => {
-    if (new URL(ws.url()).host === new URL(origin).host) return ws.connectToServer();
-    blocked.push(new URL(ws.url()).origin); return ws.close();
-  });
   await target.goto(origin);
   await target.getByText('Portfolio overview', { exact: true }).waitFor();
   const fontLoaded = await target.evaluate(async () => {
@@ -170,7 +177,7 @@ async function blockedPage(target, origin) {
     return [...document.fonts].some(face => face.family.includes('Tessera Source Sans Pro') && face.status === 'loaded');
   });
   assert(fontLoaded, 'The packaged font did not load.');
-  return { blocked, errors };
+  return network;
 }
 
 async function compare(target, theme, source, ir, key, label) {
@@ -287,7 +294,7 @@ try {
   const switching = {};
   for (const [label, service] of Object.entries({ development: dev, production })) {
     await service.ready;
-    const page = await context.newPage();
+    const page = editor;
     const { blocked, errors } = await blockedPage(page, service.origin);
     metrics[label] = {};
     for (const [theme, item] of Object.entries({ light, dark })) {
@@ -300,7 +307,6 @@ try {
     }
     assert.deepEqual(blocked, []);
     assert.deepEqual(errors, []);
-    if (label === 'development') await page.close();
   }
   await save('visual-comparison.json', { measurements: metrics, offOriginRequests: 0 });
   await save('theme-switching.json', switching);
@@ -315,7 +321,7 @@ try {
   await symlink(join(stage, 'node_modules'), join(copy, 'node_modules'), 'dir');
   const mutation = server(copy, 'dev', 19018);
   await mutation.ready;
-  const changedPage = await context.newPage();
+  const changedPage = editor;
   const network = await blockedPage(changedPage, mutation.origin);
   const changed = await boundInk(changedPage, bound);
   assert(changed.every(item => item.value === 'rgb(184, 66, 218)'));
@@ -327,21 +333,21 @@ try {
   }
   await save('token-propagation.json', { variable, originalZipSha256: digest(archive), onlyChangedFile: 'src/design-system/tokens.css',
     original: switching['production-light'].ink, changed });
-  await changedPage.close();
   for (const result of Object.values(metrics).flatMap(themes => Object.values(themes))) {
     assert(result.fraction <= 0.01, 'Theme exceeds the 1% pixel gate');
     assert(result.maxGeometry <= 2, 'Theme exceeds the 2 CSS px geometry gate');
   }
   keep = process.env.TESSERA_KEEP_REVIEW === '1';
   if (keep) {
-    const original = await context.newPage();
-    await original.goto(workspace, { waitUntil: 'commit', timeout: 60_000 });
-    print(`Review app: ${production.origin}; the Penpot source and Tessera panel are open in the authenticated Chrome session.`);
+    await blockedPage(editor, production.origin);
+    await editor.getByLabel('Preview theme').selectOption(dark.key);
+    await editor.screenshot({ path: join(dir, 'theme-selector.png') });
+    print(`Review app: ${production.origin}; the reusable qualification tab is on the Dark preview.`);
   }
   await save('live-checks.txt', `${log.join('\n')}\n`);
 } finally {
   for (const [index, process] of servers.entries()) {
-    if (keep && index < 2) continue;
+    if (keep && index === 1) continue;
     if (process.pid && process.exitCode === null) {
       try { globalThis.process.kill(-process.pid, 'SIGTERM'); } catch (error) { if (error.code !== 'ESRCH') throw error; }
     }

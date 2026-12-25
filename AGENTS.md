@@ -17,6 +17,12 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 - Record status and decisions in `docs/STATUS.md` and `docs/DECISIONS.md`. Handoffs include changed files, checks, outcomes, blockers and next steps.
 - No backend, Next.js, AI design generation or ADA integration in the initial scope.
 
+## Browser qualification resources
+
+- Use one dedicated Chrome instance and one reusable qualification tab for all Tessera milestones. Reuse the authenticated session via loopback CDP where possible; navigate the same tab between Penpot, the Tessera panel and the standalone app. Run browser tests sequentially.
+- Save screenshots to disk before navigating away and compare pixels and geometry programmatically. The stakeholder review uses the same single tab in place of separate review tabs. Preserve all visual thresholds, functional checks and evidence requirements.
+- Close agent-created temporary tabs and browser processes after use, and keep only necessary local servers running. Leave Frank's personal tabs and unrelated processes alone.
+
 ## First task
 
 Deliver [M3.4 Design Tokens and Themes](docs/specifications/M3.4-DESIGN-TOKENS-AND-THEMES.md), including the AUREL financial analytics dashboard and live light/dark theme qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.

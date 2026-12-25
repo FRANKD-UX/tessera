@@ -35,7 +35,8 @@ async function getExports() {
     viewport: { width: 1440, height: 960 }, deviceScaleFactor: 1,
     args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
   });
-  const page = attached ? await context.newPage() : context.pages()[0];
+  const page = context.pages()[0] ?? await context.newPage();
+  if (attached) await page.setViewportSize({ width: 1440, height: 960 });
   page.setDefaultTimeout(30_000);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
@@ -44,11 +45,12 @@ async function getExports() {
     const url = `http://localhost:${port}/manifest.json`;
     const manifest = await (await fetch(url)).json();
     if (port === 19003) assert.deepEqual(manifest.permissions, ['content:read', 'library:read', 'allow:downloads']);
+    await page.bringToFront();
     await page.goto(workspace, { waitUntil: 'domcontentloaded', timeout: 65_000 });
     await page.getByText('Layers', { exact: true }).first().dispatchEvent('click');
     await page.getByTestId('layer-tree').getByText(boardName, { exact: true }).dispatchEvent('click');
-    await page.keyboard.press('Control+Alt+p');
     const input = page.getByPlaceholder('Write a plugin URL');
+    if (!await input.isVisible()) await page.keyboard.press('Control+Alt+p');
     await input.waitFor();
     if (replacing && await page.getByText(replacing, { exact: true }).count()) {
       await page.getByText(replacing, { exact: true }).locator('../..').getByRole('button', { name: 'Remove plugin' }).dispatchEvent('click');
@@ -163,7 +165,6 @@ async function getExports() {
     throw error;
   } finally {
     if (attached) {
-      await page.close();
       await attached.close();
     } else await context.close();
   }
@@ -211,21 +212,23 @@ function paintedBounds(image, match) {
 async function compareApp(browser, server, kind, ir, original, nativeBaselines) {
   const { width, height } = original;
   const allowedHost = new URL(server.origin).host;
-  const context = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
+  const context = cdp ? browser.contexts()[0] : await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
+  const page = context.pages()[0] ?? await context.newPage();
+  await page.setViewportSize({ width, height });
   const blocked = [];
-  await context.route('**/*', route => {
+  const routeHttp = route => {
     if (new URL(route.request().url()).origin === server.origin) return route.continue();
     blocked.push(new URL(route.request().url()).origin);
     return route.abort();
-  });
-  await context.routeWebSocket(/.*/, websocket => {
+  };
+  await page.route('**/*', routeHttp);
+  await page.routeWebSocket(/.*/, websocket => {
     if (new URL(websocket.url()).host === allowedHost) return websocket.connectToServer();
     blocked.push(new URL(websocket.url()).origin);
     return websocket.close();
   });
   try {
     await server.ready;
-    const page = await context.newPage();
     const issues = [];
     page.on('pageerror', error => issues.push(error.message));
     page.on('response', response => { if (response.status() >= 400) issues.push(`${response.status()} on local response`); });
@@ -355,7 +358,8 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       geometry, paintedGeometry, textBaselines, localImages: naturalSizes, effectProof,
       offOriginRequests: blocked.length, browserErrors: issues.length };
   } finally {
-    await context.close();
+    if (cdp) await page.unroute('**/*', routeHttp);
+    else await context.close();
   }
 }
 
@@ -388,7 +392,8 @@ for (const asset of manifest.assets) {
 }
 const stage = await mkdtemp(join(tmpdir(), 'tessera-m2-installed-'));
 // Use the headed Chrome configuration for the stakeholder landing-page comparisons.
-const browser = await chromium.launch({ executablePath: chrome, headless: !(fieldnotes || effectsFixture) });
+const browser = cdp ? await chromium.connectOverCDP(cdp)
+  : await chromium.launch({ executablePath: chrome, headless: !(fieldnotes || effectsFixture) });
 const servers = [];
 try {
   await run('unzip', ['-q', join(evidence, 'tessera-react-project.zip'), '-d', stage]);

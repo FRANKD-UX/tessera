@@ -25,7 +25,8 @@ const context = attached ? attached.contexts()[0] : await chromium.launchPersist
   headless: true, viewport: { width: 1440, height: 980 },
   args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
 });
-const page = attached ? await context.newPage() : context.pages()[0];
+const page = context.pages()[0] ?? await context.newPage();
+if (attached) await page.setViewportSize({ width: 1440, height: 980 });
 page.setDefaultTimeout(25_000);
 const findings = [];
 const log = message => { findings.push(message); console.log(message); };
@@ -52,11 +53,12 @@ async function layer(name, occurrence = 0, modifiers = []) {
 }
 
 try {
+  await page.bringToFront();
   await page.goto(workspace, { waitUntil: 'domcontentloaded', timeout: 60_000 });
   await page.getByText('Layers', { exact: true }).first().dispatchEvent('click');
   await page.keyboard.press('Escape');
-  await page.keyboard.press('Control+Alt+p');
   const input = page.getByPlaceholder('Write a plugin URL');
+  if (!await input.isVisible()) await page.keyboard.press('Control+Alt+p');
   await input.waitFor();
   if (!(await page.getByText(manifest.name, { exact: true }).count())) {
     await input.fill(manifestURL);
@@ -91,14 +93,14 @@ try {
     if (url.origin === hostOrigin) messages.push({ method: request.method(), path: url.pathname });
   };
   context.on('request', record);
-  await frame.getByLabel('Read Penpot-hosted image fills').check();
-  await frame.getByLabel('Capture native snippets as evidence').check();
   await layer(boardNames[0]);
   const second = boardNames[0] === boardNames[1] ? 1 : 0;
   await layer(boardNames[1], second, ['Control']);
   await waitForText(selection, /Capture will include only/);
   await scopeLists.nth(1).waitFor({ state: 'attached' });
   assert.equal(await scopeLists.count(), 2, 'Expected two explicitly selected authored boards');
+  await frame.getByLabel('Read Penpot-hosted image fills').check({ force: true });
+  await frame.getByLabel('Capture native snippets as evidence').check({ force: true });
 
   async function captureIR() {
     await capture.click();
@@ -179,7 +181,6 @@ try {
   throw error;
 } finally {
   if (attached) {
-    await page.close();
     await attached.close();
   } else await context.close();
 }
