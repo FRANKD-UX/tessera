@@ -51,10 +51,14 @@ async function author(catalog, existing) {
     board.x = 0; board.y = 0; board.resize(1200, 800); board.clipContent = true;
   }
   const label = name => name.trim().replace(/\s+/g, ' ');
-  const layers = new Map(existing?.children.map(shape => [label(shape.name), shape]));
+  const layers = new Map();
+  for (const shape of existing?.children ?? []) {
+    const name = label(shape.name);
+    layers.set(name, [...layers.get(name) ?? [], shape]);
+  }
   const layer = (name, create) => {
     if (!existing) return create();
-    const shape = layers.get(label(name));
+    const shape = layers.get(label(name))?.shift();
     if (!shape) throw new Error(`Synthetic layer not found: ${name}`);
     return shape;
   };
@@ -93,7 +97,7 @@ async function author(catalog, existing) {
   }
   function path(name, x, y, commands, key) {
     const shape = layer(name, () => { const path = penpot.createPath(); path.d = commands; path.strokes = []; return place(path, name, x, y); });
-    paint(shape, key);
+    if (key) paint(shape, key);
     return shape;
   }
   function panel(name, x, y, w, h) {
@@ -147,8 +151,7 @@ async function author(catalog, existing) {
     text(label, 276, 371 + i * 46, 38, 13, 'muted');
     box(`Chart grid ${label}`, 317, 383 + i * 46, 513, 1, 'line');
   }
-  const area = path('Performance vector area', 318, 398, 'M0 105 L44 95 L88 103 L132 71 L177 77 L221 45 L265 57 L310 23 L354 32 L397 14 L442 21 L510 0 L510 123 L0 123 Z', 'highlight');
-  bindings.get('highlight:fill').shapes.pop();
+  const area = path('Performance vector area', 318, 398, 'M0 105 L44 95 L88 103 L132 71 L177 77 L221 45 L265 57 L310 23 L354 32 L397 14 L442 21 L510 0 L510 123 L0 123 Z');
   if (!existing) area.fills = [{ fillOpacity: 1, fillColorGradient: { type: 'linear', startX: 0, startY: 0, endX: 0, endY: 1, width: 1,
     stops: [{ offset: 0, color: '#26B494', opacity: .36 }, { offset: 1, color: '#26B494', opacity: .04 }] } }];
   path('Performance vector line', 318, 396, 'M0 105 L44 95 L88 103 L132 71 L177 77 L221 45 L265 57 L310 23 L354 32 L397 14 L442 21 L510 0 L510 4 L442 25 L397 18 L354 36 L310 27 L265 61 L221 49 L177 81 L132 75 L88 107 L44 99 L0 109 Z', 'highlight');

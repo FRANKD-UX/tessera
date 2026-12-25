@@ -6,7 +6,11 @@ if (!/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/.test(page)) throw new Error
 const origin = 'http://localhost:19001';
 const html = `<!doctype html><meta charset="utf-8"><title>AUREL author</title>
 <button value="author">Author AUREL</button><button value="rebind">Resume bindings</button><button value="Light">Light</button><button value="Dark">Dark</button><button value="read">Read public metadata</button><pre></pre><script>
-document.querySelectorAll('button').forEach(button => button.onclick = () => parent.postMessage(button.value, ${JSON.stringify(origin)}));
+document.querySelectorAll('button').forEach(button => button.onclick = () => {
+  document.querySelector('pre').textContent = 'Waiting for Penpot…';
+  window.fixtureReference = undefined;
+  parent.postMessage(button.value, ${JSON.stringify(origin)});
+});
 addEventListener('message', event => {
   if (event.origin !== ${JSON.stringify(origin)} || event.source !== parent) return;
   const { reference, ...report } = event.data;

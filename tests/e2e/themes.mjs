@@ -27,10 +27,10 @@ const context = browser.contexts()[0];
 const servers = [];
 let keep = false;
 async function visit(page) {
+  await page.bringToFront();
   await page.goto(workspace, { waitUntil: 'commit', timeout: 60_000 });
   const layer = page.getByTestId('layer-tree').getByText(boardName, { exact: true });
-  await layer.waitFor({ state: 'attached', timeout: 60_000 });
-  await layer.dispatchEvent('click');
+  await layer.click({ timeout: 90_000 });
 }
 async function open(page, port, reinstall = false) {
   const url = `http://localhost:${port}/manifest.json`;
@@ -64,8 +64,12 @@ async function download(page, control) {
   return readFile(await file.path());
 }
 async function choose(editor, theme) {
-  await visit(editor);
-  const ui = (await open(editor, 19015)).contentFrame();
+  let iframe = editor.locator('iframe[src*="19015"]');
+  if (!(await iframe.count())) {
+    await visit(editor);
+    iframe = await open(editor, 19015);
+  }
+  const ui = iframe.contentFrame();
   await ui.getByRole('button', { name: theme, exact: true }).dispatchEvent('click');
   const raw = await ui.locator('pre').filter({ hasText: /"version"|"error"/ }).innerText({ timeout: 120_000 });
   const observation = JSON.parse(raw);
@@ -161,7 +165,11 @@ async function blockedPage(target, origin) {
   });
   await target.goto(origin);
   await target.getByText('Portfolio overview', { exact: true }).waitFor();
-  await target.evaluate(() => document.fonts.ready);
+  const fontLoaded = await target.evaluate(async () => {
+    await document.fonts.ready;
+    return [...document.fonts].some(face => face.family.includes('Tessera Source Sans Pro') && face.status === 'loaded');
+  });
+  assert(fontLoaded, 'The packaged font did not load.');
   return { blocked, errors };
 }
 
@@ -182,7 +190,8 @@ async function compare(target, theme, source, ir, key, label) {
       opacity: style.opacity, shadow: style.boxShadow, gradient: el.querySelector('svg linearGradient') !== null }];
   })));
   const root = ir.nodes.find(node => node.id === ir.boards[0].root).geometry.pageBounds;
-  const lines = new Map(source.baselines);
+  const lines = new Map();
+  for (const [text, y] of source.baselines) lines.set(text, [...lines.get(text) ?? [], y]);
   assert.equal(actual.size, ir.nodes.length);
   const geometry = ir.nodes.map(node => {
     const measured = actual.get(node.id);
@@ -191,8 +200,9 @@ async function compare(target, theme, source, ir, key, label) {
     const deltas = Object.keys(expected).map(key => Math.abs(expected[key] - measured[key]));
     if (node.type === 'text') {
       const label = node.text.value.characters.trim().replace(/\s+/g, ' ');
-      assert(Number.isFinite(lines.get(label)) && Number.isFinite(measured.baseline), `Missing baseline for ${label}`);
-      deltas.push(Math.abs(lines.get(label) - root.y - measured.baseline));
+      const matches = lines.get(label)?.filter(y => y >= bounds.y && y <= bounds.y + bounds.height);
+      assert(matches?.length === 1 && Number.isFinite(measured.baseline), `Missing or ambiguous native baseline for ${label}`);
+      deltas.push(Math.abs(matches[0] - root.y - measured.baseline));
     }
     return { layer: node.name.value, maxCssPx: Math.max(...deltas) };
   });
@@ -231,15 +241,14 @@ async function boundInk(page, bindings) {
 
 try {
   const fileId = new URL(workspace).searchParams.get('file-id');
-  const editor = context.pages().find(page => new URL(page.url()).searchParams.get('file-id') === fileId) ?? await context.newPage();
+  const editor = context.pages().find(page => new URL(page.url()).searchParams.get('file-id') === fileId)
+    ?? context.pages().find(page => page.url() === 'about:blank') ?? await context.newPage();
   const refs = { light: await reference(editor, 'Light'), dark: await reference(editor, 'Dark') };
   assert.notEqual(refs.light.observation.canvas, refs.dark.observation.canvas, 'The native board did not switch theme.');
   assert.notDeepEqual(refs.light.png.data, refs.dark.png.data, 'The native references must cover distinct authored states.');
   print('Captured distinct native 1200 × 800 light and dark PNGs at 1×.');
-  await choose(editor, 'Light');
-  await visit(editor);
-  const pluginPage = await context.newPage();
-  const { archive, ir } = await capture(pluginPage);
+  if (!process.env.TESSERA_REFERENCE_DIR) await choose(editor, 'Light');
+  const { archive, ir } = await capture(editor);
   const entries = unzipSync(archive);
   const system = JSON.parse(strFromU8(entries['src/design-system/tokens.json']));
   const diagnostics = JSON.parse(strFromU8(entries['export-diagnostics.json']));
@@ -324,7 +333,11 @@ try {
     assert(result.maxGeometry <= 2, 'Theme exceeds the 2 CSS px geometry gate');
   }
   keep = process.env.TESSERA_KEEP_REVIEW === '1';
-  if (keep) print(`Review app: ${production.origin}; originals and plugin are open in the authenticated Chrome session.`);
+  if (keep) {
+    const original = await context.newPage();
+    await original.goto(workspace, { waitUntil: 'commit', timeout: 60_000 });
+    print(`Review app: ${production.origin}; the Penpot source and Tessera panel are open in the authenticated Chrome session.`);
+  }
   await save('live-checks.txt', `${log.join('\n')}\n`);
 } finally {
   for (const [index, process] of servers.entries()) {
