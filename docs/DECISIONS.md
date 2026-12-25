@@ -54,7 +54,7 @@ The [M2 stakeholder review](handoffs/M2-STAKEHOLDER-REVIEW.md), [typography foll
 
 See the [M3.1 stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md) and [acceptance record](handoffs/M3.1-ACCEPTANCE.md). Only M3.2 is now authorized.
 
-## M3.2 implementation decisions — pending stakeholder acceptance
+## M3.2 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -62,4 +62,14 @@ See the [M3.1 stakeholder review](handoffs/M3.1-ASSET-FIDELITY.md) and [acceptan
 | **M3.2-02 — Editable browser flow** | Keep natural wrapping with React paragraphs, DOM runs and CSS Modules. The simple path retains M2.1. For richer WebGL text, apply observed numeric baseline geometry from the public shape export where recognized; no SVG or raster text ships. |
 | **M3.2-03 — Licensed fonts** | Package checksum-verified catalog faces only, with their OFL notices. Other fonts fall back with a diagnostic. The licensed static Work Sans edition used for a custom matching family is disclosed. |
 
-See the [M3.2 report](handoffs/M3.2-ADVANCED-TYPOGRAPHY.md). M3.3 and M4 remain gated.
+See the [M3.2 report](handoffs/M3.2-ADVANCED-TYPOGRAPHY.md) and [acceptance](handoffs/M3.2-ACCEPTANCE.md).
+
+## M3.3 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M3.3-01 — Typed paint and vector geometry** | Project gradient, stroke, effect and mask observations into additive IR v1 fields. Use an allowlisted grammar for public absolute path data. Emit editable JSX paths and SVG gradients from numbers and colors; no native markup or board image enters the app. |
+| **M3.3-02 — Compositing and partial output** | Use CSS for qualified surface effects, leaf blends, simple rotation and a first opaque rounded rectangular mask. Diagnose out-of-scope combinations instead of guessing renderer geometry, resolving private state or flattening the design. |
+| **M3.3-03 — Text edge coverage on dark boards** | For the existing measured, opaque, light single-line WebGL text path on an opaque dark board, overlay the same color at zero offset to approximate the observed glyph edge coverage in Chrome. Keep the layer box, baseline, font and authored color. Treat cross-browser raster parity as unqualified. |
+
+See the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md). M3.4 remains gated.
