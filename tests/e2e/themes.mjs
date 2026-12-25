@@ -151,6 +151,8 @@ function server(stage, command, port) {
 }
 
 async function blockedPage(target, origin) {
+  // Closing the preceding document first avoids counting Penpot reconnects during navigation.
+  await target.goto('about:blank');
   let network = networks.get(target);
   if (!network) {
     network = { origin, blocked: [], errors: [] };

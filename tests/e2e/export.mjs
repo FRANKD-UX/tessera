@@ -263,6 +263,8 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
   const allowedHost = new URL(server.origin).host;
   const context = cdp ? browser.contexts()[0] : await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 1, serviceWorkers: 'block' });
   const page = context.pages()[0] ?? await context.newPage();
+  // Finish unloading the previous fixture before attributing requests to the app under test.
+  await page.goto('about:blank');
   await page.setViewportSize({ width, height });
   const blocked = [];
   const routeHttp = route => {
