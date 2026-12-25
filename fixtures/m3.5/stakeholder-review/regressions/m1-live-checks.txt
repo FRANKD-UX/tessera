@@ -1,0 +1,9 @@
+Empty selection: capture disabled; no implicit board.
+Non-board selection: capture disabled.
+Mixed board and non-board selection: capture disabled.
+Multi-board capture still works; M2 export is explicitly blocked for multiple boards.
+Live two-board capture: 5 hierarchy nodes, 1 verified PNG, 10 source-linked diagnostics; native evidence separate.
+Repeat capture is byte-identical (SHA-256 a86ada85262ec1bcd0399d9e3872ef21d9ac1c9b37a7ed5bfc7768f3b9d98a89).
+Live cancellation emitted progress then cancelled, with no result.
+Malformed version was rejected at the live host bridge.
+No editor update-file request during capture; manifest is read-only.

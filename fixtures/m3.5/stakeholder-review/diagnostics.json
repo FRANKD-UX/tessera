@@ -1,0 +1,1241 @@
+{
+  "partial": true,
+  "diagnostics": [
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b084c7df00:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b084c7df00"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820:IMAGE_CROP:paint.fills.0.crop",
+      "code": "IMAGE_CROP",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820"
+      ],
+      "path": "paint.fills.0.crop",
+      "reason": "The Plugin API does not expose general authored crop metadata.",
+      "resolution": "Review placement against the source board.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682821:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682821"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682821:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682821"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682822"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087685049:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087685049"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087685049:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087685049"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504a:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504a"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504a:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504a"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504b:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504b"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504b:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768504b"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891:IMAGE_CROP:paint.fills.0.crop",
+      "code": "IMAGE_CROP",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891"
+      ],
+      "path": "paint.fills.0.crop",
+      "reason": "The Plugin API does not expose general authored crop metadata.",
+      "resolution": "Review placement against the source board.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a892:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a892"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a892:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a892"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed16:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed16"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed16:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed16"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed17:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed17"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed17:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed17"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed18:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed18"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed18:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778ed18"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087918d9d"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681:IMAGE_CROP:paint.fills.0.crop",
+      "code": "IMAGE_CROP",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681"
+      ],
+      "path": "paint.fills.0.crop",
+      "reason": "The Plugin API does not expose general authored crop metadata.",
+      "resolution": "Review placement against the source board.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a6:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a6"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a6:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a6"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a8:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a8"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a9:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a9"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027aa:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027aa"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027aa:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027aa"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087be8596"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087cc9e2b:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087cc9e2b"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087cc9e2b:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087cc9e2b"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191:IMAGE_CROP:paint.fills.0.crop",
+      "code": "IMAGE_CROP",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191"
+      ],
+      "path": "paint.fills.0.crop",
+      "reason": "The Plugin API does not expose general authored crop metadata.",
+      "resolution": "Review placement against the source board.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087ede31c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087ede31c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087ede31c:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087ede31c"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f4:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f4"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f4:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f4"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f5:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f5"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f5:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f5"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f6:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f6"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f6:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f6"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f7:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f7"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f7:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f7"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880bf111:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880bf111"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880bf111:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880bf111"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0881fd927:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0881fd927"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0881fd927:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0881fd927"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08832384c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08832384c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08832384c:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08832384c"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7f:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7f"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7f:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7f"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ed:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ed"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ed:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ed"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885d6776:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885d6776"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885d6776:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885d6776"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08874dcc2:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08874dcc2"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08874dcc2:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08874dcc2"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc848:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc848"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc848:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc848"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08899004e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08899004e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08899004e:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08899004e"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088a83cf8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088a83cf8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088a83cf8:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088a83cf8"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f3:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f3"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f3:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f3"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f4:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f4"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f4:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f4"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f5:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f5"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f5:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f5"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f6:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f6"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f6:LAYOUT_CONSTRAINTS:layout.constraints",
+      "code": "LAYOUT_CONSTRAINTS",
+      "severity": "warning",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f6"
+      ],
+      "path": "layout.constraints",
+      "reason": "Child sizing, constraints and placement are not captured.",
+      "resolution": "Compare authored constraints before interpreting measured geometry as responsive layout.",
+      "fidelityLoss": true
+    },
+    {
+      "id": "export:board:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b084c7df00:FIXED_BOARD:boards.viewport",
+      "code": "FIXED_BOARD",
+      "sourceIds": [
+        "board:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b084c7df00"
+      ],
+      "path": "boards.viewport",
+      "reason": "The board uses its captured pixel viewport.",
+      "resolution": "Review the exported layout at the authored dimensions.",
+      "severity": "info",
+      "fidelityLoss": false
+    },
+    {
+      "id": "export:node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820:IMAGE_SEMANTICS:paint.fills.0.asset",
+      "code": "IMAGE_SEMANTICS",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682820"
+      ],
+      "path": "paint.fills.0.asset",
+      "reason": "This image fill is exported as decorative because no alternative text is available.",
+      "resolution": "Add alternative text in the exported application if the image conveys meaning.",
+      "severity": "warning",
+      "fidelityLoss": true
+    },
+    {
+      "id": "export:node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891:IMAGE_SEMANTICS:paint.fills.0.asset",
+      "code": "IMAGE_SEMANTICS",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a891"
+      ],
+      "path": "paint.fills.0.asset",
+      "reason": "This image fill is exported as decorative because no alternative text is available.",
+      "resolution": "Add alternative text in the exported application if the image conveys meaning.",
+      "severity": "warning",
+      "fidelityLoss": true
+    },
+    {
+      "id": "export:node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681:IMAGE_SEMANTICS:paint.fills.0.asset",
+      "code": "IMAGE_SEMANTICS",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd681"
+      ],
+      "path": "paint.fills.0.asset",
+      "reason": "This image fill is exported as decorative because no alternative text is available.",
+      "resolution": "Add alternative text in the exported application if the image conveys meaning.",
+      "severity": "warning",
+      "fidelityLoss": true
+    },
+    {
+      "id": "export:node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191:IMAGE_SEMANTICS:paint.fills.0.asset",
+      "code": "IMAGE_SEMANTICS",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087dfb191"
+      ],
+      "path": "paint.fills.0.asset",
+      "reason": "This image fill is exported as decorative because no alternative text is available.",
+      "resolution": "Add alternative text in the exported application if the image conveys meaning.",
+      "severity": "warning",
+      "fidelityLoss": true
+    }
+  ]
+}

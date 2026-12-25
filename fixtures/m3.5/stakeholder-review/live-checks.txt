@@ -1,0 +1,44 @@
+
+> test:export
+> node tests/e2e/export.mjs
+
+Two actual plugin downloads were byte-identical: 6f9da42e9f2e273e8f93156dae1ff95a22a2012df27624208854b7fdbf649cdc.
+Public Penpot export captured the selected board at 1× as the visual reference.
+Verified shared React modules, typed authored variant tuples, nested Badge slots and source-linked derived asset differences.
+
+> test:export
+> node tests/e2e/export.mjs
+
+Resumed from the already verified identical packaged downloads: 6f9da42e9f2e273e8f93156dae1ff95a22a2012df27624208854b7fdbf649cdc.
+Verified shared React modules, typed authored variant tuples, nested Badge slots and source-linked derived asset differences.
+unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.
+npm install in the clean extraction: exit 0.
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.
+npm run build: exit 0.
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-efc22b01c397c14ca6f55ee0965b35b6227bca7b3785b66c36cfef4274998ed6-CtCPSxYr.jpg   18.84 kB
+dist/assets/image-9624a2cbe44dd82a825dc6cac385df8a6875b67bd94379c1be10b5e4310bb15a-Duda31PQ.jpg   19.91 kB
+dist/assets/image-9af107a4d2c7a21da97762ce077ad2bf269afdd1a51d94def709cc1cc9781220-C0KCgJJz.jpg   23.28 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-c430e7e00574f0d602de75fb8baf805f3e046dbd04cf237a5d630d8e100b3819-ph3Iepq7.jpg   32.74 kB
+dist/assets/index-CgvRzsIv.css                                                                    10.24 kB │ gzip:  1.79 kB
+dist/assets/index-BcUi2pQR.js                                                                    234.28 kB │ gzip: 71.51 kB
+
+✓ built in 351ms
+npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.
+dev: 4111/940800 differing pixels; maximum key geometry deviation 0.015625 CSS px.
+production: 4111/940800 differing pixels; maximum key geometry deviation 0.0000209808349609375 CSS px.

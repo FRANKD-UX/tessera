@@ -1,0 +1,148 @@
+[
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f",
+    "name": "Product Card",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b0875c7ad2",
+    "differingPixels": 314,
+    "pixels": 96432,
+    "percentage": 0.32561805209888833,
+    "flagsWithinTextLayerBounds": 285,
+    "flagsOutsideTextLayerBounds": 29
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087682821",
+    "name": "Badge",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b086134f1e",
+    "differingPixels": 14,
+    "pixels": 1950,
+    "variant": [
+      {
+        "name": "Kind",
+        "value": "New"
+      }
+    ],
+    "percentage": 0.717948717948718,
+    "flagsWithinTextLayerBounds": 14,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890",
+    "name": "Product Card",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b0875c7ad2",
+    "differingPixels": 369,
+    "pixels": 96432,
+    "percentage": 0.3826530612244898,
+    "flagsWithinTextLayerBounds": 358,
+    "flagsOutsideTextLayerBounds": 11
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a892",
+    "name": "Badge",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b0863ccf70",
+    "differingPixels": 29,
+    "pixels": 1950,
+    "variant": [
+      {
+        "name": "Kind",
+        "value": "Studio"
+      }
+    ],
+    "percentage": 1.4871794871794872,
+    "flagsWithinTextLayerBounds": 29,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680",
+    "name": "Product Card",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b0875c7ad2",
+    "differingPixels": 235,
+    "pixels": 96432,
+    "percentage": 0.24369503899120623,
+    "flagsWithinTextLayerBounds": 213,
+    "flagsOutsideTextLayerBounds": 22
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b087a027a6",
+    "name": "Badge",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b0866408f9",
+    "differingPixels": 14,
+    "pixels": 1950,
+    "variant": [
+      {
+        "name": "Kind",
+        "value": "Limited"
+      }
+    ],
+    "percentage": 0.717948717948718,
+    "flagsWithinTextLayerBounds": 14,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0880466f4",
+    "name": "Navigation",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b086e1c038",
+    "differingPixels": 199,
+    "pixels": 7748,
+    "percentage": 2.5684047496128035,
+    "flagsWithinTextLayerBounds": 199,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e",
+    "name": "Button",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b08551a007",
+    "differingPixels": 252,
+    "pixels": 7140,
+    "variant": [
+      {
+        "name": "Tone",
+        "value": "Primary"
+      }
+    ],
+    "percentage": 3.5294117647058822,
+    "flagsWithinTextLayerBounds": 252,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec",
+    "name": "Button",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b085999084",
+    "differingPixels": 84,
+    "pixels": 7140,
+    "variant": [
+      {
+        "name": "Tone",
+        "value": "Secondary"
+      }
+    ],
+    "percentage": 1.1764705882352942,
+    "flagsWithinTextLayerBounds": 84,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847",
+    "name": "Button",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b085c942df",
+    "differingPixels": 140,
+    "pixels": 7140,
+    "variant": [
+      {
+        "name": "Tone",
+        "value": "Outline"
+      }
+    ],
+    "percentage": 1.9607843137254901,
+    "flagsWithinTextLayerBounds": 140,
+    "flagsOutsideTextLayerBounds": 0
+  },
+  {
+    "id": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b088beb6f3",
+    "name": "Navigation",
+    "componentId": "component:034fec5f-a6df-812c-8009-26afa6b059cc:f3c2a094-4f78-8023-8009-26b086e1c038",
+    "differingPixels": 199,
+    "pixels": 7748,
+    "percentage": 2.5684047496128035,
+    "flagsWithinTextLayerBounds": 199,
+    "flagsOutsideTextLayerBounds": 0
+  }
+]

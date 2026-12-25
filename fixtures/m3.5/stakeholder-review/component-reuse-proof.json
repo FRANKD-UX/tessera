@@ -1,0 +1,124 @@
+{
+  "before": {
+    "cards": [
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f",
+        "name": "Oak Lounge Chair",
+        "price": "$480",
+        "material": "SMOKED OAK",
+        "materialColor": "rgb(81, 79, 69)",
+        "materialDisplay": "block",
+        "badge": "NEW",
+        "asset": "9af107a4d2c7a21da97762ce077ad2bf269afdd1a51d94def709cc1cc9781220",
+        "fill": "rgb(255, 252, 245)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890",
+        "name": "Fold Dining Chair",
+        "price": "$365",
+        "material": "NATURAL ASH",
+        "materialColor": "rgb(115, 83, 68)",
+        "materialDisplay": "block",
+        "badge": "STUDIO",
+        "asset": "9624a2cbe44dd82a825dc6cac385df8a6875b67bd94379c1be10b5e4310bb15a",
+        "fill": "rgb(255, 252, 245)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680",
+        "name": "Studio Shell Chair",
+        "price": "$520",
+        "material": "IVORY SHELL",
+        "materialColor": "rgb(81, 79, 69)",
+        "materialDisplay": "none",
+        "badge": "LIMITED",
+        "asset": "efc22b01c397c14ca6f55ee0965b35b6227bca7b3785b66c36cfef4274998ed6",
+        "fill": "rgb(255, 252, 245)"
+      }
+    ],
+    "buttons": [
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e",
+        "tone": "Primary",
+        "label": "Explore collection",
+        "fill": "rgb(63, 87, 68)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec",
+        "tone": "Secondary",
+        "label": "See materials",
+        "fill": "rgb(233, 227, 213)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847",
+        "tone": "Outline",
+        "label": "View all objects",
+        "fill": "rgba(0, 0, 0, 0)",
+        "inset": "rgba(36, 41, 32, 0.65) 0px 0px 0px 1px inset"
+      }
+    ]
+  },
+  "after": {
+    "cards": [
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08768281f",
+        "name": "Oak Lounge Chair",
+        "price": "$480",
+        "material": "SMOKED OAK",
+        "materialColor": "rgb(81, 79, 69)",
+        "materialDisplay": "block",
+        "badge": "NEW",
+        "asset": "9af107a4d2c7a21da97762ce077ad2bf269afdd1a51d94def709cc1cc9781220",
+        "fill": "rgb(224, 235, 221)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b08778a890",
+        "name": "Fold Dining Chair",
+        "price": "$365",
+        "material": "NATURAL ASH",
+        "materialColor": "rgb(115, 83, 68)",
+        "materialDisplay": "block",
+        "badge": "STUDIO",
+        "asset": "9624a2cbe44dd82a825dc6cac385df8a6875b67bd94379c1be10b5e4310bb15a",
+        "fill": "rgb(224, 235, 221)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0879fd680",
+        "name": "Studio Shell Chair",
+        "price": "$520",
+        "material": "IVORY SHELL",
+        "materialColor": "rgb(81, 79, 69)",
+        "materialDisplay": "none",
+        "badge": "LIMITED",
+        "asset": "efc22b01c397c14ca6f55ee0965b35b6227bca7b3785b66c36cfef4274998ed6",
+        "fill": "rgb(224, 235, 221)"
+      }
+    ],
+    "buttons": [
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0884b8f7e",
+        "tone": "Primary",
+        "label": "Explore collection",
+        "fill": "rgb(112, 79, 118)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0885317ec",
+        "tone": "Secondary",
+        "label": "See materials",
+        "fill": "rgb(233, 227, 213)"
+      },
+      {
+        "sourceId": "node:034fec5f-a6df-812c-8009-26afa6b059cc:034fec5f-a6df-812c-8009-26afa6b059cd:f3c2a094-4f78-8023-8009-26b0888fc847",
+        "tone": "Outline",
+        "label": "View all objects",
+        "fill": "rgba(0, 0, 0, 0)",
+        "inset": "rgba(36, 41, 32, 0.65) 0px 0px 0px 1px inset"
+      }
+    ]
+  },
+  "changedFiles": [
+    "src/components/ProductCard/ProductCard.module.css",
+    "src/design-system/tokens.css"
+  ],
+  "originalZipSha256": "6f9da42e9f2e273e8f93156dae1ff95a22a2012df27624208854b7fdbf649cdc",
+  "offOriginRequests": 0
+}

@@ -1,0 +1,1990 @@
+{
+  "dev": {
+    "width": 880,
+    "height": 600,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 2062,
+    "differingFraction": 0.00390530303030303,
+    "maxGeometryDeviationCssPx": 0.015622377395629883,
+    "geometry": [
+      {
+        "name": "Nocturne telemetry",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 880,
+          "height": 600
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 880,
+          "height": 600
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Header blue field",
+        "expected": {
+          "x": 36,
+          "y": 8,
+          "width": 150,
+          "height": 47.999998927116394
+        },
+        "actual": {
+          "x": 36,
+          "y": 8,
+          "width": 150,
+          "height": 48
+        },
+        "maxDeviationCssPx": 0.0000010728836059570312
+      },
+      {
+        "name": "Header light crossing",
+        "expected": {
+          "x": 167,
+          "y": 9,
+          "width": 95.99999785423279,
+          "height": 43.00000071525574
+        },
+        "actual": {
+          "x": 167,
+          "y": 9,
+          "width": 96,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.0000021457672119140625
+      },
+      {
+        "name": "Glass navigation",
+        "expected": {
+          "x": 32,
+          "y": 17,
+          "width": 815.9999847412109,
+          "height": 43.99999976158142
+        },
+        "actual": {
+          "x": 32,
+          "y": 17,
+          "width": 816,
+          "height": 44
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Hero layered gradients",
+        "expected": {
+          "x": 32,
+          "y": 78,
+          "width": 815.9999847412109,
+          "height": 235.99998950958252
+        },
+        "actual": {
+          "x": 32,
+          "y": 78,
+          "width": 816,
+          "height": 235.984375
+        },
+        "maxDeviationCssPx": 0.015614509582519531
+      },
+      {
+        "name": "Status capsule",
+        "expected": {
+          "x": 54,
+          "y": 101,
+          "width": 153.99999618530273,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 54,
+          "y": 101,
+          "width": 154,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.000003814697265625
+      },
+      {
+        "name": "LIVE TELEMETRY",
+        "expected": {
+          "x": 68,
+          "y": 107,
+          "width": 121.9999985387829,
+          "height": 18.9999995274203
+        },
+        "actual": {
+          "x": 68,
+          "y": 107,
+          "width": 122,
+          "height": 19
+        },
+        "maxDeviationCssPx": 0.0000014612170957661874
+      },
+      {
+        "name": "See the signal.",
+        "expected": {
+          "x": 51,
+          "y": 138,
+          "width": 448.9999857924199,
+          "height": 70.00000190734863
+        },
+        "actual": {
+          "x": 51,
+          "y": 138,
+          "width": 449,
+          "height": 70
+        },
+        "maxDeviationCssPx": 0.00001420758007952827
+      },
+      {
+        "name": "Infrastructure observability after dark.",
+        "expected": {
+          "x": 55,
+          "y": 208,
+          "width": 430.0000086607106,
+          "height": 31.00000035244483
+        },
+        "actual": {
+          "x": 55,
+          "y": 208,
+          "width": 430,
+          "height": 31
+        },
+        "maxDeviationCssPx": 0.000008660710591357201
+      },
+      {
+        "name": "Launch button gradient",
+        "expected": {
+          "x": 55,
+          "y": 256,
+          "width": 151.99999809265137,
+          "height": 34.99999940395355
+        },
+        "actual": {
+          "x": 55,
+          "y": 256,
+          "width": 152,
+          "height": 35
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Explore the console",
+        "expected": {
+          "x": 69,
+          "y": 265,
+          "width": 133.00000047683716,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 69,
+          "y": 265,
+          "width": 133,
+          "height": 21
+        },
+        "maxDeviationCssPx": 4.76837158203125e-7
+      },
+      {
+        "name": "Console drop and inner shadows",
+        "expected": {
+          "x": 520,
+          "y": 115,
+          "width": 288.0000114440918,
+          "height": 158.00000429153442
+        },
+        "actual": {
+          "x": 520,
+          "y": 115,
+          "width": 288,
+          "height": 158
+        },
+        "maxDeviationCssPx": 0.000011444091796875
+      },
+      {
+        "name": "SYSTEM HEARTBEAT",
+        "expected": {
+          "x": 540,
+          "y": 134,
+          "width": 208.00000457425836,
+          "height": 22.000000081956387
+        },
+        "actual": {
+          "x": 540,
+          "y": 134,
+          "width": 208,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.000004574258355205529
+      },
+      {
+        "name": "Vector telemetry trace",
+        "expected": {
+          "x": 539,
+          "y": 183,
+          "width": 224,
+          "height": 45
+        },
+        "actual": {
+          "x": 539,
+          "y": 183,
+          "width": 224,
+          "height": 45
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "12.4 ms",
+        "expected": {
+          "x": 542,
+          "y": 239,
+          "width": 106.0000047133517,
+          "height": 21.999999742758916
+        },
+        "actual": {
+          "x": 542,
+          "y": 239,
+          "width": 106,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.000004713351700047497
+      },
+      {
+        "name": "REGION / 01",
+        "expected": {
+          "x": 694,
+          "y": 240,
+          "width": 102.00000020105438,
+          "height": 21.999999804156175
+        },
+        "actual": {
+          "x": 694,
+          "y": 240,
+          "width": 102,
+          "height": 22
+        },
+        "maxDeviationCssPx": 2.010543767028139e-7
+      },
+      {
+        "name": "NOCTURNE",
+        "expected": {
+          "x": 48,
+          "y": 28,
+          "width": 200.00000565099816,
+          "height": 28.000001114347683
+        },
+        "actual": {
+          "x": 48,
+          "y": 28,
+          "width": 200,
+          "height": 28
+        },
+        "maxDeviationCssPx": 0.000005650998161854659
+      },
+      {
+        "name": "Product",
+        "expected": {
+          "x": 492,
+          "y": 30,
+          "width": 64.00000190734863,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 492,
+          "y": 30,
+          "width": 64,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Signal",
+        "expected": {
+          "x": 576,
+          "y": 30,
+          "width": 70.00000023841858,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 576,
+          "y": 30,
+          "width": 70,
+          "height": 21
+        },
+        "maxDeviationCssPx": 2.384185791015625e-7
+      },
+      {
+        "name": "Documentation",
+        "expected": {
+          "x": 657,
+          "y": 30,
+          "width": 159.0000035762787,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 657,
+          "y": 30,
+          "width": 159,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0.0000035762786865234375
+      },
+      {
+        "name": "Built for the night shift.",
+        "expected": {
+          "x": 32,
+          "y": 333,
+          "width": 628.0000073941651,
+          "height": 42.999999449059715
+        },
+        "actual": {
+          "x": 32,
+          "y": 333,
+          "width": 628,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.000007394165095320204
+      },
+      {
+        "name": "Atmospheric layer blur",
+        "expected": {
+          "x": 63,
+          "y": 392,
+          "width": 145.00000476837158,
+          "height": 38.999998569488525
+        },
+        "actual": {
+          "x": 63,
+          "y": 392,
+          "width": 145,
+          "height": 39
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Glass signal card",
+        "expected": {
+          "x": 32,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 32,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Interface card independent radii",
+        "expected": {
+          "x": 313,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 313,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Coverage card rounded surface",
+        "expected": {
+          "x": 594,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 594,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Coverage rectangular mask",
+        "expected": {
+          "x": 613,
+          "y": 410,
+          "width": 58.99999737739563,
+          "height": 34.00000035762787
+        },
+        "actual": {
+          "x": 613,
+          "y": 410,
+          "width": 58.984375,
+          "height": 34
+        },
+        "maxDeviationCssPx": 0.015622377395629883
+      },
+      {
+        "name": "Masked cyan light",
+        "expected": {
+          "x": 607,
+          "y": 404,
+          "width": 64.99999761581421,
+          "height": 43.99999976158142
+        },
+        "actual": {
+          "x": 607,
+          "y": 404,
+          "width": 65,
+          "height": 44
+        },
+        "maxDeviationCssPx": 0.000002384185791015625
+      },
+      {
+        "name": "Masked violet light",
+        "expected": {
+          "x": 645,
+          "y": 419,
+          "width": 43.00000071525574,
+          "height": 31.999999284744263
+        },
+        "actual": {
+          "x": 645,
+          "y": 419,
+          "width": 43,
+          "height": 32
+        },
+        "maxDeviationCssPx": 7.152557373046875e-7
+      },
+      {
+        "name": "Vector pulse icon",
+        "expected": {
+          "x": 52,
+          "y": 411,
+          "width": 31,
+          "height": 24
+        },
+        "actual": {
+          "x": 52,
+          "y": 411,
+          "width": 31,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rotated surface tile",
+        "expected": {
+          "x": 333.03253718150063,
+          "y": 410.0325316488743,
+          "width": 30.934931988416793,
+          "height": 30.934931988416793
+        },
+        "actual": {
+          "x": 333.03253173828125,
+          "y": 410.03253173828125,
+          "width": 30.9349365234375,
+          "height": 30.9349365234375
+        },
+        "maxDeviationCssPx": 0.000005443219379230868
+      },
+      {
+        "name": "Blend base badge",
+        "expected": {
+          "x": 376,
+          "y": 413,
+          "width": 38.999998569488525,
+          "height": 23.000000417232513
+        },
+        "actual": {
+          "x": 376,
+          "y": 413,
+          "width": 39,
+          "height": 23
+        },
+        "maxDeviationCssPx": 0.000001430511474609375
+      },
+      {
+        "name": "Screen blend badge",
+        "expected": {
+          "x": 394,
+          "y": 414,
+          "width": 31.999999284744263,
+          "height": 20.999999344348907
+        },
+        "actual": {
+          "x": 394,
+          "y": 414,
+          "width": 32,
+          "height": 21
+        },
+        "maxDeviationCssPx": 7.152557373046875e-7
+      },
+      {
+        "name": "Clearer signals",
+        "expected": {
+          "x": 52,
+          "y": 451,
+          "width": 211.00000186702766,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 52,
+          "y": 451,
+          "width": 211,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000018670276631382876
+      },
+      {
+        "name": "Less noise. More context.",
+        "expected": {
+          "x": 52,
+          "y": 491,
+          "width": 213.99999857632167,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 52,
+          "y": 491,
+          "width": 214,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.0000014236783272281173
+      },
+      {
+        "name": "Durable interfaces",
+        "expected": {
+          "x": 333,
+          "y": 451,
+          "width": 213.99999843476087,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 333,
+          "y": 451,
+          "width": 214,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000015652391311959946
+      },
+      {
+        "name": "Built for demanding stacks.",
+        "expected": {
+          "x": 333,
+          "y": 491,
+          "width": 216.00000875809292,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 333,
+          "y": 491,
+          "width": 216,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000008758092917560134
+      },
+      {
+        "name": "Wider coverage",
+        "expected": {
+          "x": 614,
+          "y": 451,
+          "width": 216.00000171930014,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 614,
+          "y": 451,
+          "width": 216,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000017193001440318767
+      },
+      {
+        "name": "Know what is still running.",
+        "expected": {
+          "x": 614,
+          "y": 491,
+          "width": 216.0000081326425,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 614,
+          "y": 491,
+          "width": 216,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000008132642506097909
+      },
+      {
+        "name": "Board-edge clipped motif",
+        "expected": {
+          "x": 859,
+          "y": 561,
+          "width": 47.999998927116394,
+          "height": 31.999999284744263
+        },
+        "actual": {
+          "x": 859,
+          "y": 561,
+          "width": 48,
+          "height": 32
+        },
+        "maxDeviationCssPx": 0.0000010728836059570312
+      },
+      {
+        "name": "Status line",
+        "expected": {
+          "x": 32,
+          "y": 552,
+          "width": 815.9999847412109,
+          "height": 1.9999999552965164
+        },
+        "actual": {
+          "x": 32,
+          "y": 552,
+          "width": 816,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "NOCTURNE LABS / OBSERVABILITY",
+        "expected": {
+          "x": 32,
+          "y": 568,
+          "width": 339.99999950651346,
+          "height": 21.99999980415612
+        },
+        "actual": {
+          "x": 32,
+          "y": 568,
+          "width": 340,
+          "height": 22
+        },
+        "maxDeviationCssPx": 4.934865387440368e-7
+      },
+      {
+        "name": "SYSTEMS NOMINAL",
+        "expected": {
+          "x": 700,
+          "y": 568,
+          "width": 143.00000173340038,
+          "height": 21.99999980415612
+        },
+        "actual": {
+          "x": 700,
+          "y": 568,
+          "width": 143,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.0000017334003814539756
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "LIVE TELEMETRY",
+        "expected": 118,
+        "actual": 118,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "See the signal.",
+        "expected": 190,
+        "actual": 190,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Infrastructure observability after dark.",
+        "expected": 225,
+        "actual": 225,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Explore the console",
+        "expected": 278,
+        "actual": 278,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SYSTEM HEARTBEAT",
+        "expected": 146,
+        "actual": 146,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "12.4 ms",
+        "expected": 253,
+        "actual": 253,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "REGION / 01",
+        "expected": 251,
+        "actual": 251,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NOCTURNE",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Product",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Signal",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Documentation",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Built for the night shift.",
+        "expected": 361,
+        "actual": 361,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Clearer signals",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Less noise. More context.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Durable interfaces",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Built for demanding stacks.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Wider coverage",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Know what is still running.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NOCTURNE LABS / OBSERVABILITY",
+        "expected": 579,
+        "actual": 579,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SYSTEMS NOMINAL",
+        "expected": 579,
+        "actual": 579,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [],
+    "effectProof": {
+      "glass": "blur(7.4282px)",
+      "layeredGradients": 2,
+      "shadow": "rgba(5, 9, 21, 0.8) 0px 8px 21.7846px 1px",
+      "innerPaint": [
+        "rgba(115, 146, 251, 0.45) 0px 0px 0px 1px inset, rgba(113, 136, 228, 0.37) 2px 3px 12.547px 0px inset"
+      ],
+      "layerBlur": "blur(13.2017px)",
+      "radius": [
+        "20px",
+        "8px",
+        "19px",
+        "8px"
+      ],
+      "blend": "screen",
+      "transform": "matrix(0.891007, 0.45399, -0.45399, 0.891007, 0, 0)",
+      "maskClip": "hidden",
+      "maskSource": "none",
+      "pathElements": 2,
+      "boardClip": "hidden",
+      "samples": [
+        {
+          "name": "navigation glass",
+          "x": 45,
+          "y": 22,
+          "penpot": [
+            23,
+            39,
+            67,
+            255
+          ],
+          "react": [
+            24,
+            40,
+            69,
+            255
+          ],
+          "maxChannelDelta": 2
+        },
+        {
+          "name": "hero gradient",
+          "x": 700,
+          "y": 105,
+          "penpot": [
+            26,
+            38,
+            78,
+            255
+          ],
+          "react": [
+            25,
+            39,
+            78,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "inner shadow",
+          "x": 524,
+          "y": 150,
+          "penpot": [
+            29,
+            39,
+            71,
+            255
+          ],
+          "react": [
+            30,
+            41,
+            73,
+            255
+          ],
+          "maxChannelDelta": 2
+        },
+        {
+          "name": "outer shadow",
+          "x": 525,
+          "y": 280,
+          "penpot": [
+            18,
+            25,
+            50,
+            255
+          ],
+          "react": [
+            17,
+            24,
+            50,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "blurred atmosphere",
+          "x": 75,
+          "y": 387,
+          "penpot": [
+            15,
+            33,
+            46,
+            255
+          ],
+          "react": [
+            14,
+            32,
+            46,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "first masked fill",
+          "x": 620,
+          "y": 420,
+          "penpot": [
+            66,
+            165,
+            219,
+            255
+          ],
+          "react": [
+            65,
+            165,
+            219,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "overlapping masked fill",
+          "x": 665,
+          "y": 425,
+          "penpot": [
+            102,
+            111,
+            230,
+            255
+          ],
+          "react": [
+            102,
+            111,
+            231,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "screen blend",
+          "x": 407,
+          "y": 425,
+          "penpot": [
+            80,
+            153,
+            214,
+            255
+          ],
+          "react": [
+            80,
+            153,
+            214,
+            255
+          ],
+          "maxChannelDelta": 0
+        },
+        {
+          "name": "rotated tile",
+          "x": 350,
+          "y": 428,
+          "penpot": [
+            170,
+            164,
+            255,
+            255
+          ],
+          "react": [
+            170,
+            164,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  },
+  "production": {
+    "width": 880,
+    "height": 600,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 2062,
+    "differingFraction": 0.00390530303030303,
+    "maxGeometryDeviationCssPx": 0.0000152587890625,
+    "geometry": [
+      {
+        "name": "Nocturne telemetry",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 880,
+          "height": 600
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 880,
+          "height": 600
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Header blue field",
+        "expected": {
+          "x": 36,
+          "y": 8,
+          "width": 150,
+          "height": 47.999998927116394
+        },
+        "actual": {
+          "x": 36,
+          "y": 8,
+          "width": 150,
+          "height": 48
+        },
+        "maxDeviationCssPx": 0.0000010728836059570312
+      },
+      {
+        "name": "Header light crossing",
+        "expected": {
+          "x": 167,
+          "y": 9,
+          "width": 95.99999785423279,
+          "height": 43.00000071525574
+        },
+        "actual": {
+          "x": 167,
+          "y": 9,
+          "width": 96,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.0000021457672119140625
+      },
+      {
+        "name": "Glass navigation",
+        "expected": {
+          "x": 32,
+          "y": 17,
+          "width": 815.9999847412109,
+          "height": 43.99999976158142
+        },
+        "actual": {
+          "x": 32,
+          "y": 17,
+          "width": 816,
+          "height": 44
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Hero layered gradients",
+        "expected": {
+          "x": 32,
+          "y": 78,
+          "width": 815.9999847412109,
+          "height": 235.99998950958252
+        },
+        "actual": {
+          "x": 32,
+          "y": 78,
+          "width": 816,
+          "height": 236
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Status capsule",
+        "expected": {
+          "x": 54,
+          "y": 101,
+          "width": 153.99999618530273,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 54,
+          "y": 101,
+          "width": 154,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.000003814697265625
+      },
+      {
+        "name": "LIVE TELEMETRY",
+        "expected": {
+          "x": 68,
+          "y": 107,
+          "width": 121.9999985387829,
+          "height": 18.9999995274203
+        },
+        "actual": {
+          "x": 68,
+          "y": 107,
+          "width": 122,
+          "height": 19
+        },
+        "maxDeviationCssPx": 0.0000014612170957661874
+      },
+      {
+        "name": "See the signal.",
+        "expected": {
+          "x": 51,
+          "y": 138,
+          "width": 448.9999857924199,
+          "height": 70.00000190734863
+        },
+        "actual": {
+          "x": 51,
+          "y": 138,
+          "width": 449,
+          "height": 70
+        },
+        "maxDeviationCssPx": 0.00001420758007952827
+      },
+      {
+        "name": "Infrastructure observability after dark.",
+        "expected": {
+          "x": 55,
+          "y": 208,
+          "width": 430.0000086607106,
+          "height": 31.00000035244483
+        },
+        "actual": {
+          "x": 55,
+          "y": 208,
+          "width": 430,
+          "height": 31
+        },
+        "maxDeviationCssPx": 0.000008660710591357201
+      },
+      {
+        "name": "Launch button gradient",
+        "expected": {
+          "x": 55,
+          "y": 256,
+          "width": 151.99999809265137,
+          "height": 34.99999940395355
+        },
+        "actual": {
+          "x": 55,
+          "y": 256,
+          "width": 152,
+          "height": 35
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Explore the console",
+        "expected": {
+          "x": 69,
+          "y": 265,
+          "width": 133.00000047683716,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 69,
+          "y": 265,
+          "width": 133,
+          "height": 21
+        },
+        "maxDeviationCssPx": 4.76837158203125e-7
+      },
+      {
+        "name": "Console drop and inner shadows",
+        "expected": {
+          "x": 520,
+          "y": 115,
+          "width": 288.0000114440918,
+          "height": 158.00000429153442
+        },
+        "actual": {
+          "x": 520,
+          "y": 115,
+          "width": 288,
+          "height": 158
+        },
+        "maxDeviationCssPx": 0.000011444091796875
+      },
+      {
+        "name": "SYSTEM HEARTBEAT",
+        "expected": {
+          "x": 540,
+          "y": 134,
+          "width": 208.00000457425836,
+          "height": 22.000000081956387
+        },
+        "actual": {
+          "x": 540,
+          "y": 134,
+          "width": 208,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.000004574258355205529
+      },
+      {
+        "name": "Vector telemetry trace",
+        "expected": {
+          "x": 539,
+          "y": 183,
+          "width": 224,
+          "height": 45
+        },
+        "actual": {
+          "x": 539,
+          "y": 183,
+          "width": 224,
+          "height": 45
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "12.4 ms",
+        "expected": {
+          "x": 542,
+          "y": 239,
+          "width": 106.0000047133517,
+          "height": 21.999999742758916
+        },
+        "actual": {
+          "x": 542,
+          "y": 239,
+          "width": 106,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.000004713351700047497
+      },
+      {
+        "name": "REGION / 01",
+        "expected": {
+          "x": 694,
+          "y": 240,
+          "width": 102.00000020105438,
+          "height": 21.999999804156175
+        },
+        "actual": {
+          "x": 694,
+          "y": 240,
+          "width": 102,
+          "height": 22
+        },
+        "maxDeviationCssPx": 2.010543767028139e-7
+      },
+      {
+        "name": "NOCTURNE",
+        "expected": {
+          "x": 48,
+          "y": 28,
+          "width": 200.00000565099816,
+          "height": 28.000001114347683
+        },
+        "actual": {
+          "x": 48,
+          "y": 28,
+          "width": 200,
+          "height": 28
+        },
+        "maxDeviationCssPx": 0.000005650998161854659
+      },
+      {
+        "name": "Product",
+        "expected": {
+          "x": 492,
+          "y": 30,
+          "width": 64.00000190734863,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 492,
+          "y": 30,
+          "width": 64,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Signal",
+        "expected": {
+          "x": 576,
+          "y": 30,
+          "width": 70.00000023841858,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 576,
+          "y": 30,
+          "width": 70,
+          "height": 21
+        },
+        "maxDeviationCssPx": 2.384185791015625e-7
+      },
+      {
+        "name": "Documentation",
+        "expected": {
+          "x": 657,
+          "y": 30,
+          "width": 159.0000035762787,
+          "height": 20.99999976158142
+        },
+        "actual": {
+          "x": 657,
+          "y": 30,
+          "width": 159,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0.0000035762786865234375
+      },
+      {
+        "name": "Built for the night shift.",
+        "expected": {
+          "x": 32,
+          "y": 333,
+          "width": 628.0000073941651,
+          "height": 42.999999449059715
+        },
+        "actual": {
+          "x": 32,
+          "y": 333,
+          "width": 628,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.000007394165095320204
+      },
+      {
+        "name": "Atmospheric layer blur",
+        "expected": {
+          "x": 63,
+          "y": 392,
+          "width": 145.00000476837158,
+          "height": 38.999998569488525
+        },
+        "actual": {
+          "x": 63,
+          "y": 392,
+          "width": 145,
+          "height": 39
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Glass signal card",
+        "expected": {
+          "x": 32,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 32,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Interface card independent radii",
+        "expected": {
+          "x": 313,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 313,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Coverage card rounded surface",
+        "expected": {
+          "x": 594,
+          "y": 391,
+          "width": 253.99999618530273,
+          "height": 145.00000476837158
+        },
+        "actual": {
+          "x": 594,
+          "y": 391,
+          "width": 254,
+          "height": 145
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Coverage rectangular mask",
+        "expected": {
+          "x": 613,
+          "y": 410,
+          "width": 58.99999737739563,
+          "height": 34.00000035762787
+        },
+        "actual": {
+          "x": 613,
+          "y": 410,
+          "width": 59,
+          "height": 34
+        },
+        "maxDeviationCssPx": 0.0000026226043701171875
+      },
+      {
+        "name": "Masked cyan light",
+        "expected": {
+          "x": 607,
+          "y": 404,
+          "width": 64.99999761581421,
+          "height": 43.99999976158142
+        },
+        "actual": {
+          "x": 607,
+          "y": 404,
+          "width": 65,
+          "height": 44
+        },
+        "maxDeviationCssPx": 0.000002384185791015625
+      },
+      {
+        "name": "Masked violet light",
+        "expected": {
+          "x": 645,
+          "y": 419,
+          "width": 43.00000071525574,
+          "height": 31.999999284744263
+        },
+        "actual": {
+          "x": 645,
+          "y": 419,
+          "width": 43,
+          "height": 32
+        },
+        "maxDeviationCssPx": 7.152557373046875e-7
+      },
+      {
+        "name": "Vector pulse icon",
+        "expected": {
+          "x": 52,
+          "y": 411,
+          "width": 31,
+          "height": 24
+        },
+        "actual": {
+          "x": 52,
+          "y": 411,
+          "width": 31,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rotated surface tile",
+        "expected": {
+          "x": 333.03253718150063,
+          "y": 410.0325316488743,
+          "width": 30.934931988416793,
+          "height": 30.934931988416793
+        },
+        "actual": {
+          "x": 333.03253173828125,
+          "y": 410.03253173828125,
+          "width": 30.9349365234375,
+          "height": 30.9349365234375
+        },
+        "maxDeviationCssPx": 0.000005443219379230868
+      },
+      {
+        "name": "Blend base badge",
+        "expected": {
+          "x": 376,
+          "y": 413,
+          "width": 38.999998569488525,
+          "height": 23.000000417232513
+        },
+        "actual": {
+          "x": 376,
+          "y": 413,
+          "width": 39,
+          "height": 23
+        },
+        "maxDeviationCssPx": 0.000001430511474609375
+      },
+      {
+        "name": "Screen blend badge",
+        "expected": {
+          "x": 394,
+          "y": 414,
+          "width": 31.999999284744263,
+          "height": 20.999999344348907
+        },
+        "actual": {
+          "x": 394,
+          "y": 414,
+          "width": 32,
+          "height": 21
+        },
+        "maxDeviationCssPx": 7.152557373046875e-7
+      },
+      {
+        "name": "Clearer signals",
+        "expected": {
+          "x": 52,
+          "y": 451,
+          "width": 211.00000186702766,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 52,
+          "y": 451,
+          "width": 211,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000018670276631382876
+      },
+      {
+        "name": "Less noise. More context.",
+        "expected": {
+          "x": 52,
+          "y": 491,
+          "width": 213.99999857632167,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 52,
+          "y": 491,
+          "width": 214,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.0000014236783272281173
+      },
+      {
+        "name": "Durable interfaces",
+        "expected": {
+          "x": 333,
+          "y": 451,
+          "width": 213.99999843476087,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 333,
+          "y": 451,
+          "width": 214,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000015652391311959946
+      },
+      {
+        "name": "Built for demanding stacks.",
+        "expected": {
+          "x": 333,
+          "y": 491,
+          "width": 216.00000875809292,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 333,
+          "y": 491,
+          "width": 216,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000008758092917560134
+      },
+      {
+        "name": "Wider coverage",
+        "expected": {
+          "x": 614,
+          "y": 451,
+          "width": 216.00000171930014,
+          "height": 30.000000311778138
+        },
+        "actual": {
+          "x": 614,
+          "y": 451,
+          "width": 216,
+          "height": 30
+        },
+        "maxDeviationCssPx": 0.0000017193001440318767
+      },
+      {
+        "name": "Know what is still running.",
+        "expected": {
+          "x": 614,
+          "y": 491,
+          "width": 216.0000081326425,
+          "height": 25.000000370873295
+        },
+        "actual": {
+          "x": 614,
+          "y": 491,
+          "width": 216,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000008132642506097909
+      },
+      {
+        "name": "Board-edge clipped motif",
+        "expected": {
+          "x": 859,
+          "y": 561,
+          "width": 47.999998927116394,
+          "height": 31.999999284744263
+        },
+        "actual": {
+          "x": 859,
+          "y": 561,
+          "width": 48,
+          "height": 32
+        },
+        "maxDeviationCssPx": 0.0000010728836059570312
+      },
+      {
+        "name": "Status line",
+        "expected": {
+          "x": 32,
+          "y": 552,
+          "width": 815.9999847412109,
+          "height": 1.9999999552965164
+        },
+        "actual": {
+          "x": 32,
+          "y": 552,
+          "width": 816,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "NOCTURNE LABS / OBSERVABILITY",
+        "expected": {
+          "x": 32,
+          "y": 568,
+          "width": 339.99999950651346,
+          "height": 21.99999980415612
+        },
+        "actual": {
+          "x": 32,
+          "y": 568,
+          "width": 340,
+          "height": 22
+        },
+        "maxDeviationCssPx": 4.934865387440368e-7
+      },
+      {
+        "name": "SYSTEMS NOMINAL",
+        "expected": {
+          "x": 700,
+          "y": 568,
+          "width": 143.00000173340038,
+          "height": 21.99999980415612
+        },
+        "actual": {
+          "x": 700,
+          "y": 568,
+          "width": 143,
+          "height": 22
+        },
+        "maxDeviationCssPx": 0.0000017334003814539756
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "LIVE TELEMETRY",
+        "expected": 118,
+        "actual": 118,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "See the signal.",
+        "expected": 190,
+        "actual": 190,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Infrastructure observability after dark.",
+        "expected": 225,
+        "actual": 225,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Explore the console",
+        "expected": 278,
+        "actual": 278,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SYSTEM HEARTBEAT",
+        "expected": 146,
+        "actual": 146,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "12.4 ms",
+        "expected": 253,
+        "actual": 253,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "REGION / 01",
+        "expected": 251,
+        "actual": 251,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NOCTURNE",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Product",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Signal",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Documentation",
+        "expected": 43,
+        "actual": 43,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Built for the night shift.",
+        "expected": 361,
+        "actual": 361,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Clearer signals",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Less noise. More context.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Durable interfaces",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Built for demanding stacks.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Wider coverage",
+        "expected": 471,
+        "actual": 471,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Know what is still running.",
+        "expected": 505,
+        "actual": 505,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NOCTURNE LABS / OBSERVABILITY",
+        "expected": 579,
+        "actual": 579,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SYSTEMS NOMINAL",
+        "expected": 579,
+        "actual": 579,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [],
+    "effectProof": {
+      "glass": "blur(7.4282px)",
+      "layeredGradients": 2,
+      "shadow": "rgba(5, 9, 21, 0.8) 0px 8px 21.7846px 1px",
+      "innerPaint": [
+        "rgba(115, 146, 251, 0.45) 0px 0px 0px 1px inset, rgba(113, 136, 228, 0.37) 2px 3px 12.547px 0px inset"
+      ],
+      "layerBlur": "blur(13.2017px)",
+      "radius": [
+        "20px",
+        "8px",
+        "19px",
+        "8px"
+      ],
+      "blend": "screen",
+      "transform": "matrix(0.891007, 0.45399, -0.45399, 0.891007, 0, 0)",
+      "maskClip": "hidden",
+      "maskSource": "none",
+      "pathElements": 2,
+      "boardClip": "hidden",
+      "samples": [
+        {
+          "name": "navigation glass",
+          "x": 45,
+          "y": 22,
+          "penpot": [
+            23,
+            39,
+            67,
+            255
+          ],
+          "react": [
+            24,
+            40,
+            69,
+            255
+          ],
+          "maxChannelDelta": 2
+        },
+        {
+          "name": "hero gradient",
+          "x": 700,
+          "y": 105,
+          "penpot": [
+            26,
+            38,
+            78,
+            255
+          ],
+          "react": [
+            25,
+            39,
+            78,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "inner shadow",
+          "x": 524,
+          "y": 150,
+          "penpot": [
+            29,
+            39,
+            71,
+            255
+          ],
+          "react": [
+            30,
+            41,
+            73,
+            255
+          ],
+          "maxChannelDelta": 2
+        },
+        {
+          "name": "outer shadow",
+          "x": 525,
+          "y": 280,
+          "penpot": [
+            18,
+            25,
+            50,
+            255
+          ],
+          "react": [
+            17,
+            24,
+            50,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "blurred atmosphere",
+          "x": 75,
+          "y": 387,
+          "penpot": [
+            15,
+            33,
+            46,
+            255
+          ],
+          "react": [
+            14,
+            32,
+            46,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "first masked fill",
+          "x": 620,
+          "y": 420,
+          "penpot": [
+            66,
+            165,
+            219,
+            255
+          ],
+          "react": [
+            65,
+            165,
+            219,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "overlapping masked fill",
+          "x": 665,
+          "y": 425,
+          "penpot": [
+            102,
+            111,
+            230,
+            255
+          ],
+          "react": [
+            102,
+            111,
+            231,
+            255
+          ],
+          "maxChannelDelta": 1
+        },
+        {
+          "name": "screen blend",
+          "x": 407,
+          "y": 425,
+          "penpot": [
+            80,
+            153,
+            214,
+            255
+          ],
+          "react": [
+            80,
+            153,
+            214,
+            255
+          ],
+          "maxChannelDelta": 0
+        },
+        {
+          "name": "rotated tile",
+          "x": 350,
+          "y": 428,
+          "penpot": [
+            170,
+            164,
+            255,
+            255
+          ],
+          "react": [
+            170,
+            164,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0
+        }
+      ]
+    },
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  }
+}

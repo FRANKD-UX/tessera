@@ -1,0 +1,135 @@
+{
+  "variable": "--tessera-semantic_daccent",
+  "originalZipSha256": "73524ca1f55c75b4acc1dccec2f7e40abfe0ae2a429280564137c92d4dad05b5",
+  "onlyChangedFile": "src/design-system/tokens.css",
+  "original": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a53cc9427",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a540d311d",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5416453a",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a55b832d3",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a56806e78",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a570fc55b",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5736bfd0",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a575f1aed",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5785f757",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(18, 105, 87)"
+    }
+  ],
+  "changed": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a53cc9427",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a540d311d",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5416453a",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a55b832d3",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a56806e78",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a570fc55b",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5736bfd0",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a575f1aed",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-2699e6adc1cf:034fec5f-a6df-812c-8009-2699e6adc1d0:aa5cd42d-1f99-80aa-8009-269a5785f757",
+      "property": "fill",
+      "name": "semantic.highlight",
+      "css": "--tessera-semantic_dhighlight",
+      "value": "rgb(184, 66, 218)"
+    }
+  ]
+}

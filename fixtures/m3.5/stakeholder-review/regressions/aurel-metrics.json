@@ -1,0 +1,2081 @@
+{
+  "measurements": {
+    "development": {
+      "light": {
+        "width": 1200,
+        "height": 800,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 4753,
+        "fraction": 0.004951041666666667,
+        "maxGeometry": 0.01562073754098492,
+        "geometry": [
+          {
+            "layer": "AUREL — Portfolio overview",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Navigation background",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Sidebar rule",
+            "maxCssPx": 2.2351741790771484e-8
+          },
+          {
+            "layer": "AUREL brand mark",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "AUREL",
+            "maxCssPx": 0.0000043421575810498325
+          },
+          {
+            "layer": "CAPITAL INTELLIGENCE",
+            "maxCssPx": 0.000005232185543491141
+          },
+          {
+            "layer": "WORKSPACE",
+            "maxCssPx": 0.0000038055273421377933
+          },
+          {
+            "layer": "Selected navigation",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Navigation caret",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Overview",
+            "maxCssPx": 0.000005900859832763672
+          },
+          {
+            "layer": "Holdings",
+            "maxCssPx": 5.589156444330001e-7
+          },
+          {
+            "layer": "Performance",
+            "maxCssPx": 0.00000262260374483958
+          },
+          {
+            "layer": "Risk monitor",
+            "maxCssPx": 0.0000032762000614638964
+          },
+          {
+            "layer": "Reports",
+            "maxCssPx": 0.0000034703148514836357
+          },
+          {
+            "layer": "Navigation footer rule",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Aurel Research",
+            "maxCssPx": 7.41746816856903e-7
+          },
+          {
+            "layer": "Synthetic portfolio",
+            "maxCssPx": 0.0000030730899425179814
+          },
+          {
+            "layer": "RESEARCH / PORTFOLIO",
+            "maxCssPx": 0.000011318879160171491
+          },
+          {
+            "layer": "Portfolio overview",
+            "maxCssPx": 0.000011842544154205825
+          },
+          {
+            "layer": "Performance and allocation across the model portfolio.",
+            "maxCssPx": 0.00001131851297486719
+          },
+          {
+            "layer": "Date range control",
+            "maxCssPx": 4.76837158203125e-7
+          },
+          {
+            "layer": "01 JUN — 30 JUN",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Net asset value card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net asset value",
+            "maxCssPx": 0.0000021457672119140625
+          },
+          {
+            "layer": "$24.86M",
+            "maxCssPx": 0.00000401374393277365
+          },
+          {
+            "layer": "+4.82% this month",
+            "maxCssPx": 0.000002868545720957627
+          },
+          {
+            "layer": "Daily return card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Daily return",
+            "maxCssPx": 0.015616893768310547
+          },
+          {
+            "layer": "+0.74%",
+            "maxCssPx": 0.0000025629999527154723
+          },
+          {
+            "layer": "+0.31% vs. benchmark",
+            "maxCssPx": 0.0000030766657346248394
+          },
+          {
+            "layer": "Net exposure card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net exposure",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "68.2%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "12 positions",
+            "maxCssPx": 0.0000074799381764023565
+          },
+          {
+            "layer": "Volatility card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Volatility",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "9.40%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "30-day annualized",
+            "maxCssPx": 0.00000432045158049732
+          },
+          {
+            "layer": "Performance panel",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Portfolio performance",
+            "maxCssPx": 0.000006212252174009336
+          },
+          {
+            "layer": "Net asset value / indexed to 100",
+            "maxCssPx": 0.000012636184692382812
+          },
+          {
+            "layer": "Chart legend mark",
+            "maxCssPx": 5.960464477539063e-8
+          },
+          {
+            "layer": "MODEL",
+            "maxCssPx": 0.01562073754098492
+          },
+          {
+            "layer": "112",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 112",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "108",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 108",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "104",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 104",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "100",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 100",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "Performance vector area",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Performance vector line",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "01 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "08 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "15 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "22 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "30 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "Allocation panel",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Asset allocation",
+            "maxCssPx": 0.015617225684309233
+          },
+          {
+            "layer": "By market value",
+            "maxCssPx": 0.0000073909759521484375
+          },
+          {
+            "layer": "Global equities",
+            "maxCssPx": 0.000003933906555175781
+          },
+          {
+            "layer": "52%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Global equities track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Global equities allocation bar",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.0000027418136596679688
+          },
+          {
+            "layer": "29%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Fixed income track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Fixed income allocation bar",
+            "maxCssPx": 0.0000011920928955078125
+          },
+          {
+            "layer": "Alternatives",
+            "maxCssPx": 0.000006198883056640625
+          },
+          {
+            "layer": "13%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Alternatives track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Alternatives allocation bar",
+            "maxCssPx": 7.152557373046875e-7
+          },
+          {
+            "layer": "Cash",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "6%",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "Cash track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Cash allocation bar",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "Holdings panel",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Top holdings",
+            "maxCssPx": 0.000010535120509302942
+          },
+          {
+            "layer": "INSTRUMENT",
+            "maxCssPx": 0.000005279762262944132
+          },
+          {
+            "layer": "ASSET CLASS",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "WEIGHT",
+            "maxCssPx": 0.0000059405963384051574
+          },
+          {
+            "layer": "1M RETURN",
+            "maxCssPx": 0.0000029470099889294943
+          },
+          {
+            "layer": "Holdings header divider",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Atlas Global Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "18.4%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+5.12%",
+            "maxCssPx": 0.015615463256835938
+          },
+          {
+            "layer": "Meridian Treasury Fund",
+            "maxCssPx": 0.0000029802322387695312
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "14.1%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+1.44%",
+            "maxCssPx": 0.015615463256835938
+          },
+          {
+            "layer": "Holdings row divider",
+            "maxCssPx": 0.000026702880859375
+          }
+        ],
+        "samples": [
+          {
+            "x": 5,
+            "y": 60,
+            "feature": "sidebar",
+            "native": [
+              249,
+              250,
+              252,
+              255
+            ],
+            "exported": [
+              249,
+              250,
+              252,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 230,
+            "y": 235,
+            "feature": "canvas",
+            "native": [
+              238,
+              242,
+              246,
+              255
+            ],
+            "exported": [
+              238,
+              242,
+              246,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 355,
+            "y": 249,
+            "feature": "metric panel",
+            "native": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "exported": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 1100,
+            "y": 701,
+            "feature": "holdings panel",
+            "native": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "exported": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 949,
+            "y": 402,
+            "feature": "allocation fill",
+            "native": [
+              18,
+              105,
+              87,
+              255
+            ],
+            "exported": [
+              18,
+              105,
+              87,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 374,
+            "y": 514,
+            "feature": "gradient chart",
+            "native": [
+              243,
+              251,
+              249,
+              255
+            ],
+            "exported": [
+              243,
+              251,
+              249,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 998,
+            "y": 270,
+            "feature": "shadow outside card",
+            "native": [
+              224,
+              229,
+              234,
+              255
+            ],
+            "exported": [
+              223,
+              228,
+              233,
+              255
+            ],
+            "maxChannelDelta": 1
+          }
+        ],
+        "features": {
+          "labelSize": "14px",
+          "panelRadius": "16px",
+          "allocationOpacity": "0.78",
+          "chartGradient": true,
+          "panelShadow": "rgba(16, 29, 48, 0.16) 0px 3px 12.547px 0px"
+        }
+      },
+      "dark": {
+        "width": 1200,
+        "height": 800,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 1101,
+        "fraction": 0.001146875,
+        "maxGeometry": 0.01562073754098492,
+        "geometry": [
+          {
+            "layer": "AUREL — Portfolio overview",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Navigation background",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Sidebar rule",
+            "maxCssPx": 2.2351741790771484e-8
+          },
+          {
+            "layer": "AUREL brand mark",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "AUREL",
+            "maxCssPx": 0.0000043421575810498325
+          },
+          {
+            "layer": "CAPITAL INTELLIGENCE",
+            "maxCssPx": 0.000005232185543491141
+          },
+          {
+            "layer": "WORKSPACE",
+            "maxCssPx": 0.0000038055273421377933
+          },
+          {
+            "layer": "Selected navigation",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Navigation caret",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Overview",
+            "maxCssPx": 0.000005900859832763672
+          },
+          {
+            "layer": "Holdings",
+            "maxCssPx": 5.589156444330001e-7
+          },
+          {
+            "layer": "Performance",
+            "maxCssPx": 0.00000262260374483958
+          },
+          {
+            "layer": "Risk monitor",
+            "maxCssPx": 0.0000032762000614638964
+          },
+          {
+            "layer": "Reports",
+            "maxCssPx": 0.0000034703148514836357
+          },
+          {
+            "layer": "Navigation footer rule",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Aurel Research",
+            "maxCssPx": 7.41746816856903e-7
+          },
+          {
+            "layer": "Synthetic portfolio",
+            "maxCssPx": 0.0000030730899425179814
+          },
+          {
+            "layer": "RESEARCH / PORTFOLIO",
+            "maxCssPx": 0.000011318879160171491
+          },
+          {
+            "layer": "Portfolio overview",
+            "maxCssPx": 0.000011842544154205825
+          },
+          {
+            "layer": "Performance and allocation across the model portfolio.",
+            "maxCssPx": 0.00001131851297486719
+          },
+          {
+            "layer": "Date range control",
+            "maxCssPx": 4.76837158203125e-7
+          },
+          {
+            "layer": "01 JUN — 30 JUN",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Net asset value card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net asset value",
+            "maxCssPx": 0.0000021457672119140625
+          },
+          {
+            "layer": "$24.86M",
+            "maxCssPx": 0.00000401374393277365
+          },
+          {
+            "layer": "+4.82% this month",
+            "maxCssPx": 0.000002868545720957627
+          },
+          {
+            "layer": "Daily return card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Daily return",
+            "maxCssPx": 0.015616893768310547
+          },
+          {
+            "layer": "+0.74%",
+            "maxCssPx": 0.0000025629999527154723
+          },
+          {
+            "layer": "+0.31% vs. benchmark",
+            "maxCssPx": 0.0000030766657346248394
+          },
+          {
+            "layer": "Net exposure card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net exposure",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "68.2%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "12 positions",
+            "maxCssPx": 0.0000074799381764023565
+          },
+          {
+            "layer": "Volatility card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Volatility",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "9.40%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "30-day annualized",
+            "maxCssPx": 0.00000432045158049732
+          },
+          {
+            "layer": "Performance panel",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Portfolio performance",
+            "maxCssPx": 0.000006212252174009336
+          },
+          {
+            "layer": "Net asset value / indexed to 100",
+            "maxCssPx": 0.000012636184692382812
+          },
+          {
+            "layer": "Chart legend mark",
+            "maxCssPx": 5.960464477539063e-8
+          },
+          {
+            "layer": "MODEL",
+            "maxCssPx": 0.01562073754098492
+          },
+          {
+            "layer": "112",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 112",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "108",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 108",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "104",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 104",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "100",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 100",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "Performance vector area",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Performance vector line",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "01 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "08 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "15 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "22 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "30 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "Allocation panel",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Asset allocation",
+            "maxCssPx": 0.015617225684309233
+          },
+          {
+            "layer": "By market value",
+            "maxCssPx": 0.0000073909759521484375
+          },
+          {
+            "layer": "Global equities",
+            "maxCssPx": 0.000003933906555175781
+          },
+          {
+            "layer": "52%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Global equities track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Global equities allocation bar",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.0000027418136596679688
+          },
+          {
+            "layer": "29%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Fixed income track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Fixed income allocation bar",
+            "maxCssPx": 0.0000011920928955078125
+          },
+          {
+            "layer": "Alternatives",
+            "maxCssPx": 0.000006198883056640625
+          },
+          {
+            "layer": "13%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Alternatives track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Alternatives allocation bar",
+            "maxCssPx": 7.152557373046875e-7
+          },
+          {
+            "layer": "Cash",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "6%",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "Cash track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Cash allocation bar",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "Holdings panel",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Top holdings",
+            "maxCssPx": 0.000010535120509302942
+          },
+          {
+            "layer": "INSTRUMENT",
+            "maxCssPx": 0.000005279762262944132
+          },
+          {
+            "layer": "ASSET CLASS",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "WEIGHT",
+            "maxCssPx": 0.0000059405963384051574
+          },
+          {
+            "layer": "1M RETURN",
+            "maxCssPx": 0.0000029470099889294943
+          },
+          {
+            "layer": "Holdings header divider",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Atlas Global Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "18.4%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+5.12%",
+            "maxCssPx": 0.015615463256835938
+          },
+          {
+            "layer": "Meridian Treasury Fund",
+            "maxCssPx": 0.0000029802322387695312
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "14.1%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+1.44%",
+            "maxCssPx": 0.015615463256835938
+          },
+          {
+            "layer": "Holdings row divider",
+            "maxCssPx": 0.000026702880859375
+          }
+        ],
+        "samples": [
+          {
+            "x": 5,
+            "y": 60,
+            "feature": "sidebar",
+            "native": [
+              18,
+              29,
+              44,
+              255
+            ],
+            "exported": [
+              18,
+              29,
+              44,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 230,
+            "y": 235,
+            "feature": "canvas",
+            "native": [
+              14,
+              21,
+              35,
+              255
+            ],
+            "exported": [
+              14,
+              21,
+              35,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 355,
+            "y": 249,
+            "feature": "metric panel",
+            "native": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "exported": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 1100,
+            "y": 701,
+            "feature": "holdings panel",
+            "native": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "exported": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 949,
+            "y": 402,
+            "feature": "allocation fill",
+            "native": [
+              99,
+              218,
+              189,
+              255
+            ],
+            "exported": [
+              99,
+              218,
+              189,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 374,
+            "y": 514,
+            "feature": "gradient chart",
+            "native": [
+              25,
+              44,
+              59,
+              255
+            ],
+            "exported": [
+              25,
+              44,
+              59,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 998,
+            "y": 270,
+            "feature": "shadow outside card",
+            "native": [
+              14,
+              22,
+              36,
+              255
+            ],
+            "exported": [
+              14,
+              22,
+              36,
+              255
+            ],
+            "maxChannelDelta": 0
+          }
+        ],
+        "features": {
+          "labelSize": "14px",
+          "panelRadius": "16px",
+          "allocationOpacity": "0.78",
+          "chartGradient": true,
+          "panelShadow": "rgba(16, 29, 48, 0.16) 0px 3px 12.547px 0px"
+        }
+      }
+    },
+    "production": {
+      "light": {
+        "width": 1200,
+        "height": 800,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 4753,
+        "fraction": 0.004951041666666667,
+        "maxGeometry": 0.000026702880859375,
+        "geometry": [
+          {
+            "layer": "AUREL — Portfolio overview",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Navigation background",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Sidebar rule",
+            "maxCssPx": 2.2351741790771484e-8
+          },
+          {
+            "layer": "AUREL brand mark",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "AUREL",
+            "maxCssPx": 0.0000043421575810498325
+          },
+          {
+            "layer": "CAPITAL INTELLIGENCE",
+            "maxCssPx": 0.000005232185543491141
+          },
+          {
+            "layer": "WORKSPACE",
+            "maxCssPx": 0.0000038055273421377933
+          },
+          {
+            "layer": "Selected navigation",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Navigation caret",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Overview",
+            "maxCssPx": 0.000005900859832763672
+          },
+          {
+            "layer": "Holdings",
+            "maxCssPx": 5.589156444330001e-7
+          },
+          {
+            "layer": "Performance",
+            "maxCssPx": 0.00000262260374483958
+          },
+          {
+            "layer": "Risk monitor",
+            "maxCssPx": 0.0000032762000614638964
+          },
+          {
+            "layer": "Reports",
+            "maxCssPx": 0.0000034703148514836357
+          },
+          {
+            "layer": "Navigation footer rule",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Aurel Research",
+            "maxCssPx": 7.41746816856903e-7
+          },
+          {
+            "layer": "Synthetic portfolio",
+            "maxCssPx": 0.0000030730899425179814
+          },
+          {
+            "layer": "RESEARCH / PORTFOLIO",
+            "maxCssPx": 0.000011318879160171491
+          },
+          {
+            "layer": "Portfolio overview",
+            "maxCssPx": 0.000011842544154205825
+          },
+          {
+            "layer": "Performance and allocation across the model portfolio.",
+            "maxCssPx": 0.00001131851297486719
+          },
+          {
+            "layer": "Date range control",
+            "maxCssPx": 4.76837158203125e-7
+          },
+          {
+            "layer": "01 JUN — 30 JUN",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Net asset value card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net asset value",
+            "maxCssPx": 0.0000021457672119140625
+          },
+          {
+            "layer": "$24.86M",
+            "maxCssPx": 0.00000401374393277365
+          },
+          {
+            "layer": "+4.82% this month",
+            "maxCssPx": 0.000002868545720957627
+          },
+          {
+            "layer": "Daily return card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Daily return",
+            "maxCssPx": 0.000008106231689453125
+          },
+          {
+            "layer": "+0.74%",
+            "maxCssPx": 0.0000025629999527154723
+          },
+          {
+            "layer": "+0.31% vs. benchmark",
+            "maxCssPx": 0.0000030766657346248394
+          },
+          {
+            "layer": "Net exposure card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net exposure",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "68.2%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "12 positions",
+            "maxCssPx": 0.0000074799381764023565
+          },
+          {
+            "layer": "Volatility card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Volatility",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "9.40%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "30-day annualized",
+            "maxCssPx": 0.00000432045158049732
+          },
+          {
+            "layer": "Performance panel",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Portfolio performance",
+            "maxCssPx": 0.000006212252174009336
+          },
+          {
+            "layer": "Net asset value / indexed to 100",
+            "maxCssPx": 0.000012636184692382812
+          },
+          {
+            "layer": "Chart legend mark",
+            "maxCssPx": 5.960464477539063e-8
+          },
+          {
+            "layer": "MODEL",
+            "maxCssPx": 0.000004262459015080822
+          },
+          {
+            "layer": "112",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 112",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "108",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 108",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "104",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 104",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "100",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 100",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "Performance vector area",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Performance vector line",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "01 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "08 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "15 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "22 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "30 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "Allocation panel",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Asset allocation",
+            "maxCssPx": 0.000007774315690767253
+          },
+          {
+            "layer": "By market value",
+            "maxCssPx": 0.0000073909759521484375
+          },
+          {
+            "layer": "Global equities",
+            "maxCssPx": 0.000003933906555175781
+          },
+          {
+            "layer": "52%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Global equities track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Global equities allocation bar",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.0000027418136596679688
+          },
+          {
+            "layer": "29%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Fixed income track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Fixed income allocation bar",
+            "maxCssPx": 0.0000011920928955078125
+          },
+          {
+            "layer": "Alternatives",
+            "maxCssPx": 0.000006198883056640625
+          },
+          {
+            "layer": "13%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Alternatives track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Alternatives allocation bar",
+            "maxCssPx": 7.152557373046875e-7
+          },
+          {
+            "layer": "Cash",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "6%",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "Cash track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Cash allocation bar",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "Holdings panel",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Top holdings",
+            "maxCssPx": 0.000010535120509302942
+          },
+          {
+            "layer": "INSTRUMENT",
+            "maxCssPx": 0.000005279762262944132
+          },
+          {
+            "layer": "ASSET CLASS",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "WEIGHT",
+            "maxCssPx": 0.0000059405963384051574
+          },
+          {
+            "layer": "1M RETURN",
+            "maxCssPx": 0.0000029470099889294943
+          },
+          {
+            "layer": "Holdings header divider",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Atlas Global Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "18.4%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+5.12%",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Meridian Treasury Fund",
+            "maxCssPx": 0.0000029802322387695312
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "14.1%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+1.44%",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Holdings row divider",
+            "maxCssPx": 0.000026702880859375
+          }
+        ],
+        "samples": [
+          {
+            "x": 5,
+            "y": 60,
+            "feature": "sidebar",
+            "native": [
+              249,
+              250,
+              252,
+              255
+            ],
+            "exported": [
+              249,
+              250,
+              252,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 230,
+            "y": 235,
+            "feature": "canvas",
+            "native": [
+              238,
+              242,
+              246,
+              255
+            ],
+            "exported": [
+              238,
+              242,
+              246,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 355,
+            "y": 249,
+            "feature": "metric panel",
+            "native": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "exported": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 1100,
+            "y": 701,
+            "feature": "holdings panel",
+            "native": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "exported": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 949,
+            "y": 402,
+            "feature": "allocation fill",
+            "native": [
+              18,
+              105,
+              87,
+              255
+            ],
+            "exported": [
+              18,
+              105,
+              87,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 374,
+            "y": 514,
+            "feature": "gradient chart",
+            "native": [
+              243,
+              251,
+              249,
+              255
+            ],
+            "exported": [
+              243,
+              251,
+              249,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 998,
+            "y": 270,
+            "feature": "shadow outside card",
+            "native": [
+              224,
+              229,
+              234,
+              255
+            ],
+            "exported": [
+              223,
+              228,
+              233,
+              255
+            ],
+            "maxChannelDelta": 1
+          }
+        ],
+        "features": {
+          "labelSize": "14px",
+          "panelRadius": "16px",
+          "allocationOpacity": "0.78",
+          "chartGradient": true,
+          "panelShadow": "rgba(16, 29, 48, 0.16) 0px 3px 12.547px 0px"
+        }
+      },
+      "dark": {
+        "width": 1200,
+        "height": 800,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 1101,
+        "fraction": 0.001146875,
+        "maxGeometry": 0.000026702880859375,
+        "geometry": [
+          {
+            "layer": "AUREL — Portfolio overview",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Navigation background",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Sidebar rule",
+            "maxCssPx": 2.2351741790771484e-8
+          },
+          {
+            "layer": "AUREL brand mark",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "AUREL",
+            "maxCssPx": 0.0000043421575810498325
+          },
+          {
+            "layer": "CAPITAL INTELLIGENCE",
+            "maxCssPx": 0.000005232185543491141
+          },
+          {
+            "layer": "WORKSPACE",
+            "maxCssPx": 0.0000038055273421377933
+          },
+          {
+            "layer": "Selected navigation",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Navigation caret",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Overview",
+            "maxCssPx": 0.000005900859832763672
+          },
+          {
+            "layer": "Holdings",
+            "maxCssPx": 5.589156444330001e-7
+          },
+          {
+            "layer": "Performance",
+            "maxCssPx": 0.00000262260374483958
+          },
+          {
+            "layer": "Risk monitor",
+            "maxCssPx": 0.0000032762000614638964
+          },
+          {
+            "layer": "Reports",
+            "maxCssPx": 0.0000034703148514836357
+          },
+          {
+            "layer": "Navigation footer rule",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Aurel Research",
+            "maxCssPx": 7.41746816856903e-7
+          },
+          {
+            "layer": "Synthetic portfolio",
+            "maxCssPx": 0.0000030730899425179814
+          },
+          {
+            "layer": "RESEARCH / PORTFOLIO",
+            "maxCssPx": 0.000011318879160171491
+          },
+          {
+            "layer": "Portfolio overview",
+            "maxCssPx": 0.000011842544154205825
+          },
+          {
+            "layer": "Performance and allocation across the model portfolio.",
+            "maxCssPx": 0.00001131851297486719
+          },
+          {
+            "layer": "Date range control",
+            "maxCssPx": 4.76837158203125e-7
+          },
+          {
+            "layer": "01 JUN — 30 JUN",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "Net asset value card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net asset value",
+            "maxCssPx": 0.0000021457672119140625
+          },
+          {
+            "layer": "$24.86M",
+            "maxCssPx": 0.00000401374393277365
+          },
+          {
+            "layer": "+4.82% this month",
+            "maxCssPx": 0.000002868545720957627
+          },
+          {
+            "layer": "Daily return card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Daily return",
+            "maxCssPx": 0.000008106231689453125
+          },
+          {
+            "layer": "+0.74%",
+            "maxCssPx": 0.0000025629999527154723
+          },
+          {
+            "layer": "+0.31% vs. benchmark",
+            "maxCssPx": 0.0000030766657346248394
+          },
+          {
+            "layer": "Net exposure card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Net exposure",
+            "maxCssPx": 0.000001430511474609375
+          },
+          {
+            "layer": "68.2%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "12 positions",
+            "maxCssPx": 0.0000074799381764023565
+          },
+          {
+            "layer": "Volatility card",
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "layer": "Volatility",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "9.40%",
+            "maxCssPx": 0.0000042679869238781976
+          },
+          {
+            "layer": "30-day annualized",
+            "maxCssPx": 0.00000432045158049732
+          },
+          {
+            "layer": "Performance panel",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Portfolio performance",
+            "maxCssPx": 0.000006212252174009336
+          },
+          {
+            "layer": "Net asset value / indexed to 100",
+            "maxCssPx": 0.000012636184692382812
+          },
+          {
+            "layer": "Chart legend mark",
+            "maxCssPx": 5.960464477539063e-8
+          },
+          {
+            "layer": "MODEL",
+            "maxCssPx": 0.000004262459015080822
+          },
+          {
+            "layer": "112",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 112",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "108",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 108",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "104",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 104",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "100",
+            "maxCssPx": 4.087175966560608e-7
+          },
+          {
+            "layer": "Chart grid 100",
+            "maxCssPx": 0.000011444091796875
+          },
+          {
+            "layer": "Performance vector area",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Performance vector line",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "01 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "08 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "15 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "22 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "30 JUN",
+            "maxCssPx": 3.5762786865234375e-7
+          },
+          {
+            "layer": "Allocation panel",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Asset allocation",
+            "maxCssPx": 0.000007774315690767253
+          },
+          {
+            "layer": "By market value",
+            "maxCssPx": 0.0000073909759521484375
+          },
+          {
+            "layer": "Global equities",
+            "maxCssPx": 0.000003933906555175781
+          },
+          {
+            "layer": "52%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Global equities track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Global equities allocation bar",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.0000027418136596679688
+          },
+          {
+            "layer": "29%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Fixed income track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Fixed income allocation bar",
+            "maxCssPx": 0.0000011920928955078125
+          },
+          {
+            "layer": "Alternatives",
+            "maxCssPx": 0.000006198883056640625
+          },
+          {
+            "layer": "13%",
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "layer": "Alternatives track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Alternatives allocation bar",
+            "maxCssPx": 7.152557373046875e-7
+          },
+          {
+            "layer": "Cash",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "6%",
+            "maxCssPx": 2.384185791015625e-7
+          },
+          {
+            "layer": "Cash track",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Cash allocation bar",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "Holdings panel",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Top holdings",
+            "maxCssPx": 0.000010535120509302942
+          },
+          {
+            "layer": "INSTRUMENT",
+            "maxCssPx": 0.000005279762262944132
+          },
+          {
+            "layer": "ASSET CLASS",
+            "maxCssPx": 5.960464477539062e-7
+          },
+          {
+            "layer": "WEIGHT",
+            "maxCssPx": 0.0000059405963384051574
+          },
+          {
+            "layer": "1M RETURN",
+            "maxCssPx": 0.0000029470099889294943
+          },
+          {
+            "layer": "Holdings header divider",
+            "maxCssPx": 0.000026702880859375
+          },
+          {
+            "layer": "Atlas Global Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Equity",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "18.4%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+5.12%",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Meridian Treasury Fund",
+            "maxCssPx": 0.0000029802322387695312
+          },
+          {
+            "layer": "Fixed income",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "14.1%",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "+1.44%",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Holdings row divider",
+            "maxCssPx": 0.000026702880859375
+          }
+        ],
+        "samples": [
+          {
+            "x": 5,
+            "y": 60,
+            "feature": "sidebar",
+            "native": [
+              18,
+              29,
+              44,
+              255
+            ],
+            "exported": [
+              18,
+              29,
+              44,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 230,
+            "y": 235,
+            "feature": "canvas",
+            "native": [
+              14,
+              21,
+              35,
+              255
+            ],
+            "exported": [
+              14,
+              21,
+              35,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 355,
+            "y": 249,
+            "feature": "metric panel",
+            "native": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "exported": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 1100,
+            "y": 701,
+            "feature": "holdings panel",
+            "native": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "exported": [
+              24,
+              36,
+              54,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 949,
+            "y": 402,
+            "feature": "allocation fill",
+            "native": [
+              99,
+              218,
+              189,
+              255
+            ],
+            "exported": [
+              99,
+              218,
+              189,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 374,
+            "y": 514,
+            "feature": "gradient chart",
+            "native": [
+              25,
+              44,
+              59,
+              255
+            ],
+            "exported": [
+              25,
+              44,
+              59,
+              255
+            ],
+            "maxChannelDelta": 0
+          },
+          {
+            "x": 998,
+            "y": 270,
+            "feature": "shadow outside card",
+            "native": [
+              14,
+              22,
+              36,
+              255
+            ],
+            "exported": [
+              14,
+              22,
+              36,
+              255
+            ],
+            "maxChannelDelta": 0
+          }
+        ],
+        "features": {
+          "labelSize": "14px",
+          "panelRadius": "16px",
+          "allocationOpacity": "0.78",
+          "chartGradient": true,
+          "panelShadow": "rgba(16, 29, 48, 0.16) 0px 3px 12.547px 0px"
+        }
+      }
+    }
+  },
+  "offOriginRequests": 0
+}

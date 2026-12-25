@@ -1,0 +1,78 @@
+.productCard {
+  position: absolute;
+  width: 328px;
+  height: 294px;
+  left: var(--override-productCardLeft, 0px);
+  top: var(--override-productCardTop, 0px);
+  overflow: hidden;
+  border-radius: 14px 14px 14px 14px;
+  background-color: #fffcf5;
+  box-shadow: 0px 3px 12.547px 0px rgba(41, 38, 23, 0.19);
+}
+
+.productImage {
+  position: absolute;
+  width: 328px;
+  height: 214px;
+  left: 0px;
+  top: 0px;
+  border-radius: 12px 12px 12px 12px;
+}
+
+.productName {
+  position: absolute;
+  width: 250px;
+  height: 34px;
+  left: 17px;
+  top: 228px;
+  color: #242920;
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 20px;
+}
+
+.material {
+  position: absolute;
+  width: 166px;
+  height: 24px;
+  left: 18px;
+  top: 264px;
+  color: var(--override-materialColor, #514f45);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+  display: var(--override-materialDisplay, revert);
+}
+
+.price {
+  position: absolute;
+  width: 61px;
+  height: 29px;
+  left: 250px;
+  top: 235px;
+  color: #3f5744;
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 17px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: right;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 15px;
+}

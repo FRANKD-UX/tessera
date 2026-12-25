@@ -1,0 +1,30 @@
+Two actual plugin downloads were byte-identical: ab3e94e0183c2a23fd9a0991533e678e94c650ef73718cf0c52aa84fed334458.
+Public Penpot export captured the selected board at 1× as the visual reference.
+unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.
+npm install in the clean extraction: exit 0.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.
+npm run build: exit 0.
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 20 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/image-e8eec0d4fd5e30636177b752c42f0809c112f3dea487abb6e805dcdf6b14f229-NVMjY36C.png    0.10 kB
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/index-D584dTWm.css                                                                     1.30 kB │ gzip:  0.64 kB
+dist/assets/index-CMjg09er.js                                                                    219.58 kB │ gzip: 68.77 kB
+
+✓ built in 383ms
+npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.
+dev: 178/120000 differing pixels; maximum key geometry deviation 0 CSS px.
+production: 178/120000 differing pixels; maximum key geometry deviation 0 CSS px.

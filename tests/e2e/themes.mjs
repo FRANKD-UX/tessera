@@ -7,6 +7,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
+import { saveBoardPng } from './screenshot.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const cdp = process.env.TESSERA_CDP_URL;
@@ -184,8 +185,7 @@ async function blockedPage(target, origin) {
 
 async function compare(target, theme, source, ir, key, label) {
   await target.getByLabel('Preview theme').selectOption(key);
-  const board = target.locator('main');
-  const image = PNG.sync.read(await board.screenshot({ path: join(dir, `${label}-${theme}.png`), scale: 'css' }));
+  const image = PNG.sync.read(await saveBoardPng(target, join(dir, `${label}-${theme}.png`)));
   assert.equal(image.width, source.png.width);
   assert.equal(image.height, source.png.height);
   const diff = new PNG({ width: image.width, height: image.height });

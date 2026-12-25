@@ -9,6 +9,7 @@ import { strFromU8, unzipSync } from 'fflate';
 import pixelmatch from 'pixelmatch';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
+import { saveBoardPng } from './screenshot.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const profile = process.env.TESSERA_CHROME_PROFILE;
@@ -43,8 +44,24 @@ async function nativeBaselinesFor(page, svg) {
 
 async function readSavedExport() {
   const directory = process.env.TESSERA_NATIVE_REFERENCE_DIR;
-  assert(cdp && componentsFixture && directory, 'Resume requires FORMA reference evidence and the existing CDP tab.');
+  assert(cdp, 'Resume requires the existing dedicated CDP tab.');
   const ir = JSON.parse(await readFile(join(evidence, 'selected-board.ir.json'), 'utf8'));
+  const archive = await readFile(join(evidence, 'tessera-react-project.zip'));
+  const reference = await readFile(join(evidence, 'penpot-reference.png'));
+  const original = PNG.sync.read(reference);
+  const saved = await readFile(join(evidence, 'capture-metadata.json'), 'utf8').catch(error => {
+    if (error.code === 'ENOENT') return undefined;
+    throw error;
+  });
+  if (saved) {
+    const metadata = JSON.parse(saved);
+    assert.equal(metadata.boardId, ir.boards[0].id);
+    assert.equal(metadata.archiveSha256, sha256(archive));
+    assert.equal(metadata.referenceSha256, sha256(reference));
+    log(`Resumed from the verified packaged downloads and native reference: ${metadata.archiveSha256}.`);
+    return { archive, ir, nativeBaselines: metadata.nativeBaselines, original };
+  }
+  assert(componentsFixture && directory, 'The saved capture metadata or original FORMA reference directory is required.');
   const board = ir.nodes.find(node => node.id === ir.boards[0].root);
   const probe = JSON.parse(await readFile(join(directory, 'host-probe.json'), 'utf8'));
   assert.equal(board.sourceId, probe.board.id);
@@ -52,9 +69,8 @@ async function readSavedExport() {
   try {
     const page = browser.contexts()[0].pages()[0];
     const nativeBaselines = await nativeBaselinesFor(page, await readFile(join(directory, 'penpot.svg'), 'utf8'));
-    const archive = await readFile(join(evidence, 'tessera-react-project.zip'));
     log(`Resumed from the already verified identical packaged downloads: ${sha256(archive)}.`);
-    return { archive, ir, nativeBaselines, original: PNG.sync.read(await readFile(join(evidence, 'penpot-reference.png'))) };
+    return { archive, ir, nativeBaselines, original };
   } finally { await browser.close(); }
 }
 
@@ -203,6 +219,8 @@ async function getExports() {
     await writeFile(join(evidence, 'tessera-react-project.zip'), first.archive.bytes);
     await writeFile(join(evidence, 'selected-board.ir.json'), `${first.raw}\n`);
     await writeFile(join(evidence, 'penpot-reference.png'), native['reference.png']);
+    await writeFile(join(evidence, 'capture-metadata.json'), `${JSON.stringify({ boardId: ir.boards[0].id,
+      archiveSha256: sha256(first.archive.bytes), referenceSha256: sha256(native['reference.png']), nativeBaselines }, null, 2)}\n`);
     log('Public Penpot export captured the selected board at 1× as the visual reference.');
     return { archive: first.archive.bytes, ir, nativeBaselines, original: PNG.sync.read(Buffer.from(native['reference.png'])) };
   } catch (error) {
@@ -329,7 +347,7 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
     assert(metrics.loadedFont, 'The local font must be loaded, not just declared');
     assert.deepEqual(blocked, []);
     assert.deepEqual(issues, []);
-    const shot = await page.locator('main').screenshot({ path: join(evidence, `${kind}.png`), animations: 'disabled', omitBackground: true, scale: 'css', timeout: 90_000 });
+    const shot = await saveBoardPng(page, join(evidence, `${kind}.png`));
     const actual = PNG.sync.read(shot);
     const diff = new PNG({ width, height });
     const changed = pixelmatch(original.data, actual.data, diff.data, width, height, { threshold: 0.1, includeAA: true });

@@ -1,0 +1,952 @@
+{
+  "dev": {
+    "width": 860,
+    "height": 480,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 2489,
+    "differingFraction": 0.006029554263565892,
+    "maxGeometryDeviationCssPx": 1.1368683772161603e-13,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 860,
+          "height": 480
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 860,
+          "height": 480
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "AN OUTDOOR JOURNAL",
+        "expected": {
+          "x": 44,
+          "y": 112,
+          "width": 270,
+          "height": 26
+        },
+        "actual": {
+          "x": 44,
+          "y": 112,
+          "width": 270,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 70,
+          "width": 772,
+          "height": 2
+        },
+        "actual": {
+          "x": 44,
+          "y": 70,
+          "width": 772,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 535,
+          "y": 103.99999999999997,
+          "width": 281,
+          "height": 312
+        },
+        "actual": {
+          "x": 535,
+          "y": 104,
+          "width": 281,
+          "height": 312
+        },
+        "maxDeviationCssPx": 2.842170943040401e-14
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 556,
+          "y": 177,
+          "width": 237,
+          "height": 2
+        },
+        "actual": {
+          "x": 556,
+          "y": 177,
+          "width": 237,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 556,
+          "y": 341,
+          "width": 237,
+          "height": 2
+        },
+        "actual": {
+          "x": 556,
+          "y": 341,
+          "width": 237,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 391,
+          "width": 135,
+          "height": 25
+        },
+        "actual": {
+          "x": 44,
+          "y": 391,
+          "width": 135,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 442,
+          "width": 772,
+          "height": 2
+        },
+        "actual": {
+          "x": 44,
+          "y": 442,
+          "width": 772,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES",
+        "expected": {
+          "x": 71,
+          "y": 28,
+          "width": 200,
+          "height": 25
+        },
+        "actual": {
+          "x": 71,
+          "y": 28,
+          "width": 200,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "VOL. 01 / WINTER",
+        "expected": {
+          "x": 698,
+          "y": 32,
+          "width": 118,
+          "height": 21
+        },
+        "actual": {
+          "x": 698,
+          "y": 32,
+          "width": 118,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Take the",
+        "expected": {
+          "x": 42,
+          "y": 143,
+          "width": 455,
+          "height": 82
+        },
+        "actual": {
+          "x": 42,
+          "y": 143,
+          "width": 455,
+          "height": 82
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "long way.",
+        "expected": {
+          "x": 42,
+          "y": 207,
+          "width": 455,
+          "height": 81.99999999999994
+        },
+        "actual": {
+          "x": 42,
+          "y": 207,
+          "width": 455,
+          "height": 82
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "New routes, familiar places,",
+        "expected": {
+          "x": 44,
+          "y": 308,
+          "width": 453,
+          "height": 33
+        },
+        "actual": {
+          "x": 44,
+          "y": 308,
+          "width": 453,
+          "height": 33
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "and room to notice more.",
+        "expected": {
+          "x": 44,
+          "y": 337,
+          "width": 453,
+          "height": 28
+        },
+        "actual": {
+          "x": 44,
+          "y": 337,
+          "width": 453,
+          "height": 28
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD GUIDE  /  01",
+        "expected": {
+          "x": 54,
+          "y": 396,
+          "width": 125,
+          "height": 20
+        },
+        "actual": {
+          "x": 54,
+          "y": 396,
+          "width": 125,
+          "height": 20
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FEATURED ROUTE",
+        "expected": {
+          "x": 556,
+          "y": 128,
+          "width": 219.9999999999999,
+          "height": 27
+        },
+        "actual": {
+          "x": 556,
+          "y": 128,
+          "width": 220,
+          "height": 27
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "01",
+        "expected": {
+          "x": 551,
+          "y": 186,
+          "width": 187,
+          "height": 121.99999999999994
+        },
+        "actual": {
+          "x": 551,
+          "y": 186,
+          "width": 187,
+          "height": 122
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "The slow route",
+        "expected": {
+          "x": 556,
+          "y": 299,
+          "width": 237.0000000000001,
+          "height": 38
+        },
+        "actual": {
+          "x": 556,
+          "y": 299,
+          "width": 237,
+          "height": 38
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "THREE WALKS WORTH KEEPING",
+        "expected": {
+          "x": 556,
+          "y": 363,
+          "width": 237.0000000000001,
+          "height": 28
+        },
+        "actual": {
+          "x": 556,
+          "y": 363,
+          "width": 237,
+          "height": 28
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "DESIGNED FOR THE LONG WAY HOME",
+        "expected": {
+          "x": 44,
+          "y": 453,
+          "width": 345,
+          "height": 27
+        },
+        "actual": {
+          "x": 44,
+          "y": 453,
+          "width": 345,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES / EDITION 01",
+        "expected": {
+          "x": 674,
+          "y": 453,
+          "width": 142,
+          "height": 14
+        },
+        "actual": {
+          "x": 674,
+          "y": 453,
+          "width": 142,
+          "height": 14
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "source-image",
+        "expected": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [
+      {
+        "name": "red PNG swatch",
+        "expected": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "textBaselines": [
+      {
+        "name": "AN OUTDOOR JOURNAL",
+        "expected": 126,
+        "actual": 126,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "VOL. 01 / WINTER",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Take the",
+        "expected": 203,
+        "actual": 203,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "long way.",
+        "expected": 267,
+        "actual": 267,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "New routes, familiar places,",
+        "expected": 327,
+        "actual": 327,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "and room to notice more.",
+        "expected": 356,
+        "actual": 356,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD GUIDE / 01",
+        "expected": 408,
+        "actual": 408,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FEATURED ROUTE",
+        "expected": 141,
+        "actual": 141,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "01",
+        "expected": 269,
+        "actual": 269,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The slow route",
+        "expected": 324,
+        "actual": 324,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "THREE WALKS WORTH KEEPING",
+        "expected": 375,
+        "actual": 375,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "DESIGNED FOR THE LONG WAY HOME",
+        "expected": 464,
+        "actual": 464,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES / EDITION 01",
+        "expected": 464,
+        "actual": 464,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        16,
+        16
+      ]
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  },
+  "production": {
+    "width": 860,
+    "height": 480,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 2489,
+    "differingFraction": 0.006029554263565892,
+    "maxGeometryDeviationCssPx": 1.1368683772161603e-13,
+    "geometry": [
+      {
+        "name": "Board",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 860,
+          "height": 480
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 860,
+          "height": 480
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "AN OUTDOOR JOURNAL",
+        "expected": {
+          "x": 44,
+          "y": 112,
+          "width": 270,
+          "height": 26
+        },
+        "actual": {
+          "x": 44,
+          "y": 112,
+          "width": 270,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 70,
+          "width": 772,
+          "height": 2
+        },
+        "actual": {
+          "x": 44,
+          "y": 70,
+          "width": 772,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 535,
+          "y": 103.99999999999997,
+          "width": 281,
+          "height": 312
+        },
+        "actual": {
+          "x": 535,
+          "y": 104,
+          "width": 281,
+          "height": 312
+        },
+        "maxDeviationCssPx": 2.842170943040401e-14
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 556,
+          "y": 177,
+          "width": 237,
+          "height": 2
+        },
+        "actual": {
+          "x": 556,
+          "y": 177,
+          "width": 237,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 556,
+          "y": 341,
+          "width": 237,
+          "height": 2
+        },
+        "actual": {
+          "x": 556,
+          "y": 341,
+          "width": 237,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 391,
+          "width": 135,
+          "height": 25
+        },
+        "actual": {
+          "x": 44,
+          "y": 391,
+          "width": 135,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Rectangle",
+        "expected": {
+          "x": 44,
+          "y": 442,
+          "width": 772,
+          "height": 2
+        },
+        "actual": {
+          "x": 44,
+          "y": 442,
+          "width": 772,
+          "height": 2
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES",
+        "expected": {
+          "x": 71,
+          "y": 28,
+          "width": 200,
+          "height": 25
+        },
+        "actual": {
+          "x": 71,
+          "y": 28,
+          "width": 200,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "VOL. 01 / WINTER",
+        "expected": {
+          "x": 698,
+          "y": 32,
+          "width": 118,
+          "height": 21
+        },
+        "actual": {
+          "x": 698,
+          "y": 32,
+          "width": 118,
+          "height": 21
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Take the",
+        "expected": {
+          "x": 42,
+          "y": 143,
+          "width": 455,
+          "height": 82
+        },
+        "actual": {
+          "x": 42,
+          "y": 143,
+          "width": 455,
+          "height": 82
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "long way.",
+        "expected": {
+          "x": 42,
+          "y": 207,
+          "width": 455,
+          "height": 81.99999999999994
+        },
+        "actual": {
+          "x": 42,
+          "y": 207,
+          "width": 455,
+          "height": 82
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "New routes, familiar places,",
+        "expected": {
+          "x": 44,
+          "y": 308,
+          "width": 453,
+          "height": 33
+        },
+        "actual": {
+          "x": 44,
+          "y": 308,
+          "width": 453,
+          "height": 33
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "and room to notice more.",
+        "expected": {
+          "x": 44,
+          "y": 337,
+          "width": 453,
+          "height": 28
+        },
+        "actual": {
+          "x": 44,
+          "y": 337,
+          "width": 453,
+          "height": 28
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD GUIDE  /  01",
+        "expected": {
+          "x": 54,
+          "y": 396,
+          "width": 125,
+          "height": 20
+        },
+        "actual": {
+          "x": 54,
+          "y": 396,
+          "width": 125,
+          "height": 20
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FEATURED ROUTE",
+        "expected": {
+          "x": 556,
+          "y": 128,
+          "width": 219.9999999999999,
+          "height": 27
+        },
+        "actual": {
+          "x": 556,
+          "y": 128,
+          "width": 220,
+          "height": 27
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "01",
+        "expected": {
+          "x": 551,
+          "y": 186,
+          "width": 187,
+          "height": 121.99999999999994
+        },
+        "actual": {
+          "x": 551,
+          "y": 186,
+          "width": 187,
+          "height": 122
+        },
+        "maxDeviationCssPx": 5.684341886080802e-14
+      },
+      {
+        "name": "The slow route",
+        "expected": {
+          "x": 556,
+          "y": 299,
+          "width": 237.0000000000001,
+          "height": 38
+        },
+        "actual": {
+          "x": 556,
+          "y": 299,
+          "width": 237,
+          "height": 38
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "THREE WALKS WORTH KEEPING",
+        "expected": {
+          "x": 556,
+          "y": 363,
+          "width": 237.0000000000001,
+          "height": 28
+        },
+        "actual": {
+          "x": 556,
+          "y": 363,
+          "width": 237,
+          "height": 28
+        },
+        "maxDeviationCssPx": 1.1368683772161603e-13
+      },
+      {
+        "name": "DESIGNED FOR THE LONG WAY HOME",
+        "expected": {
+          "x": 44,
+          "y": 453,
+          "width": 345,
+          "height": 27
+        },
+        "actual": {
+          "x": 44,
+          "y": 453,
+          "width": 345,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES / EDITION 01",
+        "expected": {
+          "x": 674,
+          "y": 453,
+          "width": 142,
+          "height": 14
+        },
+        "actual": {
+          "x": 674,
+          "y": 453,
+          "width": 142,
+          "height": 14
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "source-image",
+        "expected": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "paintedGeometry": [
+      {
+        "name": "red PNG swatch",
+        "expected": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "actual": {
+          "x": 44,
+          "y": 34,
+          "width": 16,
+          "height": 16
+        },
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "textBaselines": [
+      {
+        "name": "AN OUTDOOR JOURNAL",
+        "expected": 126,
+        "actual": 126,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "VOL. 01 / WINTER",
+        "expected": 45,
+        "actual": 45,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Take the",
+        "expected": 203,
+        "actual": 203,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "long way.",
+        "expected": 267,
+        "actual": 267,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "New routes, familiar places,",
+        "expected": 327,
+        "actual": 327,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "and room to notice more.",
+        "expected": 356,
+        "actual": 356,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELD GUIDE / 01",
+        "expected": 408,
+        "actual": 408,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FEATURED ROUTE",
+        "expected": 141,
+        "actual": 141,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "01",
+        "expected": 269,
+        "actual": 269,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The slow route",
+        "expected": 324,
+        "actual": 324,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "THREE WALKS WORTH KEEPING",
+        "expected": 375,
+        "actual": 375,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "DESIGNED FOR THE LONG WAY HOME",
+        "expected": 464,
+        "actual": 464,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FIELDNOTES / EDITION 01",
+        "expected": 464,
+        "actual": 464,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        16,
+        16
+      ]
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  }
+}

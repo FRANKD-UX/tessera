@@ -74,7 +74,7 @@ See the [M3.2 report](handoffs/M3.2-ADVANCED-TYPOGRAPHY.md) and [acceptance](han
 
 See the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and [acceptance record](handoffs/M3.3-ACCEPTANCE.md).
 
-## M3.4 implementation decisions — pending stakeholder acceptance
+## M3.4 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -82,4 +82,14 @@ See the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and [acce
 | **M3.4-02 — Resolve authored configurations** | Resolve the captured active sets first. Each alternate uses the named theme with the captured active themes from other groups. Later catalog sets take precedence. Resolve exact aliases with cycle/type/value checks and retain raw definitions and binding provenance in `tokens.json`. Preserve an unsupported binding's captured literal with a warning. |
 | **M3.4-03 — Editable theme output** | Emit shared CSS custom properties and configuration overrides in `src/design-system/`. CSS variables retain alias chains on the same theme scope. A local preview selector switches authored configurations independently of Penpot. Unsupported values do not enter generated CSS. |
 
-See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) for evidence and limits. M3.5 remains gated.
+See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) and [acceptance record](handoffs/M3.4-ACCEPTANCE.md) for evidence and limits.
+
+## M3.5 implementation decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M3.5-01 — Identity and derived comparison** | Use `(libraryId, definitionId)` and public main-instance and counterpart IDs. Follow the public counterpart chain only as far as necessary to establish membership in the main definition. Compare captured effective properties, with comparison provenance separate from the flags. Detached layers have no public former component identity. |
+| **M3.5-02 — Reuse from ordered counterpart trees** | Repeated copies share JSX and CSS Modules only when ordered type and public counterpart topology agree. Emit typed props for differences while keeping existing token expressions and licensed asset resolution. A nested head remains an independent component call composed at its captured slot. Missing or ambiguous correspondence for repeated copies is diagnosed and retains resolved editable layers. |
+| **M3.5-03 — Variant dispatch** | A family exports exact observed combinations as a TypeScript union of authored axis names and values. Separate variant definitions can have different authored structures. A single use can render a resolved variant projection without claiming layer-level comparison where the public API supplies none. Recursive or ambiguous families retain the resolved layer tree with findings. |
+
+See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-AND-VARIANTS.md). M3.6 and M4 remain gated.

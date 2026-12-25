@@ -1,0 +1,1 @@
+Verified one reusable authenticated Chrome tab on the unmodified FORMA production preview. All four images loaded, and the static board captured at 1120×840.
