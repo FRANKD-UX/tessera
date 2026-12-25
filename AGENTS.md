@@ -8,8 +8,8 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## Execution
 
-- M3.3 is accepted within its [qualified scope](docs/handoffs/M3.3-ACCEPTANCE.md). Preserve all baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- Implement M3.4 according to Frank's supplied specification. Stop for M3.4 stakeholder acceptance; subsequent M3 workstreams and M4 require separate authorization.
+- M3.4 is accepted within its [qualified scope](docs/handoffs/M3.4-ACCEPTANCE.md). Preserve all baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
+- Implement M3.5 according to Frank's supplied specification. Stop for M3.5 stakeholder acceptance; subsequent workstreams and M4 require separate authorization.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -25,4 +25,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Deliver [M3.4 Design Tokens and Themes](docs/specifications/M3.4-DESIGN-TOKENS-AND-THEMES.md), including the AUREL financial analytics dashboard and live light/dark theme qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Deliver [M3.5 Reusable Components and Variants](docs/specifications/M3.5-COMPONENTS-AND-VARIANTS.md), including FORMA live qualification, the mandatory Nocturne rerun and preservation of AUREL theme switching and token propagation. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
