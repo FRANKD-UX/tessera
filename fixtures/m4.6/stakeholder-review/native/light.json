@@ -1,0 +1,5794 @@
+{
+  "version": "2.20.0",
+  "renderer": [
+    "components/v2",
+    "design-tokens/v1",
+    "fdata/objects-map",
+    "fdata/path-data",
+    "fdata/shape-data-type",
+    "layout/grid",
+    "plugins/runtime",
+    "render-wasm/v1",
+    "styles/v2",
+    "text-editor-wasm/v1",
+    "text-editor-wasm/v1-html-paste",
+    "text-editor/v2",
+    "tokens/numeric-input",
+    "variants/v1"
+  ],
+  "appearance": "Light",
+  "boards": {
+    "home-desktop": {
+      "id": "10948855-1393-8049-8009-27e9401da37c",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0000190734863,
+        "height": 788.0000114440918
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9401da37c",
+          "name": "AETHER / home / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1280.0000190734863,
+            "height": 788.0000114440918
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.desktop"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9439b6348",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 606,
+            "width": 247.99999861604363,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e943863ee2",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 44,
+            "y": 553,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9502f123f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e943863ee3",
+          "name": "Action label",
+          "bounds": {
+            "x": 43.999755859375,
+            "y": 559,
+            "width": 178.00000629654824,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9436568d7",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 44,
+            "y": 236.99996948242188,
+            "width": 1192.0000076293945,
+            "height": 296.00000381469727
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94209474e",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 44,
+            "y": 95.00000503018934,
+            "width": 1192.0000076293945,
+            "height": 122.00002680103093
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94326c9b0",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 44,
+            "y": 178.99996948242188,
+            "width": 1192.0000094201307,
+            "height": 37.99999892234803
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e942ec52c2",
+          "name": "Page title",
+          "bounds": {
+            "x": 44,
+            "y": 113.99998474121094,
+            "width": 610.0000125900904,
+            "height": 63.000001274622406
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94253196f",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 44,
+            "y": 94.99999237060547,
+            "width": 250.0000079876922,
+            "height": 17.00000045554978
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e941a32929",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 44,
+            "y": 71.99999237060547,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e940f2607e",
+          "name": "Site header",
+          "bounds": {
+            "x": 44,
+            "y": 15,
+            "width": 1192.0000076293945,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9417fdf84",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1045,
+            "y": 22,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9417fdf85",
+          "name": "Nav About",
+          "bounds": {
+            "x": 1174,
+            "y": 23.5,
+            "width": 55.99999959957904,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9ff2f1d59"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9417fdf86",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 1097,
+            "y": 23.5,
+            "width": 68.0000005015786,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9b2f26528"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9417fdf87",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 1045,
+            "y": 23.5,
+            "width": 43.00000047683716,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9502f123f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e941140a33",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 17.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "b15720516f25001d4c5e7d846682c9bf55145cdbba3f957daa5e8668d001ca4d"
+    },
+    "home-tablet": {
+      "id": "10948855-1393-8049-8009-27e944e71d2f",
+      "bounds": {
+        "x": 1470,
+        "y": 0,
+        "width": 767.9999828338623,
+        "height": 694.0000057220459
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e944e71d2f",
+          "name": "AETHER / home / tablet",
+          "bounds": {
+            "x": 1470,
+            "y": 0,
+            "width": 767.9999828338623,
+            "height": 694.0000057220459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.tablet"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94789843b",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1494,
+            "y": 511.00006103515625,
+            "width": 247.99999861604374,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9477b807e",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1494,
+            "y": 462.0000305175781,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e95ab501f6"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9477b807f",
+          "name": "Action label",
+          "bounds": {
+            "x": 1493.999755859375,
+            "y": 468.0000305175781,
+            "width": 178.00000629654824,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94761329c",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 1494,
+            "y": 214,
+            "width": 719.9999809265137,
+            "height": 231.99999332427979
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94686dc3a",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 1494,
+            "y": 87.00001660731301,
+            "width": 719.9999809265137,
+            "height": 111.00000402507142
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94723deae",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 1494,
+            "y": 160.00001525878906,
+            "width": 719.9999597624346,
+            "height": 37.99999892234803
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e946db7b59",
+          "name": "Page title",
+          "bounds": {
+            "x": 1494,
+            "y": 106,
+            "width": 609.9999758240374,
+            "height": 52.000000953674316
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9469ce82f",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 1494,
+            "y": 87,
+            "width": 250.00000798769224,
+            "height": 17.00000045554978
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9462db246",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 1494,
+            "y": 68,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9453768f0",
+          "name": "Site header",
+          "bounds": {
+            "x": 1494,
+            "y": 15,
+            "width": 719.9999809265137,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9458951ec",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 2023,
+            "y": 22,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9458951ed",
+          "name": "Nav About",
+          "bounds": {
+            "x": 2152,
+            "y": 23.5,
+            "width": 55.99999959957904,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27ea1750adcb"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9458951ee",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 2075,
+            "y": 23.5,
+            "width": 68.0000005015786,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9c8384183"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9458951ef",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 2023,
+            "y": 23.5,
+            "width": 43.00000047683716,
+            "height": 19.99999986754517
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e95ab501f6"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94554d05b",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1494,
+            "y": 17.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "e1ef469b5507880066607be137f0ed1dcd5e69f76730c527bfce1c2aa61d6a4a"
+    },
+    "home-mobile": {
+      "id": "10948855-1393-8049-8009-27e94a10232f",
+      "bounds": {
+        "x": 2370,
+        "y": 0,
+        "width": 390.00000953674316,
+        "height": 746.0000038146973
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e94a10232f",
+          "name": "AETHER / home / mobile",
+          "bounds": {
+            "x": 2370,
+            "y": 0,
+            "width": 390.00000953674316,
+            "height": 746.0000038146973
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.mobile"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94f8bc11c",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2386,
+            "y": 453.9999694824219,
+            "width": 247.99999861604374,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94f660108",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2386,
+            "y": 406.99993896484375,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e96a8da536"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94f660109",
+          "name": "Action label",
+          "bounds": {
+            "x": 2385.999755859375,
+            "y": 412.99993896484375,
+            "width": 178.00000629654824,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94f3bb7f6",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 2386,
+            "y": 217,
+            "width": 357.99999237060547,
+            "height": 175.99999904632568
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94e692d63",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 2386,
+            "y": 82.99998629990097,
+            "width": 357.99999237060547,
+            "height": 120.00000545201283
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94f038a74",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 2386,
+            "y": 145.99998474121094,
+            "width": 357.9999999723391,
+            "height": 56.99999838352204
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94ecb31a4",
+          "name": "Page title",
+          "bounds": {
+            "x": 2386,
+            "y": 102,
+            "width": 280.99999109558394,
+            "height": 41.999999845027844
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94e814114",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 2386,
+            "y": 83,
+            "width": 250.00000798769224,
+            "height": 17.00000045554978
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94e006354",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 2386,
+            "y": 66,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94bcc4d12",
+          "name": "Site header",
+          "bounds": {
+            "x": 2386,
+            "y": 15,
+            "width": 357.99999237060547,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94da94f03",
+          "name": "Mobile menu",
+          "bounds": {
+            "x": 2691,
+            "y": 21.5,
+            "width": 52.99999803966921,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9336837e6",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e94c7d2817",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2386,
+            "y": 17.5,
+            "width": 104.99999937528264,
+            "height": 31.999998501368907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "23b52f7d892cc3546cc84ae026050801d289a7bdf450485bf4b24915050db8fe"
+    },
+    "work-desktop": {
+      "id": "10948855-1393-8049-8009-27e9502f123f",
+      "bounds": {
+        "x": 0,
+        "y": 1120,
+        "width": 1280.0000190734863,
+        "height": 788.0000114440918
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9502f123f",
+          "name": "AETHER / work / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 1120,
+            "width": 1280.0000190734863,
+            "height": 788.0000114440918
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.desktop"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a360f7c",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 1621,
+            "width": 247.99999861604363,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959e5619f",
+          "name": "Project grid",
+          "bounds": {
+            "x": 44,
+            "y": 1357,
+            "width": 1192.0000076293945,
+            "height": 244.0000057220459
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733ca",
+          "name": "Project Card",
+          "bounds": {
+            "x": 650,
+            "y": 1357,
+            "width": 586.0000133514404,
+            "height": 243.00000039060023
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733cb",
+          "name": "Caption",
+          "bounds": {
+            "x": 650.000244140625,
+            "y": 1521.9999957084656,
+            "width": 586.0000133514404,
+            "height": 77.99999713897705
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733cc",
+          "name": "Project line",
+          "bounds": {
+            "x": 659.000244140625,
+            "y": 1580.0000262260437,
+            "width": 213.99999320143024,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733cd",
+          "name": "Project title",
+          "bounds": {
+            "x": 659.000244140625,
+            "y": 1549.0000262260437,
+            "width": 225.00000391433423,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733ce",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 659.000244140625,
+            "y": 1525.9999957084656,
+            "width": 100.99999904632568,
+            "height": 20.999999344348907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733cf",
+          "name": "Badge label",
+          "bounds": {
+            "x": 659.000244140625,
+            "y": 1528.9999957084656,
+            "width": 99.99999761581421,
+            "height": 15.00000015588921
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95a1733d0",
+          "name": "Project photo",
+          "bounds": {
+            "x": 650.000244140625,
+            "y": 1356.9999957084656,
+            "width": 586.0000133514404,
+            "height": 162.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7783",
+          "name": "Project Card",
+          "bounds": {
+            "x": 44,
+            "y": 1357,
+            "width": 586.0000133514404,
+            "height": 243.00000039060023
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "push",
+                "direction": "left",
+                "duration": 620,
+                "easing": "ease-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e98364317a"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7784",
+          "name": "Caption",
+          "bounds": {
+            "x": 44.000244140625,
+            "y": 1521.9999957084656,
+            "width": 586.0000133514404,
+            "height": 77.99999713897705
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7785",
+          "name": "Project line",
+          "bounds": {
+            "x": 53.000244140625,
+            "y": 1580.0000262260437,
+            "width": 213.99999320143024,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7786",
+          "name": "Project title",
+          "bounds": {
+            "x": 53.000244140625,
+            "y": 1549.0000262260437,
+            "width": 225.00000391433423,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7787",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 53.000244140625,
+            "y": 1525.9999957084656,
+            "width": 100.99999904632568,
+            "height": 20.999999344348907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7788",
+          "name": "Badge label",
+          "bounds": {
+            "x": 53.000244140625,
+            "y": 1528.9999957084656,
+            "width": 99.99999761581421,
+            "height": 15.00000015588921
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e959fb7789",
+          "name": "Project photo",
+          "bounds": {
+            "x": 44.000244140625,
+            "y": 1356.9999957084656,
+            "width": 586.0000133514404,
+            "height": 162.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e952e712c4",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 44,
+            "y": 1214.999991507713,
+            "width": 1192.0000076293945,
+            "height": 122.00000459032208
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95952b252",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 44,
+            "y": 1299,
+            "width": 1191.9999193667031,
+            "height": 37.99999892234814
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9538b71f1",
+          "name": "Page title",
+          "bounds": {
+            "x": 44,
+            "y": 1234,
+            "width": 609.9999942096568,
+            "height": 63.00000127462249
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9532216ea",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 44,
+            "y": 1215,
+            "width": 250.00000034376626,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9529cbac9",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 44,
+            "y": 1192,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e950ea7c3e",
+          "name": "Site header",
+          "bounds": {
+            "x": 44,
+            "y": 1135,
+            "width": 1192.0000076293945,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95274d7be",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1045,
+            "y": 1142,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95274d7bf",
+          "name": "Nav About",
+          "bounds": {
+            "x": 1174,
+            "y": 1143.5,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9ff2f1d59"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95274d7c0",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 1097,
+            "y": 1143.5,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9b2f26528"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95274d7c1",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 1045,
+            "y": 1143.5,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e951854bd7",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 1137.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368964
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e9401da37c"
+            }
+          ]
+        }
+      ],
+      "sha256": "65ea0dd8e36c73c93c48307ea6d5dfa211e87ef46fbc3dfa8e66f672282c7e0b"
+    },
+    "work-tablet": {
+      "id": "10948855-1393-8049-8009-27e95ab501f6",
+      "bounds": {
+        "x": 1470,
+        "y": 1120,
+        "width": 767.9999828338623,
+        "height": 694.0000057220459
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e95ab501f6",
+          "name": "AETHER / work / tablet",
+          "bounds": {
+            "x": 1470,
+            "y": 1120,
+            "width": 767.9999828338623,
+            "height": 694.0000057220459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.tablet"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e96310a86a",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1494,
+            "y": 1569,
+            "width": 247.99999861604374,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e96218e3af",
+          "name": "Project grid",
+          "bounds": {
+            "x": 1494,
+            "y": 1334,
+            "width": 719.9999809265137,
+            "height": 219.0000057220459
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45ab",
+          "name": "Project Card",
+          "bounds": {
+            "x": 1864,
+            "y": 1334,
+            "width": 350.0000253789667,
+            "height": 218.00000076764763
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45ac",
+          "name": "Caption",
+          "bounds": {
+            "x": 1864.0000237474887,
+            "y": 1473.9999858736994,
+            "width": 350.000060307289,
+            "height": 77.99999248981499
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45ad",
+          "name": "Project line",
+          "bounds": {
+            "x": 1873.0002462864504,
+            "y": 1532.0000129342063,
+            "width": 214.00004422300435,
+            "height": 16.99999944227079
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45ae",
+          "name": "Project title",
+          "bounds": {
+            "x": 1873.0002462864504,
+            "y": 1501.0000147819503,
+            "width": 225.00005755851544,
+            "height": 28.999997084339384
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45af",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 1873.0002462864504,
+            "y": 1477.9999856352808,
+            "width": 101.00002312660195,
+            "height": 20.999998092651367
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962cd45b0",
+          "name": "Badge label",
+          "bounds": {
+            "x": 1873.0002462864504,
+            "y": 1480.999985456467,
+            "width": 100.00002145767166,
+            "height": 14.99999926181954
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962ce0430",
+          "name": "Project photo",
+          "bounds": {
+            "x": 1864.0002678880992,
+            "y": 1333.9999796814388,
+            "width": 350.0000253789667,
+            "height": 136.99999748262326
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9627707f0",
+          "name": "Project Card",
+          "bounds": {
+            "x": 1494,
+            "y": 1334,
+            "width": 350.0000253789665,
+            "height": 218.00001525157631
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "push",
+                "direction": "left",
+                "duration": 620,
+                "easing": "ease-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9945f944e"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9627707f1",
+          "name": "Caption",
+          "bounds": {
+            "x": 1494.0000237474596,
+            "y": 1473.9999957084656,
+            "width": 349.99999045064396,
+            "height": 77.99999713897705
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9627707f2",
+          "name": "Project line",
+          "bounds": {
+            "x": 1502.999755859375,
+            "y": 1532.0000262260437,
+            "width": 213.99999320143024,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962775a7c",
+          "name": "Project title",
+          "bounds": {
+            "x": 1502.999755859375,
+            "y": 1501.0000262260437,
+            "width": 225.00000391433423,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962775a7d",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 1502.999755859375,
+            "y": 1477.9999957084656,
+            "width": 100.99999904632568,
+            "height": 20.999999344348907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962775a7e",
+          "name": "Badge label",
+          "bounds": {
+            "x": 1502.999755859375,
+            "y": 1480.9999957084656,
+            "width": 99.99999761581421,
+            "height": 15.00000015588921
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e962775a7f",
+          "name": "Project photo",
+          "bounds": {
+            "x": 1494.00026788807,
+            "y": 1333.999963588185,
+            "width": 349.9999555223212,
+            "height": 136.99999599250737
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95bb56dc9",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 1494,
+            "y": 1207.0001615575054,
+            "width": 719.9999809265137,
+            "height": 111.00000879344475
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e961a486ad",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 1494,
+            "y": 1280.000244140625,
+            "width": 719.9999694527387,
+            "height": 37.99999892234814
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95ef77dff",
+          "name": "Page title",
+          "bounds": {
+            "x": 1494,
+            "y": 1226,
+            "width": 610.0000045751431,
+            "height": 52.000000953674316
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95bc5fca7",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 1494,
+            "y": 1207,
+            "width": 250.00000034376626,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95ba9b271",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 1494,
+            "y": 1188,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b653c56",
+          "name": "Site header",
+          "bounds": {
+            "x": 1494,
+            "y": 1135,
+            "width": 719.9999809265137,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b9f7b55",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 2023,
+            "y": 1142,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b9f7b56",
+          "name": "Nav About",
+          "bounds": {
+            "x": 2152,
+            "y": 1143.5,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27ea1750adcb"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b9f7b57",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 2075,
+            "y": 1143.5,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9c8384183"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b9f7b58",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 2023,
+            "y": 1143.5,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e95b734364",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1494,
+            "y": 1137.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368964
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e944e71d2f"
+            }
+          ]
+        }
+      ],
+      "sha256": "b091ec4059ae74bc72020dad7cb49dd3305649ed38cc861148ec23aaecdd5ebf"
+    },
+    "work-mobile": {
+      "id": "10948855-1393-8049-8009-27e96a8da536",
+      "bounds": {
+        "x": 2370,
+        "y": 1120,
+        "width": 390.00000953674316,
+        "height": 746.0000038146973
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e96a8da536",
+          "name": "AETHER / work / mobile",
+          "bounds": {
+            "x": 2370,
+            "y": 1120,
+            "width": 390.00000953674316,
+            "height": 746.0000038146973
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.mobile"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97eb9916b",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2386,
+            "y": 1790,
+            "width": 247.99999861604374,
+            "height": 15.999999339763917
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a4142fb",
+          "name": "Project grid",
+          "bounds": {
+            "x": 2386,
+            "y": 1318,
+            "width": 357.99999237060547,
+            "height": 457.99999237060547
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca4",
+          "name": "Project Card",
+          "bounds": {
+            "x": 2386,
+            "y": 1541,
+            "width": 358.00000839510085,
+            "height": 209.0000061175988
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca5",
+          "name": "Caption",
+          "bounds": {
+            "x": 2385.999905010118,
+            "y": 1671.9999957084656,
+            "width": 357.9999734667781,
+            "height": 77.99999713897705
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca6",
+          "name": "Project line",
+          "bounds": {
+            "x": 2394.9997547864623,
+            "y": 1730.0000262260437,
+            "width": 213.9999676906432,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca7",
+          "name": "Project title",
+          "bounds": {
+            "x": 2394.9997547864623,
+            "y": 1699.0000262260437,
+            "width": 224.99997709224363,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca8",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 2394.9997547864623,
+            "y": 1675.9999957084656,
+            "width": 100.99998700618744,
+            "height": 20.999999344348907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bca9",
+          "name": "Badge label",
+          "bounds": {
+            "x": 2394.9997547864623,
+            "y": 1678.9999957084656,
+            "width": 99.99998569488571,
+            "height": 15.00000015588921
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a90bcaa",
+          "name": "Project photo",
+          "bounds": {
+            "x": 2385.999905010118,
+            "y": 1541.000002808041,
+            "width": 357.9999734667781,
+            "height": 128.00000133043454
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ff6",
+          "name": "Project Card",
+          "bounds": {
+            "x": 2386,
+            "y": 1318,
+            "width": 358.00000839510085,
+            "height": 209.0000061175988
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e93346fa74",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "push",
+                "direction": "left",
+                "duration": 620,
+                "easing": "ease-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9a450f241"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ff7",
+          "name": "Caption",
+          "bounds": {
+            "x": 2385.999905010118,
+            "y": 1448.9999957084656,
+            "width": 357.9999734667781,
+            "height": 77.99999713897705
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ff8",
+          "name": "Project line",
+          "bounds": {
+            "x": 2394.9999989270873,
+            "y": 1507.0000262260437,
+            "width": 213.9999676906432,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ff9",
+          "name": "Project title",
+          "bounds": {
+            "x": 2394.9999989270873,
+            "y": 1476.0000262260437,
+            "width": 224.99997709224363,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ffa",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 2394.9999989270873,
+            "y": 1452.9999957084656,
+            "width": 100.99998700618744,
+            "height": 20.999999344348907
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "component": "10948855-1393-8049-8009-27e92f034adb",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a3ffb",
+          "name": "Badge label",
+          "bounds": {
+            "x": 2394.9999989270873,
+            "y": 1455.9999957084656,
+            "width": 99.99998569488571,
+            "height": 15.00000015588921
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97a5a5956",
+          "name": "Project photo",
+          "bounds": {
+            "x": 2386.000149150743,
+            "y": 1318.0000109142727,
+            "width": 357.9999734667781,
+            "height": 128.00000133043454
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9754b1225",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 2386,
+            "y": 1203.000002088324,
+            "width": 357.99999237060547,
+            "height": 101.00000485004603
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e979f306b6",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 2386,
+            "y": 1266,
+            "width": 357.9999793910456,
+            "height": 38.000000054836164
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e979b932a3",
+          "name": "Page title",
+          "bounds": {
+            "x": 2386,
+            "y": 1222,
+            "width": 281.0000123663149,
+            "height": 41.99999984502779
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97597579c",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 2386,
+            "y": 1203,
+            "width": 250.00000034376626,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e97523744c",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 2386,
+            "y": 1186,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e96af3aafb",
+          "name": "Site header",
+          "bounds": {
+            "x": 2386,
+            "y": 1135,
+            "width": 357.99999237060547,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e96b65a829",
+          "name": "Mobile menu",
+          "bounds": {
+            "x": 2691,
+            "y": 1141.5,
+            "width": 52.99999803966921,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9336837e6",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e96b0c5a34",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2386,
+            "y": 1137.5,
+            "width": 104.99999937528264,
+            "height": 31.999998501368964
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e94a10232f"
+            }
+          ]
+        }
+      ],
+      "sha256": "7277b16747fc6d186fef5a3a7bd0433a75d48129d59940e919135ab5d7b58f9c"
+    },
+    "case-desktop": {
+      "id": "10948855-1393-8049-8009-27e98364317a",
+      "bounds": {
+        "x": 0,
+        "y": 2240,
+        "width": 1280.0000190734863,
+        "height": 788.0000114440918
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e98364317a",
+          "name": "AETHER / case / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 2240,
+            "width": 1280.0000190734863,
+            "height": 788.0000114440918
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.desktop"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e993f9c5ad",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 2899,
+            "width": 247.99999861604363,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9906b22fc",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 44,
+            "y": 2846.000244140625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9b2f26528"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9906b22fd",
+          "name": "Action label",
+          "bounds": {
+            "x": 44,
+            "y": 2852.000244140625,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98d246a50",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 44,
+            "y": 2793.000244140625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 520,
+                "easing": "ease-in"
+              },
+              "destination": "10948855-1393-8049-8009-27e938af12ee",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98d246a51",
+          "name": "Action label",
+          "bounds": {
+            "x": 43.999755859375,
+            "y": 2799.000244140625,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98d104ce0",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 44,
+            "y": 2477.000244140625,
+            "width": 1192.0000076293945,
+            "height": 296.00000381469727
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e988ba218b",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 44,
+            "y": 2335.0005888200085,
+            "width": 1192.0000076293945,
+            "height": 122.00000172880345
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98ca90bfb",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 44,
+            "y": 2419.00048828125,
+            "width": 1191.999965750528,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98c75d638",
+          "name": "Page title",
+          "bounds": {
+            "x": 44,
+            "y": 2354,
+            "width": 610.0000147095349,
+            "height": 63.000001274622264
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98c25fd26",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 44,
+            "y": 2335,
+            "width": 249.9999949724778,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98892f738",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 44,
+            "y": 2312,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e983ad65c0",
+          "name": "Site header",
+          "bounds": {
+            "x": 44,
+            "y": 2255,
+            "width": 1192.0000076293945,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e984005109",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1045,
+            "y": 2262,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98400510a",
+          "name": "Nav About",
+          "bounds": {
+            "x": 1174,
+            "y": 2263.5,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9ff2f1d59"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98400510b",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 1097,
+            "y": 2263.5,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9b2f26528"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e98400510c",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 1045,
+            "y": 2263.5,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9502f123f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e983c2f141",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 2257.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e9401da37c"
+            }
+          ]
+        }
+      ],
+      "sha256": "f81f061f6a21ed9ce6529447ea55f78105e6b0ef125e5b5531f46b3db0772a9c"
+    },
+    "case-tablet": {
+      "id": "10948855-1393-8049-8009-27e9945f944e",
+      "bounds": {
+        "x": 1470,
+        "y": 2240,
+        "width": 767.9999828338623,
+        "height": 694.0000057220459
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9945f944e",
+          "name": "AETHER / case / tablet",
+          "bounds": {
+            "x": 1470,
+            "y": 2240,
+            "width": 767.9999828338623,
+            "height": 694.0000057220459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.tablet"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a3fdf4ca",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1494,
+            "y": 2800,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a0bc01a8",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1494,
+            "y": 2751,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9c8384183"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a0bc01a9",
+          "name": "Action label",
+          "bounds": {
+            "x": 1494,
+            "y": 2757,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99cc632af",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1494,
+            "y": 2702,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 520,
+                "easing": "ease-in"
+              },
+              "destination": "10948855-1393-8049-8009-27e938af12ee",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99cc632b0",
+          "name": "Action label",
+          "bounds": {
+            "x": 1493.999755859375,
+            "y": 2708,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99ca9fdde",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 1494,
+            "y": 2454,
+            "width": 719.9999809265137,
+            "height": 231.99999332427979
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99baf20bb",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 1494,
+            "y": 2327.0003880354166,
+            "width": 719.9999809265137,
+            "height": 111.00000879344589
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99c6f981d",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 1494,
+            "y": 2400.000244140625,
+            "width": 719.9999974698148,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99c2a5f84",
+          "name": "Page title",
+          "bounds": {
+            "x": 1494,
+            "y": 2346,
+            "width": 610.0000113621354,
+            "height": 52.000000953674316
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99bc5c120",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 1494,
+            "y": 2327,
+            "width": 249.9999949724779,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e99881376d",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 1494,
+            "y": 2308,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e994bcce28",
+          "name": "Site header",
+          "bounds": {
+            "x": 1494,
+            "y": 2255,
+            "width": 719.9999809265137,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e995370a6a",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 2023,
+            "y": 2262,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e995370a6b",
+          "name": "Nav About",
+          "bounds": {
+            "x": 2152,
+            "y": 2263.5,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27ea1750adcb"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9953773a9",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 2075,
+            "y": 2263.5,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9c8384183"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9953773aa",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 2023,
+            "y": 2263.5,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e95ab501f6"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e994e51c68",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1494,
+            "y": 2257.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e944e71d2f"
+            }
+          ]
+        }
+      ],
+      "sha256": "5514c4589e1614b66b262d8b60ccf65c92c4954762c9f928af57311ceeb3ac17"
+    },
+    "case-mobile": {
+      "id": "10948855-1393-8049-8009-27e9a450f241",
+      "bounds": {
+        "x": 2370,
+        "y": 2240,
+        "width": 390.00000953674316,
+        "height": 746.0000038146973
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9a450f241",
+          "name": "AETHER / case / mobile",
+          "bounds": {
+            "x": 2370,
+            "y": 2240,
+            "width": 390.00000953674316,
+            "height": 746.0000038146973
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.mobile"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b28031b1",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2386,
+            "y": 2722,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9af323d5f",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2386,
+            "y": 2675.000244140625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9e719f386"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9af323d60",
+          "name": "Action label",
+          "bounds": {
+            "x": 2386,
+            "y": 2681.000244140625,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9af1c00f4",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2386,
+            "y": 2628.000244140625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "component": "10948855-1393-8049-8009-27e92cc945e6",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 520,
+                "easing": "ease-in"
+              },
+              "destination": "10948855-1393-8049-8009-27e938af12ee",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9af1c00f5",
+          "name": "Action label",
+          "bounds": {
+            "x": 2385.999755859375,
+            "y": 2634.000244140625,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.onAccent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9aefd043d",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 2386,
+            "y": 2438.000244140625,
+            "width": 357.99999237060547,
+            "height": 175.99999904632568
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ab26fc44",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 2386,
+            "y": 2323.000203985409,
+            "width": 357.99999237060547,
+            "height": 101.00000485004784
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9abab98e2",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 2386,
+            "y": 2386.000244140625,
+            "width": 357.99999591114465,
+            "height": 38.000000054836164
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ab7117d6",
+          "name": "Page title",
+          "bounds": {
+            "x": 2386,
+            "y": 2342,
+            "width": 281.0000045432653,
+            "height": 41.999999845028015
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ab3bdde7",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 2386,
+            "y": 2323,
+            "width": 249.9999949724779,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ab114b0a",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 2386,
+            "y": 2306,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a50532c0",
+          "name": "Site header",
+          "bounds": {
+            "x": 2386,
+            "y": 2255,
+            "width": 357.99999237060547,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a58be956",
+          "name": "Mobile menu",
+          "bounds": {
+            "x": 2691,
+            "y": 2261.5,
+            "width": 52.99999803966921,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9336837e6",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9a534adbc",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2386,
+            "y": 2257.5,
+            "width": 104.99999937528264,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e94a10232f"
+            }
+          ]
+        }
+      ],
+      "sha256": "dab8b0cf3dababf3931d90b5099e973d716d35db98d6ce00cfa541bc37d571c8"
+    },
+    "services-desktop": {
+      "id": "10948855-1393-8049-8009-27e9b2f26528",
+      "bounds": {
+        "x": 0,
+        "y": 3360,
+        "width": 1280.0000190734863,
+        "height": 788.0000114440918
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9b2f26528",
+          "name": "AETHER / services / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 3360,
+            "width": 1280.0000190734863,
+            "height": 788.0000114440918
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.desktop"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9c7ca6f83",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 3738.999755859375,
+            "width": 247.99999861604363,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bd4d2ad1",
+          "name": "Scope note",
+          "bounds": {
+            "x": 44,
+            "y": 3630.999332845211,
+            "width": 1192.0000076293945,
+            "height": 87.99999701692923
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9c777cb8f",
+          "name": "Natural wrapping",
+          "bounds": {
+            "x": 56,
+            "y": 3668,
+            "width": 1167.9999163751302,
+            "height": 40.00000015894557
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9c7353bef",
+          "name": "Offer heading",
+          "bounds": {
+            "x": 56,
+            "y": 3642,
+            "width": 235.0000045536314,
+            "height": 22.000000081956387
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bd305084",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 44,
+            "y": 3578,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "kind": "close-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bd305085",
+          "name": "Action label",
+          "bounds": {
+            "x": 44,
+            "y": 3584,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b7c9e79f",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 44,
+            "y": 3455.0011910101007,
+            "width": 1192.0000076293945,
+            "height": 103.00004288569698
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bcf22571",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 44,
+            "y": 3539.0009765625,
+            "width": 1191.9999576228163,
+            "height": 18.999999461173957
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bc72dd9c",
+          "name": "Page title",
+          "bounds": {
+            "x": 44,
+            "y": 3474,
+            "width": 610.0000114855557,
+            "height": 63.000001274622264
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9bbf4e08f",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 44,
+            "y": 3455,
+            "width": 250.00000349148036,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3c2fd43",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 44,
+            "y": 3432,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b34dd238",
+          "name": "Site header",
+          "bounds": {
+            "x": 44,
+            "y": 3375,
+            "width": 1192.0000076293945,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3a37f0d",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1045,
+            "y": 3382,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3a37f0e",
+          "name": "Nav About",
+          "bounds": {
+            "x": 1174,
+            "y": 3383.5,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9ff2f1d59"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3a37f0f",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 1097,
+            "y": 3383.5,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3a37f10",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 1045,
+            "y": 3383.5,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9502f123f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9b3660c90",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 3377.5,
+            "width": 104.99999937528287,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e9401da37c"
+            }
+          ]
+        }
+      ],
+      "sha256": "cdff7a59bf862314567c968efd665b45f1ddf519f58647f1d954bbf9c255c636"
+    },
+    "services-tablet": {
+      "id": "10948855-1393-8049-8009-27e9c8384183",
+      "bounds": {
+        "x": 1470,
+        "y": 3360,
+        "width": 767.9999828338623,
+        "height": 694.0000057220459
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9c8384183",
+          "name": "AETHER / services / tablet",
+          "bounds": {
+            "x": 1470,
+            "y": 3360,
+            "width": 767.9999828338623,
+            "height": 694.0000057220459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.tablet"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9e6c4c4b1",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1494,
+            "y": 3726.999267578125,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9de2756e0",
+          "name": "Scope note",
+          "bounds": {
+            "x": 1494,
+            "y": 3622.9987806151776,
+            "width": 719.9999809265137,
+            "height": 87.9999973718459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9e6723cd4",
+          "name": "Natural wrapping",
+          "bounds": {
+            "x": 1506,
+            "y": 3659.99853515625,
+            "width": 695.9999562271864,
+            "height": 40.00000015894557
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9e22dccd1",
+          "name": "Offer heading",
+          "bounds": {
+            "x": 1506,
+            "y": 3633.998779296875,
+            "width": 235.00000455363147,
+            "height": 22.000000081956387
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9de01be74",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1494,
+            "y": 3573.9990234375,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "kind": "close-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9de01be75",
+          "name": "Action label",
+          "bounds": {
+            "x": 1494,
+            "y": 3579.9990234375,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d4a1a633",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 1494,
+            "y": 3446.9997163545318,
+            "width": 719.9999809265137,
+            "height": 110.99999112718797
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ddc35500",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 1494,
+            "y": 3519.99951171875,
+            "width": 719.9999925604584,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9dd82609b",
+          "name": "Page title",
+          "bounds": {
+            "x": 1494,
+            "y": 3465.9990234375,
+            "width": 610.0000321431598,
+            "height": 52.000000953674316
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d4c6892b",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 1494,
+            "y": 3446.9990234375,
+            "width": 250.00000349148036,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d47b8760",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 1494,
+            "y": 3427.99951171875,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d3dddefb",
+          "name": "Site header",
+          "bounds": {
+            "x": 1494,
+            "y": 3374.99951171875,
+            "width": 719.9999809265137,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d463ae80",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 2023,
+            "y": 3381.999755859375,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d463ae81",
+          "name": "Nav About",
+          "bounds": {
+            "x": 2152,
+            "y": 3383.499755859375,
+            "width": 55.99999959957904,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27ea1750adcb"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d463ae82",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 2075,
+            "y": 3383.499755859375,
+            "width": 68.0000005015786,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d463ae83",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 2023,
+            "y": 3383.499755859375,
+            "width": 43.00000047683716,
+            "height": 19.999999867545284
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e95ab501f6"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9d414aec5",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1494,
+            "y": 3377.499755859375,
+            "width": 104.99999937528287,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e944e71d2f"
+            }
+          ]
+        }
+      ],
+      "sha256": "670dfc166112b898d69e139c3825e2af384ecb6f7d5a2cbfa1669aa40e1d9b40"
+    },
+    "services-mobile": {
+      "id": "10948855-1393-8049-8009-27e9e719f386",
+      "bounds": {
+        "x": 2370,
+        "y": 3360,
+        "width": 390.00000953674316,
+        "height": 746.0000038146973
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9e719f386",
+          "name": "AETHER / services / mobile",
+          "bounds": {
+            "x": 2370,
+            "y": 3360,
+            "width": 390.00000953674316,
+            "height": 746.0000038146973
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.mobile"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9fef434da",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2386,
+            "y": 3786,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9f7280c16",
+          "name": "Scope note",
+          "bounds": {
+            "x": 2386,
+            "y": 3624.0007173450736,
+            "width": 357.99999237060547,
+            "height": 148.00005685006408
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9feaf580a",
+          "name": "Natural wrapping",
+          "bounds": {
+            "x": 2398,
+            "y": 3660.999267578125,
+            "width": 333.99968614687896,
+            "height": 99.99998788038874
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9fb327ca1",
+          "name": "Offer heading",
+          "bounds": {
+            "x": 2398,
+            "y": 3635.00048828125,
+            "width": 235.00000455363124,
+            "height": 22.000000081956387
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9f70e2738",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2386,
+            "y": 3577.000244140625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "kind": "open-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "kind": "close-overlay",
+              "delay": null,
+              "destination": "10948855-1393-8049-8009-27e93d023624"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9f70e2739",
+          "name": "Action label",
+          "bounds": {
+            "x": 2386,
+            "y": 3583.000244140625,
+            "width": 178.00000629654824,
+            "height": 21.000000397364147
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9efc9601a",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 2386,
+            "y": 3443.0005644767316,
+            "width": 357.99999237060547,
+            "height": 120.00001600455653
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9f6d086c8",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 2386.000244140625,
+            "y": 3506.00048828125,
+            "width": 357.99969122739685,
+            "height": 56.99999838352187
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9f38acde6",
+          "name": "Page title",
+          "bounds": {
+            "x": 2386,
+            "y": 3462.000244140625,
+            "width": 281.0000025146942,
+            "height": 41.999999845028015
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9efe69f41",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 2386,
+            "y": 3443.000244140625,
+            "width": 250.00000349148013,
+            "height": 17.00000045554998
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9efac63cb",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 2386,
+            "y": 3426.000244140625,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ebb74c86",
+          "name": "Site header",
+          "bounds": {
+            "x": 2386,
+            "y": 3375.000244140625,
+            "width": 357.99999237060547,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ef573a38",
+          "name": "Mobile menu",
+          "bounds": {
+            "x": 2691,
+            "y": 3381.500244140625,
+            "width": 52.99999803966921,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9336837e6",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9ebd73523",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2386,
+            "y": 3377.50048828125,
+            "width": 104.99999937528264,
+            "height": 31.999998501368736
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e94a10232f"
+            }
+          ]
+        }
+      ],
+      "sha256": "7aafdb1523bb5b72cd4b1a9dc3912d19695d6c6d170236acd2de29754f401212"
+    },
+    "about-desktop": {
+      "id": "10948855-1393-8049-8009-27e9ff2f1d59",
+      "bounds": {
+        "x": 0,
+        "y": 4480,
+        "width": 1280.0000190734863,
+        "height": 788.0000114440918
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9ff2f1d59",
+          "name": "AETHER / about / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 4480,
+            "width": 1280.0000190734863,
+            "height": 788.0000114440918
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.desktop"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea140b6290",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 5167,
+            "width": 247.99999861604363,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1056e3d1",
+          "name": "Material sampler",
+          "bounds": {
+            "x": 44,
+            "y": 5086,
+            "width": 1192.0000076293945,
+            "height": 61.000001430511475
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea139e5203",
+          "name": "Soft atmospheric wash",
+          "bounds": {
+            "x": 63,
+            "y": 5111,
+            "width": 44.999998807907104,
+            "height": 17.000000178813934
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea13962149",
+          "name": "Signal path",
+          "bounds": {
+            "x": 122,
+            "y": 5101,
+            "width": 49,
+            "height": 24
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea13fd79cf",
+          "name": "Rounded material mask",
+          "bounds": {
+            "x": 195,
+            "y": 5103,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea13b6164e",
+          "name": "Rounded mask face",
+          "bounds": {
+            "x": 195,
+            "y": 5103,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea13d32469",
+          "name": "Masked ink",
+          "bounds": {
+            "x": 187,
+            "y": 5100,
+            "width": 58.99999737739563,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1018ef4b",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 44,
+            "y": 5033,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-url",
+              "delay": null,
+              "url": "https://example.com/"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1018ef4c",
+          "name": "Action label",
+          "bounds": {
+            "x": 44,
+            "y": 5039,
+            "width": 178.00000629654824,
+            "height": 21.0000003973646
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea0f78502d",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 44,
+            "y": 4717,
+            "width": 1192.0000076293945,
+            "height": 296.00000381469727
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea0790a1f3",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 44,
+            "y": 4574.999854065031,
+            "width": 1192.0000076293945,
+            "height": 122.00000459031617
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea0efa1736",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 44,
+            "y": 4659,
+            "width": 1191.9998871260063,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea0b44e3fc",
+          "name": "Page title",
+          "bounds": {
+            "x": 44,
+            "y": 4594,
+            "width": 609.9999703464641,
+            "height": 63.000001274622264
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea07a57f46",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 44,
+            "y": 4575,
+            "width": 249.9999900857606,
+            "height": 17.000000455549525
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea077aff84",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 44,
+            "y": 4552,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea039e2c0a",
+          "name": "Site header",
+          "bounds": {
+            "x": 44,
+            "y": 4495,
+            "width": 1192.0000076293945,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea07673a32",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1045,
+            "y": 4502,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea07673a33",
+          "name": "Nav About",
+          "bounds": {
+            "x": 1174,
+            "y": 4503.5,
+            "width": 55.99999959957904,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea07673a34",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 1097,
+            "y": 4503.5,
+            "width": 68.0000005015786,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9b2f26528"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea07673a35",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 1045,
+            "y": 4503.5,
+            "width": 43.00000047683716,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9502f123f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea03b94a2d",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 4497.5,
+            "width": 104.99999937528287,
+            "height": 31.99999850136919
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e9401da37c"
+            }
+          ]
+        }
+      ],
+      "sha256": "d3c589a9beebda8a85a582eb162ff41f9ebc1da08419f1e7da4cc505ef8a7daf"
+    },
+    "about-tablet": {
+      "id": "10948855-1393-8049-8009-27ea1750adcb",
+      "bounds": {
+        "x": 1470,
+        "y": 4480,
+        "width": 767.9999828338623,
+        "height": 694.0000057220459
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27ea1750adcb",
+          "name": "AETHER / about / tablet",
+          "bounds": {
+            "x": 1470,
+            "y": 4480,
+            "width": 767.9999828338623,
+            "height": 694.0000057220459
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.tablet"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea283b1ad3",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1494,
+            "y": 5068,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea271bc80b",
+          "name": "Material sampler",
+          "bounds": {
+            "x": 1494,
+            "y": 4991,
+            "width": 719.9999809265137,
+            "height": 61.000001430511475
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea27bed719",
+          "name": "Soft atmospheric wash",
+          "bounds": {
+            "x": 1513,
+            "y": 5016,
+            "width": 44.999998807907104,
+            "height": 17.000000178813934
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea27ab787b",
+          "name": "Signal path",
+          "bounds": {
+            "x": 1572,
+            "y": 5006,
+            "width": 49,
+            "height": 24
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea282da2fb",
+          "name": "Rounded material mask",
+          "bounds": {
+            "x": 1645,
+            "y": 5008,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea27ddda61",
+          "name": "Rounded mask face",
+          "bounds": {
+            "x": 1645,
+            "y": 5008,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea27f42fc3",
+          "name": "Masked ink",
+          "bounds": {
+            "x": 1637,
+            "y": 5005,
+            "width": 58.99999737739563,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea237a2397",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1494,
+            "y": 4942,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-url",
+              "delay": null,
+              "url": "https://example.com/"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea237a2398",
+          "name": "Action label",
+          "bounds": {
+            "x": 1494,
+            "y": 4948,
+            "width": 178.00000629654824,
+            "height": 21.0000003973646
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea2364fc88",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 1494,
+            "y": 4694,
+            "width": 719.9999809265137,
+            "height": 231.99999332427979
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1f09dc39",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 1494,
+            "y": 4567.000041213191,
+            "width": 719.9999809265137,
+            "height": 111.00000879344316
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea23296b88",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 1494,
+            "y": 4640.00048828125,
+            "width": 720.0000140634893,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1f986483",
+          "name": "Page title",
+          "bounds": {
+            "x": 1494,
+            "y": 4586,
+            "width": 609.999991299971,
+            "height": 52.000000953674316
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1f32ff03",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 1494,
+            "y": 4567,
+            "width": 249.9999900857606,
+            "height": 17.000000455549525
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1ee70555",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 1494,
+            "y": 4548,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea17a088f8",
+          "name": "Site header",
+          "bounds": {
+            "x": 1494,
+            "y": 4495,
+            "width": 719.9999809265137,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1b386f3f",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 2023,
+            "y": 4502,
+            "width": 190.9999966621399,
+            "height": 23.000000417232513
+          },
+          "visible": true,
+          "tokens": {},
+          "component": "10948855-1393-8049-8009-27e930d36bf3",
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1b386f40",
+          "name": "Nav About",
+          "bounds": {
+            "x": 2152,
+            "y": 4503.5,
+            "width": 55.99999959957904,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1b386f41",
+          "name": "Nav Services",
+          "bounds": {
+            "x": 2075,
+            "y": 4503.5,
+            "width": 68.0000005015786,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 610,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9c8384183"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1b386f42",
+          "name": "Nav Work",
+          "bounds": {
+            "x": 2023,
+            "y": 4503.5,
+            "width": 43.00000047683716,
+            "height": 19.99999986754483
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e95ab501f6"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea1af9db51",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1494,
+            "y": 4497.5,
+            "width": 104.99999937528287,
+            "height": 31.99999850136919
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e944e71d2f"
+            }
+          ]
+        }
+      ],
+      "sha256": "e3bcfde82659333384827421941949616bd9f9d5ecae47a02b1c501a6eacec83"
+    },
+    "about-mobile": {
+      "id": "10948855-1393-8049-8009-27ea2bf81db1",
+      "bounds": {
+        "x": 2370,
+        "y": 4480,
+        "width": 390.00000953674316,
+        "height": 746.0000038146973
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27ea2bf81db1",
+          "name": "AETHER / about / mobile",
+          "bounds": {
+            "x": 2370,
+            "y": 4480,
+            "width": 390.00000953674316,
+            "height": 746.0000038146973
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.background",
+            "rowGap": "spacing.mobile"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea401b344f",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2386,
+            "y": 5009,
+            "width": 247.99999861604374,
+            "height": 15.999999339764145
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea388dbe48",
+          "name": "Material sampler",
+          "bounds": {
+            "x": 2386,
+            "y": 4934.00048828125,
+            "width": 357.99999237060547,
+            "height": 61.000001430511475
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3c663851",
+          "name": "Soft atmospheric wash",
+          "bounds": {
+            "x": 2405,
+            "y": 4959.00048828125,
+            "width": 44.999998807907104,
+            "height": 17.000000178813934
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3c555382",
+          "name": "Signal path",
+          "bounds": {
+            "x": 2464,
+            "y": 4949.00048828125,
+            "width": 49,
+            "height": 24
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3cdc5f73",
+          "name": "Rounded material mask",
+          "bounds": {
+            "x": 2537,
+            "y": 4951.00048828125,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3c7f9467",
+          "name": "Rounded mask face",
+          "bounds": {
+            "x": 2537,
+            "y": 4951.00048828125,
+            "width": 43.99999976158142,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3c925df6",
+          "name": "Masked ink",
+          "bounds": {
+            "x": 2529,
+            "y": 4948.00048828125,
+            "width": 58.99999737739563,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3863a708",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2386,
+            "y": 4887.0009765625,
+            "width": 177.99999713897705,
+            "height": 33.000001311302185
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface",
+            "strokeColor": "surface.edge"
+          },
+          "component": "10948855-1393-8049-8009-27e92dfbd812",
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-url",
+              "delay": null,
+              "url": "https://example.com/"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3863a709",
+          "name": "Action label",
+          "bounds": {
+            "x": 2386,
+            "y": 4893.0009765625,
+            "width": 178.00000629654824,
+            "height": 21.0000003973646
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea38460455",
+          "name": "Editorial hero",
+          "bounds": {
+            "x": 2386,
+            "y": 4697.0009765625,
+            "width": 357.99999237060547,
+            "height": 175.99999904632568
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea344a70a5",
+          "name": "Editorial introduction",
+          "bounds": {
+            "x": 2386,
+            "y": 4562.999943463422,
+            "width": 357.99999237060547,
+            "height": 120.00001379467994
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea380847d5",
+          "name": "Editorial body",
+          "bounds": {
+            "x": 2386,
+            "y": 4626,
+            "width": 357.9999894520811,
+            "height": 56.999998383522325
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.muted"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3498c0c0",
+          "name": "Page title",
+          "bounds": {
+            "x": 2386,
+            "y": 4582,
+            "width": 280.9999950334336,
+            "height": 41.99999984502756
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3462deef",
+          "name": "Editorial index",
+          "bounds": {
+            "x": 2386,
+            "y": 4563,
+            "width": 249.9999900857606,
+            "height": 17.000000455549525
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea34340ef1",
+          "name": "Layered gradient rule",
+          "bounds": {
+            "x": 2386,
+            "y": 4546,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea2c519015",
+          "name": "Site header",
+          "bounds": {
+            "x": 2386,
+            "y": 4495,
+            "width": 357.99999237060547,
+            "height": 37.00000047683716
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea3024a7bb",
+          "name": "Mobile menu",
+          "bounds": {
+            "x": 2691,
+            "y": 4501.5,
+            "width": 52.99999803966921,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e9336837e6",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27ea2fe17cc7",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2386,
+            "y": 4497.5,
+            "width": 104.99999937528264,
+            "height": 31.99999850136919
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": true
+              },
+              "destination": "10948855-1393-8049-8009-27e94a10232f"
+            }
+          ]
+        }
+      ],
+      "sha256": "6e27769c7caed7b19f6238cc5bf168842e28acd4f2a58ae2d0f166fd89b5bf14"
+    },
+    "menu": {
+      "id": "10948855-1393-8049-8009-27e9336837e6",
+      "bounds": {
+        "x": 3650,
+        "y": 720,
+        "width": 292.00000762939453,
+        "height": 210.00000089406967
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e9336837e6",
+          "name": "AETHER / menu",
+          "bounds": {
+            "x": 3650,
+            "y": 720,
+            "width": 292.00000762939453,
+            "height": 210.00000089406967
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93853b70d",
+          "name": "Panel close",
+          "bounds": {
+            "x": 3666,
+            "y": 895,
+            "width": 189.99999157587717,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "close-overlay",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e9381ba0d0",
+          "name": "About",
+          "bounds": {
+            "x": 3666,
+            "y": 864,
+            "width": 236.00000899178667,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27ea2bf81db1"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e937bccfcb",
+          "name": "Services",
+          "bounds": {
+            "x": 3666,
+            "y": 833,
+            "width": 235.9999937007301,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e9e719f386"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93768b626",
+          "name": "Work",
+          "bounds": {
+            "x": 3666,
+            "y": 802,
+            "width": 235.99999237060547,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e96a8da536"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e933dafedd",
+          "name": "Home",
+          "bounds": {
+            "x": 3666,
+            "y": 771,
+            "width": 236.00000899178667,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "navigate-to",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              },
+              "destination": "10948855-1393-8049-8009-27e94a10232f"
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93398b9e3",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3666,
+            "y": 731,
+            "width": 260.00000240585996,
+            "height": 34.000000031789114
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "9a4def6cad1872248209933ed78a5fb047bf3ef85303504c4bfe2adba62ff73e"
+    },
+    "preview": {
+      "id": "10948855-1393-8049-8009-27e938af12ee",
+      "bounds": {
+        "x": 3990,
+        "y": 719.9999580383301,
+        "width": 292.00000762939453,
+        "height": 266.99999732204833
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e938af12ee",
+          "name": "AETHER / preview",
+          "bounds": {
+            "x": 3990,
+            "y": 719.9999580383301,
+            "width": 292.00000762939453,
+            "height": 266.99999732204833
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93b23a5b7",
+          "name": "Panel close",
+          "bounds": {
+            "x": 4006,
+            "y": 952,
+            "width": 190.00000816815827,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "close-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "out",
+                "direction": "up",
+                "duration": 620,
+                "easing": "ease-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93ad694a1",
+          "name": "Project information",
+          "bounds": {
+            "x": 4006,
+            "y": 921,
+            "width": 236.0000015894566,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "open-overlay",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 650,
+                "easing": "ease-out",
+                "offsetEffect": false
+              },
+              "destination": "10948855-1393-8049-8009-27e93b5b0c89",
+              "position": "center",
+              "dim": true,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93abde614",
+          "name": "Project detail photograph",
+          "bounds": {
+            "x": 4006,
+            "y": 771,
+            "width": 259.99999046325684,
+            "height": 144.0000057220459
+          },
+          "visible": true,
+          "tokens": {},
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93a8a54ab",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 4006,
+            "y": 731,
+            "width": 259.9999915717799,
+            "height": 34.000000031789114
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "50d61b4e060260c45269ec8b8642cb832c5e7f7212284532df5aa255545f4bfb"
+    },
+    "information": {
+      "id": "10948855-1393-8049-8009-27e93b5b0c89",
+      "bounds": {
+        "x": 4330,
+        "y": 720.0000190734863,
+        "width": 292.00000762939453,
+        "height": 147.99999681540885
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e93b5b0c89",
+          "name": "AETHER / information",
+          "bounds": {
+            "x": 4330,
+            "y": 720.0000190734863,
+            "width": 292.00000762939453,
+            "height": 147.99999681540885
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93ca937cc",
+          "name": "Panel close",
+          "bounds": {
+            "x": 4346,
+            "y": 833,
+            "width": 190.0000052652531,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "close-overlay",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 680,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93c690781",
+          "name": "A reference archive for a practice.",
+          "bounds": {
+            "x": 4346,
+            "y": 802,
+            "width": 235.99999847219624,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93c2aa564",
+          "name": "Commissioned for Fieldwork.",
+          "bounds": {
+            "x": 4346,
+            "y": 771,
+            "width": 235.9999907295096,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93bc51f81",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 4346,
+            "y": 731,
+            "width": 259.9999920534856,
+            "height": 34.000000031789114
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "75cc8699f66f8a0d58c2bd0e700b6dd89f1ca1a8226638c4c3bac58abaa81370"
+    },
+    "service": {
+      "id": "10948855-1393-8049-8009-27e93d023624",
+      "bounds": {
+        "x": 4670,
+        "y": 720.0000190734863,
+        "width": 292.00000762939453,
+        "height": 147.99999681540885
+      },
+      "layers": [
+        {
+          "id": "10948855-1393-8049-8009-27e93d023624",
+          "name": "AETHER / service",
+          "bounds": {
+            "x": 4670,
+            "y": 720.0000190734863,
+            "width": 292.00000762939453,
+            "height": 147.99999681540885
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.surface"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93f906cef",
+          "name": "Panel close",
+          "bounds": {
+            "x": 4686,
+            "y": 833,
+            "width": 189.99999952504004,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": [
+            {
+              "trigger": "click",
+              "kind": "close-overlay",
+              "delay": null
+            }
+          ]
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93e598894",
+          "name": "One team, from start to finish.",
+          "bounds": {
+            "x": 4686,
+            "y": 802,
+            "width": 236.00001169970983,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93e23ea75",
+          "name": "Research, identity, delivery.",
+          "bounds": {
+            "x": 4686,
+            "y": 771,
+            "width": 235.99999089563244,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.accent"
+          },
+          "actions": []
+        },
+        {
+          "id": "10948855-1393-8049-8009-27e93de901ea",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 4686,
+            "y": 731,
+            "width": 259.9999943077564,
+            "height": 34.000000031789114
+          },
+          "visible": true,
+          "tokens": {
+            "fill": "surface.ink"
+          },
+          "actions": []
+        }
+      ],
+      "sha256": "91bfc02196c7faa3b7c9527768d58cf8483b35d383d50b0b478baffe6e9c07e6"
+    }
+  }
+}

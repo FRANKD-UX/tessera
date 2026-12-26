@@ -1,0 +1,2393 @@
+[
+  {
+    "key": "home-dissolve",
+    "source": "10948855-1393-8049-8009-27e943863ee2",
+    "settledFile": "native-home-dissolve-settled.png",
+    "sha256": "40188f9c8ebcef23665fc122e2ea7b3777ee80fdc478b81ebcb3bd34c31ad553",
+    "positions": [],
+    "timing": [
+      {
+        "duration": 453.3333333333333,
+        "delay": 226.66666666666666,
+        "easing": "ease-in-out",
+        "endTime": 679.9999999999999,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 12414.200000000186,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 679.9999999999999
+          }
+        ]
+      },
+      {
+        "duration": 680,
+        "delay": 0,
+        "easing": "ease-in-out",
+        "endTime": 680,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 2,
+        "created": 12414.400000000373,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 680
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 453.3333333333333,
+        "delay": 226.66666666666666,
+        "easing": "ease-in-out",
+        "endTime": 679.9999999999999,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 12047.200000000186,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 679.9999999999999
+          }
+        ]
+      },
+      {
+        "duration": 680,
+        "delay": 0,
+        "easing": "ease-in-out",
+        "endTime": 680,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 2,
+        "created": 12047.600000000559,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 680
+          }
+        ]
+      },
+      {
+        "duration": 453.3333333333333,
+        "delay": 226.66666666666666,
+        "easing": "ease-in-out",
+        "endTime": 679.9999999999999,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 12414.200000000186,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 679.9999999999999
+          }
+        ]
+      },
+      {
+        "duration": 680,
+        "delay": 0,
+        "easing": "ease-in-out",
+        "endTime": 680,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 0.5
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "1",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 2,
+        "created": 12414.400000000373,
+        "start": 12558.400000000001,
+        "done": 13555.5,
+        "raf": [
+          {
+            "now": 12558.4,
+            "clock": 0
+          },
+          {
+            "now": 13541.7,
+            "clock": 680
+          }
+        ]
+      }
+    ],
+    "frames": {
+      "timing": [
+        {
+          "duration": 453.3333333333333,
+          "delay": 226.66666666666666,
+          "easing": "ease-in-out",
+          "endTime": 679.9999999999999,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 12082.300000000745,
+          "raf": []
+        },
+        {
+          "duration": 680,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "endTime": 680,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 12082.400000000373,
+          "raf": []
+        }
+      ],
+      "samples": [
+        {
+          "fraction": 0,
+          "file": "native-home-dissolve-000.png",
+          "players": [
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": -80,
+              "y": -265,
+              "opacity": 0,
+              "progress": null,
+              "visible": false
+            },
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": 0,
+              "y": 0,
+              "opacity": 0,
+              "progress": 0,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "file": "native-home-dissolve-025.png",
+          "players": [
+            {
+              "time": 170,
+              "sampledClock": 170,
+              "x": -80,
+              "y": -265,
+              "opacity": 0,
+              "progress": null,
+              "visible": false
+            },
+            {
+              "time": 170,
+              "sampledClock": 170,
+              "x": 0,
+              "y": 0,
+              "opacity": 0.258324,
+              "progress": 0.129161931047288,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "file": "native-home-dissolve-050.png",
+          "players": [
+            {
+              "time": 340,
+              "sampledClock": 340,
+              "x": -80,
+              "y": -265,
+              "opacity": 0,
+              "progress": 0.1291619310472881,
+              "visible": false
+            },
+            {
+              "time": 340,
+              "sampledClock": 340,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.5,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.75,
+          "file": "native-home-dissolve-075.png",
+          "players": [
+            {
+              "time": 510,
+              "sampledClock": 510,
+              "x": -80,
+              "y": -265,
+              "opacity": 0,
+              "progress": 0.7072293264937519,
+              "visible": false
+            },
+            {
+              "time": 510,
+              "sampledClock": 510,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.8708380689527122,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 1,
+          "file": "native-home-dissolve-100.png",
+          "players": [
+            {
+              "time": 679.9,
+              "sampledClock": 679.9,
+              "x": -80,
+              "y": -265,
+              "opacity": 0,
+              "progress": 0.9999999080423325,
+              "visible": false
+            },
+            {
+              "time": 679.9,
+              "sampledClock": 679.9,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.999999959131277,
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "observedTracks": [
+        {
+          "duration": 453.3333333333333,
+          "delay": 226.66666666666666,
+          "easing": "ease-in-out",
+          "endTime": 679.9999999999999,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 11945.700000000186,
+          "raf": []
+        },
+        {
+          "duration": 680,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "endTime": 680,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 11946.200000000186,
+          "raf": []
+        },
+        {
+          "duration": 453.3333333333333,
+          "delay": 226.66666666666666,
+          "easing": "ease-in-out",
+          "endTime": 679.9999999999999,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 12082.300000000745,
+          "raf": []
+        },
+        {
+          "duration": 680,
+          "delay": 0,
+          "easing": "ease-in-out",
+          "endTime": 680,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "0",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 0.5
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "opacity": "1",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 80,
+            "y": 265,
+            "width": 1280,
+            "height": 788
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 12082.400000000373,
+          "raf": []
+        }
+      ]
+    }
+  },
+  {
+    "key": "work-push",
+    "source": "10948855-1393-8049-8009-27e9627707f0",
+    "settledFile": "native-work-push-settled.png",
+    "sha256": "44c73a1286289b86c967baf8dfe3c451c2ea9d27c23a21ccae7fd8fda03a1f24",
+    "positions": [],
+    "timing": [],
+    "observed": [
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "-768px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 336,
+          "y": 312,
+          "width": 768,
+          "height": 694
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 12306.599999999627,
+        "start": 18941.434,
+        "done": 24767.800000000745,
+        "raf": [
+          {
+            "now": 18941.434,
+            "clock": 0
+          },
+          {
+            "now": 24757.8,
+            "clock": 620
+          }
+        ]
+      },
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "768px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 336,
+          "y": 312,
+          "width": 768,
+          "height": 694
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 2,
+        "created": 12307.099999999627,
+        "start": 18941.434,
+        "done": 24767.800000000745,
+        "raf": [
+          {
+            "now": 18941.434,
+            "clock": 0
+          },
+          {
+            "now": 24757.8,
+            "clock": 620
+          }
+        ]
+      },
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "-768px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 1104,
+          "y": 312,
+          "width": 768,
+          "height": 694
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 12502.199999999255,
+        "start": 18941.434,
+        "done": 24767.800000000745,
+        "raf": [
+          {
+            "now": 18941.434,
+            "clock": 0
+          },
+          {
+            "now": 24757.8,
+            "clock": 620
+          }
+        ]
+      },
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "768px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 336,
+          "y": 312,
+          "width": 768,
+          "height": 694
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 2,
+        "created": 12502.400000000373,
+        "start": 18941.434,
+        "done": 24767.800000000745,
+        "raf": [
+          {
+            "now": 18941.434,
+            "clock": 0
+          },
+          {
+            "now": 24757.8,
+            "clock": 620
+          }
+        ]
+      }
+    ],
+    "timingIssue": "page.waitForFunction: Timeout 7000ms exceeded.",
+    "frames": {
+      "timing": [
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "-768px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 1104,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 12063.299999998882,
+          "raf": []
+        },
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "768px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 336,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 12063.5,
+          "raf": []
+        }
+      ],
+      "samples": [
+        {
+          "fraction": 0,
+          "file": "native-work-push-000.png",
+          "players": [
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0,
+              "visible": true
+            },
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "file": "native-work-push-025.png",
+          "players": [
+            {
+              "time": 155,
+              "sampledClock": 155,
+              "x": -290.421875,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.378138130825794,
+              "visible": true
+            },
+            {
+              "time": 155,
+              "sampledClock": 155,
+              "x": -290.40625,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.378138130825794,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "file": "native-work-push-050.png",
+          "players": [
+            {
+              "time": 310,
+              "sampledClock": 310,
+              "x": -525.8125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.6846432657346383,
+              "visible": true
+            },
+            {
+              "time": 310,
+              "sampledClock": 310,
+              "x": -525.796875,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.6846432657346383,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.75,
+          "file": "native-work-push-075.png",
+          "players": [
+            {
+              "time": 465,
+              "sampledClock": 465,
+              "x": -696.234375,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9065353489688935,
+              "visible": true
+            },
+            {
+              "time": 465,
+              "sampledClock": 465,
+              "x": -696.21875,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9065353489688935,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 1,
+          "file": "native-work-push-100.png",
+          "players": [
+            {
+              "time": 619.9,
+              "sampledClock": 619.9,
+              "x": -768,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9999999508506907,
+              "visible": true
+            },
+            {
+              "time": 619.9,
+              "sampledClock": 619.9,
+              "x": -767.984375,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9999999508506907,
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "observedTracks": [
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "-768px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 336,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 11767.599999999627,
+          "raf": []
+        },
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "768px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 336,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 11770.099999999627,
+          "raf": []
+        },
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "-768px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 1104,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 1,
+          "created": 12063.299999998882,
+          "raf": []
+        },
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "0px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "right": "768px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 336,
+            "y": 312,
+            "width": 768,
+            "height": 694
+          },
+          "className": "main_ui_viewer__viewport-container",
+          "element": 2,
+          "created": 12063.5,
+          "raf": []
+        }
+      ]
+    }
+  },
+  {
+    "key": "menu-slide",
+    "source": "10948855-1393-8049-8009-27e94da94f03",
+    "settledFile": "native-menu-slide-settled.png",
+    "sha256": "961ccb16aa962ea75ac2ea2d64c5cee9e15643d66f26fae2efa67ed1863cb0f6",
+    "positions": [
+      {
+        "id": "10948855-1393-8049-8009-27e9336837e6",
+        "x": 0,
+        "y": 0,
+        "width": 292,
+        "height": 210
+      }
+    ],
+    "timing": [
+      {
+        "duration": 600,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 600,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "-292px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 525,
+          "y": 286,
+          "width": 292,
+          "height": 210
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e9336837e6",
+        "element": 1,
+        "created": 24291.300000000745,
+        "start": 24656.754,
+        "done": 25357.5,
+        "raf": [
+          {
+            "now": 24656.754,
+            "clock": 0
+          },
+          {
+            "now": 24656.8,
+            "clock": 0.046000000001100716
+          },
+          {
+            "now": 24673.4,
+            "clock": 16.646000000001493
+          },
+          {
+            "now": 25140.1,
+            "clock": 483.3460000000009
+          },
+          {
+            "now": 25340.1,
+            "clock": 600
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 600,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 600,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "-292px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 525,
+          "y": 286,
+          "width": 292,
+          "height": 210
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e9336837e6",
+        "element": 1,
+        "created": 24291.300000000745,
+        "start": 24656.754,
+        "done": 25357.5,
+        "raf": [
+          {
+            "now": 24656.754,
+            "clock": 0
+          },
+          {
+            "now": 24656.8,
+            "clock": 0.046000000001100716
+          },
+          {
+            "now": 24673.4,
+            "clock": 16.646000000001493
+          },
+          {
+            "now": 25140.1,
+            "clock": 483.3460000000009
+          },
+          {
+            "now": 25340.1,
+            "clock": 600
+          }
+        ]
+      }
+    ],
+    "frames": {
+      "timing": [
+        {
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 600,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "-292px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "0px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 525,
+            "y": 286,
+            "width": 292,
+            "height": 210
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e9336837e6",
+          "element": 1,
+          "created": 19877.5,
+          "raf": []
+        }
+      ],
+      "samples": [
+        {
+          "fraction": 0,
+          "file": "native-menu-slide-000.png",
+          "players": [
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": -292,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "file": "native-menu-slide-025.png",
+          "players": [
+            {
+              "time": 150,
+              "sampledClock": 150,
+              "x": -181.578125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.378138130825794,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "file": "native-menu-slide-050.png",
+          "players": [
+            {
+              "time": 300,
+              "sampledClock": 300,
+              "x": -92.078125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.6846432657346383,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.75,
+          "file": "native-menu-slide-075.png",
+          "players": [
+            {
+              "time": 450,
+              "sampledClock": 450,
+              "x": -27.28125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9065353489688935,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 1,
+          "file": "native-menu-slide-100.png",
+          "players": [
+            {
+              "time": 599.9,
+              "sampledClock": 599.9,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9999999475197793,
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "observedTracks": [
+        {
+          "duration": 600,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 600,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "-292px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "0px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 525,
+            "y": 286,
+            "width": 292,
+            "height": 210
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e9336837e6",
+          "element": 1,
+          "created": 19877.5,
+          "raf": []
+        }
+      ]
+    }
+  },
+  {
+    "key": "preview-open",
+    "source": "10948855-1393-8049-8009-27e99cc632af",
+    "settledFile": "native-preview-open-settled.png",
+    "sha256": "8e880d786b41141baac685d4975e7599b50bd13ac646be198e9fb794a9fd33e3",
+    "positions": [
+      {
+        "id": "10948855-1393-8049-8009-27e938af12ee",
+        "x": 237.984375,
+        "y": 213.5,
+        "width": 292,
+        "height": 267
+      }
+    ],
+    "timing": [
+      {
+        "duration": 520,
+        "delay": 0,
+        "easing": "ease-in",
+        "endTime": 520,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "100",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 573.984375,
+          "y": 525.5,
+          "width": 292,
+          "height": 267
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+        "element": 1,
+        "created": 22102.5,
+        "start": 22316.28599999931,
+        "done": 22940.400000000373,
+        "raf": [
+          {
+            "now": 22299.636,
+            "clock": 0
+          },
+          {
+            "now": 22299.636,
+            "clock": 0
+          },
+          {
+            "now": 22333,
+            "clock": 16.714000000689566
+          },
+          {
+            "now": 22649.6,
+            "clock": 333.31400000069067
+          },
+          {
+            "now": 22749.6,
+            "clock": 433.3140000006921
+          },
+          {
+            "now": 22833,
+            "clock": 516.7140000006896
+          },
+          {
+            "now": 22932.9,
+            "clock": 520
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 520,
+        "delay": 0,
+        "easing": "ease-in",
+        "endTime": 520,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "0",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "opacity": "100",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 573.984375,
+          "y": 525.5,
+          "width": 292,
+          "height": 267
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+        "element": 1,
+        "created": 22102.5,
+        "start": 22316.28599999931,
+        "done": 22940.400000000373,
+        "raf": [
+          {
+            "now": 22299.636,
+            "clock": 0
+          },
+          {
+            "now": 22299.636,
+            "clock": 0
+          },
+          {
+            "now": 22333,
+            "clock": 16.714000000689566
+          },
+          {
+            "now": 22649.6,
+            "clock": 333.31400000069067
+          },
+          {
+            "now": 22749.6,
+            "clock": 433.3140000006921
+          },
+          {
+            "now": 22833,
+            "clock": 516.7140000006896
+          },
+          {
+            "now": 22932.9,
+            "clock": 520
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "nested-slide",
+    "source": "10948855-1393-8049-8009-27e93ad694a1",
+    "settledFile": "native-nested-slide-settled.png",
+    "sha256": "cd53a1481e5b71c64be62250b339ce1249a56c68b18c64ba9ed2b3c216d9c945",
+    "positions": [
+      {
+        "id": "10948855-1393-8049-8009-27e938af12ee",
+        "x": 494,
+        "y": 260.5,
+        "width": 292,
+        "height": 267
+      },
+      {
+        "id": "10948855-1393-8049-8009-27e93b5b0c89",
+        "x": 494,
+        "y": 320,
+        "width": 292,
+        "height": 148
+      }
+    ],
+    "timing": [
+      {
+        "duration": 650,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 650,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "1280px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "494px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 574,
+          "y": 585,
+          "width": 292,
+          "height": 148
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e93b5b0c89",
+        "element": 1,
+        "created": 15476.699999999255,
+        "start": 15535.983999999999,
+        "done": 16797.599999999627,
+        "raf": [
+          {
+            "now": 15535.984,
+            "clock": 0
+          },
+          {
+            "now": 15536,
+            "clock": 0.01600000000046009
+          },
+          {
+            "now": 15552.7,
+            "clock": 16.71600000000062
+          },
+          {
+            "now": 16769.3,
+            "clock": 650
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 650,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 650,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "1280px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "left": "494px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 574,
+          "y": 585,
+          "width": 292,
+          "height": 148
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e93b5b0c89",
+        "element": 1,
+        "created": 15476.699999999255,
+        "start": 15535.983999999999,
+        "done": 16797.599999999627,
+        "raf": [
+          {
+            "now": 15535.984,
+            "clock": 0
+          },
+          {
+            "now": 15536,
+            "clock": 0.01600000000046009
+          },
+          {
+            "now": 15552.7,
+            "clock": 16.71600000000062
+          },
+          {
+            "now": 16769.3,
+            "clock": 650
+          }
+        ]
+      }
+    ],
+    "frames": {
+      "timing": [
+        {
+          "duration": 650,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 650,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "1280px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "494px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 574,
+            "y": 585,
+            "width": 292,
+            "height": 148
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e93b5b0c89",
+          "element": 1,
+          "created": 16126.099999999627,
+          "raf": []
+        }
+      ],
+      "samples": [
+        {
+          "fraction": 0,
+          "file": "native-nested-slide-000.png",
+          "players": [
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": 786,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "file": "native-nested-slide-025.png",
+          "players": [
+            {
+              "time": 162.5,
+              "sampledClock": 162.5,
+              "x": 488.78125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.378138130825794,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "file": "native-nested-slide-050.png",
+          "players": [
+            {
+              "time": 325,
+              "sampledClock": 325,
+              "x": 247.859375,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.6846432657346383,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.75,
+          "file": "native-nested-slide-075.png",
+          "players": [
+            {
+              "time": 487.5,
+              "sampledClock": 487.5,
+              "x": 73.453125,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9065353489688935,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 1,
+          "file": "native-nested-slide-100.png",
+          "players": [
+            {
+              "time": 649.9,
+              "sampledClock": 649.9,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0.9999999552824761,
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "observedTracks": [
+        {
+          "duration": 650,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 650,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "1280px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "left": "494px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 574,
+            "y": 585,
+            "width": 292,
+            "height": 148
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e93b5b0c89",
+          "element": 1,
+          "created": 16126.099999999627,
+          "raf": []
+        }
+      ]
+    }
+  },
+  {
+    "key": "preview-close",
+    "source": "10948855-1393-8049-8009-27e93b23a5b7",
+    "settledFile": "native-preview-close-settled.png",
+    "sha256": "44c73a1286289b86c967baf8dfe3c451c2ea9d27c23a21ccae7fd8fda03a1f24",
+    "positions": [],
+    "timing": [
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "top": "213.5px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "top": "-267px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 573.984375,
+          "y": 525.5,
+          "width": 292,
+          "height": 267
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+        "element": 1,
+        "created": 12720.900000000373,
+        "start": 12731.5,
+        "done": 13527.400000000373,
+        "raf": [
+          {
+            "now": 12731.5,
+            "clock": 0
+          },
+          {
+            "now": 12814.9,
+            "clock": 83.39999999999925
+          },
+          {
+            "now": 12881.6,
+            "clock": 150.10000000000014
+          },
+          {
+            "now": 12898.2,
+            "clock": 166.69999999999874
+          },
+          {
+            "now": 12964.9,
+            "clock": 233.3999999999996
+          },
+          {
+            "now": 13048.2,
+            "clock": 316.6999999999991
+          },
+          {
+            "now": 13114.9,
+            "clock": 383.4
+          },
+          {
+            "now": 13164.9,
+            "clock": 433.3999999999989
+          },
+          {
+            "now": 13214.9,
+            "clock": 483.39999999999964
+          },
+          {
+            "now": 13264.9,
+            "clock": 533.4000000000003
+          },
+          {
+            "now": 13348.2,
+            "clock": 616.6999999999998
+          },
+          {
+            "now": 13514.9,
+            "clock": 620
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 620,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 620,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "top": "213.5px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "top": "-267px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 573.984375,
+          "y": 525.5,
+          "width": 292,
+          "height": 267
+        },
+        "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+        "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+        "element": 1,
+        "created": 12720.900000000373,
+        "start": 12731.5,
+        "done": 13527.400000000373,
+        "raf": [
+          {
+            "now": 12731.5,
+            "clock": 0
+          },
+          {
+            "now": 12814.9,
+            "clock": 83.39999999999925
+          },
+          {
+            "now": 12881.6,
+            "clock": 150.10000000000014
+          },
+          {
+            "now": 12898.2,
+            "clock": 166.69999999999874
+          },
+          {
+            "now": 12964.9,
+            "clock": 233.3999999999996
+          },
+          {
+            "now": 13048.2,
+            "clock": 316.6999999999991
+          },
+          {
+            "now": 13114.9,
+            "clock": 383.4
+          },
+          {
+            "now": 13164.9,
+            "clock": 433.3999999999989
+          },
+          {
+            "now": 13214.9,
+            "clock": 483.39999999999964
+          },
+          {
+            "now": 13264.9,
+            "clock": 533.4000000000003
+          },
+          {
+            "now": 13348.2,
+            "clock": 616.6999999999998
+          },
+          {
+            "now": 13514.9,
+            "clock": 620
+          }
+        ]
+      }
+    ],
+    "frames": {
+      "timing": [
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "top": "213.5px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "top": "-267px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 573.984375,
+            "y": 525.5,
+            "width": 292,
+            "height": 267
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+          "element": 1,
+          "created": 13012.299999998882,
+          "raf": []
+        }
+      ],
+      "samples": [
+        {
+          "fraction": 0,
+          "file": "native-preview-close-000.png",
+          "players": [
+            {
+              "time": 0,
+              "sampledClock": 0,
+              "x": 0,
+              "y": 0,
+              "opacity": 1,
+              "progress": 0,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.25,
+          "file": "native-preview-close-025.png",
+          "players": [
+            {
+              "time": 155,
+              "sampledClock": 155,
+              "x": 0,
+              "y": -181.703125,
+              "opacity": 1,
+              "progress": 0.378138130825794,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.5,
+          "file": "native-preview-close-050.png",
+          "players": [
+            {
+              "time": 310,
+              "sampledClock": 310,
+              "x": 0,
+              "y": -328.96875,
+              "opacity": 1,
+              "progress": 0.6846432657346383,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 0.75,
+          "file": "native-preview-close-075.png",
+          "players": [
+            {
+              "time": 465,
+              "sampledClock": 465,
+              "x": 0,
+              "y": -435.578125,
+              "opacity": 1,
+              "progress": 0.9065353489688935,
+              "visible": true
+            }
+          ]
+        },
+        {
+          "fraction": 1,
+          "file": "native-preview-close-100.png",
+          "players": [
+            {
+              "time": 619.9,
+              "sampledClock": 619.9,
+              "x": 0,
+              "y": -480.484375,
+              "opacity": 1,
+              "progress": 0.9999999508506907,
+              "visible": true
+            }
+          ]
+        }
+      ],
+      "observedTracks": [
+        {
+          "duration": 620,
+          "delay": 0,
+          "easing": "ease-out",
+          "endTime": 620,
+          "keyframes": [
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "top": "213.5px",
+              "computedOffset": 0
+            },
+            {
+              "offset": null,
+              "easing": "linear",
+              "composite": "auto",
+              "top": "-267px",
+              "computedOffset": 1
+            }
+          ],
+          "baseline": {
+            "x": 573.984375,
+            "y": 525.5,
+            "width": 292,
+            "height": 267
+          },
+          "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+          "name": "overlay-10948855-1393-8049-8009-27e938af12ee",
+          "element": 1,
+          "created": 13012.299999998882,
+          "raf": []
+        }
+      ]
+    }
+  },
+  {
+    "key": "case-services",
+    "source": "10948855-1393-8049-8009-27e9906b22fc",
+    "settledFile": "native-case-services-settled.png",
+    "sha256": "1afda4c879f174bf9f9986baaf64bbc26b78a8880797c0b26e1391e4636523d1",
+    "positions": [],
+    "timing": [
+      {
+        "duration": 610,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 610,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "-1280px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 1360,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 18187,
+        "start": 18530.4,
+        "done": 19588.199999999255,
+        "raf": [
+          {
+            "now": 18530.4,
+            "clock": 0
+          },
+          {
+            "now": 18613.7,
+            "clock": 83.30000000000126
+          },
+          {
+            "now": 18630.4,
+            "clock": 100.00000000000142
+          },
+          {
+            "now": 19580.3,
+            "clock": 610
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "duration": 610,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 610,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "-1280px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 80,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 18036.5,
+        "start": 18530.4,
+        "done": 19588.199999999255,
+        "raf": [
+          {
+            "now": 18530.4,
+            "clock": 0
+          },
+          {
+            "now": 18613.7,
+            "clock": 83.30000000000126
+          },
+          {
+            "now": 18630.4,
+            "clock": 100.00000000000142
+          },
+          {
+            "now": 19580.3,
+            "clock": 610
+          }
+        ]
+      },
+      {
+        "duration": 610,
+        "delay": 0,
+        "easing": "ease-out",
+        "endTime": 610,
+        "keyframes": [
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "-1280px",
+            "computedOffset": 0
+          },
+          {
+            "offset": null,
+            "easing": "linear",
+            "composite": "auto",
+            "right": "0px",
+            "computedOffset": 1
+          }
+        ],
+        "baseline": {
+          "x": 1360,
+          "y": 265,
+          "width": 1280,
+          "height": 788
+        },
+        "className": "main_ui_viewer__viewport-container",
+        "element": 1,
+        "created": 18187,
+        "start": 18530.4,
+        "done": 19588.199999999255,
+        "raf": [
+          {
+            "now": 18530.4,
+            "clock": 0
+          },
+          {
+            "now": 18613.7,
+            "clock": 83.30000000000126
+          },
+          {
+            "now": 18630.4,
+            "clock": 100.00000000000142
+          },
+          {
+            "now": 19580.3,
+            "clock": 610
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "service-popover",
+    "source": "10948855-1393-8049-8009-27e9bd305084",
+    "settledFile": "native-service-popover-settled.png",
+    "sha256": "2b37194fb392692a2575131cbf7ab9c7bf36a202ff6c49fa3c61317e9b618dc6",
+    "positions": [
+      {
+        "id": "10948855-1393-8049-8009-27e93d023624",
+        "x": 0,
+        "y": 0,
+        "width": 292,
+        "height": 148
+      }
+    ],
+    "timing": [],
+    "observed": []
+  }
+]
