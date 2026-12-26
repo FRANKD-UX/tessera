@@ -1,0 +1,39 @@
+v22.23.4
+10.9.9
+Google Chrome 159.0.8154.112
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 /home/frankd/RiderProjects/tessera
+
+
+ Test Files  8 passed (8)
+      Tests  44 passed (44)
+   Start at  09:12:31
+   Duration  3.11s (import 48%, transform 27%, tests 22%, worker 2%)
+
+    Isolate  8 workers spawned · ~387ms startup each (spawn + environment, per file)
+             at least ~644ms faster with isolate: false — reuses workers across files instead of one per file
+
+npm notice This endpoint is being retired. Use the bulk advisory endpoint instead. See the following docs for more info: https://api-docs.npmjs.com/#tag/Audit
+npm warn audit 400 Bad Request - POST https://registry.npmjs.org/-/npm/v1/security/audits/quick - Bad Request
+{
+  statusCode: 400,
+  error: 'Bad Request',
+  message: 'Invalid package tree, run  npm install  to rebuild your package-lock.json'
+}
+npm error audit endpoint returned an error
+npm error A complete log of this run can be found in: /home/frankd/.npm/_logs/2026-12-26T07_12_35_031Z-debug-0.log
+
+Lockfile-only retry: npm audit --package-lock-only --audit-level=high (lock unchanged).
+found 0 vulnerabilities

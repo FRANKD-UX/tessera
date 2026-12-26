@@ -1,0 +1,57 @@
+{
+  "changedFile": "src/components/layers.tsx",
+  "increase": 38,
+  "before": [
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4",
+      "x": 248,
+      "y": 359,
+      "width": 880,
+      "height": 89,
+      "text": "Update sprint milestones ACTIVE Confirm delivery dates with design and engineering. Share the revised milestone list with the team."
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f",
+      "x": 248,
+      "y": 462,
+      "width": 880,
+      "height": 89,
+      "text": "Review stakeholder feedback REVIEW Read the consolidated launch notes for the workspace redesign. Capture actionable feedback from product, engineering and customer success, then notify the team leads about the decisions that need review."
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68",
+      "x": 248,
+      "y": 565,
+      "width": 880,
+      "height": 89,
+      "text": "Publish delivery summary ACTIVE Summarize the settled milestones. Include outstanding decisions in the weekly brief."
+    }
+  ],
+  "after": [
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4",
+      "x": 248,
+      "y": 358.96875,
+      "width": 880,
+      "height": 127,
+      "text": "Update sprint milestones ACTIVE Confirm delivery dates with design and engineering. Share the revised milestone list with the team. Coordinate with design, engineering, security, project management, release planning and customer operations before confirming final assignments. Capture dependencies across workstreams, update the follow-up checklist, report open risks, document approvers and send a revised plan for every milestone still in progress."
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f",
+      "x": 248,
+      "y": 499.96875,
+      "width": 880,
+      "height": 89,
+      "text": "Review stakeholder feedback REVIEW Read the consolidated launch notes for the workspace redesign. Capture actionable feedback from product, engineering and customer success, then notify the team leads about the decisions that need review."
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68",
+      "x": 248,
+      "y": 602.96875,
+      "width": 880,
+      "height": 89,
+      "text": "Publish delivery summary ACTIVE Summarize the settled milestones. Include outstanding decisions in the weekly brief."
+    }
+  ],
+  "zipSha256": "af55bb01a915de0d4454d96ea2432166ad5ad4c5a31a3ab806b0bc7c618af6d3"
+}

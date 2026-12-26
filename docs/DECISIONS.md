@@ -94,7 +94,7 @@ See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) an
 
 See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-AND-VARIANTS.md) and [acceptance record](handoffs/M3.5-ACCEPTANCE.md).
 
-## M3.6 integration decisions — pending stakeholder acceptance
+## M3.6 integration decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -102,4 +102,14 @@ See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-A
 | **M3.6-02 — Scoped override values and repeated projections** | Per-layer custom properties reset so absent override props cannot inherit another instance's style. Under an already-proven definition ID, missing child counterparts permit reuse only when the ordered normalized resolved projection is identical and known references do not disagree. No inferred override history or uncertain prop remapping. |
 | **M3.6-03 — Scope of regression work** | Rerun FORMA as the affected accepted path, reuse fixed direct-layer controls, and exercise all combined features and both themes in a new VERTEX export. Preserve original downloads and audit a checksum-matched generated tree. |
 
-See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md). M4 remains gated.
+See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md) and [M3 closure](handoffs/M3.6-ACCEPTANCE.md).
+
+## M4.1 native layout decisions — pending stakeholder review
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M4.1-01 — Additive layout metadata** | Project bounded public `flow`, `flowItem`, cells, tracks and axis constraints in IR v1. Legacy captures without native metadata retain measured placement. Fall back with diagnostics if required direct-child metadata is unavailable or incompatible. |
+| **M4.1-02 — Physical traversal and verified auto placement** | Preserve Penpot's stored traversal for normal/reverse flex directions while using the positive physical CSS axis. Emit native auto placement for a matching all-auto unspanned sequence; preserve observed placement for mixed or named cells with findings. No geometry- or name-derived classification. |
+| **M4.1-03 — Component ports and adaptation** | Preserve ordered flow in reusable modules. Put flow placement at their call sites and keep varying rich text as an editable composition slot. Qualify natural same-board sizing, CSS spacing aliases and intrinsic reflow, without implementing responsive mapping or interactions. |
+
+See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md).

@@ -1,0 +1,3035 @@
+{
+  "observation": {
+    "version": "2.20.0",
+    "renderer": [
+      "components/v2",
+      "design-tokens/v1",
+      "fdata/objects-map",
+      "fdata/path-data",
+      "fdata/shape-data-type",
+      "layout/grid",
+      "plugins/runtime",
+      "render-wasm/v1",
+      "styles/v2",
+      "text-editor-wasm/v1",
+      "text-editor-wasm/v1-html-paste",
+      "text-editor/v2",
+      "tokens/numeric-input",
+      "variants/v1"
+    ],
+    "board": {
+      "id": "54fcf2ad-ec1f-8073-8009-278bfaf7cee9",
+      "name": "ATLAS — Project operations",
+      "type": "board",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1159.9999615636627,
+        "height": 822.0000267028809
+      },
+      "parentX": 0,
+      "parentY": 0,
+      "sourceIndex": 1,
+      "constraints": [
+        null,
+        null
+      ],
+      "layout": {
+        "dir": "row",
+        "wrap": "nowrap",
+        "rowGap": 0,
+        "columnGap": 18,
+        "paddingType": "simple",
+        "topPadding": 20,
+        "rightPadding": 20,
+        "bottomPadding": 20,
+        "leftPadding": 20,
+        "alignItems": "stretch",
+        "alignContent": "stretch",
+        "justifyContent": "start",
+        "justifyItems": null,
+        "horizontalSizing": "fix",
+        "verticalSizing": "fix"
+      },
+      "children": [
+        {
+          "id": "54fcf2ad-ec1f-8073-8009-278c0e5451ba",
+          "name": "Dashboard content",
+          "type": "board",
+          "bounds": {
+            "x": 235.99998986300102,
+            "y": 20,
+            "width": 904.0000924502992,
+            "height": 782.0000171661377
+          },
+          "parentX": 235.99998986300102,
+          "parentY": 20,
+          "sourceIndex": 0,
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "layout": {
+            "dir": "column",
+            "wrap": "nowrap",
+            "rowGap": 14,
+            "columnGap": 0,
+            "paddingType": "simple",
+            "topPadding": 0,
+            "rightPadding": 0,
+            "bottomPadding": 0,
+            "leftPadding": 0,
+            "alignItems": "start",
+            "alignContent": "stretch",
+            "justifyContent": "start",
+            "justifyItems": null,
+            "horizontalSizing": "fill",
+            "verticalSizing": "fill"
+          },
+          "child": {
+            "absolute": false,
+            "zIndex": 0,
+            "alignSelf": "auto",
+            "horizontalSizing": "fill",
+            "verticalSizing": "fill",
+            "marginType": "simple",
+            "topMargin": 0,
+            "rightMargin": 0,
+            "bottomMargin": 0,
+            "leftMargin": 0,
+            "minWidth": 0,
+            "maxWidth": null,
+            "minHeight": null,
+            "maxHeight": null
+          },
+          "children": [
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c1a69013a",
+              "name": "Flow footer",
+              "type": "board",
+              "bounds": {
+                "x": 235.99998792479965,
+                "y": 681,
+                "width": 904.000234344657,
+                "height": 24.99999850988388
+              },
+              "parentX": -0.000001938201364737324,
+              "parentY": 661,
+              "sourceIndex": 0,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 10,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 0,
+                "bottomPadding": 0,
+                "leftPadding": 0,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "space-between",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c1e573213",
+                  "name": "Footer state",
+                  "type": "text",
+                  "bounds": {
+                    "x": 1024.0002574920318,
+                    "y": 685.5,
+                    "width": 116.00000987247495,
+                    "height": 15.999999250684482
+                  },
+                  "parentX": 788.0002695672322,
+                  "parentY": 4.5,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c1b8404f5",
+                  "name": "Footer report",
+                  "type": "text",
+                  "bounds": {
+                    "x": 235.99998736381636,
+                    "y": 685.5000610351562,
+                    "width": 276.00000762017123,
+                    "height": 15.999999250684482
+                  },
+                  "parentX": -5.609832385289337e-7,
+                  "parentY": 4.50006103515625,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c17c37011",
+              "name": "Flexible task panel",
+              "type": "board",
+              "bounds": {
+                "x": 235.9999726660106,
+                "y": 315.99994137628016,
+                "width": 904.000234344657,
+                "height": 350.99999981989026
+              },
+              "parentX": -0.000017196990427237324,
+              "parentY": 295.99994137628016,
+              "sourceIndex": 1,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "column",
+                "wrap": "nowrap",
+                "rowGap": 14,
+                "columnGap": 0,
+                "paddingType": "multiple",
+                "topPadding": 11,
+                "rightPadding": 12,
+                "bottomPadding": 13,
+                "leftPadding": 12,
+                "alignItems": "start",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "auto"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "auto",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c1a499c68",
+                  "name": "Task Card",
+                  "type": "board",
+                  "bounds": {
+                    "x": 247.99996678420797,
+                    "y": 564.9999330063833,
+                    "width": 880.0003368735934,
+                    "height": 89.00000389166655
+                  },
+                  "parentX": 11.999994118197435,
+                  "parentY": 248.99999163010318,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 5,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 10,
+                    "rightPadding": 12,
+                    "bottomPadding": 11,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c1a499c69",
+                      "name": "Task description",
+                      "type": "text",
+                      "bounds": {
+                        "x": 260.00000766561584,
+                        "y": 604.9999771893032,
+                        "width": 856.0002504603165,
+                        "height": 37.99999919997299
+                      },
+                      "parentX": 12.000040881407813,
+                      "parentY": 40.00004418291985,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "auto",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c1a499c6a",
+                      "name": "Task heading row",
+                      "type": "board",
+                      "bounds": {
+                        "x": 260.00000766561584,
+                        "y": 574.9999889135361,
+                        "width": 856.0002163080128,
+                        "height": 25
+                      },
+                      "parentX": 12.000040881407813,
+                      "parentY": 10.000055907152728,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "layout": {
+                        "dir": "row",
+                        "wrap": "nowrap",
+                        "rowGap": 0,
+                        "columnGap": 8,
+                        "paddingType": "simple",
+                        "topPadding": 0,
+                        "rightPadding": 0,
+                        "bottomPadding": 0,
+                        "leftPadding": 0,
+                        "alignItems": "center",
+                        "alignContent": "stretch",
+                        "justifyContent": "space-between",
+                        "justifyItems": null,
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix"
+                      },
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      },
+                      "children": [
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c1a499c6b",
+                          "name": "Task Status",
+                          "type": "board",
+                          "bounds": {
+                            "x": 1032.0002254247402,
+                            "y": 575.4999889135361,
+                            "width": 83.99999737739427,
+                            "height": 23.999999463558197
+                          },
+                          "parentX": 772.0002177591243,
+                          "parentY": 0.5,
+                          "sourceIndex": 0,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "layout": {
+                            "dir": "row",
+                            "wrap": "nowrap",
+                            "rowGap": 0,
+                            "columnGap": 0,
+                            "paddingType": "simple",
+                            "topPadding": 0,
+                            "rightPadding": 0,
+                            "bottomPadding": 0,
+                            "leftPadding": 0,
+                            "alignItems": "center",
+                            "alignContent": "stretch",
+                            "justifyContent": "center",
+                            "justifyItems": null,
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix"
+                          },
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          },
+                          "children": [
+                            {
+                              "id": "54fcf2ad-ec1f-8073-8009-278c1a499c6c",
+                              "name": "Status text",
+                              "type": "text",
+                              "bounds": {
+                                "x": 1032.0002254247402,
+                                "y": 579.9999889135361,
+                                "width": 84.0000002243928,
+                                "height": 15.000000155889097
+                              },
+                              "parentX": 0,
+                              "parentY": 4.5,
+                              "sourceIndex": 0,
+                              "constraints": [
+                                "left",
+                                "top"
+                              ],
+                              "child": {
+                                "absolute": false,
+                                "zIndex": 0,
+                                "alignSelf": "auto",
+                                "horizontalSizing": "fix",
+                                "verticalSizing": "fix",
+                                "marginType": "simple",
+                                "topMargin": 0,
+                                "rightMargin": 0,
+                                "bottomMargin": 0,
+                                "leftMargin": 0,
+                                "minWidth": null,
+                                "maxWidth": null,
+                                "minHeight": null,
+                                "maxHeight": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c1a499c6d",
+                          "name": "Task title",
+                          "type": "text",
+                          "bounds": {
+                            "x": 260.0000038146991,
+                            "y": 575.9999889135361,
+                            "width": 259.99999884764054,
+                            "height": 23.000000482797645
+                          },
+                          "parentX": -0.00000385091675525473,
+                          "parentY": 1,
+                          "sourceIndex": 1,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c1a24a30f",
+                  "name": "Task Card",
+                  "type": "board",
+                  "bounds": {
+                    "x": 247.9999675401819,
+                    "y": 461.99994493458155,
+                    "width": 880.000284421486,
+                    "height": 88.9999144250462
+                  },
+                  "parentX": 11.999994874171364,
+                  "parentY": 146.0000035583014,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 5,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 10,
+                    "rightPadding": 12,
+                    "bottomPadding": 11,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c1a24a310",
+                      "name": "Task description",
+                      "type": "text",
+                      "bounds": {
+                        "x": 259.9999898626957,
+                        "y": 502.0000104487122,
+                        "width": 856.0001813551435,
+                        "height": 37.99993721113907
+                      },
+                      "parentX": 12.000022322513871,
+                      "parentY": 40.00006551413071,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "auto",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c1a24a311",
+                      "name": "Task heading row",
+                      "type": "board",
+                      "bounds": {
+                        "x": 259.9999898626957,
+                        "y": 471.9999889135361,
+                        "width": 856.0001472028425,
+                        "height": 25
+                      },
+                      "parentX": 12.000022322513871,
+                      "parentY": 10.00004397895458,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "layout": {
+                        "dir": "row",
+                        "wrap": "nowrap",
+                        "rowGap": 0,
+                        "columnGap": 8,
+                        "paddingType": "simple",
+                        "topPadding": 0,
+                        "rightPadding": 0,
+                        "bottomPadding": 0,
+                        "leftPadding": 0,
+                        "alignItems": "center",
+                        "alignContent": "stretch",
+                        "justifyContent": "space-between",
+                        "justifyItems": null,
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix"
+                      },
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      },
+                      "children": [
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c1a24a312",
+                          "name": "Task Status",
+                          "type": "board",
+                          "bounds": {
+                            "x": 1032.0001314878264,
+                            "y": 472.4999889135361,
+                            "width": 83.9999923706041,
+                            "height": 23.999999463558197
+                          },
+                          "parentX": 772.0001416251307,
+                          "parentY": 0.5,
+                          "sourceIndex": 0,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "layout": {
+                            "dir": "row",
+                            "wrap": "nowrap",
+                            "rowGap": 0,
+                            "columnGap": 0,
+                            "paddingType": "simple",
+                            "topPadding": 0,
+                            "rightPadding": 0,
+                            "bottomPadding": 0,
+                            "leftPadding": 0,
+                            "alignItems": "center",
+                            "alignContent": "stretch",
+                            "justifyContent": "center",
+                            "justifyItems": null,
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix"
+                          },
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          },
+                          "children": [
+                            {
+                              "id": "54fcf2ad-ec1f-8073-8009-278c1a4097cb",
+                              "name": "Status text",
+                              "type": "text",
+                              "bounds": {
+                                "x": 1032.0001314878264,
+                                "y": 476.9999889135361,
+                                "width": 83.99999650104473,
+                                "height": 15.000000155889097
+                              },
+                              "parentX": 0,
+                              "parentY": 4.5,
+                              "sourceIndex": 0,
+                              "constraints": [
+                                "left",
+                                "top"
+                              ],
+                              "child": {
+                                "absolute": false,
+                                "zIndex": 0,
+                                "alignSelf": "auto",
+                                "horizontalSizing": "fix",
+                                "verticalSizing": "fix",
+                                "marginType": "simple",
+                                "topMargin": 0,
+                                "rightMargin": 0,
+                                "bottomMargin": 0,
+                                "leftMargin": 0,
+                                "minWidth": null,
+                                "maxWidth": null,
+                                "minHeight": null,
+                                "maxHeight": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c1a24f9f8",
+                          "name": "Task title",
+                          "type": "text",
+                          "bounds": {
+                            "x": 259.9999883174923,
+                            "y": 472.9999889135361,
+                            "width": 259.99998335043216,
+                            "height": 23.000000482797645
+                          },
+                          "parentX": -0.000001545203360819869,
+                          "parentY": 1,
+                          "sourceIndex": 1,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c19f8aad4",
+                  "name": "Task Card",
+                  "type": "board",
+                  "bounds": {
+                    "x": 247.99993626662985,
+                    "y": 358.9999158101331,
+                    "width": 880.0003368735934,
+                    "height": 89.00000389165513
+                  },
+                  "parentX": 11.99996360061931,
+                  "parentY": 42.99997443385291,
+                  "sourceIndex": 2,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 5,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 10,
+                    "rightPadding": 12,
+                    "bottomPadding": 11,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "auto",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c19f8aad5",
+                      "name": "Task description",
+                      "type": "text",
+                      "bounds": {
+                        "x": 259.9999771480377,
+                        "y": 398.9999405085748,
+                        "width": 856.0002504603165,
+                        "height": 38.00003019438992
+                      },
+                      "parentX": 12.000040881407813,
+                      "parentY": 40.000024698441734,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "auto",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c19f8aad6",
+                      "name": "Task heading row",
+                      "type": "board",
+                      "bounds": {
+                        "x": 259.9999771480377,
+                        "y": 368.99995839595795,
+                        "width": 856.0002163080128,
+                        "height": 25
+                      },
+                      "parentX": 12.000040881407813,
+                      "parentY": 10.000042585824872,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "layout": {
+                        "dir": "row",
+                        "wrap": "nowrap",
+                        "rowGap": 0,
+                        "columnGap": 8,
+                        "paddingType": "simple",
+                        "topPadding": 0,
+                        "rightPadding": 0,
+                        "bottomPadding": 0,
+                        "leftPadding": 0,
+                        "alignItems": "center",
+                        "alignContent": "stretch",
+                        "justifyContent": "space-between",
+                        "justifyItems": null,
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix"
+                      },
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fill",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      },
+                      "children": [
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c19f8aad7",
+                          "name": "Task Status",
+                          "type": "board",
+                          "bounds": {
+                            "x": 1032.000194907162,
+                            "y": 369.49995839595795,
+                            "width": 83.99999737739427,
+                            "height": 23.999999463558197
+                          },
+                          "parentX": 772.0002177591243,
+                          "parentY": 0.5,
+                          "sourceIndex": 0,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "layout": {
+                            "dir": "row",
+                            "wrap": "nowrap",
+                            "rowGap": 0,
+                            "columnGap": 0,
+                            "paddingType": "simple",
+                            "topPadding": 0,
+                            "rightPadding": 0,
+                            "bottomPadding": 0,
+                            "leftPadding": 0,
+                            "alignItems": "center",
+                            "alignContent": "stretch",
+                            "justifyContent": "center",
+                            "justifyItems": null,
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix"
+                          },
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          },
+                          "children": [
+                            {
+                              "id": "54fcf2ad-ec1f-8073-8009-278c19f8aad8",
+                              "name": "Status text",
+                              "type": "text",
+                              "bounds": {
+                                "x": 1032.000194907162,
+                                "y": 373.99995839595795,
+                                "width": 84.0000002243928,
+                                "height": 15.000000155889097
+                              },
+                              "parentX": 0,
+                              "parentY": 4.5,
+                              "sourceIndex": 0,
+                              "constraints": [
+                                "left",
+                                "top"
+                              ],
+                              "child": {
+                                "absolute": false,
+                                "zIndex": 0,
+                                "alignSelf": "auto",
+                                "horizontalSizing": "fix",
+                                "verticalSizing": "fix",
+                                "marginType": "simple",
+                                "topMargin": 0,
+                                "rightMargin": 0,
+                                "bottomMargin": 0,
+                                "leftMargin": 0,
+                                "minWidth": null,
+                                "maxWidth": null,
+                                "minHeight": null,
+                                "maxHeight": null
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "54fcf2ad-ec1f-8073-8009-278c19f8fad9",
+                          "name": "Task title",
+                          "type": "text",
+                          "bounds": {
+                            "x": 259.99997329712096,
+                            "y": 369.99995839595795,
+                            "width": 259.99999884764054,
+                            "height": 23.000000482797645
+                          },
+                          "parentX": -0.00000385091675525473,
+                          "parentY": 1,
+                          "sourceIndex": 1,
+                          "constraints": [
+                            "left",
+                            "top"
+                          ],
+                          "child": {
+                            "absolute": false,
+                            "zIndex": 0,
+                            "alignSelf": "auto",
+                            "horizontalSizing": "fix",
+                            "verticalSizing": "fix",
+                            "marginType": "simple",
+                            "topMargin": 0,
+                            "rightMargin": 0,
+                            "bottomMargin": 0,
+                            "leftMargin": 0,
+                            "minWidth": null,
+                            "maxWidth": null,
+                            "minHeight": null,
+                            "maxHeight": null
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c19bccc1e",
+                  "name": "Queue caption",
+                  "type": "text",
+                  "bounds": {
+                    "x": 247.99997282028295,
+                    "y": 326.9999084472656,
+                    "width": 282.00001812167267,
+                    "height": 17.999999991485026
+                  },
+                  "parentX": 12.000000154272414,
+                  "parentY": 10.999967070985463,
+                  "sourceIndex": 3,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c177dfa92",
+              "name": "Work section heading",
+              "type": "text",
+              "bounds": {
+                "x": 235.99998736381727,
+                "y": 273.99993896484375,
+                "width": 300.0000184257053,
+                "height": 27.99999958515167
+              },
+              "parentX": -0.000002499183750614975,
+              "parentY": 253.99993896484375,
+              "sourceIndex": 2,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fix",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              }
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c1147de14",
+              "name": "Three-column metric grid",
+              "type": "board",
+              "bounds": {
+                "x": 235.9999726660106,
+                "y": 172.00003051757812,
+                "width": 904.000234344657,
+                "height": 87.9999942779541
+              },
+              "parentX": -0.000017196990427237324,
+              "parentY": 152.00003051757812,
+              "sourceIndex": 3,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "rowGap": 0,
+                "columnGap": 14,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 0,
+                "bottomPadding": 0,
+                "leftPadding": 0,
+                "alignItems": "start",
+                "alignContent": "stretch",
+                "justifyContent": "stretch",
+                "justifyItems": "start",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "rows": [
+                  {
+                    "type": "fixed",
+                    "value": 88
+                  }
+                ],
+                "columns": [
+                  {
+                    "type": "flex",
+                    "value": 1
+                  },
+                  {
+                    "type": "flex",
+                    "value": 1
+                  },
+                  {
+                    "type": "flex",
+                    "value": 1
+                  }
+                ]
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c14ee7ae8",
+                  "name": "Metric Blocked tasks",
+                  "type": "board",
+                  "bounds": {
+                    "x": 848.0002164059343,
+                    "y": 172.00003051757812,
+                    "width": 292.00003148649614,
+                    "height": 88.00001001358027
+                  },
+                  "parentX": 612.0002437399238,
+                  "parentY": 0,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 0,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 7,
+                    "rightPadding": 9,
+                    "bottomPadding": 7,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "cell": {
+                    "row": 1,
+                    "column": 3,
+                    "rowSpan": 1,
+                    "columnSpan": 1,
+                    "position": "manual",
+                    "areaName": null,
+                    "alignSelf": "auto",
+                    "justifySelf": "auto"
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c17405d1c",
+                      "name": "Blocked tasks note",
+                      "type": "text",
+                      "bounds": {
+                        "x": 860.0002093314833,
+                        "y": 232,
+                        "width": 145.00002120326224,
+                        "height": 15.999999250684454
+                      },
+                      "parentX": 11.999992925548895,
+                      "parentY": 59.999969482421875,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c170ec9d1",
+                      "name": "Blocked tasks value",
+                      "type": "text",
+                      "bounds": {
+                        "x": 860.0002093314833,
+                        "y": 197,
+                        "width": 122.00001263618447,
+                        "height": 35.000000953674316
+                      },
+                      "parentX": 11.999992925548895,
+                      "parentY": 24.999969482421875,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c16d79c29",
+                      "name": "Blocked tasks name",
+                      "type": "text",
+                      "bounds": {
+                        "x": 860.0002093314833,
+                        "y": 179,
+                        "width": 139.00001332791192,
+                        "height": 18.000000067055225
+                      },
+                      "parentX": 11.999992925548895,
+                      "parentY": 6.999969482421875,
+                      "sourceIndex": 2,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c1303ec01",
+                  "name": "Metric Tasks on track",
+                  "type": "board",
+                  "bounds": {
+                    "x": 542.0000805976134,
+                    "y": 172.00003051757812,
+                    "width": 292.00003905884955,
+                    "height": 88.00001001358027
+                  },
+                  "parentX": 306.0001079316029,
+                  "parentY": 0,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 0,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 7,
+                    "rightPadding": 9,
+                    "bottomPadding": 7,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "cell": {
+                    "row": 1,
+                    "column": 2,
+                    "rowSpan": 1,
+                    "columnSpan": 1,
+                    "position": "manual",
+                    "areaName": null,
+                    "alignSelf": "auto",
+                    "justifySelf": "auto"
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c14bf6255",
+                      "name": "Tasks on track note",
+                      "type": "text",
+                      "bounds": {
+                        "x": 554.0000400940648,
+                        "y": 232,
+                        "width": 144.99999269999944,
+                        "height": 15.999999250684454
+                      },
+                      "parentX": 11.999959496451424,
+                      "parentY": 59.999969482421875,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c149007b9",
+                      "name": "Tasks on track value",
+                      "type": "text",
+                      "bounds": {
+                        "x": 554.0000400940648,
+                        "y": 197,
+                        "width": 121.99999589344509,
+                        "height": 35.000000953674316
+                      },
+                      "parentX": 11.999959496451424,
+                      "parentY": 24.999969482421875,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c1449c971",
+                      "name": "Tasks on track name",
+                      "type": "text",
+                      "bounds": {
+                        "x": 554.0000400940648,
+                        "y": 179,
+                        "width": 138.99999122894724,
+                        "height": 18.000000067055225
+                      },
+                      "parentX": 11.999959496451424,
+                      "parentY": 6.999969482421875,
+                      "sourceIndex": 2,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c118dc7a3",
+                  "name": "Metric Open projects",
+                  "type": "board",
+                  "bounds": {
+                    "x": 235.9999681893923,
+                    "y": 172.00003051757812,
+                    "width": 292.00006496699547,
+                    "height": 88.00001001358027
+                  },
+                  "parentX": -0.000004476618244098063,
+                  "parentY": 0,
+                  "sourceIndex": 2,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 0,
+                    "columnGap": 0,
+                    "paddingType": "multiple",
+                    "topPadding": 7,
+                    "rightPadding": 9,
+                    "bottomPadding": 7,
+                    "leftPadding": 12,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fill",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "cell": {
+                    "row": 1,
+                    "column": 1,
+                    "rowSpan": 1,
+                    "columnSpan": 1,
+                    "position": "manual",
+                    "areaName": null,
+                    "alignSelf": "auto",
+                    "justifySelf": "auto"
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c12cd954e",
+                      "name": "Open projects note",
+                      "type": "text",
+                      "bounds": {
+                        "x": 247.99995565415747,
+                        "y": 232,
+                        "width": 144.99997885028438,
+                        "height": 15.999999250684454
+                      },
+                      "parentX": 11.999987464765212,
+                      "parentY": 59.999969482421875,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c121aa72b",
+                      "name": "Open projects value",
+                      "type": "text",
+                      "bounds": {
+                        "x": 247.99995565415747,
+                        "y": 197,
+                        "width": 121.99998134991142,
+                        "height": 35.000000953674316
+                      },
+                      "parentX": 11.999987464765212,
+                      "parentY": 24.999969482421875,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c11ddf6c5",
+                      "name": "Open projects name",
+                      "type": "text",
+                      "bounds": {
+                        "x": 247.99995565415747,
+                        "y": 179,
+                        "width": 138.99997550860417,
+                        "height": 18.000000067055225
+                      },
+                      "parentX": 11.999987464765212,
+                      "parentY": 6.999969482421875,
+                      "sourceIndex": 2,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0fb0918c",
+              "name": "Metrics section heading",
+              "type": "text",
+              "bounds": {
+                "x": 235.99998736381727,
+                "y": 130,
+                "width": 300.0000091552703,
+                "height": 27.99999958515167
+              },
+              "parentX": -0.000002499183750614975,
+              "parentY": 110,
+              "sourceIndex": 4,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fix",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              }
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0ed34d2e",
+              "name": "Flexible dashboard header",
+              "type": "board",
+              "bounds": {
+                "x": 235.9999726660106,
+                "y": 20.000001907348633,
+                "width": 904.000234344657,
+                "height": 95.99999213218702
+              },
+              "parentX": -0.000017196990427237324,
+              "parentY": 0.0000019073486328125,
+              "sourceIndex": 5,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 10,
+                "paddingType": "multiple",
+                "topPadding": 12,
+                "rightPadding": 12,
+                "bottomPadding": 12,
+                "leftPadding": 15,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0fa91900",
+                  "name": "Dashboard Action",
+                  "type": "board",
+                  "bounds": {
+                    "x": 1012.0003025531397,
+                    "y": 50.99998474121094,
+                    "width": 116.00000357627766,
+                    "height": 34.00002062320732
+                  },
+                  "parentX": 776.0003298871292,
+                  "parentY": 30.999982833862312,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "row",
+                    "wrap": "nowrap",
+                    "rowGap": 0,
+                    "columnGap": 0,
+                    "paddingType": "simple",
+                    "topPadding": 0,
+                    "rightPadding": 0,
+                    "bottomPadding": 0,
+                    "leftPadding": 0,
+                    "alignItems": "center",
+                    "alignContent": "stretch",
+                    "justifyContent": "center",
+                    "justifyItems": null,
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c0fa91901",
+                      "name": "Action text",
+                      "type": "text",
+                      "bounds": {
+                        "x": 1012.0003025531397,
+                        "y": 58.499989211559296,
+                        "width": 116.00001072883549,
+                        "height": 19.00001120567316
+                      },
+                      "parentX": 0,
+                      "parentY": 7.500004470348358,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0fa0dec8",
+                  "name": "Dashboard Action",
+                  "type": "board",
+                  "bounds": {
+                    "x": 886.0003560781116,
+                    "y": 50.99998474121094,
+                    "width": 116.00000357627755,
+                    "height": 34.00002062320732
+                  },
+                  "parentX": 650.0003834121011,
+                  "parentY": 30.999982833862312,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "row",
+                    "wrap": "nowrap",
+                    "rowGap": 0,
+                    "columnGap": 0,
+                    "paddingType": "simple",
+                    "topPadding": 0,
+                    "rightPadding": 0,
+                    "bottomPadding": 0,
+                    "leftPadding": 0,
+                    "alignItems": "center",
+                    "alignContent": "stretch",
+                    "justifyContent": "center",
+                    "justifyItems": null,
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c0fa0dec9",
+                      "name": "Action text",
+                      "type": "text",
+                      "bounds": {
+                        "x": 886.0003560781116,
+                        "y": 58.49999642372131,
+                        "width": 116.00000774860302,
+                        "height": 19.00001120567316
+                      },
+                      "parentX": 0,
+                      "parentY": 7.500011682510376,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0f16da1d",
+                  "name": "Header title column",
+                  "type": "board",
+                  "bounds": {
+                    "x": 251.00002358799492,
+                    "y": 37.999996185302734,
+                    "width": 625.0003534176838,
+                    "height": 59.99999880790696
+                  },
+                  "parentX": 15.000050921984382,
+                  "parentY": 17.99999427795411,
+                  "sourceIndex": 2,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "layout": {
+                    "dir": "column",
+                    "wrap": "nowrap",
+                    "rowGap": 1,
+                    "columnGap": 0,
+                    "paddingType": "simple",
+                    "topPadding": 0,
+                    "rightPadding": 0,
+                    "bottomPadding": 0,
+                    "leftPadding": 0,
+                    "alignItems": "start",
+                    "alignContent": "stretch",
+                    "justifyContent": "start",
+                    "justifyItems": null,
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fix"
+                  },
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fill",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": 160,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  },
+                  "children": [
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c0f6fd11f",
+                      "name": "Header subtitle",
+                      "type": "text",
+                      "bounds": {
+                        "x": 251.0000489950145,
+                        "y": 76.99999237060547,
+                        "width": 295.000014841546,
+                        "height": 20.000000834465027
+                      },
+                      "parentX": 0.000025407019535350628,
+                      "parentY": 38.999996185302734,
+                      "sourceIndex": 0,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    },
+                    {
+                      "id": "54fcf2ad-ec1f-8073-8009-278c0f307e1c",
+                      "name": "Dashboard title",
+                      "type": "text",
+                      "bounds": {
+                        "x": 251.00004166364505,
+                        "y": 37.999996185302734,
+                        "width": 285.0000230198794,
+                        "height": 37.99999976158142
+                      },
+                      "parentX": 0.000018075650075388694,
+                      "parentY": 0,
+                      "sourceIndex": 1,
+                      "constraints": [
+                        "left",
+                        "top"
+                      ],
+                      "child": {
+                        "absolute": false,
+                        "zIndex": 0,
+                        "alignSelf": "auto",
+                        "horizontalSizing": "fix",
+                        "verticalSizing": "fix",
+                        "marginType": "simple",
+                        "topMargin": 0,
+                        "rightMargin": 0,
+                        "bottomMargin": 0,
+                        "leftMargin": 0,
+                        "minWidth": null,
+                        "maxWidth": null,
+                        "minHeight": null,
+                        "maxHeight": null
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "54fcf2ad-ec1f-8073-8009-278c0719e9f4",
+          "name": "Sidebar",
+          "type": "board",
+          "bounds": {
+            "x": 20,
+            "y": 20,
+            "width": 198.00000190734863,
+            "height": 782.0000171661377
+          },
+          "parentX": 20,
+          "parentY": 20,
+          "sourceIndex": 1,
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "layout": {
+            "dir": "column",
+            "wrap": "nowrap",
+            "rowGap": 10,
+            "columnGap": 0,
+            "paddingType": "simple",
+            "topPadding": 17,
+            "rightPadding": 14,
+            "bottomPadding": 17,
+            "leftPadding": 14,
+            "alignItems": "start",
+            "alignContent": "stretch",
+            "justifyContent": "start",
+            "justifyItems": null,
+            "horizontalSizing": "fix",
+            "verticalSizing": "fill"
+          },
+          "child": {
+            "absolute": false,
+            "zIndex": 0,
+            "alignSelf": "auto",
+            "horizontalSizing": "fix",
+            "verticalSizing": "fill",
+            "marginType": "simple",
+            "topMargin": 0,
+            "rightMargin": 0,
+            "bottomMargin": 0,
+            "leftMargin": 0,
+            "minWidth": null,
+            "maxWidth": null,
+            "minHeight": null,
+            "maxHeight": null
+          },
+          "children": [
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0dcf3ea9",
+              "name": "Navigation Reports",
+              "type": "board",
+              "bounds": {
+                "x": 34,
+                "y": 294,
+                "width": 169.999987062954,
+                "height": 34.00000035762787
+              },
+              "parentX": 14,
+              "parentY": 274,
+              "sourceIndex": 0,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 9,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 8,
+                "bottomPadding": 0,
+                "leftPadding": 8,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0e1b8a16",
+                  "name": "Label Reports",
+                  "type": "text",
+                  "bounds": {
+                    "x": 59,
+                    "y": 300.5,
+                    "width": 123.00000102758406,
+                    "height": 21.00000039736426
+                  },
+                  "parentX": 25,
+                  "parentY": 6.5,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0deac0aa",
+                  "name": "Marker Reports",
+                  "type": "rectangle",
+                  "bounds": {
+                    "x": 42,
+                    "y": 307,
+                    "width": 7.999999821186066,
+                    "height": 7.999999821186066
+                  },
+                  "parentX": 8,
+                  "parentY": 13,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0d2dd732",
+              "name": "Navigation Team",
+              "type": "board",
+              "bounds": {
+                "x": 34,
+                "y": 250,
+                "width": 169.999987062954,
+                "height": 34.00000035762787
+              },
+              "parentX": 14,
+              "parentY": 230,
+              "sourceIndex": 1,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 9,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 8,
+                "bottomPadding": 0,
+                "leftPadding": 8,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0d9042cc",
+                  "name": "Label Team",
+                  "type": "text",
+                  "bounds": {
+                    "x": 59,
+                    "y": 256.5,
+                    "width": 123.0000007947283,
+                    "height": 21.00000039736426
+                  },
+                  "parentX": 25,
+                  "parentY": 6.5,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0d46da28",
+                  "name": "Marker Team",
+                  "type": "rectangle",
+                  "bounds": {
+                    "x": 42,
+                    "y": 263,
+                    "width": 7.999999821186066,
+                    "height": 7.999999821186066
+                  },
+                  "parentX": 8,
+                  "parentY": 13,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0c63cec9",
+              "name": "Navigation Timeline",
+              "type": "board",
+              "bounds": {
+                "x": 34,
+                "y": 206,
+                "width": 169.999987062954,
+                "height": 34.00000035762787
+              },
+              "parentX": 14,
+              "parentY": 186,
+              "sourceIndex": 2,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 9,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 8,
+                "bottomPadding": 0,
+                "leftPadding": 8,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0cd4d880",
+                  "name": "Label Timeline",
+                  "type": "text",
+                  "bounds": {
+                    "x": 59,
+                    "y": 212.5,
+                    "width": 122.99999992549417,
+                    "height": 21.00000039736426
+                  },
+                  "parentX": 25,
+                  "parentY": 6.5,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0caa537c",
+                  "name": "Marker Timeline",
+                  "type": "rectangle",
+                  "bounds": {
+                    "x": 42,
+                    "y": 219,
+                    "width": 7.999999821186066,
+                    "height": 7.999999821186066
+                  },
+                  "parentX": 8,
+                  "parentY": 13,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0bb10308",
+              "name": "Navigation Projects",
+              "type": "board",
+              "bounds": {
+                "x": 34,
+                "y": 162,
+                "width": 169.999987062954,
+                "height": 34.00000035762787
+              },
+              "parentX": 14,
+              "parentY": 142,
+              "sourceIndex": 3,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 9,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 8,
+                "bottomPadding": 0,
+                "leftPadding": 8,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0c186906",
+                  "name": "Label Projects",
+                  "type": "text",
+                  "bounds": {
+                    "x": 59,
+                    "y": 168.50001525878906,
+                    "width": 122.99999819611594,
+                    "height": 21.00000039736426
+                  },
+                  "parentX": 25,
+                  "parentY": 6.5000152587890625,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0bd6e4a2",
+                  "name": "Marker Projects",
+                  "type": "rectangle",
+                  "bounds": {
+                    "x": 42,
+                    "y": 175.00001525878906,
+                    "width": 7.999999821186066,
+                    "height": 7.999999821186066
+                  },
+                  "parentX": 8,
+                  "parentY": 13.000015258789062,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0b03a5c0",
+              "name": "Selected navigation",
+              "type": "board",
+              "bounds": {
+                "x": 34,
+                "y": 118,
+                "width": 169.999987062954,
+                "height": 34.00000035762787
+              },
+              "parentX": 14,
+              "parentY": 98,
+              "sourceIndex": 4,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "layout": {
+                "dir": "row",
+                "wrap": "nowrap",
+                "rowGap": 0,
+                "columnGap": 9,
+                "paddingType": "simple",
+                "topPadding": 0,
+                "rightPadding": 8,
+                "bottomPadding": 0,
+                "leftPadding": 8,
+                "alignItems": "center",
+                "alignContent": "stretch",
+                "justifyContent": "start",
+                "justifyItems": null,
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix"
+              },
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              },
+              "children": [
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0b650a5f",
+                  "name": "Label Overview",
+                  "type": "text",
+                  "bounds": {
+                    "x": 59,
+                    "y": 124.5,
+                    "width": 122.99999322891244,
+                    "height": 21.00000039736426
+                  },
+                  "parentX": 25,
+                  "parentY": 6.5,
+                  "sourceIndex": 0,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                },
+                {
+                  "id": "54fcf2ad-ec1f-8073-8009-278c0b3bed6b",
+                  "name": "Marker Overview",
+                  "type": "rectangle",
+                  "bounds": {
+                    "x": 42,
+                    "y": 131,
+                    "width": 7.999999821186066,
+                    "height": 7.999999821186066
+                  },
+                  "parentX": 8,
+                  "parentY": 13,
+                  "sourceIndex": 1,
+                  "constraints": [
+                    "left",
+                    "top"
+                  ],
+                  "child": {
+                    "absolute": false,
+                    "zIndex": 0,
+                    "alignSelf": "auto",
+                    "horizontalSizing": "fix",
+                    "verticalSizing": "fix",
+                    "marginType": "simple",
+                    "topMargin": 0,
+                    "rightMargin": 0,
+                    "bottomMargin": 0,
+                    "leftMargin": 0,
+                    "minWidth": null,
+                    "maxWidth": null,
+                    "minHeight": null,
+                    "maxHeight": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c09f72077",
+              "name": "Sidebar divider",
+              "type": "rectangle",
+              "bounds": {
+                "x": 34,
+                "y": 107,
+                "width": 169.999987062954,
+                "height": 0.9999999776482582
+              },
+              "parentX": 14,
+              "parentY": 87,
+              "sourceIndex": 5,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fill",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              }
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c09aa4628",
+              "name": "Workspace label",
+              "type": "text",
+              "bounds": {
+                "x": 34,
+                "y": 81,
+                "width": 154.00000283317027,
+                "height": 15.999999339763917
+              },
+              "parentX": 14,
+              "parentY": 61,
+              "sourceIndex": 6,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fix",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              }
+            },
+            {
+              "id": "54fcf2ad-ec1f-8073-8009-278c0767bf1e",
+              "name": "ATLAS wordmark",
+              "type": "text",
+              "bounds": {
+                "x": 34,
+                "y": 37,
+                "width": 153.00000124163398,
+                "height": 34.000000986031125
+              },
+              "parentX": 14,
+              "parentY": 17,
+              "sourceIndex": 7,
+              "constraints": [
+                "left",
+                "top"
+              ],
+              "child": {
+                "absolute": false,
+                "zIndex": 0,
+                "alignSelf": "auto",
+                "horizontalSizing": "fix",
+                "verticalSizing": "fix",
+                "marginType": "simple",
+                "topMargin": 0,
+                "rightMargin": 0,
+                "bottomMargin": 0,
+                "leftMargin": 0,
+                "minWidth": null,
+                "maxWidth": null,
+                "minHeight": null,
+                "maxHeight": null
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "theme": "Dark",
+    "canvas": "#10192a"
+  },
+  "baselines": [
+    [
+      "ATLAS",
+      63,
+      34.549999
+    ],
+    [
+      "PROJECT OPERATIONS",
+      91,
+      34.349998
+    ],
+    [
+      "Overview",
+      138.5,
+      59
+    ],
+    [
+      "Projects",
+      182.50002,
+      59
+    ],
+    [
+      "Timeline",
+      226.5,
+      59
+    ],
+    [
+      "Team",
+      270.5,
+      59
+    ],
+    [
+      "Reports",
+      314.5,
+      59
+    ],
+    [
+      "Project operations",
+      67,
+      251.00005
+    ],
+    [
+      "Workspace / Sprint 24 / Live overview",
+      89.999992,
+      251.00005
+    ],
+    [
+      "View filters",
+      71.5,
+      912.15515
+    ],
+    [
+      "New project",
+      71.499985,
+      1034.7473
+    ],
+    [
+      "Delivery pulse",
+      149,
+      235.99998
+    ],
+    [
+      "Blocked tasks",
+      191,
+      860.00018
+    ],
+    [
+      "3",
+      222,
+      860.00018
+    ],
+    [
+      "Needs attention",
+      243,
+      860.00018
+    ],
+    [
+      "Tasks on track",
+      191,
+      554.00006
+    ],
+    [
+      "34",
+      222,
+      554.00006
+    ],
+    [
+      "Across 6 teams",
+      243,
+      554.00006
+    ],
+    [
+      "Open projects",
+      191,
+      247.99995
+    ],
+    [
+      "12",
+      222,
+      247.99995
+    ],
+    [
+      "+2 this sprint",
+      243,
+      247.99995
+    ],
+    [
+      "Work queue",
+      292.99994,
+      235.99998
+    ],
+    [
+      "SPRINT 24 / UPCOMING",
+      337.99991,
+      248.29997
+    ],
+    [
+      "Update sprint milestones",
+      384.99997,
+      259.99997
+    ],
+    [
+      "ACTIVE",
+      383.99997,
+      1057.9031
+    ],
+    [
+      "Confirm delivery dates with design and engineering.",
+      412.99994,
+      259.99997
+    ],
+    [
+      "Share the revised milestone list with the team.",
+      431.99994,
+      259.99997
+    ],
+    [
+      "Review stakeholder feedback",
+      488,
+      260
+    ],
+    [
+      "REVIEW",
+      487,
+      1056.4152
+    ],
+    [
+      "Read the consolidated launch notes for the workspace redesign. Capture actionable feedback from product, engineering and customer",
+      516,
+      260
+    ],
+    [
+      "success, then notify the team leads about the decisions that need review.",
+      535,
+      260
+    ],
+    [
+      "Publish delivery summary",
+      591,
+      260
+    ],
+    [
+      "ACTIVE",
+      590,
+      1057.9031
+    ],
+    [
+      "Summarize the settled milestones.",
+      619,
+      260
+    ],
+    [
+      "Include outstanding decisions in the weekly brief.",
+      638,
+      260
+    ],
+    [
+      "ATLAS / WORKSPACE INTELLIGENCE",
+      696.50006,
+      236.19998
+    ],
+    [
+      "SYSTEMS NOMINAL",
+      696.5,
+      1024.0002
+    ]
+  ],
+  "sha256": "1f8428aafbee4055084b57dc498f0b65c5e01d3a62d7514a759f3b4baa4d920e"
+}

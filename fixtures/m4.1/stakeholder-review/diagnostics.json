@@ -1,0 +1,857 @@
+{
+  "partial": false,
+  "diagnostics": [
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278bfaf7cee9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278bfaf7cee9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0719e9f4:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0719e9f4"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0767bf1e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0767bf1e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c09aa4628:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c09aa4628"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c09f72077:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c09f72077"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b03a5c0:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b03a5c0"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b3bed6b:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b3bed6b"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b650a5f:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0b650a5f"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0bb10308:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0bb10308"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0bd6e4a2:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0bd6e4a2"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0c186906:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0c186906"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0c63cec9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0c63cec9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0caa537c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0caa537c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0cd4d880:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0cd4d880"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d2dd732:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d2dd732"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d46da28:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d46da28"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d9042cc:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0d9042cc"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0dcf3ea9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0dcf3ea9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0deac0aa:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0deac0aa"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0e1b8a16:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0e1b8a16"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0e5451ba:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0e5451ba"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0ed34d2e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0ed34d2e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f16da1d:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f16da1d"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f307e1c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f307e1c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f6fd11f:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0f6fd11f"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91900:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91900"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91901:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91901"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fb0918c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fb0918c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1147de14:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1147de14"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c118dc7a3:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c118dc7a3"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c11ddf6c5:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c11ddf6c5"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c121aa72b:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c121aa72b"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c12cd954e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c12cd954e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1303ec01:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1303ec01"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1449c971:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1449c971"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c149007b9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c149007b9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c14bf6255:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c14bf6255"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c14ee7ae8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c14ee7ae8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c16d79c29:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c16d79c29"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c170ec9d1:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c170ec9d1"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c17405d1c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c17405d1c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c177dfa92:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c177dfa92"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c17c37011:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c17c37011"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19bccc1e:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19bccc1e"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad5:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad5"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad6:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad6"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad7:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad7"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad8:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad8"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8fad9:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8fad9"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a310:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a310"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a311:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a311"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a312:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a312"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24f9f8:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24f9f8"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a4097cb:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a4097cb"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a4097cb:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a4097cb"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c69:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c69"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6a:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6a"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6b:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6b"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6c:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6c"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6c:COMPONENT_COUNTERPART_UNAVAILABLE:component.counterpart",
+      "code": "COMPONENT_COUNTERPART_UNAVAILABLE",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6c"
+      ],
+      "path": "component.counterpart",
+      "reason": "The public API did not identify a layer on this main instance for comparison.",
+      "resolution": "Only the resolved appearance is exported for this layer.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6d:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6d"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a69013a:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a69013a"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1b8404f5:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1b8404f5"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1e573213:AFFINE_MATRIX:geometry.matrix",
+      "code": "AFFINE_MATRIX",
+      "severity": "info",
+      "sourceIds": [
+        "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1e573213"
+      ],
+      "path": "geometry.matrix",
+      "reason": "The public API exposes rotation and flips but no raw affine matrix.",
+      "resolution": "Use qualified native evidence for complex transforms.",
+      "fidelityLoss": false
+    },
+    {
+      "id": "export:board:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278bfaf7cee9:NATIVE_VIEWPORT:boards.viewport",
+      "code": "NATIVE_VIEWPORT",
+      "sourceIds": [
+        "board:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278bfaf7cee9"
+      ],
+      "path": "boards.viewport",
+      "reason": "The board uses native layout with its captured width as the maximum inline size.",
+      "resolution": "Review the exported layout at the authored dimensions.",
+      "severity": "info",
+      "fidelityLoss": false
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+  "threshold": 0.1,
+  "includeAA": true,
+  "measurements": {
+    "development": {
+      "probe": {
+        "width": 450,
+        "height": 388,
+        "differing": 224,
+        "fraction": 0.0012829324169530355,
+        "maxGeometry": 0.0062255859375,
+        "geometry": [
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894a5749d8",
+            "name": "ATLAS layout API probe",
+            "expected": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 388.00002023908746
+            },
+            "actual": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 388,
+              "display": "flex",
+              "position": "relative",
+              "gap": [
+                "14px",
+                "0px"
+              ],
+              "columns": "none",
+              "direction": "column"
+            },
+            "maxCssPx": 0.00002023908746195957
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894af8aabb",
+            "name": "Row-major tracks",
+            "expected": {
+              "x": 19,
+              "y": 191.999995470047,
+              "width": 329.9999952316284,
+              "height": 159.9999928474425
+            },
+            "actual": {
+              "x": 19,
+              "y": 192,
+              "width": 330,
+              "height": 160,
+              "display": "grid",
+              "position": "relative",
+              "gap": [
+                "9px",
+                "11px"
+              ],
+              "columns": "65px 81px 162px",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000007152557486733713
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894b13d0ff",
+            "name": "Automatic item",
+            "expected": {
+              "x": 313,
+              "y": 197.99999511241913,
+              "width": 36.000001430511475,
+              "height": 29.999999403953495
+            },
+            "actual": {
+              "x": 313,
+              "y": 198,
+              "width": 36,
+              "height": 30,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000004887580871582031
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894b0983e1",
+            "name": "Spanning item",
+            "expected": {
+              "x": 19,
+              "y": 191.99993280569652,
+              "width": 110.00000238418579,
+              "height": 160.00000158945682
+            },
+            "actual": {
+              "x": 19,
+              "y": 192,
+              "width": 110,
+              "height": 160,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00006719430348312017
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894ab93f61",
+            "name": "Wrapped reverse row",
+            "expected": {
+              "x": 19,
+              "y": 87.00000303983688,
+              "width": 272.00000286102295,
+              "height": 90.99999719858153
+            },
+            "actual": {
+              "x": 19,
+              "y": 87,
+              "width": 272,
+              "height": 91,
+              "display": "flex",
+              "position": "relative",
+              "gap": [
+                "5px",
+                "9px"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000003039836883544922
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894acba03c",
+            "name": "First",
+            "expected": {
+              "x": 23,
+              "y": 89.0000029206276,
+              "width": 68.00000071525574,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 23,
+              "y": 89,
+              "width": 68,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000029206275939941406
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894ad35da3",
+            "name": "Second",
+            "expected": {
+              "x": 107,
+              "y": 89.50000289082527,
+              "width": 72.00000286102295,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 107,
+              "y": 89.5,
+              "width": 72,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000028908252716064453
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894adb93f6",
+            "name": "Third",
+            "expected": {
+              "x": 19,
+              "y": 124.00000083446503,
+              "width": 127.99999713897705,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 19,
+              "y": 124,
+              "width": 128,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894aec9c8a",
+            "name": "Authored absolute child",
+            "expected": {
+              "x": 31,
+              "y": 135.00000017881393,
+              "width": 15.999999642372131,
+              "height": 16.999999165534973
+            },
+            "actual": {
+              "x": 31,
+              "y": 135,
+              "width": 16,
+              "height": 17,
+              "display": "block",
+              "position": "absolute",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffd66e788",
+            "name": "Automatic placement strip",
+            "expected": {
+              "x": 19,
+              "y": 12.999998927116394,
+              "width": 329.9999952316284,
+              "height": 60.00000238418579
+            },
+            "actual": {
+              "x": 19,
+              "y": 13,
+              "width": 330,
+              "height": 60,
+              "display": "grid",
+              "position": "relative",
+              "gap": [
+                "0px",
+                "7px"
+              ],
+              "columns": "160.406px 50px 105.594px",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffda90cb5",
+            "name": "Auto 3",
+            "expected": {
+              "x": 243.4000244140625,
+              "y": 12.999998927116394,
+              "width": 44.999998807907104,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 243.40625,
+              "y": 13,
+              "width": 45,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0062255859375
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffda026c8",
+            "name": "Auto 2",
+            "expected": {
+              "x": 186.4000244140625,
+              "y": 12.999998927116394,
+              "width": 37.99999952316284,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 186.40625,
+              "y": 13,
+              "width": 38,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0062255859375
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffd95e44a",
+            "name": "Auto 1",
+            "expected": {
+              "x": 19,
+              "y": 12.999998927116394,
+              "width": 31.00000023841858,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 19,
+              "y": 13,
+              "width": 31,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000010728836059570312
+          }
+        ],
+        "baselines": [],
+        "features": {
+          "reverse": {
+            "x": 19,
+            "y": 87,
+            "width": 272,
+            "height": 91,
+            "display": "flex",
+            "position": "relative",
+            "gap": [
+              "5px",
+              "9px"
+            ],
+            "columns": "none",
+            "direction": "row"
+          },
+          "grid": {
+            "x": 19,
+            "y": 192,
+            "width": 330,
+            "height": 160,
+            "display": "grid",
+            "position": "relative",
+            "gap": [
+              "9px",
+              "11px"
+            ],
+            "columns": "65px 81px 162px",
+            "direction": "row"
+          },
+          "overlay": {
+            "x": 31,
+            "y": 135,
+            "width": 16,
+            "height": 17,
+            "display": "block",
+            "position": "absolute",
+            "gap": [
+              "normal",
+              "normal"
+            ],
+            "columns": "none",
+            "direction": "row"
+          },
+          "autoGrid": {
+            "x": 19,
+            "y": 13,
+            "width": 330,
+            "height": 60,
+            "display": "grid",
+            "position": "relative",
+            "gap": [
+              "0px",
+              "7px"
+            ],
+            "columns": "160.406px 50px 105.594px",
+            "direction": "row"
+          }
+        }
+      }
+    },
+    "production": {
+      "probe": {
+        "width": 450,
+        "height": 388,
+        "differing": 224,
+        "fraction": 0.0012829324169530355,
+        "maxGeometry": 0.0062255859375,
+        "geometry": [
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894a5749d8",
+            "name": "ATLAS layout API probe",
+            "expected": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 388.00002023908746
+            },
+            "actual": {
+              "x": 0,
+              "y": 0,
+              "width": 450,
+              "height": 388,
+              "display": "flex",
+              "position": "relative",
+              "gap": [
+                "14px",
+                "0px"
+              ],
+              "columns": "none",
+              "direction": "column"
+            },
+            "maxCssPx": 0.00002023908746195957
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894af8aabb",
+            "name": "Row-major tracks",
+            "expected": {
+              "x": 19,
+              "y": 191.999995470047,
+              "width": 329.9999952316284,
+              "height": 159.9999928474425
+            },
+            "actual": {
+              "x": 19,
+              "y": 192,
+              "width": 330,
+              "height": 160,
+              "display": "grid",
+              "position": "relative",
+              "gap": [
+                "9px",
+                "11px"
+              ],
+              "columns": "65px 81px 162px",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000007152557486733713
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894b13d0ff",
+            "name": "Automatic item",
+            "expected": {
+              "x": 313,
+              "y": 197.99999511241913,
+              "width": 36.000001430511475,
+              "height": 29.999999403953495
+            },
+            "actual": {
+              "x": 313,
+              "y": 198,
+              "width": 36,
+              "height": 30,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000004887580871582031
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894b0983e1",
+            "name": "Spanning item",
+            "expected": {
+              "x": 19,
+              "y": 191.99993280569652,
+              "width": 110.00000238418579,
+              "height": 160.00000158945682
+            },
+            "actual": {
+              "x": 19,
+              "y": 192,
+              "width": 110,
+              "height": 160,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00006719430348312017
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894ab93f61",
+            "name": "Wrapped reverse row",
+            "expected": {
+              "x": 19,
+              "y": 87.00000303983688,
+              "width": 272.00000286102295,
+              "height": 90.99999719858153
+            },
+            "actual": {
+              "x": 19,
+              "y": 87,
+              "width": 272,
+              "height": 91,
+              "display": "flex",
+              "position": "relative",
+              "gap": [
+                "5px",
+                "9px"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.000003039836883544922
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894acba03c",
+            "name": "First",
+            "expected": {
+              "x": 23,
+              "y": 89.0000029206276,
+              "width": 68.00000071525574,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 23,
+              "y": 89,
+              "width": 68,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000029206275939941406
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894ad35da3",
+            "name": "Second",
+            "expected": {
+              "x": 107,
+              "y": 89.50000289082527,
+              "width": 72.00000286102295,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 107,
+              "y": 89.5,
+              "width": 72,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000028908252716064453
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894adb93f6",
+            "name": "Third",
+            "expected": {
+              "x": 19,
+              "y": 124.00000083446503,
+              "width": 127.99999713897705,
+              "height": 26.99999946355814
+            },
+            "actual": {
+              "x": 19,
+              "y": 124,
+              "width": 128,
+              "height": 27,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:2eadcc06-3bef-8073-8009-27894aec9c8a",
+            "name": "Authored absolute child",
+            "expected": {
+              "x": 31,
+              "y": 135.00000017881393,
+              "width": 15.999999642372131,
+              "height": 16.999999165534973
+            },
+            "actual": {
+              "x": 31,
+              "y": 135,
+              "width": 16,
+              "height": 17,
+              "display": "block",
+              "position": "absolute",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 8.344650268554688e-7
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffd66e788",
+            "name": "Automatic placement strip",
+            "expected": {
+              "x": 19,
+              "y": 12.999998927116394,
+              "width": 329.9999952316284,
+              "height": 60.00000238418579
+            },
+            "actual": {
+              "x": 19,
+              "y": 13,
+              "width": 330,
+              "height": 60,
+              "display": "grid",
+              "position": "relative",
+              "gap": [
+                "0px",
+                "7px"
+              ],
+              "columns": "160.406px 50px 105.594px",
+              "direction": "row"
+            },
+            "maxCssPx": 0.00000476837158203125
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffda90cb5",
+            "name": "Auto 3",
+            "expected": {
+              "x": 243.4000244140625,
+              "y": 12.999998927116394,
+              "width": 44.999998807907104,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 243.40625,
+              "y": 13,
+              "width": 45,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0062255859375
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffda026c8",
+            "name": "Auto 2",
+            "expected": {
+              "x": 186.4000244140625,
+              "y": 12.999998927116394,
+              "width": 37.99999952316284,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 186.40625,
+              "y": 13,
+              "width": 38,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0062255859375
+          },
+          {
+            "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:ffca0d4f-875b-803c-8009-278ffd95e44a",
+            "name": "Auto 1",
+            "expected": {
+              "x": 19,
+              "y": 12.999998927116394,
+              "width": 31.00000023841858,
+              "height": 20.000000298023224
+            },
+            "actual": {
+              "x": 19,
+              "y": 13,
+              "width": 31,
+              "height": 20,
+              "display": "block",
+              "position": "relative",
+              "gap": [
+                "normal",
+                "normal"
+              ],
+              "columns": "none",
+              "direction": "row"
+            },
+            "maxCssPx": 0.0000010728836059570312
+          }
+        ],
+        "baselines": [],
+        "features": {
+          "reverse": {
+            "x": 19,
+            "y": 87,
+            "width": 272,
+            "height": 91,
+            "display": "flex",
+            "position": "relative",
+            "gap": [
+              "5px",
+              "9px"
+            ],
+            "columns": "none",
+            "direction": "row"
+          },
+          "grid": {
+            "x": 19,
+            "y": 192,
+            "width": 330,
+            "height": 160,
+            "display": "grid",
+            "position": "relative",
+            "gap": [
+              "9px",
+              "11px"
+            ],
+            "columns": "65px 81px 162px",
+            "direction": "row"
+          },
+          "overlay": {
+            "x": 31,
+            "y": 135,
+            "width": 16,
+            "height": 17,
+            "display": "block",
+            "position": "absolute",
+            "gap": [
+              "normal",
+              "normal"
+            ],
+            "columns": "none",
+            "direction": "row"
+          },
+          "autoGrid": {
+            "x": 19,
+            "y": 13,
+            "width": 330,
+            "height": 60,
+            "display": "grid",
+            "position": "relative",
+            "gap": [
+              "0px",
+              "7px"
+            ],
+            "columns": "160.406px 50px 105.594px",
+            "direction": "row"
+          }
+        }
+      }
+    }
+  },
+  "offOriginRequests": 0
+}

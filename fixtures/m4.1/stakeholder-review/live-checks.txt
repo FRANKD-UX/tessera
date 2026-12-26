@@ -1,0 +1,28 @@
+Two identical installed-plugin downloads: af55bb01a915de0d4454d96ea2432166ad5ad4c5a31a3ab806b0bc7c618af6d3.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff   29.83 kB
+dist/assets/index-Duc9oRFG.css                    25.89 kB │ gzip:  2.72 kB
+dist/assets/index-CT86jK4C.js                    240.13 kB │ gzip: 72.04 kB
+
+✓ built in 440ms
+development/light: 5867/953520 flagged; maximum geometry 0.03125 CSS px.
+development/dark: 3970/953520 flagged; maximum geometry 0.03131103515625 CSS px.
+development/compact: 6477/769392 flagged; maximum geometry 0.031494140625 CSS px.
+production/light: 5757/953520 flagged; maximum geometry 0.0002842914825578191 CSS px.
+production/dark: 2318/953520 flagged; maximum geometry 0.00035607811162208236 CSS px.
+production/compact: 5099/769392 flagged; maximum geometry 0.010310649842722341 CSS px.
+Review: http://127.0.0.1:19029; the unchanged ATLAS preview remains on the single automation tab.

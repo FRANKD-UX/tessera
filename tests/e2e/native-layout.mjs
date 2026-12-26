@@ -132,6 +132,7 @@ try {
   if (supplementary) {
     assert.match(layoutCss, /grid-template-columns: 65px minmax\(0, 1fr\) minmax\(0, 2fr\)/);
     assert.match(layoutCss, /grid-column: 1 \/ span 2/);
+    assert.match(layoutCss, /grid-row: 1 \/ span 2/);
     assert.match(layoutCss, /flex-wrap: wrap/);
   } else {
     assert.equal(taskCalls.length, 3);

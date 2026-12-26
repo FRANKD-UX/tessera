@@ -1,0 +1,453 @@
+{
+  "definitions": [
+    {
+      "id": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "libraryId": "034fec5f-a6df-812c-8009-278897f89d65",
+      "definitionId": "54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "mainShapeId": "54fcf2ad-ec1f-8073-8009-278bfb917763",
+      "name": "Task Status",
+      "path": "",
+      "variant": {
+        "setId": "54fcf2ad-ec1f-8073-8009-278c002abd44",
+        "name": "Task Status",
+        "axes": [
+          {
+            "name": "State",
+            "value": "Active"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c000c8dc9",
+      "libraryId": "034fec5f-a6df-812c-8009-278897f89d65",
+      "definitionId": "54fcf2ad-ec1f-8073-8009-278c000c8dc9",
+      "mainShapeId": "54fcf2ad-ec1f-8073-8009-278bfd55d521",
+      "name": "Task Status",
+      "path": "",
+      "variant": {
+        "setId": "54fcf2ad-ec1f-8073-8009-278c002abd44",
+        "name": "Task Status",
+        "axes": [
+          {
+            "name": "State",
+            "value": "Review"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c030f5f0b",
+      "libraryId": "034fec5f-a6df-812c-8009-278897f89d65",
+      "definitionId": "54fcf2ad-ec1f-8073-8009-278c030f5f0b",
+      "mainShapeId": "54fcf2ad-ec1f-8073-8009-278c00e6d572",
+      "name": "Dashboard Action",
+      "path": "",
+      "variant": {
+        "setId": "54fcf2ad-ec1f-8073-8009-278c0443b3b6",
+        "name": "Dashboard Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Primary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0439b05c",
+      "libraryId": "034fec5f-a6df-812c-8009-278897f89d65",
+      "definitionId": "54fcf2ad-ec1f-8073-8009-278c0439b05c",
+      "mainShapeId": "54fcf2ad-ec1f-8073-8009-278c031eccf3",
+      "name": "Dashboard Action",
+      "path": "",
+      "variant": {
+        "setId": "54fcf2ad-ec1f-8073-8009-278c0443b3b6",
+        "name": "Dashboard Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Secondary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "libraryId": "034fec5f-a6df-812c-8009-278897f89d65",
+      "definitionId": "54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "mainShapeId": "54fcf2ad-ec1f-8073-8009-278c04699699",
+      "name": "Task Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68",
+      "name": "Task Card",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c04699699",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c69",
+      "name": "Task description",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c06dc207f",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6a",
+      "name": "Task heading row",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0622becf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6b",
+      "name": "Task Status",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278bfb917763",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6c",
+      "name": "Status text",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6d",
+      "name": "Task title",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0672919f",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f",
+      "name": "Task Card",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c04699699",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a310",
+      "name": "Task description",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c06dc207f",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a311",
+      "name": "Task heading row",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0622becf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a312",
+      "name": "Task Status",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c000c8dc9",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278bfd55d521",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a4097cb",
+      "name": "Status text",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c000c8dc9",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24f9f8",
+      "name": "Task title",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0672919f",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4",
+      "name": "Task Card",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c04699699",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad5",
+      "name": "Task description",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c06dc207f",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad6",
+      "name": "Task heading row",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0622becf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad7",
+      "name": "Task Status",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278bfb917763",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad8",
+      "name": "Status text",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8fad9",
+      "name": "Task title",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c0672919f",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91900",
+      "name": "Dashboard Action",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c030f5f0b",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c00e6d572",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91901",
+      "name": "Action text",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c030f5f0b",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c026ad1d4",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec8",
+      "name": "Dashboard Action",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0439b05c",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c031eccf3",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec9",
+      "name": "Action text",
+      "component": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0439b05c",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "54fcf2ad-ec1f-8073-8009-278c04094dca",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad4",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "family": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "props": [
+        "taskCardFlex",
+        "taskCardMinWidth",
+        "taskCardAlignSelf",
+        "taskTitle",
+        "taskStatus",
+        "taskDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a30f",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "family": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "props": [
+        "taskCardFlex",
+        "taskCardMinWidth",
+        "taskCardAlignSelf",
+        "taskTitle",
+        "taskStatus",
+        "taskDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c68",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "family": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c070b312b",
+      "file": "src/components/TaskCard/TaskCard.tsx",
+      "props": [
+        "taskCardFlex",
+        "taskCardMinWidth",
+        "taskCardAlignSelf",
+        "taskTitle",
+        "taskStatus",
+        "taskDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c19f8aad7",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "family": "variant:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c002abd44",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "props": [
+        "taskStatusActiveFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a499c6b",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278bfc7e31db",
+      "family": "variant:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c002abd44",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "props": [
+        "taskStatusActiveFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c1a24a312",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c000c8dc9",
+      "family": "variant:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c002abd44",
+      "file": "src/components/TaskStatus/TaskStatus.tsx",
+      "props": [
+        "taskStatusReviewFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa0dec8",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0439b05c",
+      "family": "variant:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0443b3b6",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "props": [
+        "dashboardActionSecondaryFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-278897f89d65:034fec5f-a6df-812c-8009-278897f89d66:54fcf2ad-ec1f-8073-8009-278c0fa91900",
+      "definitionId": "component:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c030f5f0b",
+      "family": "variant:034fec5f-a6df-812c-8009-278897f89d65:54fcf2ad-ec1f-8073-8009-278c0443b3b6",
+      "file": "src/components/DashboardAction/DashboardAction.tsx",
+      "props": [
+        "dashboardActionPrimaryFlex"
+      ]
+    }
+  ]
+}

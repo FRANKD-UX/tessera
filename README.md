@@ -46,7 +46,7 @@ The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Pl
 | M1 | Installable plugin and structured design extraction |
 | M2 | First runnable standalone React export |
 | M3 | Components, tokens and visual fidelity |
-| M4 | Layouts, responsive mappings, interactions and motion |
+| M4 | Layouts, responsive mappings, interactions and motion; [M4.1 native layout stakeholder review](docs/handoffs/M4.1-NATIVE-LAYOUT.md) |
 | M5 | Security, reliability and testing |
 | M6 | Packaged qualification and release acceptance |
 
@@ -59,7 +59,7 @@ The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Pl
 | M3.3 | Advanced paints, gradients, shadows, masks and vectors | [Accepted](docs/handoffs/M3.3-ACCEPTANCE.md) |
 | M3.4 | Design tokens, aliases and themes | [Accepted](docs/handoffs/M3.4-ACCEPTANCE.md) |
 | M3.5 | Reusable React components, instances and supported variants | [Accepted](docs/handoffs/M3.5-ACCEPTANCE.md) |
-| M3.6 | Integrated visual fidelity qualification | [Stakeholder review](docs/handoffs/M3.6-INTEGRATED-QUALIFICATION.md) |
+| M3.6 | Integrated visual fidelity qualification | [Accepted; M3 closed](docs/handoffs/M3.6-ACCEPTANCE.md) |
 
 ## Documentation
 

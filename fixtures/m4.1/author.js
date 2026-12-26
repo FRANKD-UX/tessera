@@ -108,7 +108,15 @@ async function probe() {
 }
 
 async function autoProbe(board) {
-  if (board.children.some(shape => shape.name === 'Automatic placement strip')) return;
+  const spanning = board.children.find(shape => shape.name === 'Row-major tracks')?.children.find(shape => shape.name === 'Spanning item');
+  if (spanning?.layoutCell) {
+    spanning.layoutCell.rowSpan = 2;
+    spanning.layoutChild.verticalSizing = 'fill';
+  }
+  if (board.children.some(shape => shape.name === 'Automatic placement strip')) {
+    await board.waitForLayoutUpdate();
+    return;
+  }
   board.resize(450, 388); board.clipContent = true;
   const strip = frame('Automatic placement strip', 330, 60, '#DCE6F1');
   await add(board.flex, strip);

@@ -1,0 +1,39 @@
+{
+  "changedFile": "src/design-system/tokens.css",
+  "originalZipSha256": "af55bb01a915de0d4454d96ea2432166ad5ad4c5a31a3ab806b0bc7c618af6d3",
+  "effects": [
+    {
+      "name": "Dashboard content",
+      "before": [
+        "14px",
+        "0px"
+      ],
+      "after": [
+        "22px",
+        "0px"
+      ]
+    },
+    {
+      "name": "Three-column metric grid",
+      "before": [
+        "0px",
+        "14px"
+      ],
+      "after": [
+        "0px",
+        "22px"
+      ]
+    },
+    {
+      "name": "Flexible task panel",
+      "before": [
+        "14px",
+        "0px"
+      ],
+      "after": [
+        "22px",
+        "0px"
+      ]
+    }
+  ]
+}

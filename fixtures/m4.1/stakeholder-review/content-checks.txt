@@ -1,0 +1,1 @@
+A longer description added 38 CSS px to a shared card and moved both later cards by the same amount; original ZIP and preview unchanged.
