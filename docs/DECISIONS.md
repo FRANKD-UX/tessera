@@ -134,7 +134,7 @@ See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md) and [acce
 
 See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [acceptance](handoffs/M4.3-ACCEPTANCE.md).
 
-## M4.4 interaction decisions — pending stakeholder acceptance
+## M4.4 interaction decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -143,3 +143,7 @@ See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [a
 | **M4.4-03 — Qualify native matching** | Use actual Penpot viewer states at 100% without editor hints. Preserve uniform rich-text ink from an authored token and center with a CSS offset based on the source panel height. Compare unmasked native rasters and each overlay position. |
 
 See the [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) and [live VELORA qualification](handoffs/M4.4-INTERACTIONS-AND-OVERLAYS.md).
+
+## M4.5 motion decisions
+
+The [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.md) compares CSS and Web Animations, defines transition ownership and cancellation, and fixes timing and normalized sample tolerances before qualification.
