@@ -124,7 +124,7 @@ See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md) and [acceptance](h
 
 See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md) and [acceptance](handoffs/M4.2-ACCEPTANCE.md).
 
-## M4.3 routed export decisions — pending stakeholder acceptance
+## M4.3 routed export decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -132,4 +132,8 @@ See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md) and [acce
 | **M4.3-02 — Lightweight router** | The [pre-implementation decision](architecture/M4.3-ROUTER-DECISION.md) chooses exact paths, semantic navigation controls and the History API without a new dependency. Share one token/theme shell across the routed viewport compositions. |
 | **M4.3-03 — Public behavior boundary** | Qualify Penpot 2.20.0 click, same-canvas destination board identity, external URLs and previous-screen. Preserve static layers and report ambiguous, unresolved or unsupported actions. Keep the production plugin read-only. |
 
-See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md).
+See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [acceptance](handoffs/M4.3-ACCEPTANCE.md).
+
+## M4.4 interaction decisions
+
+The [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) compares native dialogs and portals, defines stack lifetime and accessibility defaults, and records the public positioning discrepancy. Live compiler and fidelity qualification are pending.

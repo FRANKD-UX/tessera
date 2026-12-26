@@ -9,7 +9,7 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 ## Execution
 
 - M3 is closed within its [qualified scope](docs/handoffs/M3.6-ACCEPTANCE.md), and [M4.2 is accepted](docs/handoffs/M4.2-ACCEPTANCE.md). Preserve baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- Execute M4.3 only on `feature/m4-responsive-interactions`. Stop for stakeholder review before M4.4, overlays, or advanced interactions.
+- [M4.3 is accepted](docs/handoffs/M4.3-ACCEPTANCE.md). Execute M4.4 only on `feature/m4-responsive-interactions`. Stop for stakeholder review before M4.5 and authored animation playback.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -25,4 +25,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Deliver [M4.3 Multi-page Navigation and Routing](docs/specifications/M4.3-NAVIGATION-AND-ROUTING.md), including live MERIDIAN qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Deliver [M4.4 Prototype Interactions and Overlays](docs/specifications/M4.4-INTERACTIONS-AND-OVERLAYS.md), including live VELORA qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
