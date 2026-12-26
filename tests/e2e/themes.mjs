@@ -23,6 +23,7 @@ const fixturePort = vertex ? 19025 : 19015;
 const archiveName = vertex ? 'vertex-react-project.zip' : 'aurel-react-project.zip';
 const boardHeight = vertex ? 1056 : 800;
 const aliasName = vertex ? 'semantic.signal' : 'semantic.highlight';
+const basePort = Number(process.env.TESSERA_THEME_PORT_BASE ?? 19016);
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 const log = [];
 const print = message => { log.push(message); console.log(message); };
@@ -395,8 +396,8 @@ try {
   const stage = await mkdtemp(join(dir, vertex ? 'vertex-app-' : 'aurel-app-'));
   execFileSync('unzip', ['-q', join(dir, archiveName), '-d', stage]);
   for (const command of [['install'], ['run', 'build']]) print(execFileSync('npm', command, { cwd: stage }).toString().trim());
-  const dev = server(stage, 'dev', 19016);
-  const production = server(stage, 'preview', 19017);
+  const dev = server(stage, 'dev', basePort);
+  const production = server(stage, 'preview', basePort + 1);
   const metrics = {};
   const switching = {};
   for (const [label, service] of Object.entries({ development: dev, production })) {
@@ -446,7 +447,7 @@ try {
     changedFiles.push(sharedStyles);
   }
   await symlink(join(stage, 'node_modules'), join(copy, 'node_modules'), 'dir');
-  const mutation = server(copy, 'dev', 19018);
+  const mutation = server(copy, 'dev', basePort + 2);
   await mutation.ready;
   const changedPage = editor;
   const network = await blockedPage(changedPage, mutation.origin);

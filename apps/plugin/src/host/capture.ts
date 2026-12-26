@@ -10,6 +10,7 @@ import { readRichText, readSvgBaselines, textNumber } from './rich-text';
 import { readEffects } from './effects';
 import { readBindings, readCatalog } from './tokens';
 import { readComponent } from './components';
+import { readNativeLayout } from './native-layout';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -116,21 +117,8 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
   if (shape.fixedWhenScrolling) report(id, 'SCROLL_FIXED', 'layout.fixed', 'Fixed scrolling behavior is not captured.', 'Review this node with the prototype behavior fixtures.');
   if (shape.interactions?.length) report(id, 'INTERACTIONS', 'interactions', 'Authored prototype interactions are present but not captured in M1.', 'Qualify the behavior separately before compiling it.');
 
-  let layout: Node['layout'] = absent();
-  if (shape.type === 'board' && shape.flex) {
-    const flex = shape.flex;
-    layout = value({
-      kind: 'flex', direction: flex.dir, rowGap: flex.rowGap, columnGap: flex.columnGap,
-      padding: [flex.topPadding, flex.rightPadding, flex.bottomPadding, flex.leftPadding],
-      alignItems: optional(flex.alignItems), justifyContent: optional(flex.justifyContent),
-    });
-    report(id, 'FLEX_PARTIAL', 'layout', 'Direction, gaps, padding and alignment are captured; other flex and sizing rules are not.', 'Verify the remaining authored flex fields before layout emission.');
-  } else if (shape.type === 'board' && shape.grid) {
-    layout = unsupported(report(id, 'GRID', 'layout', 'Grid tracks and placement are not captured in M1.', 'Qualify authored grid properties before layout emission.'));
-  }
-  if (shape.layoutChild || shape.layoutCell || shape.constraintsHorizontal || shape.constraintsVertical) {
-    report(id, 'LAYOUT_CONSTRAINTS', 'layout.constraints', 'Child sizing, constraints and placement are not captured.', 'Compare authored constraints before interpreting measured geometry as responsive layout.');
-  }
+  const nativeLayout = readNativeLayout(shape, (code, path, reason) =>
+    report(id, code, path, reason, 'Review the source layout. Measured placement is retained if native layout cannot be used.'));
 
   const radii: [number, number, number, number] = [
     shape.borderRadiusTopLeft, shape.borderRadiusTopRight, shape.borderRadiusBottomRight, shape.borderRadiusBottomLeft,
@@ -145,7 +133,7 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
       rotation: optional(shape.rotation), flipX: optional(shape.flipX), flipY: optional(shape.flipY), matrix,
       localSize, pathData,
     },
-    visible: optional(shape.visible), layout,
+    visible: optional(shape.visible), layout: absent(), ...nativeLayout,
     paint: {
       opacity: optional(shape.opacity),
       fills: Array.isArray(fills) ? value(fills.map((fill, index) => readFill(fill, index, id, media, report))) : fills === 'mixed'

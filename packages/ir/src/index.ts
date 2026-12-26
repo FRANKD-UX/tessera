@@ -2,6 +2,9 @@ import { z } from 'zod';
 import { imageMimes, maxImageDimension, safeDimensions } from '@tessera/assets';
 import { tokenBindingsSchema, tokenCatalogSchema } from './tokens';
 import { componentPartSchema, componentRecordSchema } from './components';
+import { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
+export { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
+export type { FlowItem, FlowLayout } from './native-layout';
 export { componentKey, componentRecordSchema, variantKey } from './components';
 export type { ComponentRecord } from './components';
 export { tokenBindingsSchema, tokenCatalogSchema, tokenLimits, tokenValueSchema } from './tokens';
@@ -142,6 +145,7 @@ const node = z.strictObject({
   }),
   visible: observed(z.boolean()),
   layout: observed(layout),
+  flow: flowSchema.optional(), flowItem: flowItemSchema.optional(), constraints: constraintsSchema.optional(),
   paint: z.strictObject({
     opacity: observed(unit), fills: observed(z.array(fill).max(limits.paints)),
     cornerRadii: observed(z.tuple([length, length, length, length])),

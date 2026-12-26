@@ -9,8 +9,9 @@ import { compileTokens } from './tokens';
 import type { PropertyToken } from './tokens';
 import { emitComponents } from './component-emission';
 import type { Layer } from './component-emission';
+import { layoutOrder, nativeStyles, supportsAutoGrid, validContainer } from './native-layout';
 
-export const compilerVersion = '0.3.5';
+export const compilerVersion = '0.4.1';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -175,6 +176,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   if (plan.diagnostics.some(item => item.severity === 'fatal')) return plan;
 
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
+  const flows = new Map(ir.nodes.filter(node => validContainer(node, node.children.map(id => nodes.get(id)!)))
+    .map(node => [node.id, node.flow!]));
   const root = nodes.get(board.root)!;
   const tokens = compileTokens(ir, report);
   function textBackdrop(node: Node, parent?: Node) {
@@ -210,7 +213,9 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const fonts = new Set<FontFace>();
   const hasWebglBaselines = ir.sourceVersion === '2.20.0' && ir.sourceRenderer === 'wasm';
 
-  report(board.id, 'FIXED_BOARD', 'boards.viewport', 'The board uses its captured pixel viewport.', 'Review the exported layout at the authored dimensions.', 'info');
+  report(board.id, flows.has(root.id) ? 'NATIVE_VIEWPORT' : 'FIXED_BOARD', 'boards.viewport', flows.has(root.id)
+    ? 'The board uses native layout with its captured width as the maximum inline size.' : 'The board uses its captured pixel viewport.',
+  'Review the exported layout at the authored dimensions.', 'info');
 
   function renderNode(node: Node, parent?: Node, maskSource = false): string {
     const layerRules: string[] = [];
@@ -219,6 +224,10 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const component = `Layer${index}`;
     const transformed = hasTransform(node);
     const rotate = simpleTransform(node, parent);
+    const flow = flows.get(node.id);
+    const parentFlow = parent && flows.get(parent.id);
+    const orderedChildren = layoutOrder(flow, node.children.map(id => nodes.get(id)!));
+    const autoGrid = parentFlow && parent ? supportsAutoGrid(parentFlow, layoutOrder(parentFlow, parent.children.map(id => nodes.get(id)!))) : false;
     const vector = node.type === 'path' && !transformed && !node.children.length ? observation(node.geometry.pathData) : undefined;
     const supported = vector || ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
     const size = rotate ? node.geometry.localSize! : parent ? node.geometry.pageBounds : board;
@@ -227,24 +236,28 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const rich = text?.rich;
     const binding = tokens.properties(node);
     const token = binding.get;
+    const constraints = Boolean(parent && node.constraints && (node.constraints.horizontal && node.constraints.horizontal !== 'left' ||
+      node.constraints.vertical && node.constraints.vertical !== 'top'));
+    const measured = parent && (!parentFlow || node.flowItem?.absolute) ? position(node, parent, report) : undefined;
+    const offset = measured && { x: measured.x + (rotate ? (node.geometry.pageBounds.width - size.width) / 2 : 0),
+      y: measured.y + (rotate ? (node.geometry.pageBounds.height - size.height) / 2 : 0) };
+    const native = flow || parentFlow || constraints ? nativeStyles(node, parent, flow, parentFlow, size, offset, autoGrid, token, effectFinding) : undefined;
     const resizable = parent && !transformed && !node.children.length && (node.type === 'rectangle' || node.type === 'ellipse');
-    const width = resizable ? token('width', `${size.width}px`, 'sizing', 'dimension') : `${size.width}px`;
-    const height = resizable ? token('height', `${size.height}px`, 'sizing', 'dimension') : `${size.height}px`;
-    const declarations = [parent ? 'position: absolute' : 'position: relative',
+    const width = !native && resizable ? token('width', `${size.width}px`, 'sizing', 'dimension') : `${size.width}px`;
+    const height = !native && resizable ? token('height', `${size.height}px`, 'sizing', 'dimension') : `${size.height}px`;
+    const declarations = native ? [...native.box, ...native.container, ...native.placement] : [parent ? 'position: absolute' : 'position: relative',
       rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${width}`,
       rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${height}`];
-    if (rich?.grow === 'auto-width') declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
+    if (rich?.grow === 'auto-width' && !native) declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
     if (rich) {
       const position = { top: 'flex-start', center: 'center', bottom: 'flex-end' }[rich.verticalAlign];
       declarations.push('display: flex', 'flex-direction: column', `justify-content: ${position}`);
     }
-    if (parent) {
-      const measured = position(node, parent, report);
-      const x = measured.x + (rotate ? (node.geometry.pageBounds.width - size.width) / 2 : 0);
-      const y = measured.y + (rotate ? (node.geometry.pageBounds.height - size.height) / 2 : 0);
-      declarations.push(`left: ${x}px`, `top: ${y}px`);
+    if (!native && offset) declarations.push(`left: ${offset.x}px`, `top: ${offset.y}px`);
+    if (flow) visualFeatures.add(`native CSS ${flow.kind}`);
+    if (node.layout.state !== 'absent' || node.flow && !flow) {
+      report(node.id, 'FIXED_PLACEMENT_FALLBACK', 'layout', 'This layout lacks complete native item/track metadata or includes incompatible transforms.', 'Review the measured fallback; recapture compatible native input.');
     }
-    if (node.layout.state !== 'absent') report(node.id, 'FIXED_PLACEMENT_FALLBACK', 'layout', 'Authored layout behavior is replaced by measured fixed placement.', 'Review the static result; flex and grid behavior are not emitted in M2.');
     if (rotate) {
       declarations.push(`transform: rotate(${observation(node.geometry.rotation)}deg)`);
       visualFeatures.add('simple surface rotation');
@@ -292,7 +305,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (typography) {
       fonts.add(fontFaces[0]);
       const bounds = text?.layoutBounds;
-      if (hasWebglBaselines && text?.characters.trim()) {
+      if (native?.fluidText) declarations.push('white-space: pre-wrap');
+      if (hasWebglBaselines && text?.characters.trim() && !native?.fluidText) {
         if (!transformed && bounds && bounds.width <= size.width + 0.02 && node.children.length === 0) {
           baseline = singleLineBaseline(typography.fontSize, typography.lineHeight, bounds.height);
         }
@@ -333,9 +347,11 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
       : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
     const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
     lowered.set(node.id, { node, selector, functionName: component, tag, declarations, rules: layerRules,
-      image: paint, text: text?.characters, baseline: baseline !== undefined, inset, complex: Boolean(rich || svg?.markup || clipRadii) });
+      image: paint, text: text?.characters, baseline: baseline !== undefined, inset, rich: Boolean(rich),
+      placement: native?.placement, orderedChildren: flow ? orderedChildren.map(child => child.id) : undefined,
+      complex: Boolean(rich || svg?.markup || clipRadii) });
     const contents = [image, svg?.markup, inset ? `<div aria-hidden="true" className={styles.${inset.selector}} />` : '', editableText,
-      ...node.children.map(id => renderNode(nodes.get(id)!, node, Boolean(clipRadii && id === firstChild?.id)))].filter(Boolean);
+      ...orderedChildren.map(child => renderNode(child, node, Boolean(clipRadii && child.id === firstChild?.id)))].filter(Boolean);
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
     const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
     if (!parent) return `${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );`;

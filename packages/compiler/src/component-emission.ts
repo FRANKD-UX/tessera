@@ -5,6 +5,7 @@ import { observation, stringLiteral } from './style-values';
 export type Layer = {
   node: Node; selector: string; tag: string; declarations: string[]; rules: string[]; functionName: string;
   image?: string; text?: string; baseline: boolean; complex: boolean;
+  rich?: boolean; placement?: string[]; orderedChildren?: string[];
   inset?: { selector: string; declarations: string[] };
 };
 type Slot = { layer: Layer; nested: boolean; children: Slot[]; key: string };
@@ -40,7 +41,7 @@ const imageUrl = (file: string, fromComponent: boolean) => `new URL(${quotes(`${
 function recursiveFamilies(families: Map<string, Instance[]>, definitions: Map<string, ComponentRecord>) {
   const dependencies = new Map([...families].map(([key, instances]) => [key, instances.flatMap(instance => instance.slots.flatMap(slot => {
     const id = observation(slot.layer.node.component);
-    return slot.nested && id && definitions.has(id) ? [familyOf(definitions.get(id)!)] : [];
+    return slot.nested && slot.layer.node.componentPart?.head && id && definitions.has(id) ? [familyOf(definitions.get(id)!)] : [];
   }))]));
   const active: string[] = [];
   const done = new Set<string>();
@@ -79,12 +80,12 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
     const slots: Slot[] = [];
     function inspect(layer: Layer, main = false): Slot {
       const node = layer.node;
-      const nested = !main && Boolean(node.componentPart?.head);
-      const nestedDef = nested ? definitions.get(observation(node.component) ?? '') : undefined;
+      const nested = !main && Boolean(node.componentPart?.head || layer.rich);
+      const nestedDef = node.componentPart?.head ? definitions.get(observation(node.component) ?? '') : undefined;
       const key = nestedDef ? `nested:${familyOf(nestedDef)}` : node.componentPart?.referenceId ?? '';
       const slot: Slot = { layer, nested, key, children: [] };
       slots.push(slot);
-      if (!nested) slot.children = node.children.map(id => inspect(layers.get(id)!));
+      if (!nested) slot.children = (layer.orderedChildren ?? node.children).map(id => inspect(layers.get(id)!));
       return slot;
     }
     const tree = inspect(root, true);
@@ -191,8 +192,9 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
         for (const key of new Set(values.flatMap(value => [...value.keys()]))) {
           const options = values.map(value => precise(value.get(key)));
           const anchor = root && (key === 'left' || key === 'top');
-          const common = anchor ? '0px' : options[0];
-          if (!anchor && options.every(value => value === common)) {
+          const placed = root && aligned.some(item => item.layer.placement?.some(value => value.startsWith(`${key}: `)));
+          const common = anchor ? '0px' : placed ? undefined : options[0];
+          if (!anchor && !placed && options.every(value => value === common)) {
             if (common !== undefined) declarations.push(`${key}: ${common}`);
             continue;
           }
