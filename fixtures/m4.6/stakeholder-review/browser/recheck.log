@@ -1,0 +1,54 @@
+work-mobile-dark: 0.687% pixels, 0.000 CSS px (pass).
+work-tablet-dark: 0.390% pixels, 0.000 CSS px (pass).
+work-desktop-dark: 0.212% pixels, 0.000 CSS px (pass).
+services-mobile-light: 1.348% pixels, 0.001 CSS px (fail).
+services-mobile-dark: 2.275% pixels, 0.001 CSS px (fail).
+services-tablet-dark: 1.373% pixels, 0.001 CSS px (fail).
+about-mobile-light: 1.056% pixels, 0.016 CSS px (fail).
+about-mobile-dark: 1.379% pixels, 0.016 CSS px (fail).
+about-tablet-light: 0.318% pixels, 0.016 CSS px (pass).
+about-tablet-dark: 0.405% pixels, 0.016 CSS px (pass).
+about-desktop-light: 0.180% pixels, 0.016 CSS px (pass).
+about-desktop-dark: 0.214% pixels, 0.016 CSS px (pass).
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   motionFailed: [
++     'home-dissolve',
++     'case-services'
++   ],
++   visualFailed: [
++     'services-mobile-light',
++     'services-mobile-dark',
++     'services-tablet-dark',
++     'about-mobile-light',
++     'about-mobile-dark'
++   ]
+-   motionFailed: [],
+-   visualFailed: []
+  }
+
+    at file:///home/frankd/RiderProjects/tessera/tests/e2e/aether-qualify.mjs:205:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    visualFailed: [
+      'services-mobile-light',
+      'services-mobile-dark',
+      'services-tablet-dark',
+      'about-mobile-light',
+      'about-mobile-dark'
+    ],
+    motionFailed: [ 'home-dissolve', 'case-services' ]
+  },
+  expected: { visualFailed: [], motionFailed: [] },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.4

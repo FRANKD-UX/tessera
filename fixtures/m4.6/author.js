@@ -262,15 +262,16 @@ penpot.ui.onMessage(async ({ action, photos }) => {
     const keys = pages.flatMap(key => roles.map(role => `${key}-${role}`)).concat(panels);
     const boards = Object.fromEntries(keys.map(key => [key, child(penpot.currentPage.root, nameOf(...key.split('-')))]));
     if (Object.values(boards).some(item => !item)) throw Error('One or more AETHER boards are missing.');
-    const appearance = action === 'Dark' ? 'Dark' : 'Light';
+    const appearance = ['Dark', 'Dark Work', 'Use Dark'].includes(action) ? 'Dark' : 'Light';
     const theme = penpot.library.local.tokens.themes.find(item => item.name === appearance);
     if (!theme.active) theme.toggleActive();
     await settled(() => theme.active && Object.entries(boards).every(([key, board]) => board.fills[0]?.fillColor?.toLowerCase() ===
       palette[key.includes('-') ? 'background' : 'surface'][appearance === 'Dark' ? 1 : 0].toLowerCase()), appearance);
     const references = {};
-    if (action === 'Dark' || action === 'Light') for (const [key, board] of Object.entries(boards)) references[key] = await board.export({ type: 'png', scale: 1 });
+    const renderKeys = action === 'Dark Work' ? keys.filter(key => key.startsWith('work-')) : action === 'Dark' || action === 'Light' ? keys : [];
+    for (const key of renderKeys) references[key] = await boards[key].export({ type: 'png', scale: 1 });
     penpot.selection = Object.values(boards);
-    penpot.ui.sendMessage({ version: penpot.version, renderer: penpot.currentFile.features, appearance,
+    penpot.ui.sendMessage({ version: penpot.version, renderer: penpot.currentFile.features, appearance, renderKeys,
       boards: Object.fromEntries(Object.entries(boards).map(([key, item]) => [key, { id: item.id, bounds: item.bounds, layers: snapshot(item) }])), references });
   } catch (error) { penpot.ui.sendMessage({ error: String(error) }); }
 });

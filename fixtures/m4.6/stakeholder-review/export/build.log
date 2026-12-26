@@ -1,0 +1,31 @@
+
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 33 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-9c0c2f908d8f052bd94437ecdbd4a56ca0076c83fea5d9b386c9d6ba50840efd-lBbVOQvT.jpg   23.06 kB
+dist/assets/image-8ca0bf0c250f648882813f3101fbaad828b7f20a4b18d4a8c0cff37a00fe75a9-RA4SHOTs.jpg   23.10 kB
+dist/assets/image-17a71a2c27daeaae50a8707e6b3a4f5b2c68a13a2131aba7f4e18050cffb65f0-B_In3_Me.jpg   25.02 kB
+dist/assets/image-edccc2c78a2c69805bd552faae6c453850363bbb938db8072fe58acd528751ab-C6GBbrIl.jpg   26.10 kB
+dist/assets/image-1a8bfbf473cd3e863c397d987aff779d8b4542fb66cccd1afe8aa7b207915957-BlpcWorv.jpg   28.73 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-d0d16c69a7b03cbc996ecabe2de116152e082a589125b4630e919a0e42777f7e-XzzLl9dE.jpg   30.53 kB
+dist/assets/image-fbd2d4c9f51ec9148c6f5134c31c9f77b9885df8c51dc5f7ac8085c263da19e7-BNynbIqf.jpg   32.55 kB
+dist/assets/image-5ad0be876629841f657e74046235f1f2f86ab746c696a85cca96f770409f17a8-BOZG1TmQ.jpg   38.67 kB
+dist/assets/image-f5c10a10ada37db07b3c7e3bab704261408c492d2350e62ba04813c34866695d-C5tg9nVQ.jpg   46.52 kB
+dist/assets/image-6892ecfd95d32804b6118c36f3f627434bbf7b488407c6515971958b3ac905f7-D7et_VGq.jpg   51.35 kB
+dist/assets/image-bfc8457b0069e0103b60de27315d071b3d664617ea2c7c37bf89be7a7802de8d-CRQ2r5lP.jpg   63.39 kB
+dist/assets/image-9bbf974e810a61652d2c11311a0eba6e2d1bd779a7a1de4d5b222112cfbe8308-BLzcSbvU.jpg   76.82 kB
+dist/assets/image-1e6c82220dbb1223c1e5a69a3f607962bb5a409c337956e386a680c3f25c28d5-CdiVIAIQ.jpg   77.00 kB
+dist/assets/image-c465ea2b2eb2f4d56f2bdb9adb272d954a146b0f0aa61b6a48bec07e6b075b7b-D12-N-Hi.jpg   98.38 kB
+dist/assets/image-0ceffceecfe778a4624e81518829ef054e7e9f94836b4d9130474ba5ac1606a9-D5L461cA.jpg  121.37 kB
+dist/assets/image-13f0b9bcedb9f58a40583df3392c3a3442453102c974ec817b608b0ee18cffe5-BqB6VPX1.jpg  142.51 kB
+dist/assets/index-DBBcdXs9.css                                                                    93.31 kB │ gzip:  6.38 kB
+dist/assets/index-XdCFkFWP.js                                                                    349.01 kB │ gzip: 86.27 kB
+
+✓ built in 985ms

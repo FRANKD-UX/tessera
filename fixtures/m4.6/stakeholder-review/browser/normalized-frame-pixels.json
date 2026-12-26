@@ -1,0 +1,232 @@
+{
+  "threshold": 0.1,
+  "includeAA": true,
+  "note": "Raw diagnostic comparison; native absent surfaces remain in the raster. The 1% gate applies to comparable settled states; normalized player measurements have their own position and opacity tolerances.",
+  "frames": [
+    {
+      "case": "home-dissolve",
+      "fraction": 0,
+      "nativeFile": "native-home-dissolve-000.png",
+      "reactFile": "react-home-dissolve-000.png",
+      "differing": 333103,
+      "differingFraction": 0.3302496430837564,
+      "observableTracks": 1
+    },
+    {
+      "case": "home-dissolve",
+      "fraction": 0.25,
+      "nativeFile": "native-home-dissolve-025.png",
+      "reactFile": "react-home-dissolve-025.png",
+      "differing": 326612,
+      "differingFraction": 0.32381424492385785,
+      "observableTracks": 1
+    },
+    {
+      "case": "home-dissolve",
+      "fraction": 0.5,
+      "nativeFile": "native-home-dissolve-050.png",
+      "reactFile": "react-home-dissolve-050.png",
+      "differing": 2138,
+      "differingFraction": 0.002119685913705584,
+      "observableTracks": 1
+    },
+    {
+      "case": "home-dissolve",
+      "fraction": 0.75,
+      "nativeFile": "native-home-dissolve-075.png",
+      "reactFile": "react-home-dissolve-075.png",
+      "differing": 2138,
+      "differingFraction": 0.002119685913705584,
+      "observableTracks": 1
+    },
+    {
+      "case": "home-dissolve",
+      "fraction": 1,
+      "nativeFile": "native-home-dissolve-100.png",
+      "reactFile": "react-home-dissolve-100.png",
+      "differing": 2138,
+      "differingFraction": 0.002119685913705584,
+      "observableTracks": 1
+    },
+    {
+      "case": "work-push",
+      "fraction": 0,
+      "nativeFile": "native-work-push-000.png",
+      "reactFile": "react-work-push-000.png",
+      "differing": 1985,
+      "differingFraction": 0.003724258525456292,
+      "observableTracks": 2
+    },
+    {
+      "case": "work-push",
+      "fraction": 0.25,
+      "nativeFile": "native-work-push-025.png",
+      "reactFile": "react-work-push-025.png",
+      "differing": 10579,
+      "differingFraction": 0.01984832792987512,
+      "observableTracks": 2
+    },
+    {
+      "case": "work-push",
+      "fraction": 0.5,
+      "nativeFile": "native-work-push-050.png",
+      "reactFile": "react-work-push-050.png",
+      "differing": 3875,
+      "differingFraction": 0.00727027797790586,
+      "observableTracks": 2
+    },
+    {
+      "case": "work-push",
+      "fraction": 0.75,
+      "nativeFile": "native-work-push-075.png",
+      "reactFile": "react-work-push-075.png",
+      "differing": 4957,
+      "differingFraction": 0.009300327209414025,
+      "observableTracks": 2
+    },
+    {
+      "case": "work-push",
+      "fraction": 1,
+      "nativeFile": "native-work-push-100.png",
+      "reactFile": "react-work-push-100.png",
+      "differing": 2060,
+      "differingFraction": 0.0038649735830931795,
+      "observableTracks": 2
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0,
+      "nativeFile": "native-menu-slide-000.png",
+      "reactFile": "react-menu-slide-000.png",
+      "differing": 1205,
+      "differingFraction": 0.004141747439334571,
+      "observableTracks": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.25,
+      "nativeFile": "native-menu-slide-025.png",
+      "reactFile": "react-menu-slide-025.png",
+      "differing": 615,
+      "differingFraction": 0.002113837904722623,
+      "observableTracks": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.5,
+      "nativeFile": "native-menu-slide-050.png",
+      "reactFile": "react-menu-slide-050.png",
+      "differing": 498,
+      "differingFraction": 0.0017116931326046608,
+      "observableTracks": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.75,
+      "nativeFile": "native-menu-slide-075.png",
+      "reactFile": "react-menu-slide-075.png",
+      "differing": 1535,
+      "differingFraction": 0.005276001924795491,
+      "observableTracks": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 1,
+      "nativeFile": "native-menu-slide-100.png",
+      "reactFile": "react-menu-slide-100.png",
+      "differing": 589,
+      "differingFraction": 0.0020244723998075202,
+      "observableTracks": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0,
+      "nativeFile": "native-nested-slide-000.png",
+      "reactFile": "react-nested-slide-000.png",
+      "differing": 1030,
+      "differingFraction": 0.0010211770304568528,
+      "observableTracks": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.25,
+      "nativeFile": "native-nested-slide-025.png",
+      "reactFile": "react-nested-slide-025.png",
+      "differing": 3314,
+      "differingFraction": 0.00328561230964467,
+      "observableTracks": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.5,
+      "nativeFile": "native-nested-slide-050.png",
+      "reactFile": "react-nested-slide-050.png",
+      "differing": 2528,
+      "differingFraction": 0.0025063451776649744,
+      "observableTracks": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.75,
+      "nativeFile": "native-nested-slide-075.png",
+      "reactFile": "react-nested-slide-075.png",
+      "differing": 4143,
+      "differingFraction": 0.004107511104060914,
+      "observableTracks": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 1,
+      "nativeFile": "native-nested-slide-100.png",
+      "reactFile": "react-nested-slide-100.png",
+      "differing": 1385,
+      "differingFraction": 0.0013731361040609138,
+      "observableTracks": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0,
+      "nativeFile": "native-preview-close-000.png",
+      "reactFile": "react-preview-close-000.png",
+      "differing": 1721,
+      "differingFraction": 0.0032289415225744476,
+      "observableTracks": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.25,
+      "nativeFile": "native-preview-close-025.png",
+      "reactFile": "react-preview-close-025.png",
+      "differing": 3606,
+      "differingFraction": 0.006765579971181556,
+      "observableTracks": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.5,
+      "nativeFile": "native-preview-close-050.png",
+      "reactFile": "react-preview-close-050.png",
+      "differing": 1468,
+      "differingFraction": 0.0027542627281460135,
+      "observableTracks": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.75,
+      "nativeFile": "native-preview-close-075.png",
+      "reactFile": "react-preview-close-075.png",
+      "differing": 1450,
+      "differingFraction": 0.0027204911143131603,
+      "observableTracks": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 1,
+      "nativeFile": "native-preview-close-100.png",
+      "reactFile": "react-preview-close-100.png",
+      "differing": 1432,
+      "differingFraction": 0.0026867195004803075,
+      "observableTracks": 1
+    }
+  ]
+}

@@ -43,10 +43,11 @@ try {
     assert(!report.error, report.error);
     assert.equal(report.version, '2.20.0');
     assert.equal(Object.keys(report.boards).length, 19);
-    if (action === 'Light' || action === 'Dark') for (const [key, board] of Object.entries(report.boards)) {
+    for (const key of report.renderKeys ?? []) {
+      const board = report.boards[key];
       const bytes = Uint8Array.from(await journal.evaluate((_, key) => [...window.references[key]], key));
       board.sha256 = createHash('sha256').update(bytes).digest('hex');
-      await writeFile(join(output, `penpot-${key}-${action.toLowerCase()}.png`), bytes);
+      await writeFile(join(output, `penpot-${key}-${report.appearance.toLowerCase()}.png`), bytes);
     }
     const file = `${action.toLowerCase().replaceAll(' ', '-')}.json`;
     await writeFile(join(output, file), `${JSON.stringify(report, null, 2)}\n`);

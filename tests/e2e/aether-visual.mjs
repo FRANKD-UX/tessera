@@ -24,7 +24,7 @@ function crop(image, { x, y, width, height }) {
   return result.data;
 }
 
-export async function visualCase({ page, native, output, name, file, sha256, board, panels = [], nodeIds }) {
+export async function visualCase({ page, native, output, name, file, sha256, board, panels = [], nodeIds, masks }) {
   const bytes = await readFile(join(native, file));
   assert.equal(digest(bytes), sha256, file);
   const expected = PNG.sync.read(bytes);
@@ -39,13 +39,25 @@ export async function visualCase({ page, native, output, name, file, sha256, boa
     const select = selector => [...document.querySelectorAll(selector)];
     return { layers: Object.fromEntries(select('[data-source-id]').map(el => [el.dataset.sourceId, rect(el)])),
       panels: select('[data-overlay-board]').map(el => ({ ...rect(el), id: el.dataset.overlayBoard })),
-      overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth, transform: getComputedStyle(main).transform };
+      clips: Object.fromEntries(select('[data-source-id]').flatMap(el => {
+        const style = getComputedStyle(el);
+        return style.overflow === 'hidden' ? [[el.dataset.sourceId, [style.borderTopLeftRadius, style.borderTopRightRadius,
+          style.borderBottomRightRadius, style.borderBottomLeftRadius].map(parseFloat)]] : [];
+      })), overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth, transform: getComputedStyle(main).transform };
   });
   const features = board.layers.filter(layer => layer.visible !== false && layer.id !== board.id).map(layer => {
     const box = { ...layer.bounds, x: layer.bounds.x - board.bounds.x, y: layer.bounds.y - board.bounds.y };
-    const slice = region(expected, box), generated = geometry.layers[nodeIds.get(layer.id)];
+    const slice = region(expected, box), id = nodeIds.get(layer.id), mask = masks.get(id);
+    // The mask source does not paint. Its box and corner values are represented by the corresponding overflow clip.
+    const measuredOn = mask?.group ?? id;
+    const generated = geometry.layers[measuredOn];
+    const clip = mask ? geometry.clips[measuredOn] : null;
+    const clipDelta = mask && clip?.length === 4 ? Math.max(...clip.map((radius, index) => Math.abs(radius - mask.radii[index]))) : null;
     const changed = slice && pixelmatch(crop(expected, slice), crop(actual, slice), null, slice.width, slice.height, options);
-    return { name: layer.name, sourceId: layer.id, expected: box, generated, delta: delta(box, generated),
+    const boxDelta = delta(box, generated);
+    return { name: layer.name, sourceId: layer.id, expected: box, generated,
+      ...(mask && { measuredOn, clip, expectedRadii: mask.radii }),
+      delta: mask ? (boxDelta === null || clipDelta === null ? null : Math.max(boxDelta, clipDelta)) : boxDelta,
       differingPixels: changed, fraction: slice && changed / (slice.width * slice.height) };
   });
   const overlays = panels.map((item, index) => {

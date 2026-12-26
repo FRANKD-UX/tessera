@@ -1,6 +1,6 @@
 # Project status
 
-**Current milestone:** M4.6 — integrated interactive qualification on `feature/m4-responsive-interactions`.
+**Current milestone:** M4.6 — evidence published on `feature/m4-responsive-interactions`; qualification remains open on visual and generated timing gates.
 
 | Milestone | Status |
 |---|---|
@@ -8,7 +8,7 @@
 | M1 — Plugin and intermediate representation | [Accepted within the qualified capture scope](handoffs/M1-ACCEPTANCE.md). |
 | M2 / M2.1 — Runnable React export and typography follow-up | [Accepted](handoffs/M2-ACCEPTANCE.md) within the qualified scope. Earlier [M2](handoffs/M2-STAKEHOLDER-REVIEW.md) and [M2.1](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) evidence preserved. |
 | M3 — Design fidelity | [Closed with M3.6 acceptance](handoffs/M3.6-ACCEPTANCE.md); the [M3 scope matrix](testing/M3-CAPABILITY-AND-READINESS.md) retains its qualified limits. |
-| M4 — Layout and behavior | [M4.1 accepted](handoffs/M4.1-ACCEPTANCE.md). [M4.2 accepted](handoffs/M4.2-ACCEPTANCE.md). [M4.3 accepted](handoffs/M4.3-ACCEPTANCE.md). [M4.4 accepted](handoffs/M4.4-ACCEPTANCE.md). [M4.5 accepted within scope](handoffs/M4.5-ACCEPTANCE.md). [M4.6 qualification specification](specifications/M4.6-INTEGRATED-QUALIFICATION.md). |
+| M4 — Layout and behavior | [M4.1 accepted](handoffs/M4.1-ACCEPTANCE.md). [M4.2 accepted](handoffs/M4.2-ACCEPTANCE.md). [M4.3 accepted](handoffs/M4.3-ACCEPTANCE.md). [M4.4 accepted](handoffs/M4.4-ACCEPTANCE.md). [M4.5 accepted within scope](handoffs/M4.5-ACCEPTANCE.md). [M4.6 AETHER qualification and blockers](handoffs/M4.6-INTEGRATED-QUALIFICATION.md). |
 | M5 — Hardening | Planned |
 | M6 — Packaged qualification | Planned |
 

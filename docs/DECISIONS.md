@@ -158,3 +158,4 @@ See the [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.m
 
 - The shared selection and IR limit is 19 boards, enough for five explicit viewport triplets and four overlay boards. Node, asset, payload and other limits retain their prior bounds.
 - Use the existing synthetic AETHER design and preserve checksum-verified public Penpot references. Qualify against the actual installed-plugin ZIP and retain native timing uncertainty without substituting nominal animation metadata for observed timing.
+- The three Dark Work board-export rasters were inconsistent with the public theme readback. Preserve them and use separately captured 100% viewer rasters for those states. Measure the represented mask source on its actual generated clip, including corner radii. Keep the unchanged 1% pixel, 2 CSS px geometry and 50 ms timing/cadence gates; see the [remaining failures](handoffs/M4.6-INTEGRATED-QUALIFICATION.md#outstanding-gates).

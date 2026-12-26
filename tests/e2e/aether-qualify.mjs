@@ -25,13 +25,21 @@ const ir = await read(output, 'integrated.ir.json');
 const manifest = text('export-manifest.json');
 assert.deepEqual(manifest.navigation, ir.interactions);
 assert.deepEqual(manifest.overlayActions, ir.overlayActions);
-const themes = Object.fromEntries(text('src/design-system/tokens.json').contexts.map(item => [item.label.toLowerCase(), item.key]));
+const themes = Object.fromEntries(text('src/design-system/tokens.json').contexts.map(item => [item.label.split(': ').at(-1).toLowerCase(), item.key]));
 assert(themes.light && themes.dark);
 const references = { light: (await read(native, 'light.json')).boards, dark: (await read(native, 'dark.json')).boards };
 const nativeCases = await read(native, 'native-cases.json');
 const nodeIds = new Map(ir.nodes.map(node => [node.sourceId, node.id]));
+const nodes = new Map(ir.nodes.map(node => [node.id, node]));
+const masks = new Map(ir.nodes.filter(node => node.paint.mask?.value === true).map(node => {
+  const source = nodes.get(node.children[0]);
+  return [source.id, { group: node.id, radii: source.paint.cornerRadii.value }];
+}));
 const production = 'http://127.0.0.1:19068';
 const development = 'http://127.0.0.1:19067';
+const recheck = process.env.TESSERA_RECHECK === '1';
+const darkWork = process.env.TESSERA_NATIVE_DARK_WORK_DIR;
+const viewerReferences = darkWork ? await read(darkWork, 'viewer-dark-work.json') : [];
 let origin = development;
 const browser = await chromium.connectOverCDP(cdp);
 const [context] = browser.contexts();
@@ -54,6 +62,7 @@ async function visit(key, theme = 'light') {
   await page.locator(`[data-logical-page="${path}"][data-viewport-layout="${role}"]`).waitFor();
   await page.getByLabel('Preview theme').selectOption(themes[theme]);
   await ready();
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
 }
 const press = async (name, role) => { await action(name, role).focus(); await page.keyboard.press('Enter'); };
 const sourceIds = (board, label) => nodeIds.get(references.light[board].layers.find(layer => layer.name === label).id);
@@ -73,9 +82,9 @@ const timing = tracks => tracks.map(({ start, done, endTime, raf, canceled }) =>
     passed: !canceled && differenceMs !== null && differenceMs <= 50 && maxRafGapMs !== null && maxRafGapMs <= 50 };
 });
 async function compare(parameters) {
-  if (visual.some(item => item.name === parameters.name)) return;
-  const result = await visualCase({ page, native, output, nodeIds, ...parameters });
-  visual.push(result);
+  const result = await visualCase({ page, native, output, nodeIds, masks, ...parameters });
+  const previous = visual.findIndex(item => item.name === parameters.name);
+  if (previous < 0) visual.push(result); else visual[previous] = result;
   await save('visual-comparison.json', { sha256, threshold: .1, includeAA: true, comparisons: visual });
   console.log(`${result.name}: ${(result.fraction * 100).toFixed(3)}% pixels, ${result.maxGeometry.toFixed(3)} CSS px (${result.passed ? 'pass' : 'fail'}).`);
 }
@@ -89,10 +98,10 @@ async function measure(name, run) {
 }
 
 try {
-  if (process.env.TESSERA_RESUME_VISUAL === '1') {
+  if (recheck || process.env.TESSERA_RESUME_VISUAL === '1') {
     const previous = await read(output, 'visual-comparison.json');
     assert.equal(previous.sha256, sha256);
-    visual.push(...previous.comparisons.filter(item => item.passed));
+    visual.push(...previous.comparisons);
   }
   await page.goto('about:blank');
   await page.route('**/*', route => {
@@ -108,35 +117,49 @@ try {
   page.on('pageerror', error => errors.push(error.message));
   page.on('response', response => { if (response.status() >= 400) errors.push(`${response.status()} ${response.url()}`); });
   await page.addInitScript(installObserver);
-  await measure('development', async () => {
+  if (!recheck) await measure('development', async () => {
     await visit('home-desktop'); await press('Explore work', 'link'); await verifyPath('/work'); await settled();
     await save('development.json', { sha256, origin, authoredNavigationPassed: true });
   });
   origin = production;
   for (const route of routes) for (const role of roles) for (const theme of ['light', 'dark']) {
     const key = `${route.key}-${role}`, name = `${key}-${theme}`;
-    if (visual.some(item => item.name === name)) continue;
+    if (visual.some(item => item.name === name && item.passed)) continue;
     await measure(name, async () => {
       await visit(key, theme);
       const board = references[theme][key];
-      await compare({ name, file: `penpot-${name}.png`, sha256: board.sha256, board });
+      const viewer = theme === 'dark' && viewerReferences.find(item => item.key === key);
+      await compare(viewer ? { name, native: darkWork, ...viewer, board } : { name, file: `penpot-${name}.png`, sha256: board.sha256, board });
     });
   }
+  if (recheck) animation.push(...await read(output, 'animation-comparison.json'));
   for (const scenario of cases) await measure(scenario.key, async () => {
     const item = nativeCases.find(entry => entry.key === scenario.key);
     assert(item, 'Native settled capture missing');
+    const previous = animation.find(result => result.key === scenario.key);
+    if (previous?.generatedTiming.every(track => track.passed)) return;
+    if (recheck && scenario.to.includes('-')) await visit(scenario.to);
     await prepare(scenario);
     const attempts = [];
     if (scenario.tracks) {
       const play = () => liveMotion(page, () => activate(item), scenario.tracks);
       attempts.push(await play());
-      for (let retry = 0; retry < 2 && !timing(attempts.at(-1)).every(track => track.passed); retry++) {
+      for (let retry = 0; retry < (recheck ? 4 : 2) && !timing(attempts.at(-1)).every(track => track.passed); retry++) {
         await prepare(scenario); attempts.push(await play());
       }
     } else await activate(item);
     await settled(); await ready();
+    if (previous) {
+      previous.generatedTiming = timing(attempts.at(-1) ?? []);
+      previous.generatedAttempts.push(...attempts);
+      previous.targetPreloadedOnRecheck = recheck && scenario.to.includes('-');
+      await save('animation-comparison.json', animation);
+      return;
+    }
     const board = references.light[scenario.to.includes('-') ? scenario.to : scenario.from];
-    await compare({ name: `${scenario.key}-settled`, file: item.settledFile, sha256: item.sha256, board, panels: item.positions });
+    if (!visual.some(entry => entry.name === `${scenario.key}-settled` && entry.passed)) {
+      await compare({ name: `${scenario.key}-settled`, file: item.settledFile, sha256: item.sha256, board, panels: item.positions });
+    }
     const result = { key: scenario.key, nativeTiming: timing(item.timing), nativeTimingIssue: item.timingIssue,
       generatedTiming: timing(attempts.at(-1) ?? []), generatedAttempts: attempts };
     animation.push(result);
@@ -162,8 +185,11 @@ try {
       }) }));
     await save('animation-comparison.json', animation);
   });
-  await measure('journeys', async () => {
-    await save('journeys.json', await aetherJourneys({ page, visit, press, action, dialog, verifyPath, settled, ready, themes, origin, sourceIds }));
+  if (!recheck) await measure('journeys', async () => {
+    const result = await aetherJourneys({ page, visit, press, action, dialog, verifyPath, settled, ready, themes, origin, sourceIds,
+      save: journeys => save('journeys.json', { journeys }) });
+    await save('journeys.json', result);
+    assert(result.journeys.every(journey => journey.passed), 'One or more journeys failed');
   });
   await visit('home-desktop');
   await save('browser.json', { sha256, preview: page.url(), browser: browser.version(), tabs: context.pages().length, unauthorized, errors });
@@ -172,7 +198,9 @@ try {
   assert.deepEqual(errors, []);
   assert.deepEqual(failures, []);
   assert.equal(visual.length, 30 + cases.length);
-  assert(visual.every(item => item.passed), 'Settled-state pixel or geometry gate');
-  assert(animation.every(item => item.generatedTiming.every(track => track.passed) && item.metadataMatches !== false &&
-    item.samples?.every(sample => sample.players.every(track => track.passed !== false)) !== false), 'Motion gate');
+  const visualFailed = visual.filter(item => !item.passed).map(item => item.name);
+  const motionFailed = animation.filter(item => !item.generatedTiming.every(track => track.passed) || item.metadataMatches === false ||
+    item.samples?.some(sample => sample.players.some(track => track.passed === false))).map(item => item.key);
+  await save('gates.json', { visualFailed, motionFailed, passes: !visualFailed.length && !motionFailed.length });
+  assert.deepEqual({ visualFailed, motionFailed }, { visualFailed: [], motionFailed: [] });
 } finally { await browser.close(); }

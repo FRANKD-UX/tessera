@@ -1,0 +1,17 @@
+[
+  {
+    "key": "work-mobile",
+    "file": "viewer-work-mobile-dark.png",
+    "sha256": "25c4ab98354390382a9ed3dbf9dc4a0d468a06369bd6a05b4da11945180c557e"
+  },
+  {
+    "key": "work-tablet",
+    "file": "viewer-work-tablet-dark.png",
+    "sha256": "15f4a9e51193b6585ef7ba272de9b91c662b9c273017688c0070c35df1f3c136"
+  },
+  {
+    "key": "work-desktop",
+    "file": "viewer-work-desktop-dark.png",
+    "sha256": "f72d79c2bc2f361c5d96e4418ebaf3880e46b7abc28d9c4daf13c7a0b9374d7f"
+  }
+]

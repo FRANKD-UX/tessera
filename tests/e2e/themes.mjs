@@ -335,7 +335,7 @@ try {
     assert(vertex && process.env.TESSERA_REFERENCE_DIR, 'Saved capture requires the VERTEX fixture and verified native references.');
     const archive = await readFile(join(dir, archiveName));
     assert.equal(digest(archive), (await readFile(join(dir, 'capture-sha256.txt'), 'utf8')).trim());
-    print(`Resumed from the verified identical packaged VERTEX downloads: ${digest(archive)}`);
+    print(`Resumed from the checksum-verified VERTEX archive: ${digest(archive)}`);
     return { archive, ir: JSON.parse(await readFile(join(dir, 'selected-board.ir.json'), 'utf8')) };
   }
   const { archive, ir } = await (process.env.TESSERA_REUSE_CAPTURE === '1' ? resumeCapture() : capture(editor));

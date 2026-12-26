@@ -1,0 +1,400 @@
+{
+  "journeys": [
+    {
+      "journey": "A",
+      "passed": true,
+      "details": "Desktop home → work → case → preview → nested information → services → about; hover appear/disappear and click popover; checked authored external link semantics without navigating off origin."
+    },
+    {
+      "journey": "B",
+      "passed": true,
+      "details": "Mobile menu → work → case → image preview → authored backdrop dismissal → home."
+    },
+    {
+      "journey": "C",
+      "passed": true,
+      "responsive": [
+        {
+          "width": 768,
+          "role": "tablet"
+        },
+        {
+          "width": 390,
+          "role": "mobile"
+        },
+        {
+          "width": 1280,
+          "role": "desktop"
+        }
+      ],
+      "details": "Dark and deep route survive tablet/mobile/desktop switches; old overlay, backdrop and player are removed."
+    },
+    {
+      "journey": "D",
+      "passed": true,
+      "details": "Keyboard navigation, visible outline, forward/backward modal focus, nested focus restoration, inert background, Escape and reduced motion."
+    },
+    {
+      "journey": "E",
+      "passed": true,
+      "details": "Interrupted route dissolve into card push, interrupted overlay opening, reopen/close, back and forward without reload or lingering players, listeners and backdrops."
+    },
+    {
+      "journey": "F",
+      "passed": true,
+      "details": "Five direct URLs, all non-root refreshes and unknown-route recovery."
+    }
+  ],
+  "widthChecks": [
+    {
+      "path": "/",
+      "width": 305,
+      "role": "mobile",
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 375,
+      "role": "mobile",
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 752,
+      "role": "mobile",
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 753,
+      "role": "tablet",
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1184,
+      "role": "tablet",
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1185,
+      "role": "desktop",
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1265,
+      "role": "desktop",
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1905,
+      "role": "desktop",
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 305,
+      "role": "mobile",
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 375,
+      "role": "mobile",
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 752,
+      "role": "mobile",
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 753,
+      "role": "tablet",
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 1184,
+      "role": "tablet",
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 1185,
+      "role": "desktop",
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 1265,
+      "role": "desktop",
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/work",
+      "width": 1905,
+      "role": "desktop",
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 305,
+      "role": "mobile",
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 375,
+      "role": "mobile",
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 752,
+      "role": "mobile",
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 753,
+      "role": "tablet",
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 1184,
+      "role": "tablet",
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 1185,
+      "role": "desktop",
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 1265,
+      "role": "desktop",
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/work/fieldwork",
+      "width": 1905,
+      "role": "desktop",
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 305,
+      "role": "mobile",
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 375,
+      "role": "mobile",
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 752,
+      "role": "mobile",
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 753,
+      "role": "tablet",
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 1184,
+      "role": "tablet",
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 1185,
+      "role": "desktop",
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 1265,
+      "role": "desktop",
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/services",
+      "width": 1905,
+      "role": "desktop",
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 305,
+      "role": "mobile",
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 375,
+      "role": "mobile",
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 752,
+      "role": "mobile",
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 753,
+      "role": "tablet",
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 1184,
+      "role": "tablet",
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 1185,
+      "role": "desktop",
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 1265,
+      "role": "desktop",
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/about",
+      "width": 1905,
+      "role": "desktop",
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    }
+  ],
+  "grid": {
+    "desktopColumns": 2,
+    "mobileColumns": 1
+  },
+  "reflow": {
+    "wide": {
+      "x": 28,
+      "y": 301,
+      "width": 334,
+      "height": 100
+    },
+    "narrow": {
+      "x": 28,
+      "y": 301,
+      "width": 264,
+      "height": 120
+    },
+    "footerWide": {
+      "x": 16,
+      "y": 426,
+      "width": 248,
+      "height": 16
+    },
+    "footerNarrow": {
+      "x": 16,
+      "y": 446,
+      "width": 248,
+      "height": 16
+    }
+  }
+}

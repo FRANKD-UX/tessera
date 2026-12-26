@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
 import { cases } from './aether-cases.mjs';
@@ -68,7 +68,19 @@ try {
     return { bounds, active: scenario.setup, point: await overlay.boundingBox() };
   }
 
-  for (const scenario of cases) {
+  const workReview = process.env.TESSERA_NATIVE_DARK_WORK_DIR;
+  if (workReview) {
+    await mkdir(workReview, { recursive: true });
+    const references = [];
+    for (const key of ['work-mobile', 'work-tablet', 'work-desktop']) {
+      const box = await visit(key);
+      const file = `viewer-${key}-dark.png`;
+      const bytes = await raster(page, box, join(workReview, file));
+      references.push({ key, file, sha256: createHash('sha256').update(bytes).digest('hex') });
+    }
+    await writeFile(join(workReview, 'viewer-dark-work.json'), `${JSON.stringify(references, null, 2)}\n`);
+  }
+  for (const scenario of workReview ? [] : cases) {
     if (results.some(item => item.key === scenario.key)) continue;
     const { key, to, close, tracks } = scenario;
     let scene = await prepare(scenario);

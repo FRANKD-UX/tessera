@@ -7,7 +7,7 @@ const origin = 'http://localhost:19001';
 const photos = readdirSync(new URL('./assets/', import.meta.url)).filter(file => /^[a-z-]+\.jpg$/.test(file)).sort();
 const manifest = { name: 'AETHER synthetic studio author', code: 'author.js', version: 2,
   permissions: ['content:read', 'content:write', 'library:read', 'library:write'] };
-const actions = ['Author', 'Light', 'Dark', 'Select boards'];
+const actions = ['Author', 'Light', 'Dark', 'Dark Work', 'Use Dark', 'Select boards'];
 const html = `<!doctype html><meta charset="utf-8"><title>AETHER fixture</title>${actions.map(item => `<button>${item}</button>`).join('')}<pre></pre><script>
 const origin = ${JSON.stringify(origin)};
 const journal = document.querySelector('pre');

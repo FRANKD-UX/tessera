@@ -1,0 +1,135 @@
+{
+  "landing": "/",
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e94a10232f",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e944e71d2f",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9401da37c",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "Work",
+      "path": "/work",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e96a8da536",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e95ab501f6",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9502f123f",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "Fieldwork Index",
+      "path": "/work/fieldwork",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9a450f241",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9945f944e",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e98364317a",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "Services",
+      "path": "/services",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9e719f386",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9c8384183",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9b2f26528",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "About",
+      "path": "/about",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27ea2bf81db1",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27ea1750adcb",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9ff2f1d59",
+          "minWidth": 1200
+        }
+      ]
+    }
+  ],
+  "overlays": {
+    "targets": [
+      {
+        "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e9336837e6",
+        "name": "Studio navigation",
+        "mode": "modal"
+      },
+      {
+        "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e938af12ee",
+        "name": "Project image preview",
+        "mode": "modal"
+      },
+      {
+        "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e93b5b0c89",
+        "name": "Project information",
+        "mode": "modal"
+      },
+      {
+        "boardId": "board:2d7efa44-39d6-809d-8009-27e7376cf609:2d7efa44-39d6-809d-8009-27e7376cf60a:10948855-1393-8049-8009-27e93d023624",
+        "name": "Service details",
+        "mode": "nonmodal"
+      }
+    ],
+    "confirmBoardAnchors": true
+  }
+}
