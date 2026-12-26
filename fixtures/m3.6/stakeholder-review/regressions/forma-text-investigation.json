@@ -1,0 +1,336 @@
+{
+  "browser": "159.0.8154.112",
+  "threshold": 0.1,
+  "includeAA": true,
+  "archiveUnmodified": true,
+  "results": [
+    {
+      "name": "baseline",
+      "count": 4111,
+      "regions": [
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "New"
+            }
+          ],
+          "differing": 14,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Studio"
+            }
+          ],
+          "differing": 29,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Limited"
+            }
+          ],
+          "differing": 14,
+          "pixels": 1950
+        },
+        {
+          "name": "Navigation",
+          "differing": 199,
+          "pixels": 7748
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Primary"
+            }
+          ],
+          "differing": 252,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Secondary"
+            }
+          ],
+          "differing": 84,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Outline"
+            }
+          ],
+          "differing": 140,
+          "pixels": 7140
+        },
+        {
+          "name": "Navigation",
+          "differing": 199,
+          "pixels": 7748
+        }
+      ]
+    },
+    {
+      "name": "opaque-surface light ink",
+      "count": 3892,
+      "regions": [
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "New"
+            }
+          ],
+          "differing": 14,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Studio"
+            }
+          ],
+          "differing": 29,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Limited"
+            }
+          ],
+          "differing": 14,
+          "pixels": 1950
+        },
+        {
+          "name": "Navigation",
+          "differing": 199,
+          "pixels": 7748
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Primary"
+            }
+          ],
+          "differing": 33,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Secondary"
+            }
+          ],
+          "differing": 84,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Outline"
+            }
+          ],
+          "differing": 140,
+          "pixels": 7140
+        },
+        {
+          "name": "Navigation",
+          "differing": 199,
+          "pixels": 7748
+        }
+      ]
+    },
+    {
+      "name": "disable identity filter",
+      "count": 9676,
+      "regions": [
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "New"
+            }
+          ],
+          "differing": 85,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Studio"
+            }
+          ],
+          "differing": 140,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Limited"
+            }
+          ],
+          "differing": 154,
+          "pixels": 1950
+        },
+        {
+          "name": "Navigation",
+          "differing": 696,
+          "pixels": 7748
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Primary"
+            }
+          ],
+          "differing": 436,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Secondary"
+            }
+          ],
+          "differing": 343,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Outline"
+            }
+          ],
+          "differing": 448,
+          "pixels": 7140
+        },
+        {
+          "name": "Navigation",
+          "differing": 696,
+          "pixels": 7748
+        }
+      ]
+    },
+    {
+      "name": "geometric precision",
+      "count": 7989,
+      "regions": [
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "New"
+            }
+          ],
+          "differing": 20,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Studio"
+            }
+          ],
+          "differing": 42,
+          "pixels": 1950
+        },
+        {
+          "name": "Badge",
+          "variant": [
+            {
+              "name": "Kind",
+              "value": "Limited"
+            }
+          ],
+          "differing": 20,
+          "pixels": 1950
+        },
+        {
+          "name": "Navigation",
+          "differing": 401,
+          "pixels": 7748
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Primary"
+            }
+          ],
+          "differing": 370,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Secondary"
+            }
+          ],
+          "differing": 244,
+          "pixels": 7140
+        },
+        {
+          "name": "Button",
+          "variant": [
+            {
+              "name": "Tone",
+              "value": "Outline"
+            }
+          ],
+          "differing": 286,
+          "pixels": 7140
+        },
+        {
+          "name": "Navigation",
+          "differing": 401,
+          "pixels": 7748
+        }
+      ]
+    }
+  ]
+}

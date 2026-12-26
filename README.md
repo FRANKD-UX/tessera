@@ -58,8 +58,8 @@ The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Pl
 | M3.2 | Multiline typography, mixed text styles and alignment | [Accepted](docs/handoffs/M3.2-ACCEPTANCE.md) |
 | M3.3 | Advanced paints, gradients, shadows, masks and vectors | [Accepted](docs/handoffs/M3.3-ACCEPTANCE.md) |
 | M3.4 | Design tokens, aliases and themes | [Accepted](docs/handoffs/M3.4-ACCEPTANCE.md) |
-| M3.5 | Reusable React components, instances and supported variants | [Stakeholder review](docs/handoffs/M3.5-COMPONENTS-AND-VARIANTS.md) |
-| M3.6 | Integrated visual fidelity qualification | Gated |
+| M3.5 | Reusable React components, instances and supported variants | [Accepted](docs/handoffs/M3.5-ACCEPTANCE.md) |
+| M3.6 | Integrated visual fidelity qualification | [Stakeholder review](docs/handoffs/M3.6-INTEGRATED-QUALIFICATION.md) |
 
 ## Documentation
 

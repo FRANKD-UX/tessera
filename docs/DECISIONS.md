@@ -84,7 +84,7 @@ See the [M3.3 qualification](handoffs/M3.3-ADVANCED-VISUAL-EFFECTS.md) and [acce
 
 See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) and [acceptance record](handoffs/M3.4-ACCEPTANCE.md) for evidence and limits.
 
-## M3.5 implementation decisions — pending stakeholder acceptance
+## M3.5 implementation decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -92,4 +92,14 @@ See the [M3.4 AUREL qualification](handoffs/M3.4-DESIGN-TOKENS-AND-THEMES.md) an
 | **M3.5-02 — Reuse from ordered counterpart trees** | Repeated copies share JSX and CSS Modules only when ordered type and public counterpart topology agree. Emit typed props for differences while keeping existing token expressions and licensed asset resolution. A nested head remains an independent component call composed at its captured slot. Missing or ambiguous correspondence for repeated copies is diagnosed and retains resolved editable layers. |
 | **M3.5-03 — Variant dispatch** | A family exports exact observed combinations as a TypeScript union of authored axis names and values. Separate variant definitions can have different authored structures. A single use can render a resolved variant projection without claiming layer-level comparison where the public API supplies none. Recursive or ambiguous families retain the resolved layer tree with findings. |
 
-See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-AND-VARIANTS.md). M3.6 and M4 remain gated.
+See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-AND-VARIANTS.md) and [acceptance record](handoffs/M3.5-ACCEPTANCE.md).
+
+## M3.6 integration decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M3.6-01 — Local raster contrast** | The existing qualified WebGL/Chrome light-ink adjustment uses a containing opaque ancestor when available; otherwise it retains the viewport behavior. Do not infer background from overlapping siblings or alter the geometry/threshold. Fresh FORMA measures the correction and retains the remaining text-region differences. |
+| **M3.6-02 — Scoped override values and repeated projections** | Per-layer custom properties reset so absent override props cannot inherit another instance's style. Under an already-proven definition ID, missing child counterparts permit reuse only when the ordered normalized resolved projection is identical and known references do not disagree. No inferred override history or uncertain prop remapping. |
+| **M3.6-03 — Scope of regression work** | Rerun FORMA as the affected accepted path, reuse fixed direct-layer controls, and exercise all combined features and both themes in a new VERTEX export. Preserve original downloads and audit a checksum-matched generated tree. |
+
+See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md). M4 remains gated.

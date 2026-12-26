@@ -1,0 +1,378 @@
+{
+  "light": [
+    {
+      "name": "Hero layered gradients",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+      "changed": 552,
+      "pixels": 163240,
+      "percent": 0.33815241362411175,
+      "insideTextBounds": 552,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Glass caption",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+      "changed": 552,
+      "pixels": 21338,
+      "percent": 2.586934108163839,
+      "insideTextBounds": 552,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Rounded telemetry mask",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+      "changed": 0,
+      "pixels": 1323,
+      "percent": 0,
+      "insideTextBounds": 0,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Navigation",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "changed": 351,
+      "pixels": 7752,
+      "percent": 4.527863777089784,
+      "insideTextBounds": 351,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 279,
+      "pixels": 7308,
+      "percent": 3.8177339901477834,
+      "insideTextBounds": 279,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Editorial introduction",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+      "changed": 189,
+      "pixels": 30495,
+      "percent": 0.6197737333989178,
+      "insideTextBounds": 189,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "changed": 236,
+      "pixels": 7308,
+      "percent": 3.2293377120963327,
+      "insideTextBounds": 236,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 279,
+      "pixels": 7308,
+      "percent": 3.8177339901477834,
+      "insideTextBounds": 279,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 387,
+      "pixels": 69696,
+      "percent": 0.5552685950413223,
+      "insideTextBounds": 387,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "changed": 30,
+      "pixels": 2112,
+      "percent": 1.4204545454545454,
+      "insideTextBounds": 30,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 517,
+      "pixels": 69696,
+      "percent": 0.7417929292929293,
+      "insideTextBounds": 517,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "changed": 77,
+      "pixels": 2112,
+      "percent": 3.6458333333333335,
+      "insideTextBounds": 77,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 93,
+      "pixels": 69696,
+      "percent": 0.1334366391184573,
+      "insideTextBounds": 93,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "changed": 30,
+      "pixels": 2112,
+      "percent": 1.4204545454545454,
+      "insideTextBounds": 30,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Pricing Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "changed": 463,
+      "pixels": 80850,
+      "percent": 0.5726654298082869,
+      "insideTextBounds": 463,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 279,
+      "pixels": 7308,
+      "percent": 3.8177339901477834,
+      "insideTextBounds": 279,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Pricing Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "changed": 585,
+      "pixels": 80850,
+      "percent": 0.7235621521335807,
+      "insideTextBounds": 585,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 279,
+      "pixels": 7308,
+      "percent": 3.8177339901477834,
+      "insideTextBounds": 279,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Navigation",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "changed": 351,
+      "pixels": 7752,
+      "percent": 4.527863777089784,
+      "insideTextBounds": 351,
+      "outsideTextBounds": 0
+    }
+  ],
+  "dark": [
+    {
+      "name": "Hero layered gradients",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+      "changed": 533,
+      "pixels": 163240,
+      "percent": 0.32651310953197743,
+      "insideTextBounds": 533,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Glass caption",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+      "changed": 533,
+      "pixels": 21338,
+      "percent": 2.4978910863248664,
+      "insideTextBounds": 533,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Rounded telemetry mask",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+      "changed": 0,
+      "pixels": 1323,
+      "percent": 0,
+      "insideTextBounds": 0,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Navigation",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "changed": 85,
+      "pixels": 7752,
+      "percent": 1.0964912280701755,
+      "insideTextBounds": 85,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 79,
+      "pixels": 7308,
+      "percent": 1.0810071154898742,
+      "insideTextBounds": 79,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Editorial introduction",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+      "changed": 173,
+      "pixels": 30495,
+      "percent": 0.5673061157566814,
+      "insideTextBounds": 173,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "changed": 71,
+      "pixels": 7308,
+      "percent": 0.9715380405035577,
+      "insideTextBounds": 71,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 79,
+      "pixels": 7308,
+      "percent": 1.0810071154898742,
+      "insideTextBounds": 79,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 113,
+      "pixels": 69696,
+      "percent": 0.16213269054178145,
+      "insideTextBounds": 113,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "changed": 0,
+      "pixels": 2112,
+      "percent": 0,
+      "insideTextBounds": 0,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 123,
+      "pixels": 69696,
+      "percent": 0.17648071625344353,
+      "insideTextBounds": 123,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "changed": 1,
+      "pixels": 2112,
+      "percent": 0.04734848484848485,
+      "insideTextBounds": 1,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Feature Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "changed": 63,
+      "pixels": 69696,
+      "percent": 0.09039256198347108,
+      "insideTextBounds": 63,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Status Badge",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "changed": 0,
+      "pixels": 2112,
+      "percent": 0,
+      "insideTextBounds": 0,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Pricing Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "changed": 180,
+      "pixels": 80850,
+      "percent": 0.22263450834879406,
+      "insideTextBounds": 180,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 79,
+      "pixels": 7308,
+      "percent": 1.0810071154898742,
+      "insideTextBounds": 79,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Pricing Card",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "changed": 186,
+      "pixels": 80850,
+      "percent": 0.2300556586270872,
+      "insideTextBounds": 186,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Action",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "changed": 79,
+      "pixels": 7308,
+      "percent": 1.0810071154898742,
+      "insideTextBounds": 79,
+      "outsideTextBounds": 0
+    },
+    {
+      "name": "Navigation",
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+      "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "changed": 85,
+      "pixels": 7752,
+      "percent": 1.0964912280701755,
+      "insideTextBounds": 85,
+      "outsideTextBounds": 0
+    }
+  ]
+}

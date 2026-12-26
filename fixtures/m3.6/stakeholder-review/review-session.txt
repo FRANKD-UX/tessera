@@ -1,0 +1,1 @@
+One authenticated automation tab is on the unmodified VERTEX Dark preview at http://127.0.0.1:19017/. Four images decoded. Canvas token: rgb(14, 23, 40). The preview stays running.

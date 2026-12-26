@@ -1,0 +1,28 @@
+v22.23.4
+10.9.9
+Google Chrome 159.0.8154.112
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 /home/frankd/RiderProjects/tessera
+
+
+ Test Files  7 passed (7)
+      Tests  41 passed (41)
+   Start at  08:12:27
+   Duration  1.39s (import 39%, tests 32%, transform 26%, worker 2%)
+
+    Isolate  7 workers spawned · ~205ms startup each (spawn + environment, per file)
+             at least ~273ms faster with isolate: false — reuses workers across files instead of one per file
+
+found 0 vulnerabilities

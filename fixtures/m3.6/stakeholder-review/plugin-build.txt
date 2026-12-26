@@ -1,0 +1,31 @@
+
+> build
+> npm run build --workspace @tessera/plugin
+
+
+> @tessera/plugin@0.1.0 build
+> vite build && vite build --config vite.host.config.ts
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 145 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.54 kB │ gzip:   0.33 kB
+dist/assets/index-DeewlGlO.css    1.71 kB │ gzip:   0.67 kB
+dist/assets/index-skAGl3TW.js   735.47 kB │ gzip: 356.44 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 346ms
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 115 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/plugin.js  140.21 kB │ gzip: 43.08 kB
+
+✓ built in 143ms

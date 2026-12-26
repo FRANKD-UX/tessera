@@ -1,0 +1,48 @@
+[
+  {
+    "name": "m1",
+    "nodes": 5,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "m2",
+    "nodes": 4,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "m21",
+    "nodes": 22,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "m31",
+    "nodes": 19,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "m32",
+    "nodes": 20,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "nocturne",
+    "nodes": 43,
+    "componentRecords": 0,
+    "nestedUniformText": []
+  },
+  {
+    "name": "alto",
+    "nestedLayerCalls": 0,
+    "componentManifest": false
+  },
+  {
+    "name": "aurel",
+    "nestedLayerCalls": 0,
+    "componentManifest": false
+  }
+]

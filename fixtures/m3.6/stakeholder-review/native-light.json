@@ -1,0 +1,903 @@
+{
+  "baselines": [
+    [
+      "ELEVATION SCAN / SECTOR 07",
+      334
+    ],
+    [
+      "VERTEX",
+      48
+    ],
+    [
+      "Platform",
+      46
+    ],
+    [
+      "Solutions",
+      46
+    ],
+    [
+      "Pricing",
+      46
+    ],
+    [
+      "View capabilities",
+      45
+    ],
+    [
+      "THE GEOSPATIAL RISK PLATFORM",
+      126
+    ],
+    [
+      "The terrain",
+      198
+    ],
+    [
+      "behind the risk.",
+      263
+    ],
+    [
+      "Bring terrain, climate data and risk models together.",
+      306
+    ],
+    [
+      "From the first scan to the investment decision.",
+      329
+    ],
+    [
+      "Explore platform",
+      387
+    ],
+    [
+      "View capabilities",
+      387
+    ],
+    [
+      "01 / INTELLIGENCE",
+      462
+    ],
+    [
+      "Know the ground you stand on.",
+      504
+    ],
+    [
+      "LIVE",
+      563
+    ],
+    [
+      "Parcel screening",
+      681
+    ],
+    [
+      "Compare terrain exposure in minutes.",
+      706
+    ],
+    [
+      "VERIFIED",
+      563
+    ],
+    [
+      "Watershed models",
+      681
+    ],
+    [
+      "Trace downstream dependencies.",
+      706
+    ],
+    [
+      "LIVE",
+      563
+    ],
+    [
+      "Portfolio monitoring",
+      681
+    ],
+    [
+      "See shifts across every site.",
+      706
+    ],
+    [
+      "02 / PRICING",
+      771
+    ],
+    [
+      "From field teams to global portfolios.",
+      810
+    ],
+    [
+      "Team",
+      869
+    ],
+    [
+      "$249 / month",
+      901
+    ],
+    [
+      "For teams monitoring regional portfolios.",
+      946
+    ],
+    [
+      "View capabilities",
+      943
+    ],
+    [
+      "Enterprise",
+      869
+    ],
+    [
+      "Custom",
+      901
+    ],
+    [
+      "For organizations managing risk at scale.",
+      946
+    ],
+    [
+      "View capabilities",
+      943
+    ],
+    [
+      "VERTEX / TERRAIN INTELLIGENCE",
+      1036
+    ],
+    [
+      "Platform",
+      1036
+    ],
+    [
+      "Solutions",
+      1036
+    ],
+    [
+      "Pricing",
+      1036
+    ]
+  ],
+  "observation": {
+    "version": "2.20.0",
+    "renderer": [
+      "components/v2",
+      "design-tokens/v1",
+      "fdata/objects-map",
+      "fdata/path-data",
+      "fdata/shape-data-type",
+      "layout/grid",
+      "plugins/runtime",
+      "render-wasm/v1",
+      "styles/v2",
+      "text-editor-wasm/v1",
+      "text-editor-wasm/v1-html-paste",
+      "text-editor/v2",
+      "tokens/numeric-input",
+      "variants/v1"
+    ],
+    "board": "VERTEX — Terrain intelligence",
+    "boardId": "3e57308a-ba48-8002-8009-277f3953441c",
+    "canvas": "#edf3f7",
+    "themes": [
+      {
+        "id": "3e57308a-ba48-8002-8009-277f38c94ee5",
+        "name": "Light",
+        "group": "Appearance",
+        "active": true,
+        "setIds": [
+          "3e57308a-ba48-8002-8009-277f38c6a2e0",
+          "3e57308a-ba48-8002-8009-277f38c30b91"
+        ]
+      },
+      {
+        "id": "3e57308a-ba48-8002-8009-277f38caa273",
+        "name": "Dark",
+        "group": "Appearance",
+        "active": false,
+        "setIds": [
+          "3e57308a-ba48-8002-8009-277f38c6a2e0",
+          "3e57308a-ba48-8002-8009-277f38c30b91",
+          "3e57308a-ba48-8002-8009-277f38c7fa2a"
+        ]
+      }
+    ],
+    "sets": [
+      {
+        "id": "3e57308a-ba48-8002-8009-277f38c30b91",
+        "name": "VERTEX/Foundation",
+        "active": true,
+        "tokens": [
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3943626b",
+            "name": "semantic.canvas",
+            "type": "color",
+            "value": "{palette.canvas}",
+            "resolved": "#EDF3F7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f39457838",
+            "name": "semantic.surface",
+            "type": "color",
+            "value": "{palette.surface}",
+            "resolved": "#FCFEFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f39472f6f",
+            "name": "semantic.ink",
+            "type": "color",
+            "value": "{palette.ink}",
+            "resolved": "#192B43"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3948aba8",
+            "name": "semantic.muted",
+            "type": "color",
+            "value": "{palette.muted}",
+            "resolved": "#485B70"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f394a5112",
+            "name": "semantic.accent",
+            "type": "color",
+            "value": "{palette.accent}",
+            "resolved": "#277B61"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f394cf0d2",
+            "name": "semantic.onAccent",
+            "type": "color",
+            "value": "{palette.onAccent}",
+            "resolved": "#FCFFFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f394eb0a9",
+            "name": "semantic.line",
+            "type": "color",
+            "value": "{palette.line}",
+            "resolved": "#D3DFE7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3950b44b",
+            "name": "semantic.badge",
+            "type": "color",
+            "value": "{palette.badge}",
+            "resolved": "#DCEEE6"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f395220c9",
+            "name": "semantic.signal",
+            "type": "color",
+            "value": "{semantic.accent}",
+            "resolved": "#277B61"
+          }
+        ]
+      },
+      {
+        "id": "3e57308a-ba48-8002-8009-277f38c6a2e0",
+        "name": "VERTEX/Light",
+        "active": true,
+        "tokens": [
+          {
+            "id": "3e57308a-ba48-8002-8009-277f38e32cdb",
+            "name": "palette.canvas",
+            "type": "color",
+            "value": "#EDF3F7",
+            "resolved": "#EDF3F7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3920a710",
+            "name": "palette.surface",
+            "type": "color",
+            "value": "#FCFEFF",
+            "resolved": "#FCFEFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3924db5a",
+            "name": "palette.ink",
+            "type": "color",
+            "value": "#192B43",
+            "resolved": "#192B43"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f392a4406",
+            "name": "palette.muted",
+            "type": "color",
+            "value": "#485B70",
+            "resolved": "#485B70"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f393023f9",
+            "name": "palette.accent",
+            "type": "color",
+            "value": "#277B61",
+            "resolved": "#277B61"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f39340d57",
+            "name": "palette.onAccent",
+            "type": "color",
+            "value": "#FCFFFF",
+            "resolved": "#FCFFFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3937af6c",
+            "name": "palette.line",
+            "type": "color",
+            "value": "#D3DFE7",
+            "resolved": "#D3DFE7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f393ae41b",
+            "name": "palette.badge",
+            "type": "color",
+            "value": "#DCEEE6",
+            "resolved": "#DCEEE6"
+          }
+        ]
+      },
+      {
+        "id": "3e57308a-ba48-8002-8009-277f38c7fa2a",
+        "name": "VERTEX/Dark",
+        "active": false,
+        "tokens": [
+          {
+            "id": "3e57308a-ba48-8002-8009-277f391ea518",
+            "name": "palette.canvas",
+            "type": "color",
+            "value": "#0E1728",
+            "resolved": "#EDF3F7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f39232ffa",
+            "name": "palette.surface",
+            "type": "color",
+            "value": "#18273A",
+            "resolved": "#FCFEFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3926f4d7",
+            "name": "palette.ink",
+            "type": "color",
+            "value": "#E8F4FF",
+            "resolved": "#192B43"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f392d3ec2",
+            "name": "palette.muted",
+            "type": "color",
+            "value": "#B2C6DB",
+            "resolved": "#485B70"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f393211b2",
+            "name": "palette.accent",
+            "type": "color",
+            "value": "#65D9BE",
+            "resolved": "#277B61"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f3935e55d",
+            "name": "palette.onAccent",
+            "type": "color",
+            "value": "#112D2A",
+            "resolved": "#FCFFFF"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f39393bfe",
+            "name": "palette.line",
+            "type": "color",
+            "value": "#314459",
+            "resolved": "#D3DFE7"
+          },
+          {
+            "id": "3e57308a-ba48-8002-8009-277f393cb1d4",
+            "name": "palette.badge",
+            "type": "color",
+            "value": "#234636",
+            "resolved": "#DCEEE6"
+          }
+        ]
+      }
+    ],
+    "bindings": [
+      {
+        "id": "3e57308a-ba48-8002-8009-277f3953441c",
+        "name": "VERTEX — Terrain intelligence",
+        "tokens": {
+          "fill": "semantic.canvas"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801ad4852b",
+        "name": "VERTEX brand glyph",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801d46da73",
+        "name": "Wordmark",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801d839e7f",
+        "name": "Platform link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801d839e80",
+        "name": "Solutions link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801d83f594",
+        "name": "Pricing link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801da59279",
+        "name": "Action",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801da5927a",
+        "name": "Action label",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801db1acb5",
+        "name": "Hero eyebrow",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801e1cd9ec",
+        "name": "Hero headline top",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "b4b7edf7-1dfa-8048-8009-27801e6589cd",
+        "name": "Hero headline bottom",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808cd95145",
+        "name": "Action",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808cd95146",
+        "name": "Action label",
+        "tokens": {
+          "fill": "semantic.onAccent"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808d10b84e",
+        "name": "Action",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808d10b84f",
+        "name": "Action label",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808d2b2998",
+        "name": "Feature eyebrow",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808f3ac829",
+        "name": "Feature heading",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808f8aa1a1",
+        "name": "Feature section vector",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fc3503d",
+        "name": "Feature Card",
+        "tokens": {
+          "fill": "semantic.surface"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fc3503f",
+        "name": "Status Badge",
+        "tokens": {
+          "fill": "semantic.badge"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fc35040",
+        "name": "Status caption",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fc45148",
+        "name": "Feature title",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fc4a5f3",
+        "name": "Feature detail",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fe79e3f",
+        "name": "Feature Card",
+        "tokens": {
+          "fill": "semantic.surface"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fe79e41",
+        "name": "Status Badge",
+        "tokens": {
+          "fill": "semantic.badge"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27809007a163",
+        "name": "Status caption",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fe8324c",
+        "name": "Feature title",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27808fe87941",
+        "name": "Feature detail",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780901e050e",
+        "name": "Feature Card",
+        "tokens": {
+          "fill": "semantic.surface"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780901e0510",
+        "name": "Status Badge",
+        "tokens": {
+          "fill": "semantic.badge"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780901e0511",
+        "name": "Status caption",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780901e7715",
+        "name": "Feature title",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780901ea2f9",
+        "name": "Feature detail",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780925b5649",
+        "name": "Pricing eyebrow",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-278092c69028",
+        "name": "Pricing heading",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935be42e",
+        "name": "Pricing Card",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935be42f",
+        "name": "Plan title",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935be430",
+        "name": "Plan price",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935d6fd8",
+        "name": "Plan detail",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935db46c",
+        "name": "Action",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780935db46d",
+        "name": "Action label",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937edc7b",
+        "name": "Pricing Card",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937edc7c",
+        "name": "Plan title",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937edc7d",
+        "name": "Plan price",
+        "tokens": {
+          "fill": "semantic.signal"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937f3dd2",
+        "name": "Plan detail",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937f3dd3",
+        "name": "Action",
+        "tokens": {
+          "fill": "semantic.surface",
+          "strokeColor": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-2780937f3dd4",
+        "name": "Action label",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-278093b6f120",
+        "name": "Footer divider",
+        "tokens": {
+          "fill": "semantic.line"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-27809458751b",
+        "name": "Footer note",
+        "tokens": {
+          "fill": "semantic.muted"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-278094d1f1a6",
+        "name": "Platform link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-278094d1f1a7",
+        "name": "Solutions link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      },
+      {
+        "id": "28ad9f59-1b70-80f8-8009-278094d1f1a8",
+        "name": "Pricing link",
+        "tokens": {
+          "fill": "semantic.ink"
+        }
+      }
+    ],
+    "components": [
+      {
+        "shape": "b4b7edf7-1dfa-8048-8009-27801d839e7e",
+        "name": "Navigation",
+        "definition": "3e57308a-ba48-8002-8009-277f3fb7983e",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "b4b7edf7-1dfa-8048-8009-27801da59279",
+        "name": "Action",
+        "definition": "3e57308a-ba48-8002-8009-277f3be070c6",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3bead014",
+        "axes": {
+          "Tone": "Secondary"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808cd95145",
+        "name": "Action",
+        "definition": "3e57308a-ba48-8002-8009-277f3aa346d4",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3bead014",
+        "axes": {
+          "Tone": "Primary"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808d10b84e",
+        "name": "Action",
+        "definition": "3e57308a-ba48-8002-8009-277f3be070c6",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3bead014",
+        "axes": {
+          "Tone": "Secondary"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808fc3503d",
+        "name": "Feature Card",
+        "definition": "3e57308a-ba48-8002-8009-277f4419fce8",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808fc3503f",
+        "name": "Status Badge",
+        "definition": "3e57308a-ba48-8002-8009-277f3d868eb0",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3e0ce11b",
+        "axes": {
+          "Kind": "Live"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808fe79e3f",
+        "name": "Feature Card",
+        "definition": "3e57308a-ba48-8002-8009-277f4419fce8",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-27808fe79e41",
+        "name": "Status Badge",
+        "definition": "3e57308a-ba48-8002-8009-277f3e055877",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3e0ce11b",
+        "axes": {
+          "Kind": "Verified"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780901e050e",
+        "name": "Feature Card",
+        "definition": "3e57308a-ba48-8002-8009-277f4419fce8",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780901e0510",
+        "name": "Status Badge",
+        "definition": "3e57308a-ba48-8002-8009-277f3d868eb0",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3e0ce11b",
+        "axes": {
+          "Kind": "Live"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780935be42e",
+        "name": "Pricing Card",
+        "definition": "b4b7edf7-1dfa-8048-8009-27801912c53e",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780935db46c",
+        "name": "Action",
+        "definition": "3e57308a-ba48-8002-8009-277f3be070c6",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3bead014",
+        "axes": {
+          "Tone": "Secondary"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780937edc7b",
+        "name": "Pricing Card",
+        "definition": "b4b7edf7-1dfa-8048-8009-27801912c53e",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-2780937f3dd3",
+        "name": "Action",
+        "definition": "3e57308a-ba48-8002-8009-277f3be070c6",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "variant": "3e57308a-ba48-8002-8009-277f3bead014",
+        "axes": {
+          "Tone": "Secondary"
+        }
+      },
+      {
+        "shape": "28ad9f59-1b70-80f8-8009-278094d1f1a5",
+        "name": "Navigation",
+        "definition": "3e57308a-ba48-8002-8009-277f3fb7983e",
+        "library": "034fec5f-a6df-812c-8009-277d6bea33ad",
+        "axes": null
+      }
+    ]
+  },
+  "sha256": "fbaf22793c4fc56464b94a1652114c179ee567718e1f0381c6fe6716b2967eb6"
+}

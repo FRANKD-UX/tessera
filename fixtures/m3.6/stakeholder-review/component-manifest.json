@@ -1,0 +1,793 @@
+{
+  "definitions": [
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f3aa346d4",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f39a07c71",
+      "name": "Action",
+      "path": "",
+      "variant": {
+        "setId": "3e57308a-ba48-8002-8009-277f3bead014",
+        "name": "Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Primary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f3be070c6",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f3b06b099",
+      "name": "Action",
+      "path": "",
+      "variant": {
+        "setId": "3e57308a-ba48-8002-8009-277f3bead014",
+        "name": "Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Secondary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f3d868eb0",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f3c271e7d",
+      "name": "Status Badge",
+      "path": "",
+      "variant": {
+        "setId": "3e57308a-ba48-8002-8009-277f3e0ce11b",
+        "name": "Status Badge",
+        "axes": [
+          {
+            "name": "Kind",
+            "value": "Live"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f3e055877",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f3d9312ce",
+      "name": "Status Badge",
+      "path": "",
+      "variant": {
+        "setId": "3e57308a-ba48-8002-8009-277f3e0ce11b",
+        "name": "Status Badge",
+        "axes": [
+          {
+            "name": "Kind",
+            "value": "Verified"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f3fb7983e",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f3e27946e",
+      "name": "Navigation",
+      "path": ""
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "3e57308a-ba48-8002-8009-277f4419fce8",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f3fc2802d",
+      "name": "Feature Card",
+      "path": ""
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "libraryId": "034fec5f-a6df-812c-8009-277d6bea33ad",
+      "definitionId": "b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "mainShapeId": "3e57308a-ba48-8002-8009-277f442b44e4",
+      "name": "Pricing Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+      "name": "Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3e27946e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7f",
+      "name": "Platform link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3e2f047a",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e80",
+      "name": "Solutions link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3f057e59",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d83f594",
+      "name": "Pricing link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3f57a533",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "name": "Action",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3b06b099",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da5927a",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3bacda5a",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "name": "Action",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "file": "src/components/Action/Action.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f39a07c71",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95146",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "file": "src/components/Action/Action.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3a2d7188",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "name": "Action",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3b06b099",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84f",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3bacda5a",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+      "name": "Feature Card",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3fc2802d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503e",
+      "name": "Terrain image",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3ffc9b67",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+      "name": "Status Badge",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3c271e7d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc35040",
+      "name": "Status caption",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc45148",
+      "name": "Feature title",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f404d7400",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc4a5f3",
+      "name": "Feature detail",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f43a1d482",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+      "name": "Feature Card",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3fc2802d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e40",
+      "name": "Terrain image",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3ffc9b67",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+      "name": "Status Badge",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3d9312ce",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27809007a163",
+      "name": "Status caption",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe8324c",
+      "name": "Feature title",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f404d7400",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe87941",
+      "name": "Feature detail",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f43a1d482",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+      "name": "Feature Card",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3fc2802d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050f",
+      "name": "Terrain image",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3ffc9b67",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+      "name": "Status Badge",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3c271e7d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0511",
+      "name": "Status caption",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e7715",
+      "name": "Feature title",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f404d7400",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "paint",
+        "tokens"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901ea2f9",
+      "name": "Feature detail",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f43a1d482",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "name": "Pricing Card",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f442b44e4",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42f",
+      "name": "Plan title",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f47c98993",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be430",
+      "name": "Plan price",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "b4b7edf7-1dfa-8048-8009-278017749cfa",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935d6fd8",
+      "name": "Plan detail",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "b4b7edf7-1dfa-8048-8009-2780187e425a",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "name": "Action",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3b06b099",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46d",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "name": "Pricing Card",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f442b44e4",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7c",
+      "name": "Plan title",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f47c98993",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7d",
+      "name": "Plan price",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "b4b7edf7-1dfa-8048-8009-278017749cfa",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd2",
+      "name": "Plan detail",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "b4b7edf7-1dfa-8048-8009-2780187e425a",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "name": "Action",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3b06b099",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd4",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "file": "src/components/Action/Action.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+      "name": "Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3e27946e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a6",
+      "name": "Platform link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3e2f047a",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a7",
+      "name": "Solutions link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3f057e59",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a8",
+      "name": "Pricing link",
+      "component": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "3e57308a-ba48-8002-8009-277f3f57a533",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "props": [
+        "navigationLeft",
+        "navigationTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "props": [
+        "navigationLeft",
+        "navigationTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "props": [
+        "featureCardLeft",
+        "featureCardTop",
+        "terrainImage",
+        "statusBadge",
+        "featureTitleColor",
+        "featureTitle",
+        "featureDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "props": [
+        "featureCardLeft",
+        "featureCardTop",
+        "terrainImage",
+        "statusBadge",
+        "featureTitleColor",
+        "featureTitle",
+        "featureDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "props": [
+        "featureCardLeft",
+        "featureCardTop",
+        "terrainImage",
+        "statusBadge",
+        "featureTitleColor",
+        "featureTitle",
+        "featureDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "props": [
+        "pricingCardLeft",
+        "pricingCardTop",
+        "planTitle",
+        "planPrice",
+        "planDetail",
+        "action"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "family": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "props": [
+        "pricingCardLeft",
+        "pricingCardTop",
+        "planTitle",
+        "planPrice",
+        "planDetail",
+        "action"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3bead014",
+      "file": "src/components/Action/Action.tsx",
+      "props": [
+        "actionSecondaryLeft",
+        "actionSecondaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3bead014",
+      "file": "src/components/Action/Action.tsx",
+      "props": [
+        "actionSecondaryLeft",
+        "actionSecondaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3bead014",
+      "file": "src/components/Action/Action.tsx",
+      "props": [
+        "actionSecondaryLeft",
+        "actionSecondaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3bead014",
+      "file": "src/components/Action/Action.tsx",
+      "props": [
+        "actionSecondaryLeft",
+        "actionSecondaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3bead014",
+      "file": "src/components/Action/Action.tsx",
+      "props": [
+        "actionPrimaryLeft",
+        "actionPrimaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e0ce11b",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "props": [
+        "statusBadgeLiveLeft",
+        "statusBadgeLiveTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e0ce11b",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "props": [
+        "statusBadgeLiveLeft",
+        "statusBadgeLiveTop"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+      "definitionId": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+      "family": "variant:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e0ce11b",
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "props": [
+        "statusBadgeVerifiedLeft",
+        "statusBadgeVerifiedTop"
+      ]
+    }
+  ]
+}

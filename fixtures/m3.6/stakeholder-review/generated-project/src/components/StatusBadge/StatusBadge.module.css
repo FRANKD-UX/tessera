@@ -1,0 +1,67 @@
+.statusBadgeLive {
+  position: absolute;
+  width: 88px;
+  height: 24px;
+  --override-statusBadgeLiveLeft: initial;
+  left: var(--override-statusBadgeLiveLeft, 0px);
+  --override-statusBadgeLiveTop: initial;
+  top: var(--override-statusBadgeLiveTop, 0px);
+  overflow: hidden;
+  border-radius: 5px 5px 5px 5px;
+  background-color: var(--tessera-semantic_dbadge);
+}
+
+.statusCaption {
+  position: absolute;
+  width: 88px;
+  height: 24px;
+  left: 0px;
+  top: 3px;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: center;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+:global([data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"]) .statusCaption { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.statusBadgeVerified {
+  position: absolute;
+  width: 88px;
+  height: 24px;
+  --override-statusBadgeVerifiedLeft: initial;
+  left: var(--override-statusBadgeVerifiedLeft, 0px);
+  --override-statusBadgeVerifiedTop: initial;
+  top: var(--override-statusBadgeVerifiedTop, 0px);
+  overflow: hidden;
+  border-radius: 5px 5px 5px 5px;
+  background-color: var(--tessera-semantic_dbadge);
+}
+
+.statusCaption2 {
+  position: absolute;
+  width: 88px;
+  height: 24px;
+  left: 0px;
+  top: 3px;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: center;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+:global([data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"]) .statusCaption2 { --tessera-glyph-coverage: 0 0 currentColor; }

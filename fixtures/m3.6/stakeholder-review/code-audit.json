@@ -1,0 +1,133 @@
+{
+  "originalZipSha256": "b344054f58ca2c50685fec4ef1b9354df7817687f0d8b77523d6397c50682ab1",
+  "archiveFiles": 35,
+  "implementation": [
+    {
+      "file": "src/components/Navigation/Navigation.tsx",
+      "uses": 2,
+      "bytes": 1125,
+      "props": [
+        "navigationLeft",
+        "navigationTop"
+      ]
+    },
+    {
+      "file": "src/components/FeatureCard/FeatureCard.tsx",
+      "uses": 3,
+      "bytes": 1562,
+      "props": [
+        "featureCardLeft",
+        "featureCardTop",
+        "terrainImage",
+        "statusBadge",
+        "featureTitleColor",
+        "featureTitle",
+        "featureDetail"
+      ]
+    },
+    {
+      "file": "src/components/PricingCard/PricingCard.tsx",
+      "uses": 2,
+      "bytes": 1433,
+      "props": [
+        "pricingCardLeft",
+        "pricingCardTop",
+        "planTitle",
+        "planPrice",
+        "planDetail",
+        "action"
+      ]
+    },
+    {
+      "file": "src/components/Action/Action.tsx",
+      "uses": 5,
+      "bytes": 1758,
+      "props": [
+        "actionSecondaryLeft",
+        "actionSecondaryTop",
+        "actionPrimaryLeft",
+        "actionPrimaryTop"
+      ]
+    },
+    {
+      "file": "src/components/StatusBadge/StatusBadge.tsx",
+      "uses": 3,
+      "bytes": 1754,
+      "props": [
+        "statusBadgeLiveLeft",
+        "statusBadgeLiveTop",
+        "statusBadgeVerifiedLeft",
+        "statusBadgeVerifiedTop"
+      ]
+    }
+  ],
+  "definitionCount": 7,
+  "instanceCount": 15,
+  "styles": {
+    "standardClassRules": 57,
+    "identicalBodyGroups": [
+      [
+        "src/components/Action/Action.module.css:actionSecondaryInset",
+        "src/components/PricingCard/PricingCard.module.css:pricingCardInset"
+      ],
+      [
+        "src/components/StatusBadge/StatusBadge.module.css:statusCaption",
+        "src/components/StatusBadge/StatusBadge.module.css:statusCaption2"
+      ],
+      [
+        "src/styles/board-vertex-terrain-intelligence-3e57308a-ba48-8002-8009-277f3953441c.module.css:layer21Run1",
+        "src/styles/board-vertex-terrain-intelligence-3e57308a-ba48-8002-8009-277f3953441c.module.css:layer21Run2"
+      ],
+      [
+        "src/styles/board-vertex-terrain-intelligence-3e57308a-ba48-8002-8009-277f3953441c.module.css:layer21Paragraph0",
+        "src/styles/board-vertex-terrain-intelligence-3e57308a-ba48-8002-8009-277f3953441c.module.css:layer21Paragraph1"
+      ]
+    ],
+    "unusedStandardClasses": [],
+    "note": "Static class references only; multi-selectors and global rules are outside this count."
+  },
+  "runtimeDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "toolDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  },
+  "noUnusedTypeScript": true,
+  "checkedSourcesUnmodified": 19,
+  "sourceMapEntries": 68,
+  "assetDigests": [
+    {
+      "path": "src/assets/image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088.jpg",
+      "type": "image/jpeg",
+      "sha256": "16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76.jpg",
+      "type": "image/jpeg",
+      "sha256": "59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7.jpg",
+      "type": "image/jpeg",
+      "sha256": "d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/sourcesanspro-regular.woff",
+      "type": "font",
+      "sha256": "9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2",
+      "notice": "licenses/ofl-sourcesanspro.txt"
+    }
+  ],
+  "warnings": [
+    "IMAGE_CROP",
+    "IMAGE_SEMANTICS",
+    "LAYOUT_CONSTRAINTS"
+  ]
+}

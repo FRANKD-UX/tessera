@@ -1,0 +1,30 @@
+Captured distinct native 1200 × 1056 light and dark PNGs at 1×.
+Resumed from the verified identical packaged VERTEX downloads: b344054f58ca2c50685fec4ef1b9354df7817687f0d8b77523d6397c50682ab1
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 31 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76-CTnvdTGM.jpg   12.77 kB
+dist/assets/image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg   19.27 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7-BLKipuhi.jpg   51.24 kB
+dist/assets/index-C3yieim_.css                                                                    17.77 kB │ gzip:  2.65 kB
+dist/assets/index-BpotgZA5.js                                                                    241.14 kB │ gzip: 72.86 kB
+
+✓ built in 256ms
+development light: 9718/1267200 differing pixels; 0.000041961669921875 CSS px maximum geometry delta.
+development dark: 5004/1267200 differing pixels; 0.000041961669921875 CSS px maximum geometry delta.
+production light: 9718/1267200 differing pixels; 0.000041961669921875 CSS px maximum geometry delta.
+production dark: 5004/1267200 differing pixels; 0.000041961669921875 CSS px maximum geometry delta.
+Review app: http://127.0.0.1:19017; the reusable qualification tab is on the Dark preview.

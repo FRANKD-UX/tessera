@@ -1,0 +1,83 @@
+.pricingCard {
+  position: absolute;
+  width: 539px;
+  height: 150px;
+  --override-pricingCardLeft: initial;
+  left: var(--override-pricingCardLeft, 0px);
+  --override-pricingCardTop: initial;
+  top: var(--override-pricingCardTop, 0px);
+  overflow: hidden;
+  border-radius: 14px 14px 14px 14px;
+  background-color: var(--tessera-semantic_dsurface);
+}
+
+.pricingCardInset {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px var(--tessera-semantic_dline);
+}
+
+.planTitle {
+  position: absolute;
+  width: 220px;
+  height: 36px;
+  left: 21px;
+  top: 15px;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 22px;
+}
+
+:global([data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"]) .planTitle { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.planPrice {
+  position: absolute;
+  width: 280px;
+  height: 32px;
+  left: 21px;
+  top: 51px;
+  color: var(--tessera-semantic_dsignal);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 18px;
+}
+
+:global([data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"]) .planPrice { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.planDetail {
+  position: absolute;
+  width: 300px;
+  height: 27px;
+  left: 21px;
+  top: 100px;
+  color: var(--tessera-semantic_dmuted);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 15px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 14px;
+}
+
+:global([data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"]) .planDetail { --tessera-glyph-coverage: 0 0 currentColor; }

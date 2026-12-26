@@ -1,0 +1,21 @@
+[data-tessera-theme="captured"] {
+  --tessera-palette_daccent: #277b61;
+  --tessera-palette_dbadge: #dceee6;
+  --tessera-palette_dcanvas: #edf3f7;
+  --tessera-palette_dink: #192b43;
+  --tessera-palette_dline: #d3dfe7;
+  --tessera-palette_dmuted: #485b70;
+  --tessera-palette_donAccent: #fcffff;
+  --tessera-palette_dsurface: #fcfeff;
+}
+
+[data-tessera-theme="theme-3e57308a-ba48-8002-8009-277f38caa273"] {
+  --tessera-palette_daccent: #65d9be;
+  --tessera-palette_dbadge: #234636;
+  --tessera-palette_dcanvas: #0e1728;
+  --tessera-palette_dink: #e8f4ff;
+  --tessera-palette_dline: #314459;
+  --tessera-palette_dmuted: #b2c6db;
+  --tessera-palette_donAccent: #112d2a;
+  --tessera-palette_dsurface: #18273a;
+}

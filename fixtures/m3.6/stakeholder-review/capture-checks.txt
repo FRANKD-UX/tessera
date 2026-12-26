@@ -1,0 +1,6 @@
+
+> test:themes
+> node tests/e2e/themes.mjs
+
+Captured distinct native 1200 × 1056 light and dark PNGs at 1×.
+Two packaged-plugin downloads matched: b344054f58ca2c50685fec4ef1b9354df7817687f0d8b77523d6397c50682ab1

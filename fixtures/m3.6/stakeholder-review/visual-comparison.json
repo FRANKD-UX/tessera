@@ -1,0 +1,1697 @@
+{
+  "measurements": {
+    "development": {
+      "light": {
+        "width": 1200,
+        "height": 1056,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 9718,
+        "fraction": 0.007668876262626263,
+        "maxGeometry": 0.000041961669921875,
+        "geometry": [
+          {
+            "layer": "VERTEX — Terrain intelligence",
+            "maxCssPx": 0.000041961669921875
+          },
+          {
+            "layer": "Hero layered gradients",
+            "maxCssPx": 0.000019073486328125
+          },
+          {
+            "layer": "Radar landscape",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Atmospheric blur",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "Glass caption",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Telemetry caption",
+            "maxCssPx": 0.000004537900395007455
+          },
+          {
+            "layer": "Rounded telemetry mask",
+            "maxCssPx": 0.0000010728836059570312
+          },
+          {
+            "layer": "Masked telemetry fill",
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "layer": "Masked vector trace",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "VERTEX brand glyph",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Wordmark",
+            "maxCssPx": 0.000003491324946480745
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971803598717
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581217294508
+          },
+          {
+            "layer": "Hero eyebrow",
+            "maxCssPx": 0.0000059604644775390625
+          },
+          {
+            "layer": "Hero headline top",
+            "maxCssPx": 0.000008462520099783433
+          },
+          {
+            "layer": "Hero headline bottom",
+            "maxCssPx": 0.00001961213433787634
+          },
+          {
+            "layer": "Editorial introduction",
+            "maxCssPx": 0.000002350731676870055
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000004760571755468845
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.0000023245812030836532
+          },
+          {
+            "layer": "Feature eyebrow",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Feature heading",
+            "maxCssPx": 0.0000034677848361752694
+          },
+          {
+            "layer": "Feature section vector",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.000002500858727216837
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Pricing eyebrow",
+            "maxCssPx": 0.000015735626220703125
+          },
+          {
+            "layer": "Pricing heading",
+            "maxCssPx": 0.000027701439762495284
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Footer divider",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Footer note",
+            "maxCssPx": 1.1219697171327425e-7
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          }
+        ],
+        "features": {
+          "layeredLinear": true,
+          "layeredRadial": true,
+          "glass": "blur(6.2735px)",
+          "blur": "blur(6.85085px)",
+          "mask": "hidden",
+          "maskSource": "none",
+          "vector": true,
+          "featureShadow": "rgba(17, 35, 60, 0.18) 0px 4px 16.011px 0px",
+          "photos": [
+            "image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088.jpg",
+            "image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088.jpg"
+          ]
+        },
+        "regions": [
+          {
+            "name": "Hero layered gradients",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+            "changed": 552,
+            "pixels": 163240
+          },
+          {
+            "name": "Glass caption",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+            "changed": 552,
+            "pixels": 21338
+          },
+          {
+            "name": "Rounded telemetry mask",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+            "changed": 0,
+            "pixels": 1323
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 351,
+            "pixels": 7752
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Editorial introduction",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+            "changed": 189,
+            "pixels": 30495
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+            "changed": 236,
+            "pixels": 7308
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 387,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 30,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 517,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+            "changed": 77,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 93,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 30,
+            "pixels": 2112
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 463,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 585,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 351,
+            "pixels": 7752
+          }
+        ]
+      },
+      "dark": {
+        "width": 1200,
+        "height": 1056,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 5004,
+        "fraction": 0.003948863636363637,
+        "maxGeometry": 0.000041961669921875,
+        "geometry": [
+          {
+            "layer": "VERTEX — Terrain intelligence",
+            "maxCssPx": 0.000041961669921875
+          },
+          {
+            "layer": "Hero layered gradients",
+            "maxCssPx": 0.000019073486328125
+          },
+          {
+            "layer": "Radar landscape",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Atmospheric blur",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "Glass caption",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Telemetry caption",
+            "maxCssPx": 0.000004537900395007455
+          },
+          {
+            "layer": "Rounded telemetry mask",
+            "maxCssPx": 0.0000010728836059570312
+          },
+          {
+            "layer": "Masked telemetry fill",
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "layer": "Masked vector trace",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "VERTEX brand glyph",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Wordmark",
+            "maxCssPx": 0.000003491324946480745
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971803598717
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581217294508
+          },
+          {
+            "layer": "Hero eyebrow",
+            "maxCssPx": 0.0000059604644775390625
+          },
+          {
+            "layer": "Hero headline top",
+            "maxCssPx": 0.000008462520099783433
+          },
+          {
+            "layer": "Hero headline bottom",
+            "maxCssPx": 0.00001961213433787634
+          },
+          {
+            "layer": "Editorial introduction",
+            "maxCssPx": 0.000002350731676870055
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000004760571755468845
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.0000023245812030836532
+          },
+          {
+            "layer": "Feature eyebrow",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Feature heading",
+            "maxCssPx": 0.0000034677848361752694
+          },
+          {
+            "layer": "Feature section vector",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.000002500858727216837
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Pricing eyebrow",
+            "maxCssPx": 0.000015735626220703125
+          },
+          {
+            "layer": "Pricing heading",
+            "maxCssPx": 0.000027701439762495284
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Footer divider",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Footer note",
+            "maxCssPx": 1.1219697171327425e-7
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          }
+        ],
+        "features": {
+          "layeredLinear": true,
+          "layeredRadial": true,
+          "glass": "blur(6.2735px)",
+          "blur": "blur(6.85085px)",
+          "mask": "hidden",
+          "maskSource": "none",
+          "vector": true,
+          "featureShadow": "rgba(17, 35, 60, 0.18) 0px 4px 16.011px 0px",
+          "photos": [
+            "image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088.jpg",
+            "image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088.jpg"
+          ]
+        },
+        "regions": [
+          {
+            "name": "Hero layered gradients",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+            "changed": 533,
+            "pixels": 163240
+          },
+          {
+            "name": "Glass caption",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+            "changed": 533,
+            "pixels": 21338
+          },
+          {
+            "name": "Rounded telemetry mask",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+            "changed": 0,
+            "pixels": 1323
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 85,
+            "pixels": 7752
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Editorial introduction",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+            "changed": 173,
+            "pixels": 30495
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+            "changed": 71,
+            "pixels": 7308
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 113,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 0,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 123,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+            "changed": 1,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 63,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 0,
+            "pixels": 2112
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 180,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 186,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 85,
+            "pixels": 7752
+          }
+        ]
+      }
+    },
+    "production": {
+      "light": {
+        "width": 1200,
+        "height": 1056,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 9718,
+        "fraction": 0.007668876262626263,
+        "maxGeometry": 0.000041961669921875,
+        "geometry": [
+          {
+            "layer": "VERTEX — Terrain intelligence",
+            "maxCssPx": 0.000041961669921875
+          },
+          {
+            "layer": "Hero layered gradients",
+            "maxCssPx": 0.000019073486328125
+          },
+          {
+            "layer": "Radar landscape",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Atmospheric blur",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "Glass caption",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Telemetry caption",
+            "maxCssPx": 0.000004537900395007455
+          },
+          {
+            "layer": "Rounded telemetry mask",
+            "maxCssPx": 0.0000010728836059570312
+          },
+          {
+            "layer": "Masked telemetry fill",
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "layer": "Masked vector trace",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "VERTEX brand glyph",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Wordmark",
+            "maxCssPx": 0.000003491324946480745
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971803598717
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581217294508
+          },
+          {
+            "layer": "Hero eyebrow",
+            "maxCssPx": 0.0000059604644775390625
+          },
+          {
+            "layer": "Hero headline top",
+            "maxCssPx": 0.000008462520099783433
+          },
+          {
+            "layer": "Hero headline bottom",
+            "maxCssPx": 0.00001961213433787634
+          },
+          {
+            "layer": "Editorial introduction",
+            "maxCssPx": 0.000002350731676870055
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000004760571755468845
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.0000023245812030836532
+          },
+          {
+            "layer": "Feature eyebrow",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Feature heading",
+            "maxCssPx": 0.0000034677848361752694
+          },
+          {
+            "layer": "Feature section vector",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.000002500858727216837
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Pricing eyebrow",
+            "maxCssPx": 0.000015735626220703125
+          },
+          {
+            "layer": "Pricing heading",
+            "maxCssPx": 0.000027701439762495284
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Footer divider",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Footer note",
+            "maxCssPx": 1.1219697171327425e-7
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          }
+        ],
+        "features": {
+          "layeredLinear": true,
+          "layeredRadial": true,
+          "glass": "blur(6.2735px)",
+          "blur": "blur(6.85085px)",
+          "mask": "hidden",
+          "maskSource": "none",
+          "vector": true,
+          "featureShadow": "rgba(17, 35, 60, 0.18) 0px 4px 16.011px 0px",
+          "photos": [
+            "image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7-BLKipuhi.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg",
+            "image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76-CTnvdTGM.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg"
+          ]
+        },
+        "regions": [
+          {
+            "name": "Hero layered gradients",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+            "changed": 552,
+            "pixels": 163240
+          },
+          {
+            "name": "Glass caption",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+            "changed": 552,
+            "pixels": 21338
+          },
+          {
+            "name": "Rounded telemetry mask",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+            "changed": 0,
+            "pixels": 1323
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 351,
+            "pixels": 7752
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Editorial introduction",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+            "changed": 189,
+            "pixels": 30495
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+            "changed": 236,
+            "pixels": 7308
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 387,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 30,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 517,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+            "changed": 77,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 93,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 30,
+            "pixels": 2112
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 463,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 585,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 279,
+            "pixels": 7308
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 351,
+            "pixels": 7752
+          }
+        ]
+      },
+      "dark": {
+        "width": 1200,
+        "height": 1056,
+        "threshold": 0.1,
+        "includeAA": true,
+        "differing": 5004,
+        "fraction": 0.003948863636363637,
+        "maxGeometry": 0.000041961669921875,
+        "geometry": [
+          {
+            "layer": "VERTEX — Terrain intelligence",
+            "maxCssPx": 0.000041961669921875
+          },
+          {
+            "layer": "Hero layered gradients",
+            "maxCssPx": 0.000019073486328125
+          },
+          {
+            "layer": "Radar landscape",
+            "maxCssPx": 0.0000095367431640625
+          },
+          {
+            "layer": "Atmospheric blur",
+            "maxCssPx": 0.000003337860107421875
+          },
+          {
+            "layer": "Glass caption",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Telemetry caption",
+            "maxCssPx": 0.000004537900395007455
+          },
+          {
+            "layer": "Rounded telemetry mask",
+            "maxCssPx": 0.0000010728836059570312
+          },
+          {
+            "layer": "Masked telemetry fill",
+            "maxCssPx": 0.00000286102294921875
+          },
+          {
+            "layer": "Masked vector trace",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "VERTEX brand glyph",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Wordmark",
+            "maxCssPx": 0.000003491324946480745
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971803598717
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581217294508
+          },
+          {
+            "layer": "Hero eyebrow",
+            "maxCssPx": 0.0000059604644775390625
+          },
+          {
+            "layer": "Hero headline top",
+            "maxCssPx": 0.000008462520099783433
+          },
+          {
+            "layer": "Hero headline bottom",
+            "maxCssPx": 0.00001961213433787634
+          },
+          {
+            "layer": "Editorial introduction",
+            "maxCssPx": 0.000002350731676870055
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000004760571755468845
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.0000023245812030836532
+          },
+          {
+            "layer": "Feature eyebrow",
+            "maxCssPx": 0.0000057220458984375
+          },
+          {
+            "layer": "Feature heading",
+            "maxCssPx": 0.0000034677848361752694
+          },
+          {
+            "layer": "Feature section vector",
+            "maxCssPx": 0
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.000002500858727216837
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Feature Card",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Terrain image",
+            "maxCssPx": 0.00000667572021484375
+          },
+          {
+            "layer": "Status Badge",
+            "maxCssPx": 5.364418029785156e-7
+          },
+          {
+            "layer": "Status caption",
+            "maxCssPx": 0.0000015652699403290171
+          },
+          {
+            "layer": "Feature title",
+            "maxCssPx": 0.0000134872288981569
+          },
+          {
+            "layer": "Feature detail",
+            "maxCssPx": 0.000008145967967720935
+          },
+          {
+            "layer": "Pricing eyebrow",
+            "maxCssPx": 0.000015735626220703125
+          },
+          {
+            "layer": "Pricing heading",
+            "maxCssPx": 0.000027701439762495284
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Pricing Card",
+            "maxCssPx": 0.0000133514404296875
+          },
+          {
+            "layer": "Plan title",
+            "maxCssPx": 0.000004717282081401208
+          },
+          {
+            "layer": "Plan price",
+            "maxCssPx": 0.0000017881393432617188
+          },
+          {
+            "layer": "Plan detail",
+            "maxCssPx": 0.000006966148248466197
+          },
+          {
+            "layer": "Action",
+            "maxCssPx": 0.0000038146971519381623
+          },
+          {
+            "layer": "Action label",
+            "maxCssPx": 0.000002324581259927072
+          },
+          {
+            "layer": "Footer divider",
+            "maxCssPx": 0.000003814697265625
+          },
+          {
+            "layer": "Footer note",
+            "maxCssPx": 1.1219697171327425e-7
+          },
+          {
+            "layer": "Navigation",
+            "maxCssPx": 0.0000019073486328125
+          },
+          {
+            "layer": "Platform link",
+            "maxCssPx": 0.000003099441300946637
+          },
+          {
+            "layer": "Solutions link",
+            "maxCssPx": 0.0000016747926565585658
+          },
+          {
+            "layer": "Pricing link",
+            "maxCssPx": 0.0000019470851384539856
+          }
+        ],
+        "features": {
+          "layeredLinear": true,
+          "layeredRadial": true,
+          "glass": "blur(6.2735px)",
+          "blur": "blur(6.85085px)",
+          "mask": "hidden",
+          "maskSource": "none",
+          "vector": true,
+          "featureShadow": "rgba(17, 35, 60, 0.18) 0px 4px 16.011px 0px",
+          "photos": [
+            "image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7-BLKipuhi.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg",
+            "image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76-CTnvdTGM.jpg",
+            "image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg"
+          ]
+        },
+        "regions": [
+          {
+            "name": "Hero layered gradients",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a5af9cc",
+            "changed": 533,
+            "pixels": 163240
+          },
+          {
+            "name": "Glass caption",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801a85c9b2",
+            "changed": 533,
+            "pixels": 21338
+          },
+          {
+            "name": "Rounded telemetry mask",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801acd88f6",
+            "changed": 0,
+            "pixels": 1323
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 85,
+            "pixels": 7752
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Editorial introduction",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801eac52ac",
+            "changed": 173,
+            "pixels": 30495
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3aa346d4",
+            "changed": 71,
+            "pixels": 7308
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 113,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 0,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 123,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3e055877",
+            "changed": 1,
+            "pixels": 2112
+          },
+          {
+            "name": "Feature Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f4419fce8",
+            "changed": 63,
+            "pixels": 69696
+          },
+          {
+            "name": "Status Badge",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3d868eb0",
+            "changed": 0,
+            "pixels": 2112
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 180,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Pricing Card",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:b4b7edf7-1dfa-8048-8009-27801912c53e",
+            "changed": 186,
+            "pixels": 80850
+          },
+          {
+            "name": "Action",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3be070c6",
+            "changed": 79,
+            "pixels": 7308
+          },
+          {
+            "name": "Navigation",
+            "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a5",
+            "definition": "component:034fec5f-a6df-812c-8009-277d6bea33ad:3e57308a-ba48-8002-8009-277f3fb7983e",
+            "changed": 85,
+            "pixels": 7752
+          }
+        ]
+      }
+    }
+  },
+  "offOriginRequests": 0
+}

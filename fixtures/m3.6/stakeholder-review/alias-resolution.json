@@ -1,0 +1,597 @@
+{
+  "contexts": [
+    {
+      "key": "captured",
+      "label": "Light",
+      "setIds": [
+        "3e57308a-ba48-8002-8009-277f38c30b91",
+        "3e57308a-ba48-8002-8009-277f38c6a2e0"
+      ],
+      "resolved": {
+        "palette.accent": {
+          "id": "3e57308a-ba48-8002-8009-277f393023f9",
+          "type": "color",
+          "css": "--tessera-palette_daccent",
+          "value": "#277b61"
+        },
+        "palette.badge": {
+          "id": "3e57308a-ba48-8002-8009-277f393ae41b",
+          "type": "color",
+          "css": "--tessera-palette_dbadge",
+          "value": "#dceee6"
+        },
+        "palette.canvas": {
+          "id": "3e57308a-ba48-8002-8009-277f38e32cdb",
+          "type": "color",
+          "css": "--tessera-palette_dcanvas",
+          "value": "#edf3f7"
+        },
+        "palette.ink": {
+          "id": "3e57308a-ba48-8002-8009-277f3924db5a",
+          "type": "color",
+          "css": "--tessera-palette_dink",
+          "value": "#192b43"
+        },
+        "palette.line": {
+          "id": "3e57308a-ba48-8002-8009-277f3937af6c",
+          "type": "color",
+          "css": "--tessera-palette_dline",
+          "value": "#d3dfe7"
+        },
+        "palette.muted": {
+          "id": "3e57308a-ba48-8002-8009-277f392a4406",
+          "type": "color",
+          "css": "--tessera-palette_dmuted",
+          "value": "#485b70"
+        },
+        "palette.onAccent": {
+          "id": "3e57308a-ba48-8002-8009-277f39340d57",
+          "type": "color",
+          "css": "--tessera-palette_donAccent",
+          "value": "#fcffff"
+        },
+        "palette.surface": {
+          "id": "3e57308a-ba48-8002-8009-277f3920a710",
+          "type": "color",
+          "css": "--tessera-palette_dsurface",
+          "value": "#fcfeff"
+        },
+        "semantic.accent": {
+          "id": "3e57308a-ba48-8002-8009-277f394a5112",
+          "type": "color",
+          "reference": "palette.accent",
+          "css": "--tessera-semantic_daccent",
+          "value": "#277b61"
+        },
+        "semantic.badge": {
+          "id": "3e57308a-ba48-8002-8009-277f3950b44b",
+          "type": "color",
+          "reference": "palette.badge",
+          "css": "--tessera-semantic_dbadge",
+          "value": "#dceee6"
+        },
+        "semantic.canvas": {
+          "id": "3e57308a-ba48-8002-8009-277f3943626b",
+          "type": "color",
+          "reference": "palette.canvas",
+          "css": "--tessera-semantic_dcanvas",
+          "value": "#edf3f7"
+        },
+        "semantic.ink": {
+          "id": "3e57308a-ba48-8002-8009-277f39472f6f",
+          "type": "color",
+          "reference": "palette.ink",
+          "css": "--tessera-semantic_dink",
+          "value": "#192b43"
+        },
+        "semantic.line": {
+          "id": "3e57308a-ba48-8002-8009-277f394eb0a9",
+          "type": "color",
+          "reference": "palette.line",
+          "css": "--tessera-semantic_dline",
+          "value": "#d3dfe7"
+        },
+        "semantic.muted": {
+          "id": "3e57308a-ba48-8002-8009-277f3948aba8",
+          "type": "color",
+          "reference": "palette.muted",
+          "css": "--tessera-semantic_dmuted",
+          "value": "#485b70"
+        },
+        "semantic.onAccent": {
+          "id": "3e57308a-ba48-8002-8009-277f394cf0d2",
+          "type": "color",
+          "reference": "palette.onAccent",
+          "css": "--tessera-semantic_donAccent",
+          "value": "#fcffff"
+        },
+        "semantic.signal": {
+          "id": "3e57308a-ba48-8002-8009-277f395220c9",
+          "type": "color",
+          "reference": "semantic.accent",
+          "css": "--tessera-semantic_dsignal",
+          "value": "#277b61"
+        },
+        "semantic.surface": {
+          "id": "3e57308a-ba48-8002-8009-277f39457838",
+          "type": "color",
+          "reference": "palette.surface",
+          "css": "--tessera-semantic_dsurface",
+          "value": "#fcfeff"
+        }
+      }
+    },
+    {
+      "key": "theme-3e57308a-ba48-8002-8009-277f38caa273",
+      "label": "Appearance: Dark",
+      "setIds": [
+        "3e57308a-ba48-8002-8009-277f38c30b91",
+        "3e57308a-ba48-8002-8009-277f38c6a2e0",
+        "3e57308a-ba48-8002-8009-277f38c7fa2a"
+      ],
+      "resolved": {
+        "palette.accent": {
+          "id": "3e57308a-ba48-8002-8009-277f393211b2",
+          "type": "color",
+          "css": "--tessera-palette_daccent",
+          "value": "#65d9be"
+        },
+        "palette.badge": {
+          "id": "3e57308a-ba48-8002-8009-277f393cb1d4",
+          "type": "color",
+          "css": "--tessera-palette_dbadge",
+          "value": "#234636"
+        },
+        "palette.canvas": {
+          "id": "3e57308a-ba48-8002-8009-277f391ea518",
+          "type": "color",
+          "css": "--tessera-palette_dcanvas",
+          "value": "#0e1728"
+        },
+        "palette.ink": {
+          "id": "3e57308a-ba48-8002-8009-277f3926f4d7",
+          "type": "color",
+          "css": "--tessera-palette_dink",
+          "value": "#e8f4ff"
+        },
+        "palette.line": {
+          "id": "3e57308a-ba48-8002-8009-277f39393bfe",
+          "type": "color",
+          "css": "--tessera-palette_dline",
+          "value": "#314459"
+        },
+        "palette.muted": {
+          "id": "3e57308a-ba48-8002-8009-277f392d3ec2",
+          "type": "color",
+          "css": "--tessera-palette_dmuted",
+          "value": "#b2c6db"
+        },
+        "palette.onAccent": {
+          "id": "3e57308a-ba48-8002-8009-277f3935e55d",
+          "type": "color",
+          "css": "--tessera-palette_donAccent",
+          "value": "#112d2a"
+        },
+        "palette.surface": {
+          "id": "3e57308a-ba48-8002-8009-277f39232ffa",
+          "type": "color",
+          "css": "--tessera-palette_dsurface",
+          "value": "#18273a"
+        },
+        "semantic.accent": {
+          "id": "3e57308a-ba48-8002-8009-277f394a5112",
+          "type": "color",
+          "reference": "palette.accent",
+          "css": "--tessera-semantic_daccent",
+          "value": "#65d9be"
+        },
+        "semantic.badge": {
+          "id": "3e57308a-ba48-8002-8009-277f3950b44b",
+          "type": "color",
+          "reference": "palette.badge",
+          "css": "--tessera-semantic_dbadge",
+          "value": "#234636"
+        },
+        "semantic.canvas": {
+          "id": "3e57308a-ba48-8002-8009-277f3943626b",
+          "type": "color",
+          "reference": "palette.canvas",
+          "css": "--tessera-semantic_dcanvas",
+          "value": "#0e1728"
+        },
+        "semantic.ink": {
+          "id": "3e57308a-ba48-8002-8009-277f39472f6f",
+          "type": "color",
+          "reference": "palette.ink",
+          "css": "--tessera-semantic_dink",
+          "value": "#e8f4ff"
+        },
+        "semantic.line": {
+          "id": "3e57308a-ba48-8002-8009-277f394eb0a9",
+          "type": "color",
+          "reference": "palette.line",
+          "css": "--tessera-semantic_dline",
+          "value": "#314459"
+        },
+        "semantic.muted": {
+          "id": "3e57308a-ba48-8002-8009-277f3948aba8",
+          "type": "color",
+          "reference": "palette.muted",
+          "css": "--tessera-semantic_dmuted",
+          "value": "#b2c6db"
+        },
+        "semantic.onAccent": {
+          "id": "3e57308a-ba48-8002-8009-277f394cf0d2",
+          "type": "color",
+          "reference": "palette.onAccent",
+          "css": "--tessera-semantic_donAccent",
+          "value": "#112d2a"
+        },
+        "semantic.signal": {
+          "id": "3e57308a-ba48-8002-8009-277f395220c9",
+          "type": "color",
+          "reference": "semantic.accent",
+          "css": "--tessera-semantic_dsignal",
+          "value": "#65d9be"
+        },
+        "semantic.surface": {
+          "id": "3e57308a-ba48-8002-8009-277f39457838",
+          "type": "color",
+          "reference": "palette.surface",
+          "css": "--tessera-semantic_dsurface",
+          "value": "#18273a"
+        }
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:3e57308a-ba48-8002-8009-277f3953441c",
+      "property": "fill",
+      "name": "semantic.canvas",
+      "css": "--tessera-semantic_dcanvas"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801ad4852b",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d46da73",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e7f",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d839e80",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801d83f594",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da59279",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801da5927a",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801db1acb5",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801e1cd9ec",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801e6589cd",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95146",
+      "property": "fill",
+      "name": "semantic.onAccent",
+      "css": "--tessera-semantic_donAccent"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84e",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d10b84f",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d2b2998",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808f3ac829",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808f8aa1a1",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503d",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc3503f",
+      "property": "fill",
+      "name": "semantic.badge",
+      "css": "--tessera-semantic_dbadge"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc35040",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc45148",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fc4a5f3",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e3f",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe79e41",
+      "property": "fill",
+      "name": "semantic.badge",
+      "css": "--tessera-semantic_dbadge"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27809007a163",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe8324c",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808fe87941",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e050e",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0510",
+      "property": "fill",
+      "name": "semantic.badge",
+      "css": "--tessera-semantic_dbadge"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e0511",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e7715",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901ea2f9",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780925b5649",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278092c69028",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42e",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be42f",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be430",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935d6fd8",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46c",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935db46d",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7b",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7c",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7d",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd2",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "property": "fill",
+      "name": "semantic.surface",
+      "css": "--tessera-semantic_dsurface"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd3",
+      "property": "strokeColor",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937f3dd4",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278093b6f120",
+      "property": "fill",
+      "name": "semantic.line",
+      "css": "--tessera-semantic_dline"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27809458751b",
+      "property": "fill",
+      "name": "semantic.muted",
+      "css": "--tessera-semantic_dmuted"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a6",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a7",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-278094d1f1a8",
+      "property": "fill",
+      "name": "semantic.ink",
+      "css": "--tessera-semantic_dink"
+    }
+  ]
+}

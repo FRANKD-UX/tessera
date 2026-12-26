@@ -1,0 +1,2 @@
+Image inclusion decisions are recorded by source SHA-256 in export-manifest.json.
+The exporter confirmed the bytes and recorded the user’s ownership or redistribution attestation. This is not independent proof or a license grant. Supply any required attribution or asset license notices before redistribution.
