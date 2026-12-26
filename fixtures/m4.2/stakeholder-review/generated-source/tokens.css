@@ -1,0 +1,11 @@
+[data-tessera-theme] {
+  --tessera-semantic_daccent: var(--tessera-palette_daccent);
+  --tessera-semantic_daction: var(--tessera-semantic_daccent);
+  --tessera-semantic_dbadge: var(--tessera-palette_dbadge);
+  --tessera-semantic_dcanvas: var(--tessera-palette_dcanvas);
+  --tessera-semantic_dedge: var(--tessera-palette_dedge);
+  --tessera-semantic_dink: var(--tessera-palette_dink);
+  --tessera-semantic_dmuted: var(--tessera-palette_dmuted);
+  --tessera-semantic_donAccent: var(--tessera-palette_donAccent);
+  --tessera-semantic_dsurface: var(--tessera-palette_dsurface);
+}

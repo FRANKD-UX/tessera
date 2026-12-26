@@ -1,0 +1,1 @@
+The sole automation tab is on the original MONOGRAPH Desktop Light preview at http://127.0.0.1:19040/. Four local photographs decoded and no horizontal overflow in the scrolling viewport.

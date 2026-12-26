@@ -1,0 +1,48 @@
+Actual plugin validation blocked duplicate boards, wrong order and incompatible widths. Two exact downloads: 417493c204ba8118d28f092ff8dc47987b5c9fdb5db44e6af56a18e540cbfcf9.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-84bf5784ea113b1064b9c0befd1c60338e37ff78944e4aab5404d236d1067309-UCLWqsTG.jpg   36.65 kB
+dist/assets/image-32f741cbf0ed9a168a9326ae65d8d7f15740459731a7d7226759726250a2d48b-BFw7JX1s.jpg   36.76 kB
+dist/assets/image-85f74fa957911ef7255ab5e22ea8de81ed76363708db162a040f2657f039f7ac-BHVjauY-.jpg   38.47 kB
+dist/assets/image-7be13df34c05206c0f6eb42ecea484a87efb89806ef8ea9a3f225f79a8bc6890-DMj8BWyU.jpg   38.75 kB
+dist/assets/image-46da6483bf6798a20c83ebf8ad1cbf5fc8e3693acf8d0f17dfebd82cb81df389-D4NKIfA_.jpg   47.57 kB
+dist/assets/image-815b39ba0684aa6c9abeda0401b1b48ed0811d0706a6bcbaf11cb26e18922558-B5xlqKDC.jpg   47.77 kB
+dist/assets/image-1a3047763c87c08a09d7ed2613ee07b62feac65135c48c8c431df4069828c9d7-DrIOSB6N.jpg   48.24 kB
+dist/assets/image-bd55bf332c04018dbb28587c094b88e2f2e224f2f4f3d49f5ba5c92768cbeac3-C2x7bkES.jpg   50.70 kB
+dist/assets/image-3f72a4208963e76c5b4a82676ac85fd453177e95ad979de398d90b253e35140b-CO3oaFmB.jpg   53.89 kB
+dist/assets/image-e76337ebf920ea8a4ef7b676cc52e7927a9dfe572ff1812ff2d44b827c3695ab-CPHnIyPn.jpg   63.22 kB
+dist/assets/image-1a809d44d5626bf458ccccb812c857381865bcf603cf2d70818a0aded64c5ccc-DgNeVU0b.jpg  129.83 kB
+dist/assets/image-45e1617bd22ccd54935a6e84b2b4aaffb1c6062ea1fdcd5b722de0b41f969f22-luXlO52m.jpg  276.91 kB
+dist/assets/index-B764OF9K.css                                                                    28.76 kB │ gzip:  3.20 kB
+dist/assets/index-B1YUOoW2.js                                                                    257.30 kB │ gzip: 74.32 kB
+
+✓ built in 409ms
+development/mobile-light: 5461/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+development/mobile-dark: 5081/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+development/tablet-light: 4667/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+development/tablet-dark: 3756/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+development/desktop-light: 4875/1774080 flagged; 0.015681010563980635 CSS px worst geometry.
+development/desktop-dark: 4293/1774080 flagged; 0.015680357910923703 CSS px worst geometry.
+development/tablet-1024: 5437/1410048 flagged; 0.0004904243105556816 CSS px worst geometry.
+production/mobile-light: 5461/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+production/mobile-dark: 5081/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+production/tablet-light: 4667/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+production/tablet-dark: 3756/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+production/desktop-light: 4678/1774080 flagged; 0.00012230871652718633 CSS px worst geometry.
+production/desktop-dark: 4029/1774080 flagged; 0.00012230871652718633 CSS px worst geometry.
+production/tablet-1024: 5437/1410048 flagged; 0.0004904243105556816 CSS px worst geometry.
+Unmodified review preview left running: http://127.0.0.1:19040.

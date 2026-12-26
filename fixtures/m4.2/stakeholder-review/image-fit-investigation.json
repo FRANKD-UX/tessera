@@ -1,0 +1,23 @@
+{
+  "method": "Temporary DOM-only image fitting on an unmodified archive, real resized Penpot reference",
+  "results": [
+    {
+      "fit": "cover",
+      "differing": 297810,
+      "width": 1024,
+      "height": 1377
+    },
+    {
+      "fit": "fill",
+      "differing": 5437,
+      "width": 1024,
+      "height": 1377
+    },
+    {
+      "fit": "contain",
+      "differing": 373940,
+      "width": 1024,
+      "height": 1377
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "2.20.0",
+  "sourceRenderer": "wasm",
+  "compilerVersion": "0.4.2",
+  "partial": true,
+  "boards": [
+    {
+      "id": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a",
+      "root": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a",
+      "pageId": "034fec5f-a6df-812c-8009-279bc2b90bdf",
+      "width": 1439.9999618530273,
+      "height": 1232.000015704225
+    },
+    {
+      "id": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7",
+      "root": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7",
+      "pageId": "034fec5f-a6df-812c-8009-279bc2b90bdf",
+      "width": 768.0000286102286,
+      "height": 1377.0004653763542
+    },
+    {
+      "id": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b",
+      "root": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b",
+      "pageId": "034fec5f-a6df-812c-8009-279bc2b90bdf",
+      "width": 390.00000953674316,
+      "height": 1617.9999225489876
+    }
+  ],
+  "responsive": [
+    {
+      "role": "mobile",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b",
+      "minWidth": 0
+    },
+    {
+      "role": "tablet",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7",
+      "minWidth": 768
+    },
+    {
+      "role": "desktop",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a",
+      "minWidth": 1200
+    }
+  ],
+  "sourceMap": {
+    "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a": "src/pages/responsive-board.tsx",
+    "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7": "src/pages/responsive-board.tsx",
+    "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b": "src/pages/responsive-board.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a": "src/pages/responsive-board.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc50bc81f": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc529f4fc": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518d": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518e": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518f": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc5945190": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc631bfb1": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc631bfb2": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc651a8a1": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc66d8ece": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc691d162": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccb7629ac": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccbb8dac7": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccbd0bbb8": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdd059dd": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdd059de": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccddbe22b": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdec30a7": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdfd7f53": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cce0ce67d": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cce4cd3b9": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cce883c2c": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42245": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42246": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42247": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42248": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42249": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea4224a": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea44b7c": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d17": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d18": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d19": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d1a": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d1b": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec46a50": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccee5f379": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c71": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c72": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c73": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c74": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c75": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c76": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef69fce": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccfb732af": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccfcf0e5d": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5b04493": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7": "src/pages/responsive-board.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd6408d5a": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd65701b6": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd697cd98": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd697cd99": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd6980ef8": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd6980ef9": "src/components/StudioNavigation/StudioNavigation.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cdc68d9e9": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cdc68d9ea": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce2b0a45b": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce2d315ea": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce2ee99e1": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3501c7c": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3ae016f": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3d1af5c": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3d1af5d": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3edf495": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce40046db": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce4147d84": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce8f7eaa2": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce9cb55fb": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea1293eb": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefb": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefc": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefd": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefe": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d3948": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d3949": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d394a": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d53": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d54": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d55": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d56": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d57": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5ea77b": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea987c74": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f2f": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f30": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f31": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f32": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f33": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f34": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa1b24f": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf05c2065": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf36c4c35": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf3c59d63": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b": "src/pages/responsive-board.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf45815f5": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf484e4e5": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf9c34173": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cfef30e62": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cff096b4a": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cff1d2fb4": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cff5f502d": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cff9ad387": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cffb6c1bf": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cffb6c1c0": "src/components/StudioAction/StudioAction.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d05e83769": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d060435c3": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06285f4f": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06406355": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06812c4e": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06b93bcf": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da5579": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557a": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557b": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557c": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557d": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557e": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557f": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd055": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd056": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd057": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd058": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd059": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd05b": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0724c6e8": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e18e": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e18f": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e190": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e191": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e192": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e193": "src/components/ProjectBadge/ProjectBadge.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d073318c7": "src/components/ProjectCard/ProjectCard.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0cac1b95": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d1030f71c": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d10ba7dc8": "src/components/layers.tsx",
+    "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:b0cc3f04-b492-80f5-8009-279f81a8a12f": "src/components/layers.tsx"
+  },
+  "features": [
+    "explicit responsive viewport mapping",
+    "editable React layers",
+    "CSS Modules",
+    "basic paint and geometry",
+    "authored design token aliases and bindings",
+    "authored theme presets",
+    "definition-backed reusable React components",
+    "drop-shadow on filled surfaces",
+    "editable linear and radial gradient paint",
+    "native CSS flex",
+    "native CSS grid",
+    "uniform solid inner surface stroke",
+    "uniform text with bundled Source Sans Pro Regular",
+    "permission-confirmed local raster images"
+  ],
+  "assets": [
+    {
+      "path": "src/assets/image-1a3047763c87c08a09d7ed2613ee07b62feac65135c48c8c431df4069828c9d7.jpg",
+      "sha256": "1a3047763c87c08a09d7ed2613ee07b62feac65135c48c8c431df4069828c9d7",
+      "mime": "image/jpeg",
+      "width": 350,
+      "height": 186,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbcd9bca5",
+          "sha256": "1a3047763c87c08a09d7ed2613ee07b62feac65135c48c8c431df4069828c9d7",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-1a809d44d5626bf458ccccb812c857381865bcf603cf2d70818a0aded64c5ccc.jpg",
+      "sha256": "1a809d44d5626bf458ccccb812c857381865bcf603cf2d70818a0aded64c5ccc",
+      "mime": "image/jpeg",
+      "width": 720,
+      "height": 324,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbc757938",
+          "sha256": "1a809d44d5626bf458ccccb812c857381865bcf603cf2d70818a0aded64c5ccc",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-32f741cbf0ed9a168a9326ae65d8d7f15740459731a7d7226759726250a2d48b.jpg",
+      "sha256": "32f741cbf0ed9a168a9326ae65d8d7f15740459731a7d7226759726250a2d48b",
+      "mime": "image/jpeg",
+      "width": 350,
+      "height": 186,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbd631671",
+          "sha256": "32f741cbf0ed9a168a9326ae65d8d7f15740459731a7d7226759726250a2d48b",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-3f72a4208963e76c5b4a82676ac85fd453177e95ad979de398d90b253e35140b.jpg",
+      "sha256": "3f72a4208963e76c5b4a82676ac85fd453177e95ad979de398d90b253e35140b",
+      "mime": "image/jpeg",
+      "width": 350,
+      "height": 238,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbc91dbfb",
+          "sha256": "3f72a4208963e76c5b4a82676ac85fd453177e95ad979de398d90b253e35140b",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-45e1617bd22ccd54935a6e84b2b4aaffb1c6062ea1fdcd5b722de0b41f969f22.jpg",
+      "sha256": "45e1617bd22ccd54935a6e84b2b4aaffb1c6062ea1fdcd5b722de0b41f969f22",
+      "mime": "image/jpeg",
+      "width": 1344,
+      "height": 445,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbc2208af",
+          "sha256": "45e1617bd22ccd54935a6e84b2b4aaffb1c6062ea1fdcd5b722de0b41f969f22",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-46da6483bf6798a20c83ebf8ad1cbf5fc8e3693acf8d0f17dfebd82cb81df389.jpg",
+      "sha256": "46da6483bf6798a20c83ebf8ad1cbf5fc8e3693acf8d0f17dfebd82cb81df389",
+      "mime": "image/jpeg",
+      "width": 348,
+      "height": 185,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbcc224d8",
+          "sha256": "46da6483bf6798a20c83ebf8ad1cbf5fc8e3693acf8d0f17dfebd82cb81df389",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-7be13df34c05206c0f6eb42ecea484a87efb89806ef8ea9a3f225f79a8bc6890.jpg",
+      "sha256": "7be13df34c05206c0f6eb42ecea484a87efb89806ef8ea9a3f225f79a8bc6890",
+      "mime": "image/jpeg",
+      "width": 350,
+      "height": 186,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbd1edc56",
+          "sha256": "7be13df34c05206c0f6eb42ecea484a87efb89806ef8ea9a3f225f79a8bc6890",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-815b39ba0684aa6c9abeda0401b1b48ed0811d0706a6bcbaf11cb26e18922558.jpg",
+      "sha256": "815b39ba0684aa6c9abeda0401b1b48ed0811d0706a6bcbaf11cb26e18922558",
+      "mime": "image/jpeg",
+      "width": 432,
+      "height": 208,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbd36c311",
+          "sha256": "815b39ba0684aa6c9abeda0401b1b48ed0811d0706a6bcbaf11cb26e18922558",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-84bf5784ea113b1064b9c0befd1c60338e37ff78944e4aab5404d236d1067309.jpg",
+      "sha256": "84bf5784ea113b1064b9c0befd1c60338e37ff78944e4aab5404d236d1067309",
+      "mime": "image/jpeg",
+      "width": 348,
+      "height": 185,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbd4dfcfc",
+          "sha256": "84bf5784ea113b1064b9c0befd1c60338e37ff78944e4aab5404d236d1067309",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-85f74fa957911ef7255ab5e22ea8de81ed76363708db162a040f2657f039f7ac.jpg",
+      "sha256": "85f74fa957911ef7255ab5e22ea8de81ed76363708db162a040f2657f039f7ac",
+      "mime": "image/jpeg",
+      "width": 348,
+      "height": 185,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbd084955",
+          "sha256": "85f74fa957911ef7255ab5e22ea8de81ed76363708db162a040f2657f039f7ac",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-bd55bf332c04018dbb28587c094b88e2f2e224f2f4f3d49f5ba5c92768cbeac3.jpg",
+      "sha256": "bd55bf332c04018dbb28587c094b88e2f2e224f2f4f3d49f5ba5c92768cbeac3",
+      "mime": "image/jpeg",
+      "width": 432,
+      "height": 208,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbcf03531",
+          "sha256": "bd55bf332c04018dbb28587c094b88e2f2e224f2f4f3d49f5ba5c92768cbeac3",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-e76337ebf920ea8a4ef7b676cc52e7927a9dfe572ff1812ff2d44b827c3695ab.jpg",
+      "sha256": "e76337ebf920ea8a4ef7b676cc52e7927a9dfe572ff1812ff2d44b827c3695ab",
+      "mime": "image/jpeg",
+      "width": 432,
+      "height": 208,
+      "sources": [
+        {
+          "assetId": "asset:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279cbcaa3b2c",
+          "sha256": "e76337ebf920ea8a4ef7b676cc52e7927a9dfe572ff1812ff2d44b827c3695ab",
+          "permission": "redistribution-permitted",
+          "metadataRemoved": false
+        }
+      ],
+      "rights": "User-confirmed image permissions",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/sourcesanspro-regular.woff",
+      "sha256": "9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2",
+      "rights": "SIL Open Font License 1.1",
+      "notice": "licenses/ofl-sourcesanspro.txt"
+    }
+  ],
+  "warnings": [
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "IMAGE_CROP",
+    "TEXT_BASELINE_UNVERIFIED",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS",
+    "IMAGE_SEMANTICS"
+  ]
+}

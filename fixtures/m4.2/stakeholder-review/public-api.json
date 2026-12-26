@@ -1,0 +1,3997 @@
+{
+  "version": "2.20.0",
+  "renderer": [
+    "components/v2",
+    "design-tokens/v1",
+    "fdata/objects-map",
+    "fdata/path-data",
+    "fdata/shape-data-type",
+    "layout/grid",
+    "plugins/runtime",
+    "render-wasm/v1",
+    "styles/v2",
+    "text-editor-wasm/v1",
+    "text-editor-wasm/v1-html-paste",
+    "text-editor/v2",
+    "tokens/numeric-input",
+    "variants/v1"
+  ],
+  "theme": "Light",
+  "boards": {
+    "desktop": {
+      "id": "a942958c-03b5-8075-8009-279cc4bf3b8a",
+      "width": 1439.9999618530273,
+      "height": 1232.000015704225,
+      "canvas": "#f3f0e8",
+      "layers": [
+        {
+          "id": "a942958c-03b5-8075-8009-279cc4bf3b8a",
+          "name": "MONOGRAPH — Desktop",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1439.9999618530273,
+            "height": 1232.000015704225
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.canvas"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 25,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "auto"
+          },
+          "item": null,
+          "constraints": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccfb732af",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 47.999996185302734,
+            "y": 1166,
+            "width": 1343.99995803833,
+            "height": 40.00000059604645
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 5,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd5b04493",
+          "name": "Footer index",
+          "bounds": {
+            "x": 1300.9999961853027,
+            "y": 1177,
+            "width": 91.00000139762619,
+            "height": 17.999999991485083
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccfcf0e5d",
+          "name": "Footer mark",
+          "bounds": {
+            "x": 48,
+            "y": 1176,
+            "width": 176.9999935671684,
+            "height": 20.000000074505806
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cce883c2c",
+          "name": "Project grid",
+          "bounds": {
+            "x": 48,
+            "y": 828.9999756813049,
+            "width": 1343.99995803833,
+            "height": 311.9999908492673
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 16,
+            "columnGap": 24,
+            "columns": [
+              {
+                "type": "flex",
+                "value": 1
+              },
+              {
+                "type": "flex",
+                "value": 1
+              },
+              {
+                "type": "flex",
+                "value": 1
+              }
+            ],
+            "rows": [
+              {
+                "type": "fixed",
+                "value": 312
+              }
+            ],
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c71",
+          "name": "Project Card",
+          "bounds": {
+            "x": 960,
+            "y": 829.000056010564,
+            "width": 432.0000171661377,
+            "height": 312.000009624731
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c72",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 960,
+            "y": 1037.0000040531074,
+            "width": 432.0000171661377,
+            "height": 104.00002098083405
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c73",
+          "name": "Project detail",
+          "bounds": {
+            "x": 972,
+            "y": 1106.0000205039894,
+            "width": 234.99999353350404,
+            "height": 16.000003154460956
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c74",
+          "name": "Project title",
+          "bounds": {
+            "x": 972,
+            "y": 1075.0000131130134,
+            "width": 190.00000196078736,
+            "height": 27.000006995201375
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c75",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 972,
+            "y": 1046.0000061988746,
+            "width": 75.00000894069672,
+            "height": 25.00001490116324
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef67c76",
+          "name": "Badge label",
+          "bounds": {
+            "x": 972,
+            "y": 1050.500008881084,
+            "width": 75.00001101195858,
+            "height": 16.00000887650799
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccef69fce",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 960,
+            "y": 828.9999539852058,
+            "width": 432.0000171661377,
+            "height": 208.0000419616681
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbd36c311"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec41d17",
+          "name": "Project Card",
+          "bounds": {
+            "x": 504,
+            "y": 829.000056010564,
+            "width": 432.0000171661377,
+            "height": 312.000009624731
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec41d18",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 503.99999999998545,
+            "y": 1037.0000015497167,
+            "width": 432.0000171661377,
+            "height": 104.0000085830684
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec41d19",
+          "name": "Project detail",
+          "bounds": {
+            "x": 515.9999999999854,
+            "y": 1106.0000097751577,
+            "width": 234.99999353350404,
+            "height": 16.000001247112323
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec41d1a",
+          "name": "Project title",
+          "bounds": {
+            "x": 515.9999999999854,
+            "y": 1075.0000060796697,
+            "width": 190.00000196078736,
+            "height": 27.00000377655033
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec41d1b",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 515.9999999999854,
+            "y": 1046.0000026226003,
+            "width": 75.00000894069672,
+            "height": 25.000011920929865
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc1cc27de",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Study"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccee5f379",
+          "name": "Badge label",
+          "bounds": {
+            "x": 516.0001223087165,
+            "y": 1050.5000026822047,
+            "width": 75.0000100582838,
+            "height": 16.000006969158903
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccec46a50",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 503.99999999998545,
+            "y": 828.9999762773472,
+            "width": 432.0000171661377,
+            "height": 208.0000171661369
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbcf03531"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea42245",
+          "name": "Project Card",
+          "bounds": {
+            "x": 48.000003814697095,
+            "y": 829.000056010564,
+            "width": 431.99999141693013,
+            "height": 312.000009624731
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea42246",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 47.99999618530819,
+            "y": 1037.0000040531074,
+            "width": 432.0000171661377,
+            "height": 104.00002098083405
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea42247",
+          "name": "Project detail",
+          "bounds": {
+            "x": 59.99999618530819,
+            "y": 1106.0000205039894,
+            "width": 234.99999353350404,
+            "height": 16.000003154460956
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea42248",
+          "name": "Project title",
+          "bounds": {
+            "x": 59.99999618530819,
+            "y": 1075.0000131130134,
+            "width": 190.00000196078736,
+            "height": 27.000006995201375
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea42249",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 59.99999618530819,
+            "y": 1046.0000061988746,
+            "width": 75.00000894069672,
+            "height": 25.00001490116324
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea4224a",
+          "name": "Badge label",
+          "bounds": {
+            "x": 59.99999618530819,
+            "y": 1050.500008881084,
+            "width": 75.00001101195858,
+            "height": 16.00000887650799
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccea44b7c",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 47.99999618530819,
+            "y": 828.9999539852058,
+            "width": 432.0000171661377,
+            "height": 208.0000419616681
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbcaa3b2c"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccdfd7f53",
+          "name": "Work heading",
+          "bounds": {
+            "x": 48,
+            "y": 748,
+            "width": 1343.99995803833,
+            "height": 56.00000023841858
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cce4cd3b9",
+          "name": "Work title",
+          "bounds": {
+            "x": 48.000003814697266,
+            "y": 765,
+            "width": 269.9999969231115,
+            "height": 35.000000953674316
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "29"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cce0ce67d",
+          "name": "Selected index",
+          "bounds": {
+            "x": 48.000003814697266,
+            "y": 748,
+            "width": 199.99999688653384,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccdec30a7",
+          "name": "Gradient divider",
+          "bounds": {
+            "x": 48,
+            "y": 720,
+            "width": 1343.99995803833,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccddbe22b",
+          "name": "Hero photograph",
+          "bounds": {
+            "x": 48,
+            "y": 250,
+            "width": 1343.99995803833,
+            "height": 444.9999809265137
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbc2208af"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc651a8a1",
+          "name": "Editorial opening",
+          "bounds": {
+            "x": 48,
+            "y": 86,
+            "width": 1343.99995803833,
+            "height": 138.99999856948853
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 9,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccbb8dac7",
+          "name": "Studio introduction",
+          "bounds": {
+            "x": 1057,
+            "y": 127,
+            "width": 334.99999046325684,
+            "height": 98.00000190734863
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 6,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccdd059dd",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1057,
+            "y": 157,
+            "width": 143.9999971389766,
+            "height": 36.000001430511475
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.action"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cbee5846e",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "Tone": "Solid"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccdd059de",
+          "name": "Action label",
+          "bounds": {
+            "x": 1057,
+            "y": 165,
+            "width": 143.99999141693115,
+            "height": 20.000000834465027
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.onAccent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "14"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccbd0bbb8",
+          "name": "Desktop practice line",
+          "bounds": {
+            "x": 1057,
+            "y": 127,
+            "width": 325.0000055215771,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc66d8ece",
+          "name": "Editorial title column",
+          "bounds": {
+            "x": 48,
+            "y": 89,
+            "width": 1000.0000347750529,
+            "height": 136.00000143051147
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 3,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ccb7629ac",
+          "name": "Editorial headline",
+          "bounds": {
+            "x": 48,
+            "y": 111,
+            "width": 549.9999916043847,
+            "height": 81.99999556058549
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "66"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc691d162",
+          "name": "Volume",
+          "bounds": {
+            "x": 48.00000095367409,
+            "y": 89,
+            "width": 313.999982552244,
+            "height": 19.000000070780516
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc50bc81f",
+          "name": "Studio header",
+          "bounds": {
+            "x": 48,
+            "y": 18,
+            "width": 1343.99995803833,
+            "height": 43.00000071525574
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 12,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc631bfb1",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1248,
+            "y": 21.5,
+            "width": 143.9999971389766,
+            "height": 36.000001430511475
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface",
+            "strokeColor": "semantic.edge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cbffc74e5",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "Tone": "Outline"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc631bfb2",
+          "name": "Action label",
+          "bounds": {
+            "x": 1247.9999424219131,
+            "y": 29.5,
+            "width": 143.9999884366989,
+            "height": 20.000000834465027
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "14"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc594518d",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 616.5,
+            "y": 26.5,
+            "width": 258.99999141693115,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 15,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc30ecd7e",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc594518e",
+          "name": "Navigation Journal",
+          "bounds": {
+            "x": 792.5,
+            "y": 29,
+            "width": 73.00000138521182,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc594518f",
+          "name": "Navigation Practice",
+          "bounds": {
+            "x": 704.5,
+            "y": 29,
+            "width": 72.99999751494488,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc5945190",
+          "name": "Navigation Work",
+          "bounds": {
+            "x": 616.5,
+            "y": 29,
+            "width": 72.99999666213989,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cc529f4fc",
+          "name": "Studio wordmark",
+          "bounds": {
+            "x": 48.000003814697266,
+            "y": 22.5,
+            "width": 195.99999784863235,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "26"
+          }
+        }
+      ]
+    },
+    "tablet": {
+      "id": "a942958c-03b5-8075-8009-279cd5f73ac7",
+      "width": 768.000005722045,
+      "height": 1376.9999729228034,
+      "canvas": "#f3f0e8",
+      "layers": [
+        {
+          "id": "a942958c-03b5-8075-8009-279cd5f73ac7",
+          "name": "MONOGRAPH — Tablet",
+          "bounds": {
+            "x": 1540.0000153779984,
+            "y": 0,
+            "width": 768.000005722045,
+            "height": 1376.9999729228034
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.canvas"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 20,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "auto"
+          },
+          "item": null,
+          "constraints": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf05c2065",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 1311,
+            "width": 719.9999942623033,
+            "height": 40.00000059604645
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 5,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf3c59d63",
+          "name": "Footer index",
+          "bounds": {
+            "x": 2193.000086426791,
+            "y": 1322,
+            "width": 91.00005563786135,
+            "height": 17.999999991485083
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf36c4c35",
+          "name": "Footer mark",
+          "bounds": {
+            "x": 1563.9998946189903,
+            "y": 1321,
+            "width": 177.00009906740092,
+            "height": 20.000000074505806
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea1293eb",
+          "name": "Project grid",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 696.9999443292618,
+            "width": 719.9999942623033,
+            "height": 593.9999825784128
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 16,
+            "columnGap": 24,
+            "columns": [
+              {
+                "type": "flex",
+                "value": 1
+              },
+              {
+                "type": "flex",
+                "value": 1
+              }
+            ],
+            "rows": [
+              {
+                "type": "fixed",
+                "value": 289
+              },
+              {
+                "type": "fixed",
+                "value": 289
+              }
+            ],
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f2f",
+          "name": "Project Card",
+          "bounds": {
+            "x": 1563.9998302499775,
+            "y": 1001.9998461007641,
+            "width": 347.9998590725936,
+            "height": 289.00002752496914
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f30",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 1563.999876927945,
+            "y": 1186.999705970601,
+            "width": 347.99983590787997,
+            "height": 103.99994659424146
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f31",
+          "name": "Project detail",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 1255.999673068838,
+            "width": 235.00016161861436,
+            "height": 15.99999171036984
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f32",
+          "name": "Project title",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 1224.9996878507898,
+            "width": 190.00013785939223,
+            "height": 26.99998768329624
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f33",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 1195.999701679067,
+            "width": 75.00006258488861,
+            "height": 24.999997019763896
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa15f34",
+          "name": "Badge label",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 1200.4997011426244,
+            "width": 75.00006465615206,
+            "height": 15.999997432412783
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ceaa1b24f",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 1563.999876927945,
+            "y": 1001.9998223784588,
+            "width": 347.9998101586864,
+            "height": 184.99992884121718
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbd4dfcfc"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5e6d53",
+          "name": "Project Card",
+          "bounds": {
+            "x": 1935.9998264072178,
+            "y": 696.9999474287033,
+            "width": 348.0003345534219,
+            "height": 288.9999758478183
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5e6d54",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 1935.9994654456123,
+            "y": 881.9999129772201,
+            "width": 348.00008245650497,
+            "height": 103.99997758865493
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5e6d55",
+          "name": "Project detail",
+          "bounds": {
+            "x": 1947.9993724822066,
+            "y": 950.9999006390591,
+            "width": 235.00010559024668,
+            "height": 15.999996478741195
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5e6d56",
+          "name": "Project title",
+          "bounds": {
+            "x": 1947.9993724822066,
+            "y": 919.9999061822908,
+            "width": 190.00009255985924,
+            "height": 26.9999957299234
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5e6d57",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 1947.9994945525777,
+            "y": 890.9999119043365,
+            "width": 75.00004470349177,
+            "height": 25.000005960463454
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc1cc27de",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Study"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea987c74",
+          "name": "Badge label",
+          "bounds": {
+            "x": 1947.999616861367,
+            "y": 895.4999108910577,
+            "width": 75.00004582107931,
+            "height": 16.000003154460273
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea5ea77b",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 1935.9994654456123,
+            "y": 696.999963939188,
+            "width": 348.0000567072934,
+            "height": 184.9999839755178
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbd084955"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2cfefb",
+          "name": "Project Card",
+          "bounds": {
+            "x": 1563.9998302499775,
+            "y": 696.9999474287033,
+            "width": 347.9998590725936,
+            "height": 288.9999758478183
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2cfefc",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 1563.999876927945,
+            "y": 881.9999129772201,
+            "width": 347.99983590787997,
+            "height": 103.99997758865493
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2cfefd",
+          "name": "Project detail",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 950.9999006390591,
+            "width": 235.00016161861436,
+            "height": 15.999996478741195
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2cfefe",
+          "name": "Project title",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 919.9999061822908,
+            "width": 190.00013785939223,
+            "height": 26.9999957299234
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2d3948",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 890.9999113678948,
+            "width": 75.00006258488861,
+            "height": 25.00000447034688
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2d3949",
+          "name": "Badge label",
+          "bounds": {
+            "x": 1576.0000591277997,
+            "y": 895.4999121725572,
+            "width": 75.00006465615206,
+            "height": 16.000002200785843
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cea2d394a",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 1563.999876927945,
+            "y": 696.999963939188,
+            "width": 347.9998101586864,
+            "height": 184.9999839755178
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbcc224d8"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce4147d84",
+          "name": "Work heading",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 620.9999389648438,
+            "width": 719.9999942623033,
+            "height": 56.00000023841858
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce9cb55fb",
+          "name": "Work title",
+          "bounds": {
+            "x": 1563.9999251365757,
+            "y": 637.9999389648438,
+            "width": 270.0001578556737,
+            "height": 35.000000953674316
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "29"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce8f7eaa2",
+          "name": "Selected index",
+          "bounds": {
+            "x": 1563.9999251365757,
+            "y": 620.9999389648438,
+            "width": 200.00011609583862,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce40046db",
+          "name": "Gradient divider",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 597.9999389648438,
+            "width": 719.9999942623033,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce3edf495",
+          "name": "Hero photograph",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 254.00006103515625,
+            "width": 719.9999942623033,
+            "height": 324.0000009536743
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbc757938"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce2b0a45b",
+          "name": "Editorial opening",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 81,
+            "width": 719.9999942623033,
+            "height": 152.99999713897705
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 9,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce3ae016f",
+          "name": "Studio introduction",
+          "bounds": {
+            "x": 1563.999888115267,
+            "y": 197.00001525878906,
+            "width": 719.999766709283,
+            "height": 40.00000059604645
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 6,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce3d1af5c",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 1563.999887943356,
+            "y": 197.00001525878906,
+            "width": 144.00004863739264,
+            "height": 36.000001430511475
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.action"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cbee5846e",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "Tone": "Solid"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce3d1af5d",
+          "name": "Action label",
+          "bounds": {
+            "x": 1563.999887943356,
+            "y": 205.00001525878906,
+            "width": 144.00004291534538,
+            "height": 20.000000834465027
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.onAccent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "14"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce2d315ea",
+          "name": "Editorial title column",
+          "bounds": {
+            "x": 1563.999888115267,
+            "y": 81,
+            "width": 719.999766709283,
+            "height": 107.00000524520874
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 3,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce3501c7c",
+          "name": "Editorial headline",
+          "bounds": {
+            "x": 1563.999887943356,
+            "y": 103,
+            "width": 570.0001867413621,
+            "height": 69.00000025704503
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "53"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279ce2ee99e1",
+          "name": "Volume",
+          "bounds": {
+            "x": 1563.999887943356,
+            "y": 81,
+            "width": 314.00011356326263,
+            "height": 19.000000070780516
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd6408d5a",
+          "name": "Studio header",
+          "bounds": {
+            "x": 1564.0001511456414,
+            "y": 18,
+            "width": 719.9999942623033,
+            "height": 43.00000071525574
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 12,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cdc68d9e9",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2140.0000548363246,
+            "y": 21.5,
+            "width": 144.000082969676,
+            "height": 36.000001430511475
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface",
+            "strokeColor": "semantic.edge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cbffc74e5",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "Tone": "Outline"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cdc68d9ea",
+          "name": "Action label",
+          "bounds": {
+            "x": 2139.9999972582036,
+            "y": 29.5,
+            "width": 144.00007426739285,
+            "height": 20.000000834465027
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "14"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd697cd98",
+          "name": "Studio Navigation",
+          "bounds": {
+            "x": 1820.4999559521918,
+            "y": 26.5,
+            "width": 259.0001457929777,
+            "height": 25.999999046325684
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 15,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc30ecd7e",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd697cd99",
+          "name": "Navigation Journal",
+          "bounds": {
+            "x": 1996.5000608563814,
+            "y": 29,
+            "width": 73.00004489660978,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd6980ef8",
+          "name": "Navigation Practice",
+          "bounds": {
+            "x": 1908.5000084042867,
+            "y": 29,
+            "width": 73.00004102634011,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd6980ef9",
+          "name": "Navigation Work",
+          "bounds": {
+            "x": 1820.4999559521918,
+            "y": 29,
+            "width": 73.0000401735349,
+            "height": 21.00000039736426
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cd65701b6",
+          "name": "Studio wordmark",
+          "bounds": {
+            "x": 1563.9998946189903,
+            "y": 22.5,
+            "width": 196.0001146737518,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "26"
+          }
+        }
+      ]
+    },
+    "mobile": {
+      "id": "a942958c-03b5-8075-8009-279cf426853b",
+      "width": 390.00000953674316,
+      "height": 1617.9999225489876,
+      "canvas": "#f3f0e8",
+      "layers": [
+        {
+          "id": "a942958c-03b5-8075-8009-279cf426853b",
+          "name": "MONOGRAPH — Mobile",
+          "bounds": {
+            "x": 2420,
+            "y": 0,
+            "width": 390.00000953674316,
+            "height": 1617.9999225489876
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.canvas"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 16,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "auto"
+          },
+          "item": null,
+          "constraints": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0cac1b95",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2440,
+            "y": 1552,
+            "width": 350,
+            "height": 40.00000059604645
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 5,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d10ba7dc8",
+          "name": "Footer index",
+          "bounds": {
+            "x": 2699,
+            "y": 1563,
+            "width": 91.00000139762597,
+            "height": 17.999999991485083
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d1030f71c",
+          "name": "Footer mark",
+          "bounds": {
+            "x": 2440,
+            "y": 1562,
+            "width": 176.99999356716853,
+            "height": 20.000000074505806
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06b93bcf",
+          "name": "Project grid",
+          "bounds": {
+            "x": 2440,
+            "y": 633.9999792704475,
+            "width": 350,
+            "height": 902.0000110959245
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 16,
+            "columnGap": 24,
+            "columns": [
+              {
+                "type": "flex",
+                "value": 1
+              }
+            ],
+            "rows": [
+              {
+                "type": "fixed",
+                "value": 290
+              },
+              {
+                "type": "fixed",
+                "value": 290
+              },
+              {
+                "type": "fixed",
+                "value": 290
+              }
+            ],
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e18e",
+          "name": "Project Card",
+          "bounds": {
+            "x": 2440,
+            "y": 1245.9999282956123,
+            "width": 349.9999919732404,
+            "height": 289.9999929846274
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e18f",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 2440,
+            "y": 1431.9999172091484,
+            "width": 350.00001772244786,
+            "height": 103.9999899864199
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e190",
+          "name": "Project detail",
+          "bounds": {
+            "x": 2452,
+            "y": 1500.999913096428,
+            "width": 234.99999353350404,
+            "height": 15.999998386089601
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e191",
+          "name": "Project title",
+          "bounds": {
+            "x": 2452,
+            "y": 1469.999914944172,
+            "width": 190.00000196078736,
+            "height": 26.999998948574103
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e192",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 2452,
+            "y": 1440.9999166727066,
+            "width": 75.00000894069672,
+            "height": 25.000007450580142
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0732e193",
+          "name": "Badge label",
+          "bounds": {
+            "x": 2452,
+            "y": 1445.499918013811,
+            "width": 75.00001101195858,
+            "height": 16.000004108134817
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d073318c7",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 2440,
+            "y": 1245.9999090433132,
+            "width": 349.9999919732404,
+            "height": 185.9999849521198
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbd631671"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd055",
+          "name": "Project Card",
+          "bounds": {
+            "x": 2440,
+            "y": 940.0000686049425,
+            "width": 349.9999919732404,
+            "height": 289.9999366582397
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd056",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 2440,
+            "y": 1126.0000575184786,
+            "width": 350.00001772244786,
+            "height": 103.9999899864199
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd057",
+          "name": "Project detail",
+          "bounds": {
+            "x": 2452,
+            "y": 1195.000053405758,
+            "width": 234.99999353350404,
+            "height": 15.999998386089601
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd058",
+          "name": "Project title",
+          "bounds": {
+            "x": 2452,
+            "y": 1164.000055253502,
+            "width": 190.00000196078736,
+            "height": 26.999998948574103
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd059",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 2452,
+            "y": 1135.0000569820368,
+            "width": 75.00000894069672,
+            "height": 25.000007450580142
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc1cc27de",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Study"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d0724c6e8",
+          "name": "Badge label",
+          "bounds": {
+            "x": 2452.000122308731,
+            "y": 1139.5000562369787,
+            "width": 75.0000100582838,
+            "height": 16.000004108135045
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06fcd05b",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 2440,
+            "y": 940.0000515992807,
+            "width": 349.9999919732404,
+            "height": 185.9999849521197
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbd1edc56"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da5579",
+          "name": "Project Card",
+          "bounds": {
+            "x": 2440,
+            "y": 633.9999952912294,
+            "width": 349.9999919732404,
+            "height": 289.9999929846274
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.surface"
+          },
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fill"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fill",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": null
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557a",
+          "name": "Project caption block",
+          "bounds": {
+            "x": 2440,
+            "y": 820.0000452399181,
+            "width": 350.00001772244786,
+            "height": 103.9999899864199
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 4,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557b",
+          "name": "Project detail",
+          "bounds": {
+            "x": 2452,
+            "y": 889.0000411271976,
+            "width": 234.99999353350404,
+            "height": 15.999998386089601
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.muted"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557c",
+          "name": "Project title",
+          "bounds": {
+            "x": 2452,
+            "y": 858.0000429749416,
+            "width": 190.00000196078736,
+            "height": 26.999998948574103
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "21"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557d",
+          "name": "Project Badge",
+          "bounds": {
+            "x": 2452,
+            "y": 829.0000447034763,
+            "width": 75.00000894069672,
+            "height": 25.00000745058003
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.badge"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "State": "Built"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557e",
+          "name": "Badge label",
+          "bounds": {
+            "x": 2452,
+            "y": 833.5000460445807,
+            "width": 75.00001101195858,
+            "height": 16.000004108135045
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "11"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06da557f",
+          "name": "Project photograph",
+          "bounds": {
+            "x": 2440,
+            "y": 633.9999831731482,
+            "width": 349.9999919732404,
+            "height": 185.9999849521198
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbcd9bca5"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06285f4f",
+          "name": "Work heading",
+          "bounds": {
+            "x": 2440,
+            "y": 562,
+            "width": 350,
+            "height": 56.00000023841858
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06812c4e",
+          "name": "Work title",
+          "bounds": {
+            "x": 2440,
+            "y": 579,
+            "width": 269.99999692311167,
+            "height": 35.000000953674316
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "29"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d06406355",
+          "name": "Selected index",
+          "bounds": {
+            "x": 2440,
+            "y": 562,
+            "width": 199.99999688653406,
+            "height": 17.000000455549753
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "12"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d060435c3",
+          "name": "Gradient divider",
+          "bounds": {
+            "x": 2440,
+            "y": 542.9999694824219,
+            "width": 350,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279d05e83769",
+          "name": "Hero photograph",
+          "bounds": {
+            "x": 2440,
+            "y": 289.00001525878906,
+            "width": 350,
+            "height": 238.0000114440918
+          },
+          "visible": true,
+          "type": "rectangle",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "image": "034fec5f-a6df-812c-8009-279cbc91dbfb"
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cfef30e62",
+          "name": "Editorial opening",
+          "bounds": {
+            "x": 2440,
+            "y": 77.00000035762787,
+            "width": 350,
+            "height": 196.0000028914095
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 9,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "auto"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "auto",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cff9ad387",
+          "name": "Studio introduction",
+          "bounds": {
+            "x": 2440,
+            "y": 193,
+            "width": 350,
+            "height": 80.0000011920929
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 8,
+            "columnGap": 6,
+            "horizontal": "fill",
+            "vertical": "auto"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "auto",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cffb6c1bf",
+          "name": "Studio Action",
+          "bounds": {
+            "x": 2440,
+            "y": 237,
+            "width": 143.9999971389766,
+            "height": 36.000001430511475
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {
+            "fill": "semantic.action"
+          },
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 0,
+            "horizontal": "fix",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "component": {
+            "id": "a942958c-03b5-8075-8009-279cbee5846e",
+            "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+            "axes": {
+              "Tone": "Solid"
+            }
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cffb6c1c0",
+          "name": "Action label",
+          "bounds": {
+            "x": 2440,
+            "y": 245,
+            "width": 143.99999141693115,
+            "height": 20.000000834465027
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.onAccent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "14"
+          }
+        },
+        {
+          "id": "b0cc3f04-b492-80f5-8009-279f81a8a12f",
+          "name": "Mobile studio note",
+          "bounds": {
+            "x": 2440,
+            "y": 193,
+            "width": 350.0000192871071,
+            "height": 36.00000103882377
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {},
+          "item": {
+            "horizontal": "fill",
+            "vertical": "auto",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "15"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cff096b4a",
+          "name": "Editorial title column",
+          "bounds": {
+            "x": 2440,
+            "y": 77,
+            "width": 350,
+            "height": 107.00000524520874
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "column",
+            "rowGap": 3,
+            "columnGap": 0,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cff5f502d",
+          "name": "Editorial headline",
+          "bounds": {
+            "x": 2440,
+            "y": 99,
+            "width": 278.99999787612796,
+            "height": 51.99999974217525
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "36"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cff1d2fb4",
+          "name": "Volume",
+          "bounds": {
+            "x": 2440,
+            "y": 77,
+            "width": 275.00000855928147,
+            "height": 19.000000070780516
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf45815f5",
+          "name": "Studio header",
+          "bounds": {
+            "x": 2440,
+            "y": 18,
+            "width": 350,
+            "height": 43.00000071525574
+          },
+          "visible": true,
+          "type": "board",
+          "tokens": {},
+          "layout": {
+            "direction": "row",
+            "rowGap": 0,
+            "columnGap": 12,
+            "horizontal": "fill",
+            "vertical": "fix"
+          },
+          "item": {
+            "horizontal": "fill",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ]
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf9c34173",
+          "name": "Menu presentation",
+          "bounds": {
+            "x": 2720,
+            "y": 30.5,
+            "width": 70.00000029802322,
+            "height": 18.000000067055225
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.accent"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "13"
+          }
+        },
+        {
+          "id": "a942958c-03b5-8075-8009-279cf484e4e5",
+          "name": "Studio wordmark",
+          "bounds": {
+            "x": 2440,
+            "y": 22.5,
+            "width": 195.99999784863212,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "type": "text",
+          "tokens": {
+            "fill": "semantic.ink"
+          },
+          "item": {
+            "horizontal": "fix",
+            "vertical": "fix",
+            "absolute": false
+          },
+          "constraints": [
+            "left",
+            "top"
+          ],
+          "typography": {
+            "size": "26"
+          }
+        }
+      ]
+    }
+  }
+}

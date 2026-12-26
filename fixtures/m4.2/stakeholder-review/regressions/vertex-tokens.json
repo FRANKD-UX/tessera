@@ -1,0 +1,135 @@
+{
+  "variable": "--tessera-semantic_daccent",
+  "originalZipSha256": "74d26fc9e7a41cedd204469f3f00de054f87f60eabcf644e87755e18f1077287",
+  "onlyChangedFile": "src/design-system/tokens.css",
+  "original": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801ad4852b",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801db1acb5",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d2b2998",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808f8aa1a1",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e7715",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780925b5649",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be430",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7d",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(39, 123, 97)"
+    }
+  ],
+  "changed": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801ad4852b",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:b4b7edf7-1dfa-8048-8009-27801db1acb5",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808cd95145",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808d2b2998",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-27808f8aa1a1",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780901e7715",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780925b5649",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780935be430",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-277d6bea33ad:034fec5f-a6df-812c-8009-277d6bea33ae:28ad9f59-1b70-80f8-8009-2780937edc7d",
+      "property": "fill",
+      "name": "semantic.signal",
+      "css": "--tessera-semantic_dsignal",
+      "value": "rgb(184, 66, 218)"
+    }
+  ]
+}

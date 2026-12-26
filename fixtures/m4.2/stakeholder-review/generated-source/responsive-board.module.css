@@ -1,0 +1,1120 @@
+:global(body) { margin: 0; }
+:global(p) { margin: 0; }
+
+@font-face {
+  font-family: "Tessera Source Sans Pro";
+  src: url('../assets/sourcesanspro-regular.woff') format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
+.imageFill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; border-radius: inherit; }
+
+@supports (text-box-trim: trim-end) and (text-box-edge: text alphabetic) {
+  .baselineText {
+    position: absolute;
+    inset-inline: 0;
+    bottom: calc(100% - var(--tessera-baseline));
+    text-box-trim: trim-end;
+    text-box-edge: text alphabetic;
+    white-space: pre;
+    text-rendering: auto;
+    filter: opacity(1);
+    text-shadow: var(--tessera-glyph-coverage, none);
+  }
+}
+
+.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }
+.richFlow p { margin: 0; white-space: break-spaces; }
+.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }
+
+.surfacePaint, .vectorPaint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.surfacePaint { border-radius: inherit; }
+.vectorPaint { overflow: visible; }
+
+.layer0 {
+  position: relative;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  max-width: 100%;
+  display: flex;
+  row-gap: 16px;
+  column-gap: 0px;
+  padding: 18px 20px 26px 20px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  overflow: hidden;
+  background-color: var(--tessera-semantic_dcanvas);
+}
+
+.layer1 {
+  position: relative;
+  width: auto;
+  height: 43.00000071525574px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 12px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer2 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer2 {
+  position: relative;
+  width: 195.99999784863212px;
+  height: 33.9999999192453px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: 1.12px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 24px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer3 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer3 {
+  position: relative;
+  width: 70.00000029802322px;
+  height: 18.000000067055225px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.45px;
+  text-align: right;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+.layer4 {
+  position: relative;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 9px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer5 {
+  position: relative;
+  width: auto;
+  height: 107.00000524520874px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 3px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer6 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer6 {
+  position: relative;
+  width: 275.00000855928147px;
+  height: 19.000000070780516px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.64px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+.layer7 {
+  position: relative;
+  width: 278.99999787612796px;
+  height: 51.99999974217525px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+}
+
+.layer8 {
+  position: relative;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 8px;
+  column-gap: 6px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer9 {
+  position: relative;
+  width: auto;
+  height: auto;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.layer9Run0 {
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+  letter-spacing: 0px;
+  text-decoration: none;
+  color: #658377;
+}
+
+.layer9Paragraph0 {
+  text-align: left;
+  font-size: 15px;
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 18px;
+}
+
+.layer12 {
+  position: relative;
+  width: auto;
+  height: 238.0000114440918px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  border-radius: 11px 11px 11px 11px;
+}
+
+.layer13 {
+  position: relative;
+  width: auto;
+  height: 2.9999999329447746px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+}
+
+.layer14 {
+  position: relative;
+  width: auto;
+  height: 56.00000023841858px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer15 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer15 {
+  position: relative;
+  width: 199.99999688653406px;
+  height: 17.000000455549753px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0.62px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer16 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer16 {
+  position: relative;
+  width: 269.99999692311167px;
+  height: 35.000000953674316px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 29px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 26px;
+}
+
+.layer17 {
+  position: relative;
+  width: auto;
+  height: 902.0000110959245px;
+  box-sizing: border-box;
+  display: grid;
+  row-gap: 16px;
+  column-gap: 24px;
+  padding: 0px 0px 0px 0px;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 290px 290px 290px;
+  grid-auto-flow: row;
+  justify-items: start;
+  align-items: start;
+  align-content: stretch;
+  justify-content: stretch;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer39 {
+  position: relative;
+  width: auto;
+  height: 40.00000059604645px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 5px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer40 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer40 {
+  position: relative;
+  width: 176.99999356716853px;
+  height: 20.000000074505806px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.8px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer41 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer41 {
+  position: relative;
+  width: 91.00000139762597px;
+  height: 17.999999991485083px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dmuted);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: right;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+.layer42 {
+  position: relative;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  max-width: 100%;
+  display: flex;
+  row-gap: 20px;
+  column-gap: 0px;
+  padding: 18px 24px 26px 24px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  overflow: hidden;
+  background-color: var(--tessera-semantic_dcanvas);
+}
+
+.layer43 {
+  position: relative;
+  width: auto;
+  height: 43.00000071525574px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 12px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer44 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer44 {
+  position: relative;
+  width: 196.00016140382058px;
+  height: 33.9999999192453px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: 1.12px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 24px;
+}
+
+.layer51 {
+  position: relative;
+  width: auto;
+  height: 152.99999713897705px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 9px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer52 {
+  position: relative;
+  width: auto;
+  height: 107.00000524520874px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 3px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer53 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer53 {
+  position: relative;
+  width: 314.00022585845386px;
+  height: 19.000000070780516px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.64px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer54 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer54 {
+  position: relative;
+  width: 570.0003905893141px;
+  height: 69.00000025704503px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 53px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 48px;
+}
+
+.layer55 {
+  position: relative;
+  width: auto;
+  height: 40.00000059604645px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 6px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer58 {
+  position: relative;
+  width: auto;
+  height: 324.0000009536743px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  border-radius: 11px 11px 11px 11px;
+}
+
+.layer59 {
+  position: relative;
+  width: auto;
+  height: 2.9999999329447746px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+}
+
+.layer60 {
+  position: relative;
+  width: auto;
+  height: 56.00000023841858px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer61 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer61 {
+  position: relative;
+  width: 200.00016377958195px;
+  height: 17.000000455549753px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0.62px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer62 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer62 {
+  position: relative;
+  width: 270.0002222287276px;
+  height: 35.000000953674316px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 29px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 26px;
+}
+
+.layer63 {
+  position: relative;
+  width: auto;
+  height: 593.9999825784128px;
+  box-sizing: border-box;
+  display: grid;
+  row-gap: 16px;
+  column-gap: 24px;
+  padding: 0px 0px 0px 0px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: 289px 289px;
+  grid-auto-flow: row;
+  justify-items: start;
+  align-items: start;
+  align-content: stretch;
+  justify-content: stretch;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer85 {
+  position: relative;
+  width: auto;
+  height: 40.00000059604645px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 5px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer86 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer86 {
+  position: relative;
+  width: 177.00014126751284px;
+  height: 20.000000074505806px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.8px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer87 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer87 {
+  position: relative;
+  width: 91.00007733396524px;
+  height: 17.999999991485083px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dmuted);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: right;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+.layer88 {
+  position: relative;
+  width: 100%;
+  height: auto;
+  box-sizing: border-box;
+  max-width: 100%;
+  display: flex;
+  row-gap: 25px;
+  column-gap: 0px;
+  padding: 18px 48px 26px 48px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  overflow: hidden;
+  background-color: var(--tessera-semantic_dcanvas);
+}
+
+.layer89 {
+  position: relative;
+  width: auto;
+  height: 43.00000071525574px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 12px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer90 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer90 {
+  position: relative;
+  width: 195.99999784863235px;
+  height: 33.9999999192453px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  letter-spacing: 1.12px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 24px;
+}
+
+.layer97 {
+  position: relative;
+  width: auto;
+  height: 138.99999856948853px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 9px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: end;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer98 {
+  position: relative;
+  width: auto;
+  height: 136.00000143051147px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 3px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 1 1 0px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer99 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer99 {
+  position: relative;
+  width: 313.999982552244px;
+  height: 19.000000070780516px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.64px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer100 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer100 {
+  position: relative;
+  width: 549.9999916043847px;
+  height: 81.99999556058549px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 66px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 60px;
+}
+
+.layer101 {
+  position: relative;
+  width: 334.99999046325684px;
+  height: 98.00000190734863px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 6px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer102 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer102 {
+  position: relative;
+  width: 325.0000055215771px;
+  height: 23.999999841054205px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dmuted);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 15px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 14px;
+}
+
+.layer105 {
+  position: relative;
+  width: auto;
+  height: 444.9999809265137px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  border-radius: 11px 11px 11px 11px;
+}
+
+.layer106 {
+  position: relative;
+  width: auto;
+  height: 2.9999999329447746px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+}
+
+.layer107 {
+  position: relative;
+  width: auto;
+  height: 56.00000023841858px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 0px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer108 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer108 {
+  position: relative;
+  width: 199.99999688653384px;
+  height: 17.000000455549753px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_daccent);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0.62px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer109 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer109 {
+  position: relative;
+  width: 269.9999969231115px;
+  height: 35.000000953674316px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 29px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 26px;
+}
+
+.layer110 {
+  position: relative;
+  width: auto;
+  height: 311.9999908492673px;
+  box-sizing: border-box;
+  display: grid;
+  row-gap: 16px;
+  column-gap: 24px;
+  padding: 0px 0px 0px 0px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: 312px;
+  grid-auto-flow: row;
+  justify-items: start;
+  align-items: start;
+  align-content: stretch;
+  justify-content: stretch;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+.layer132 {
+  position: relative;
+  width: auto;
+  height: 40.00000059604645px;
+  box-sizing: border-box;
+  display: flex;
+  row-gap: 0px;
+  column-gap: 5px;
+  padding: 0px 0px 0px 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  min-width: 0;
+  align-self: stretch;
+  overflow: hidden;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer133 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer133 {
+  position: relative;
+  width: 176.9999935671684px;
+  height: 20.000000074505806px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dink);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  letter-spacing: 0.8px;
+  text-align: left;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 12px;
+}
+
+:global([data-tessera-theme="theme-a942958c-03b5-8075-8009-279cbd80b234"]) .layer134 { --tessera-glyph-coverage: 0 0 currentColor; }
+
+.layer134 {
+  position: relative;
+  width: 91.00000139762619px;
+  height: 17.999999991485083px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  color: var(--tessera-semantic_dmuted);
+  font-family: "Tessera Source Sans Pro", sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  letter-spacing: 0px;
+  text-align: right;
+  font-weight: 400;
+  font-style: normal;
+  text-rendering: geometricPrecision;
+  white-space: break-spaces;
+  --tessera-baseline: 11px;
+}
+
+.viewportMobile {
+  display: none;
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+@media (width < 768px) {
+  .viewportMobile { display: block; }
+}
+
+.viewportTablet {
+  display: none;
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+@media (width >= 768px) and (width < 1200px) {
+  .viewportTablet { display: block; }
+}
+
+.viewportDesktop {
+  display: none;
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+@media (width >= 1200px) {
+  .viewportDesktop { display: block; }
+}

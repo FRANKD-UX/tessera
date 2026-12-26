@@ -104,7 +104,7 @@ See the [FORMA qualification and regression evidence](handoffs/M3.5-COMPONENTS-A
 
 See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md) and [M3 closure](handoffs/M3.6-ACCEPTANCE.md).
 
-## M4.1 native layout decisions — pending stakeholder review
+## M4.1 native layout decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -112,4 +112,14 @@ See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md) an
 | **M4.1-02 — Physical traversal and verified auto placement** | Preserve Penpot's stored traversal for normal/reverse flex directions while using the positive physical CSS axis. Emit native auto placement for a matching all-auto unspanned sequence; preserve observed placement for mixed or named cells with findings. No geometry- or name-derived classification. |
 | **M4.1-03 — Component ports and adaptation** | Preserve ordered flow in reusable modules. Put flow placement at their call sites and keep varying rich text as an editable composition slot. Qualify natural same-board sizing, CSS spacing aliases and intrinsic reflow, without implementing responsive mapping or interactions. |
 
-See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md).
+See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md) and [acceptance](handoffs/M4.1-ACCEPTANCE.md).
+
+## M4.2 responsive decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M4.2-01 — Explicit viewport sources** | The plugin requires use of three distinct compatible boards and two increasing range starts. Mobile starts at zero, and each next start is exclusive for the preceding range. Source names and measurements establish neither intent nor a relationship. |
+| **M4.2-02 — One document and native CSS** | Generate media ranges and select only the active authored composition with the same match queries. Keep app theme state, component modules, tokens and approved assets shared. Native CSS owns flow/size; no board scaling or interaction behavior. |
+| **M4.2-03 — Resized reference evidence** | A real 1024 px Penpot Tablet resize qualifies the actual fill behavior; generic `cover` would introduce a new crop. Test scrollbar and breakpoint boundaries using the same browser tab. Reuse unchanged historical baselines and run fresh requested affected controls. |
+
+See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md). M4.3 remains gated.

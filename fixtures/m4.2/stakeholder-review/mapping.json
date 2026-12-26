@@ -1,0 +1,25 @@
+{
+  "ranges": [
+    {
+      "role": "mobile",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cf426853b",
+      "minWidth": 0
+    },
+    {
+      "role": "tablet",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd5f73ac7",
+      "minWidth": 768
+    },
+    {
+      "role": "desktop",
+      "boardId": "board:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc4bf3b8a",
+      "minWidth": 1200
+    }
+  ],
+  "rejectedInputs": [
+    "Choose a different captured board for each viewport range.",
+    "Mobile starts at 0 px; Tablet and Desktop must have positive breakpoints in increasing order.",
+    "The captured tablet width must lie inside its assigned viewport range."
+  ],
+  "zipSha256": "417493c204ba8118d28f092ff8dc47987b5c9fdb5db44e6af56a18e540cbfcf9"
+}

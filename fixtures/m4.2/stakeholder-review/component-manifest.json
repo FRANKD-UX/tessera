@@ -1,0 +1,1445 @@
+{
+  "definitions": [
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cbee5846e",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cbe0ffe9c",
+      "name": "Studio Action",
+      "path": "",
+      "variant": {
+        "setId": "a942958c-03b5-8075-8009-279cc0140dea",
+        "name": "Studio Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cbffc74e5",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cbf16f6fb",
+      "name": "Studio Action",
+      "path": "",
+      "variant": {
+        "setId": "a942958c-03b5-8075-8009-279cc0140dea",
+        "name": "Studio Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Outline"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "name": "Project Badge",
+      "path": "",
+      "variant": {
+        "setId": "a942958c-03b5-8075-8009-279cc1d1c934",
+        "name": "Project Badge",
+        "axes": [
+          {
+            "name": "State",
+            "value": "Built"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cc1cc27de",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cc0ec2fbd",
+      "name": "Project Badge",
+      "path": "",
+      "variant": {
+        "setId": "a942958c-03b5-8075-8009-279cc1d1c934",
+        "name": "Project Badge",
+        "axes": [
+          {
+            "name": "State",
+            "value": "Study"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cc30ecd7e",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cc1ea866b",
+      "name": "Studio Navigation",
+      "path": ""
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "libraryId": "034fec5f-a6df-812c-8009-279bc2b90bde",
+      "definitionId": "a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "mainShapeId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "name": "Project Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c71",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c72",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c73",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c74",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c75",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c76",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef69fce",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d17",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d18",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d19",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d1a",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d1b",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc0ec2fbd",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccee5f379",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec46a50",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42245",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42246",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42247",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42248",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42249",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea4224a",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea44b7c",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdd059dd",
+      "name": "Studio Action",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe0ffe9c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdd059de",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe73b25b",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc631bfb1",
+      "name": "Studio Action",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbf16f6fb",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc631bfb2",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbfb7beb5",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518d",
+      "name": "Studio Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc1ea866b",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518e",
+      "name": "Navigation Journal",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc2d121b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518f",
+      "name": "Navigation Practice",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc297441f",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc5945190",
+      "name": "Navigation Work",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc1f613c2",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f2f",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f30",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f31",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f32",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f33",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f34",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa1b24f",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d53",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d54",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d55",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d56",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d57",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc0ec2fbd",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea987c74",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5ea77b",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefb",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefc",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefd",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefe",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d3948",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d3949",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d394a",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3d1af5c",
+      "name": "Studio Action",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe0ffe9c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3d1af5d",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe73b25b",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cdc68d9e9",
+      "name": "Studio Action",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbf16f6fb",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cdc68d9ea",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbfb7beb5",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd697cd98",
+      "name": "Studio Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc1ea866b",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd697cd99",
+      "name": "Navigation Journal",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc2d121b7",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd6980ef8",
+      "name": "Navigation Practice",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc297441f",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd6980ef9",
+      "name": "Navigation Work",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc1f613c2",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e18e",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e18f",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e190",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e191",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e192",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e193",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d073318c7",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd055",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd056",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd057",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd058",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd059",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc0ec2fbd",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0724c6e8",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd05b",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da5579",
+      "name": "Project Card",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc316d6c0",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557a",
+      "name": "Project caption block",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3f7f90e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557b",
+      "name": "Project detail",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc46181bc",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557c",
+      "name": "Project title",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc41ce455",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557d",
+      "name": "Project Badge",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc033e7cf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557e",
+      "name": "Badge label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557f",
+      "name": "Project photograph",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cc3ce60c9",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cffb6c1bf",
+      "name": "Studio Action",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe0ffe9c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cffb6c1c0",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "a942958c-03b5-8075-8009-279cbe73b25b",
+      "comparison": "derived",
+      "differences": []
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cd697cd98",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "props": [
+        "studioNavigationFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc594518d",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc30ecd7e",
+      "file": "src/components/StudioNavigation/StudioNavigation.tsx",
+      "props": [
+        "studioNavigationFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da5579",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd055",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e18e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2cfefb",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d53",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f2f",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42245",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d17",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c71",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "family": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc4b1cc9d",
+      "file": "src/components/ProjectCard/ProjectCard.tsx",
+      "props": [
+        "projectCardGridColumn",
+        "projectCardGridRow",
+        "projectCardMinWidth",
+        "projectCardMinHeight",
+        "projectCardJustifySelf",
+        "projectCardAlignSelf",
+        "projectPhotographHeight",
+        "projectPhotograph",
+        "projectBadge",
+        "projectTitle",
+        "projectDetail"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cffb6c1bf",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0140dea",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "props": [
+        "studioActionSolidFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ce3d1af5c",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0140dea",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "props": [
+        "studioActionSolidFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccdd059dd",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbee5846e",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0140dea",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "props": [
+        "studioActionSolidFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cdc68d9e9",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0140dea",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "props": [
+        "studioActionOutlineFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cc631bfb1",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cbffc74e5",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0140dea",
+      "file": "src/components/StudioAction/StudioAction.tsx",
+      "props": [
+        "studioActionOutlineFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06da557d",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d0732e192",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea2d3948",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ceaa15f33",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccea42249",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccef67c75",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc0e6dcfc",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeBuiltFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279d06fcd059",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeStudyFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279cea5e6d57",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeStudyFlex"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-279bc2b90bde:034fec5f-a6df-812c-8009-279bc2b90bdf:a942958c-03b5-8075-8009-279ccec41d1b",
+      "definitionId": "component:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1cc27de",
+      "family": "variant:034fec5f-a6df-812c-8009-279bc2b90bde:a942958c-03b5-8075-8009-279cc1d1c934",
+      "file": "src/components/ProjectBadge/ProjectBadge.tsx",
+      "props": [
+        "projectBadgeStudyFlex"
+      ]
+    }
+  ]
+}
