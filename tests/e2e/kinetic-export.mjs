@@ -159,7 +159,8 @@ try {
   const stage = await mkdtemp(join('/tmp/opencode', 'kinetic-original-'));
   execFileSync('unzip', ['-q', join(out, 'kinetic-react-project.zip'), '-d', stage]);
   for (const args of [['ci'], ['run', 'build']]) console.log(execFileSync('npm', args, { cwd: stage, timeout: 120_000 }).toString());
-  const dev = await serve(stage, 'dev', 19062), prod = await serve(stage, 'preview', 19063);
+  const basePort = Number(process.env.TESSERA_KINETIC_PORT_BASE ?? 19062);
+  const dev = await serve(stage, 'dev', basePort), prod = await serve(stage, 'preview', basePort + 1);
   const denied = [], errors = [];
   await page.goto('about:blank');
   let origin = dev;

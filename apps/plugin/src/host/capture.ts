@@ -73,7 +73,6 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
   const lineHeight = textNumber(shape.lineHeight ?? '', false);
   const letterSpacing = textNumber(shape.letterSpacing ?? '', true);
   const { fontId, fontStyle, align } = shape;
-  const singleLine = !/[\r\n\t]/.test(characters) && characters.length <= 96;
   const plainText = [null, undefined, 'none'].includes(shape.textDecoration) &&
     [null, undefined, 'none'].includes(shape.textTransform) && [null, undefined, 'ltr'].includes(shape.direction) &&
     [null, undefined, 'top'].includes(shape.verticalAlign);
@@ -81,6 +80,9 @@ function readText(shape: Text, id: string, report: Report): Node['text'] {
   const layoutBounds = measured && [measured.x, measured.y, measured.width, measured.height].every(Number.isFinite) &&
     measured.width >= 0 && measured.height >= 0
     ? { x: measured.x, y: measured.y, width: measured.width, height: measured.height } : undefined;
+  // A fixed text box can wrap even when its characters contain no hard line break.
+  const measuredWrap = layoutBounds && fontSize > 0 && lineHeight > 0 && layoutBounds.height > fontSize * lineHeight * 1.5;
+  const singleLine = !/[\r\n\t]/.test(characters) && characters.length <= 96 && !measuredWrap;
   if (singleLine && plainText && fontId === 'sourcesanspro' && shape.fontFamily === 'sourcesanspro' &&
       fontStyle === 'normal' && fontWeight === 400 && (align === 'left' || align === 'center' || align === 'right') &&
       fontSize > 0 && fontSize <= 512 && lineHeight > 0 && lineHeight <= 20 && Math.abs(letterSpacing) <= 512 &&

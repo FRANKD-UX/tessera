@@ -21,7 +21,7 @@ export function routedPage(routes: RouteConfiguration, views: string[], imports:
     });
     return `  { path: ${stringLiteral(page.path)}, title: ${stringLiteral(page.name)}, viewports: [${viewports.join(', ')}] },`;
   });
-  if (motion) css.push(`.motionStage { position: relative; }\n.motionStage[data-route-transition] { overflow: clip; isolation: isolate; }\n.motionIncoming { position: relative; z-index: 1; }\n.motionOutgoing { position: absolute; inset: 0; pointer-events: none; }`);
+  if (motion) css.push(`.motionStage { position: relative; }\n.motionStage[data-route-transition] { overflow: clip; isolation: isolate; }\n.motionIncoming { position: relative; z-index: 1; }\n.motionStage[data-route-preparing] .motionIncoming { opacity: 0; }\n.motionOutgoing { position: absolute; inset: 0; pointer-events: none; }`);
   const source = `import { useEffect, useSyncExternalStore${gradients ? ', useId' : ''}${motion ? ', useLayoutEffect, useRef, useState' : ''} } from 'react';
 import { NavigationTarget, usePath${motion ? ', routeMotion, completeRouteMotion' : ''}${motion?.delays.size ? ', navigate' : ''} } from '../navigation';
 ${motion ? "import { animateRoute, canAnimate } from '../motion';\nimport type { RouteMotion } from '../navigation';" : ''}
@@ -62,12 +62,32 @@ ${motion ? `  const initial = useRef({ request, role }).current;
     wrapper.style.minBlockSize = Math.max(entry.offsetHeight, exit.firstElementChild?.getBoundingClientRect().height ?? 0) + 'px';
     // Measure the actual outgoing content, rather than the absolutely positioned surface's stretched height.
     exit.style.bottom = 'auto';
-    const cancel = animateRoute(active.animation, entry, exit, () => {
-      exit.hidden = true;
-      completeRouteMotion(active);
-      finish(true);
+    // Keep the outgoing paint while the two surfaces' local images decode. Do not spend
+    // any of the authored animation duration loading or first decoding those assets.
+    wrapper.dataset.routePreparing = 'true';
+    let disposed = false, scheduled = 0;
+    let cancel: (() => void) | undefined;
+    const images = [...entry.querySelectorAll('img'), ...exit.querySelectorAll('img')];
+    void Promise.allSettled([document.fonts.ready, ...images.map(image => image.decode())]).then(() => {
+      if (disposed) return;
+      scheduled = requestAnimationFrame(() => {
+        delete wrapper.dataset.routePreparing;
+        cancel = animateRoute(active.animation, entry, exit, () => {
+          exit.hidden = true;
+          completeRouteMotion(active);
+          finish(true);
+        });
+      });
     });
-    return () => { cancel(); wrapper.style.minBlockSize = ''; exit.style.bottom = ''; completeRouteMotion(active); };
+    return () => {
+      disposed = true;
+      cancelAnimationFrame(scheduled);
+      cancel?.();
+      delete wrapper.dataset.routePreparing;
+      wrapper.style.minBlockSize = '';
+      exit.style.bottom = '';
+      completeRouteMotion(active);
+    };
   }, [active, Outgoing, finished]);
   return <div className={className} data-viewport-layout={role} data-logical-page={page.path}>
     <div ref={stage} className={styles.motionStage} data-route-transition={Outgoing ? 'true' : undefined}>

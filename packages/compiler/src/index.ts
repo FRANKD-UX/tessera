@@ -15,9 +15,10 @@ import { navigationCss, navigationRuntime, resolveDelays, resolveLinks } from '.
 import { resolveOverlayActions } from './overlay-actions';
 import { overlayCss, overlayRuntime } from './overlay-runtime';
 import { motionRuntime } from './motion-runtime';
+import { inkCoverage, inkFilterModule } from './ink-coverage';
 import { routedPage } from './routed-page';
 
-export const compilerVersion = '0.4.5';
+export const compilerVersion = '0.4.6';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -207,6 +208,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const overlayMotion = [...overlayActions.values()].some(action => [action.click, action.enter, action.leave].some(command =>
     command && (command.kind === 'close-overlay' ? command.animation : command.placement.animation)));
   const hasOverlays = overlayBoards.length > 0;
+  const inkFilters = new Map<string, string>();
   function textBackdrop(node: Node, root: Node, parent?: Node) {
     const bounds = node.geometry.pageBounds;
     for (let ancestor = parent; ancestor; ancestor = nodes.get(ancestor.parent ?? '')) {
@@ -373,6 +375,22 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (rich) usesRichText = true;
     const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, token, report)
       : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
+    const measuredWrap = rich?.grow === 'fixed' && (rich.lineBaselines?.length ?? 0) > 1 && !text?.characters.includes('\n');
+    if (mapping && hasWebglBaselines && rich?.lineBaselines && !transformed && (native?.fluidText || measuredWrap)) {
+      const runs = rich.paragraphs.flatMap(paragraph => paragraph.runs);
+      const first = runs[0];
+      if (first && runs.every(run => run.fontId === 'sourcesanspro' && run.color === first.color && run.opacity === 1)) {
+        const backdrop = textBackdrop(node, nodes.get(viewport.root)!, parent);
+        if (backdrop.color) for (const context of tokens.contexts) {
+          const filter = inkCoverage(tokens.appearance(node, 'fill', first.color, context),
+            tokens.appearance(backdrop.node, 'fill', backdrop.color, context));
+          if (!filter) continue;
+          inkFilters.set(filter.id, filter.table);
+          const scope = tokens.available ? `:global([data-tessera-theme="${context.key}"]) ` : '';
+          layerRules.push(`${scope}.${selector} { --tessera-ink-filter: url(#${filter.id}); }`);
+        }
+      }
+    }
     binding.finish();
     const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : overlayIds.has(viewport.id) ? 'div' : 'main';
     const action = overlayActions.get(node.id) ?? links.get(node.id);
@@ -465,12 +483,13 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     text-shadow: var(--tessera-glyph-coverage, none);
   }
 }` : '';
-  const flow = usesRichText ? '\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }' : '';
+  const flow = usesRichText ? `\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: ${inkFilters.size ? 'var(--tessera-ink-filter, opacity(1))' : 'opacity(1)'}; font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }` : '';
   const svgPaint = usesSvgPaint ? '\n\n.surfacePaint, .vectorPaint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }\n.surfacePaint { border-radius: inherit; }\n.vectorPaint { overflow: visible; }' : '';
   const viewportCss = routed?.css ?? responsive?.css;
   plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}${svgPaint}\n\n${layerRules.join('\n\n')}${viewportCss ? `\n\n${viewportCss}` : ''}\n`;
   Object.assign(plan.files, tokens.files());
-  plan.files['src/App.tsx'] = tokens.app(stem, ir.routes ? `tessera-theme:${ir.source.fileId}:${ir.source.pageId}` : undefined);
+  if (inkFilters.size) plan.files['src/components/InkFilters.tsx'] = inkFilterModule(inkFilters);
+  plan.files['src/App.tsx'] = tokens.app(stem, ir.routes ? `tessera-theme:${ir.source.fileId}:${ir.source.pageId}` : undefined, inkFilters.size > 0);
   if (tokens.available) visualFeatures.add('authored design token aliases and bindings');
   if (tokens.themeCount > 1) visualFeatures.add('authored theme presets');
   for (const viewport of boards) plan.sourceMap[viewport.id] = pagePath;

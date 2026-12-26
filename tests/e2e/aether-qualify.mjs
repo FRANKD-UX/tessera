@@ -35,8 +35,9 @@ const masks = new Map(ir.nodes.filter(node => node.paint.mask?.value === true).m
   const source = nodes.get(node.children[0]);
   return [source.id, { group: node.id, radii: source.paint.cornerRadii.value }];
 }));
-const production = 'http://127.0.0.1:19068';
-const development = 'http://127.0.0.1:19067';
+const basePort = Number(process.env.TESSERA_AETHER_PORT_BASE ?? 19067);
+const production = `http://127.0.0.1:${basePort + 1}`;
+const development = `http://127.0.0.1:${basePort}`;
 const recheck = process.env.TESSERA_RECHECK === '1';
 const darkWork = process.env.TESSERA_NATIVE_DARK_WORK_DIR;
 const viewerReferences = darkWork ? await read(darkWork, 'viewer-dark-work.json') : [];
