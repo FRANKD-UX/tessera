@@ -17,6 +17,7 @@ const supplementary = process.env.TESSERA_LAYOUT_PROBE === '1';
 const boardName = supplementary ? 'ATLAS layout API probe' : 'ATLAS — Project operations';
 const samples = supplementary ? ['probe'] : ['light', 'dark', 'compact'];
 const firstSample = samples[0];
+const basePort = Number(process.env.TESSERA_LAYOUT_PORT_BASE ?? (supplementary ? 19031 : 19028));
 const output = resolve(evidence);
 await mkdir(output, { recursive: true });
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -147,8 +148,8 @@ try {
   await mkdir(original);
   execFileSync('unzip', ['-q', join(output, 'atlas-react-project.zip'), '-d', original]);
   for (const command of [['install'], ['run', 'build']]) log(execFileSync('npm', command, { cwd: original, timeout: 120_000 }).toString().trim());
-  const dev = server(original, 'dev', supplementary ? 19031 : 19028);
-  const production = server(original, 'preview', supplementary ? 19032 : 19029);
+  const dev = server(original, 'dev', basePort);
+  const production = server(original, 'preview', basePort + 1);
   await page.goto('about:blank');
   let allowed;
   const denied = [];
@@ -263,7 +264,7 @@ try {
   const changed = previous.replace(/(--tessera-space_dregular:\s*)14px;/, (_, prefix) => `${prefix}22px;`);
   assert.notEqual(changed, previous);
   await writeFile(join(mutation, tokenPath), changed);
-  await visit(server(mutation, 'dev', 19030), 1160);
+  await visit(server(mutation, 'dev', basePort + 2), 1160);
   const revised = await measured();
   const effects = ['Dashboard content', 'Three-column metric grid', 'Flexible task panel'].map((name) => {
     const node = ir.nodes.find(node => node.name.value === name);

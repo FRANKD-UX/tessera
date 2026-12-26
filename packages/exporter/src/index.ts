@@ -1,7 +1,7 @@
 import { digest, imageForPackaging, inspectImage } from '@tessera/assets';
 import { compilerVersion, compile } from '@tessera/compiler';
 import type { FilePlan, LocalImage } from '@tessera/compiler';
-import { limits, parseIR } from '@tessera/ir';
+import { limits, parseIR, validateResponsiveMapping } from '@tessera/ir';
 import type { Diagnostic } from '@tessera/ir';
 import { strToU8, zipSync } from 'fflate';
 import type { Zippable } from 'fflate';
@@ -40,10 +40,15 @@ function readFont(face: FilePlan['fonts'][number]): Uint8Array<ArrayBuffer> {
 }
 
 /** Qualify captured assets and build the complete file plan before asking for acknowledgment. */
-export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map()): PreparedExport {
+export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map(), responsive?: unknown): PreparedExport {
   const result = parseIR(irJson);
   if (!result.ok) throw new Error(result.issue);
   const ir = result.ir;
+  if (responsive !== undefined) {
+    const mapping = validateResponsiveMapping(responsive, ir);
+    if (!mapping.ok) throw new Error(mapping.issue);
+    ir.responsive = mapping.mapping;
+  }
   const byId = new Map(attachments.map(attachment => [attachment.id, attachment.data]));
   if (byId.size !== attachments.length) throw new Error('Duplicate image attachments.');
   const images = new Map<string, LocalImage>();
@@ -80,7 +85,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   const files = new Map<string, FileData>([
     ['package.json', packageJson], ['package-lock.json', packageLock], ['index.html', indexHtml],
     ['vite.config.ts', viteConfig], ['tsconfig.json', tsconfig], ['src/main.tsx', main],
-    ['README.md', `# Tessera board export\n\n${partial ? '**Partial export.** Review the source-linked findings in \`export-diagnostics.json\`.\n\n' : ''}Use Node 22.12 or newer within Node 22.\n\n\`\`\`sh\nnpm install\nnpm run dev\n\`\`\`\n\nOpen the URL printed by Vite. Use \`npm run build\` to type-check and build, and \`npm run preview\` to serve the production build locally.\n\nThe board is editable in \`src/pages/\` and \`src/components/\`, with CSS Modules in \`src/styles/\`. Its captured viewport uses fixed pixels. Images and fonts, when included, are local and have notices under \`licenses/\`. See \`export-manifest.json\` for source mappings and supported features.\n`],
+    ['README.md', `# Tessera board export\n\n${partial ? '**Partial export.** Review the source-linked findings in \`export-diagnostics.json\`.\n\n' : ''}Use Node 22.12 or newer within Node 22.\n\n\`\`\`sh\nnpm install\nnpm run dev\n\`\`\`\n\nOpen the URL printed by Vite. Use \`npm run build\` to type-check and build, and \`npm run preview\` to serve the production build locally.\n\nThe design is editable in \`src/pages/\` and \`src/components/\`, with CSS Modules in \`src/styles/\`. ${ir.responsive ? 'Explicit viewport ranges and source board IDs are in the manifest. Only the current authored composition is mounted; native CSS handles layout inside each range.' : 'This project uses a single captured viewport.'} Images and fonts, when included, are local and have notices under \`licenses/\`. See \`export-manifest.json\` for source mappings and supported features.\n`],
     ...Object.entries(plan.files),
   ]);
   const includedAssets = [];
@@ -103,8 +108,8 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   }
   files.set('export-manifest.json', json({
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
-    boards: ir.boards, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
-    features: ['single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
+    boards: ir.boards, responsive: ir.responsive, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
+    features: [ir.responsive ? 'explicit responsive viewport mapping' : 'single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
       ...plan.visualFeatures,
       ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['permission-confirmed local raster images'] : [])],
     assets: includedAssets,

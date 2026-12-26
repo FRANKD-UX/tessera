@@ -3,6 +3,9 @@ import { imageMimes, maxImageDimension, safeDimensions } from '@tessera/assets';
 import { tokenBindingsSchema, tokenCatalogSchema } from './tokens';
 import { componentPartSchema, componentRecordSchema } from './components';
 import { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
+import { responsiveSchema, validateResponsiveMapping } from './responsive';
+export { responsiveRoles, validateResponsiveMapping } from './responsive';
+export type { ResponsiveMapping, ResponsiveRole } from './responsive';
 export { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
 export type { FlowItem, FlowLayout } from './native-layout';
 export { componentKey, componentRecordSchema, variantKey } from './components';
@@ -180,6 +183,7 @@ export const irSchema = z.strictObject({
   boards: z.array(z.strictObject({
     id: scopedId, root: scopedId, pageId: sourceId, width: length.positive(), height: length.positive(),
   })).min(1).max(limits.boards),
+  responsive: responsiveSchema.optional(),
   nodes: z.array(node).min(1).max(limits.nodes),
   components: z.array(componentRecordSchema).max(limits.nodes),
   tokens: z.strictObject({ catalog: observed(z.union([z.tuple([]), tokenCatalogSchema])) }),
@@ -293,6 +297,10 @@ function graphIssue(ir: DesignIR): string | undefined {
     }
   }
   if (visited.size !== nodes.size) return 'Unreachable nodes are not allowed.';
+  if (ir.responsive) {
+    const mapped = validateResponsiveMapping(ir.responsive, ir);
+    if (!mapped.ok) return mapped.issue;
+  }
   if (usedAssets.size !== assets.size) return 'Unreferenced assets are not allowed.';
   if (hasUnlinkedObservation(ir.tokens, diagnostics, ir.boards.map(board => board.id))) return 'Token observation lacks a matching diagnostic.';
   return undefined;

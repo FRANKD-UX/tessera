@@ -20,7 +20,8 @@ assert.equal(cards.length, 3);
 const copy = await mkdtemp('/tmp/opencode/atlas-content-');
 let browser;
 let server;
-const preview = 'http://127.0.0.1:19029';
+const preview = new URL(process.env.TESSERA_LAYOUT_PREVIEW ?? 'http://127.0.0.1:19029').origin;
+assert(['localhost', '127.0.0.1'].includes(new URL(preview).hostname));
 const mutation = 'http://127.0.0.1:19036';
 const changedFile = 'src/components/layers.tsx';
 try {

@@ -1,20 +1,32 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { buildZip, prepareExport } from '@tessera/exporter';
 import type { ImagePermission } from '@tessera/exporter';
-import type { Asset } from '@tessera/ir';
+import { responsiveRoles, validateResponsiveMapping } from '@tessera/ir';
+import type { DesignIR, ResponsiveRole } from '@tessera/ir';
 import type { Payload } from '../protocol';
 import styles from './panel.module.css';
 
-export function ExportPanel({ capture, assets }: { capture: Payload; assets: readonly Asset[] }) {
+export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR }) {
+  const assets = ir.assets;
   const [permissions, setPermissions] = useState<ReadonlyMap<string, ImagePermission>>(() => new Map());
+  const [responsive, setResponsive] = useState(false);
+  const [boardChoices, setBoardChoices] = useState<Partial<Record<ResponsiveRole, string>>>({});
+  const [breakpoints, setBreakpoints] = useState({ tablet: '', desktop: '' });
+  const boardNames = useMemo(() => {
+    const names = new Map(ir.nodes.map(node => [node.id, 'value' in node.name ? node.name.value : node.sourceId]));
+    return ir.boards.map(board => ({ ...board, name: names.get(board.root) }));
+  }, [ir]);
   const assetChoices = useMemo(() => {
     const decodable = new Set(capture.bytes.map(attachment => attachment.id));
     return [...new Map(assets.filter(asset => decodable.has(asset.id)).map(asset => [asset.digest, asset])).values()];
   }, [assets, capture]);
   const preflight = useMemo(() => {
-    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions), error: '' }; }
+    const mapping = responsive ? validateResponsiveMapping(responsiveRoles.map(role => ({ role, boardId: boardChoices[role] ?? '',
+      minWidth: role === 'mobile' ? 0 : /^\d+$/.test(breakpoints[role]) ? Number(breakpoints[role]) : NaN })), ir) : undefined;
+    if (mapping && !mapping.ok) return { prepared: null, error: mapping.issue, configured: undefined };
+    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions, mapping?.mapping), error: '', configured: mapping?.mapping }; }
     catch (error) { return { prepared: null, error: error instanceof Error ? error.message : 'Export preflight failed.' }; }
-  }, [capture, permissions]);
+  }, [capture, permissions, responsive, boardChoices, breakpoints, ir]);
   const [acknowledged, setAcknowledged] = useState(false);
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
@@ -76,9 +88,48 @@ export function ExportPanel({ capture, assets }: { capture: Payload; assets: rea
     setError('');
   }
 
+  function resetPreflight() {
+    setAcknowledged(false);
+    dropDownload();
+    setStatus('');
+    setError('');
+  }
+
   return <section aria-labelledby="export-heading">
     <h2 id="export-heading">React project export</h2>
     <p>This export uses the captured board snapshot. Recapture to include newer edits.</p>
+    {ir.boards.length > 1 && <label className={styles.acknowledge}>
+      <input type="checkbox" checked={responsive} disabled={busy} onChange={event => {
+        setResponsive(event.target.checked); resetPreflight();
+      }} /> Map captured boards to responsive viewports
+    </label>}
+    {responsive && <fieldset disabled={busy}>
+      <legend>Explicit responsive mapping</legend>
+      <p>Choose three distinct boards. Mobile starts at 0 px; each range ends just before the next. Board names do not establish a relationship.</p>
+      {responsiveRoles.map(role => {
+        const label = role.charAt(0).toUpperCase() + role.slice(1);
+        return <div key={role}>
+          <label className={styles.acknowledge}>{label} board{' '}
+            <select aria-label={`${label} board`} value={boardChoices[role] ?? ''} onChange={event => {
+              setBoardChoices({ ...boardChoices, [role]: event.target.value }); resetPreflight();
+            }}>
+              <option value="">Choose a captured board</option>
+              {boardNames.map(board => <option key={board.id} value={board.id}>
+                {board.name ?? board.root} ({Math.round(board.width)} × {Math.round(board.height)}) · {board.root.split(':').at(-1)}
+              </option>)}
+            </select>
+          </label>
+          {role !== 'mobile' && <label className={styles.acknowledge}>{label} starts at (px){' '}
+            <input type="text" inputMode="numeric" value={breakpoints[role]} onChange={event => {
+              setBreakpoints({ ...breakpoints, [role]: event.target.value }); resetPreflight();
+            }} />
+          </label>}
+        </div>;
+      })}
+      {preflight.configured && <details><summary>Validated responsive IR</summary>
+        <pre data-testid="responsive-ir">{JSON.stringify({ ...ir, responsive: preflight.configured }, null, 2)}</pre>
+      </details>}
+    </fieldset>}
     {preflight.error && <p role="alert">{preflight.error}</p>}
     {prepared && <>
       <p data-testid="export-preflight">{prepared.blocked ? 'Export blocked. Resolve the blocking findings.'

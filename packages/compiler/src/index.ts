@@ -10,8 +10,9 @@ import type { PropertyToken } from './tokens';
 import { emitComponents } from './component-emission';
 import type { Layer } from './component-emission';
 import { layoutOrder, nativeStyles, supportsAutoGrid, validContainer } from './native-layout';
+import { responsivePage } from './responsive-page';
 
-export const compilerVersion = '0.4.1';
+export const compilerVersion = '0.4.2';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -169,8 +170,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     plan.diagnostics.push({ id: `export:${id}:${code}:${path}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
   };
   const board = ir.boards[0]!;
-  if (ir.boards.length !== 1) {
-    report(board.id, 'ONE_BOARD', 'boards', 'M2 generates one editable board per project.', 'Select exactly one board and recapture.', 'fatal');
+  if (ir.boards.length !== 1 && !ir.responsive) {
+    report(board.id, 'ONE_BOARD', 'boards', 'Multiple boards need an explicit viewport mapping.', 'Select one board or configure the three captured viewport ranges.', 'fatal');
     return plan;
   }
   if (plan.diagnostics.some(item => item.severity === 'fatal')) return plan;
@@ -178,9 +179,15 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
   const flows = new Map(ir.nodes.filter(node => validContainer(node, node.children.map(id => nodes.get(id)!)))
     .map(node => [node.id, node.flow!]));
+  const boards = ir.responsive ? ir.responsive.map(item => ir.boards.find(board => board.id === item.boardId)!) : [board];
+  if (ir.responsive && boards.some(item => !flows.has(item.root))) {
+    report(board.id, 'RESPONSIVE_FLOW_UNAVAILABLE', 'responsive', 'All mapped boards need compatible native root layout.',
+      'Review transformed children, invalid cells or incomplete root layout metadata.', 'fatal');
+    return plan;
+  }
   const root = nodes.get(board.root)!;
   const tokens = compileTokens(ir, report);
-  function textBackdrop(node: Node, parent?: Node) {
+  function textBackdrop(node: Node, root: Node, parent?: Node) {
     const bounds = node.geometry.pageBounds;
     for (let ancestor = parent; ancestor; ancestor = nodes.get(ancestor.parent ?? '')) {
       if (ancestor === root) break;
@@ -194,7 +201,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     }
     return { node: root, color: opaqueFillColor(root) };
   }
-  const stem = boardFile(root);
+  const stem = ir.responsive ? 'responsive-board' : boardFile(root);
   const pagePath = `src/pages/${stem}.tsx`;
   const layerPath = 'src/components/layers.tsx';
   const cssPath = `src/styles/${stem}.module.css`;
@@ -213,11 +220,12 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const fonts = new Set<FontFace>();
   const hasWebglBaselines = ir.sourceVersion === '2.20.0' && ir.sourceRenderer === 'wasm';
 
-  report(board.id, flows.has(root.id) ? 'NATIVE_VIEWPORT' : 'FIXED_BOARD', 'boards.viewport', flows.has(root.id)
-    ? 'The board uses native layout with its captured width as the maximum inline size.' : 'The board uses its captured pixel viewport.',
-  'Review the exported layout at the authored dimensions.', 'info');
+  for (const viewport of boards) report(viewport.id, ir.responsive ? 'MAPPED_VIEWPORT' : flows.has(viewport.root) ? 'NATIVE_VIEWPORT' : 'FIXED_BOARD',
+    'boards.viewport', ir.responsive ? 'The authored board is mapped to an explicit CSS viewport range.' : flows.has(viewport.root)
+      ? 'The board uses native layout with its captured width as the maximum inline size.' : 'The board uses its captured pixel viewport.',
+    'Review the exported layout at the authored dimensions.', 'info');
 
-  function renderNode(node: Node, parent?: Node, maskSource = false): string {
+  function renderNode(node: Node, viewport: DesignIR['boards'][number], parent?: Node, maskSource = false): string {
     const layerRules: string[] = [];
     const index = counter++;
     const selector = `layer${index}`;
@@ -230,7 +238,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const autoGrid = parentFlow && parent ? supportsAutoGrid(parentFlow, layoutOrder(parentFlow, parent.children.map(id => nodes.get(id)!))) : false;
     const vector = node.type === 'path' && !transformed && !node.children.length ? observation(node.geometry.pathData) : undefined;
     const supported = vector || ['board', 'group', 'rectangle', 'ellipse', 'text', 'image'].includes(node.type);
-    const size = rotate ? node.geometry.localSize! : parent ? node.geometry.pageBounds : board;
+    const size = rotate ? node.geometry.localSize! : parent ? node.geometry.pageBounds : viewport;
     const effectFinding = (code: string, path: string, reason: string) => report(node.id, code, path, reason, 'Review the original effect in Penpot.');
     const text = node.type === 'text' ? observation(node.text) : undefined;
     const rich = text?.rich;
@@ -248,6 +256,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const declarations = native ? [...native.box, ...native.container, ...native.placement] : [parent ? 'position: absolute' : 'position: relative',
       rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${width}`,
       rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${height}`];
+    if (ir.responsive && !parent) declarations.splice(1, 1, 'width: 100%');
     if (rich?.grow === 'auto-width' && !native) declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
     if (rich) {
       const position = { top: 'flex-start', center: 'center', bottom: 'flex-end' }[rich.verticalAlign];
@@ -319,7 +328,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
           // Chrome's composited light glyph edges are softer than the Penpot WebGL reference.
           // Overlap the same ink at zero offset to increase edge coverage without changing glyph geometry.
           const ink = opaqueFillColor(node);
-          const backdrop = textBackdrop(node, parent);
+          const backdrop = textBackdrop(node, nodes.get(viewport.root)!, parent);
           if (ink && backdrop.color && tokens.themeCount > 1) {
             for (const context of tokens.contexts) {
               if (luminance(tokens.appearance(backdrop.node, 'fill', backdrop.color, context)) <= 0.1 &&
@@ -351,7 +360,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
       placement: native?.placement, orderedChildren: flow ? orderedChildren.map(child => child.id) : undefined,
       complex: Boolean(rich || svg?.markup || clipRadii) });
     const contents = [image, svg?.markup, inset ? `<div aria-hidden="true" className={styles.${inset.selector}} />` : '', editableText,
-      ...orderedChildren.map(child => renderNode(child, node, Boolean(clipRadii && child.id === firstChild?.id)))].filter(Boolean);
+      ...orderedChildren.map(child => renderNode(child, viewport, node, Boolean(clipRadii && child.id === firstChild?.id)))].filter(Boolean);
     const element = `<${tag} className={styles.${selector}} data-source-id=${stringLiteral(node.id)}>`;
     const jsx = [`    ${element}`, ...contents.map(line => `      ${line}`), `    </${tag}>`].join('\n');
     if (!parent) return `${svg?.usesGradient ? '  const paintId = useId();\n' : ''}  return (\n${jsx}\n  );`;
@@ -360,17 +369,19 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     return `<${component} />`;
   }
 
-  const view = renderNode(root);
+  const roots = boards.map(board => nodes.get(board.root)!);
+  const views = boards.map((board, index) => renderNode(roots[index]!, board));
   const reusable = emitComponents(ir, lowered, cssPath, report);
   Object.assign(plan.files, reusable.files);
   Object.assign(plan.sourceMap, reusable.sourceMap);
   if (reusable.evidence.length) visualFeatures.add('definition-backed reusable React components');
   const renderedLayers = [...layerSource].flatMap(([id, source]) => reusable.discarded.has(id) ? [] : [reusable.replaced.get(id) ?? source]);
   const layerRules = [...lowered].flatMap(([id, layer]) => reusable.sourceMap[id] ? [] : layer.rules);
-  const pageLayers = root.children.map(id => layerNames.get(id)!);
+  const pageLayers = roots.flatMap(root => root.children.map(id => layerNames.get(id)!));
   const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
   const reactImport = `import { useId } from 'react';\n`;
-  plan.files[pagePath] = `${pageGradient ? reactImport : ''}${cssImport}${pageImports}\n\nexport default function BoardPage() {\n${view}\n}\n`;
+  const responsive = ir.responsive && responsivePage(ir.responsive, views, `${cssImport}${pageImports}`, pageGradient);
+  plan.files[pagePath] = responsive ? responsive.page : `${pageGradient ? reactImport : ''}${cssImport}${pageImports}\n\nexport default function BoardPage() {\n${views[0]}\n}\n`;
   const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
   if (renderedLayers.length) {
     const imports = reusable.imports.length ? `\n${reusable.imports.join('\n')}` : '';
@@ -381,6 +392,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   plan.fonts = fontFaces.filter(face => fonts.has(face));
   plan.usesFont = plan.fonts.length > 0;
   const font = plan.fonts.map(face => `\n\n@font-face {\n  font-family: "${face.family}";\n  src: url('../assets/${face.file}') format('woff');\n  font-style: ${face.style};\n  font-weight: ${face.weight};\n  font-display: block;\n}`).join('');
+  // Match Penpot's resolved fill when native layout changes the painted box.
+  // Cropping with cover would introduce a new crop at intermediate widths.
   const image = usedImages.size ? '\n\n.imageFill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; border-radius: inherit; }' : '';
   // Anchor the child's alphabetic edge without moving the authored layer box. The identity filter
   // composites this run without LCD color fringes, using the browser's normal glyph hinting.
@@ -399,12 +412,12 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
 }` : '';
   const flow = usesRichText ? '\n\n.richFlow { position: relative; top: var(--tessera-flow-shift, 0px); white-space: inherit; text-rendering: auto; filter: opacity(1); font-synthesis: none; }\n.richFlow p { margin: 0; white-space: break-spaces; }\n.baselineMarker { display: inline-block; inline-size: 0; block-size: 0; vertical-align: baseline; }' : '';
   const svgPaint = usesSvgPaint ? '\n\n.surfacePaint, .vectorPaint { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }\n.surfacePaint { border-radius: inherit; }\n.vectorPaint { overflow: visible; }' : '';
-  plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}${svgPaint}\n\n${layerRules.join('\n\n')}\n`;
+  plan.files[cssPath] = `${base}${font}${image}${baselineCss}${flow}${svgPaint}\n\n${layerRules.join('\n\n')}${responsive ? `\n\n${responsive.css}` : ''}\n`;
   Object.assign(plan.files, tokens.files());
   plan.files['src/App.tsx'] = tokens.app(stem);
   if (tokens.available) visualFeatures.add('authored design token aliases and bindings');
   if (tokens.themeCount > 1) visualFeatures.add('authored theme presets');
-  plan.sourceMap[board.id] = pagePath;
+  for (const viewport of boards) plan.sourceMap[viewport.id] = pagePath;
   plan.images = [...usedImages].sort();
   plan.visualFeatures = [...visualFeatures].sort();
   return plan;

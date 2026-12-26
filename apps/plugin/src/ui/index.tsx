@@ -147,7 +147,7 @@ function Panel() {
       <p role="status">{status}</p>
       {error && <p role="alert">{error}</p>}
     </section>
-    {result && (captureMatches ? <ExportPanel capture={result.payload} assets={result.ir.assets} /> : <section>
+    {result && (captureMatches ? <ExportPanel capture={result.payload} ir={result.ir} /> : <section>
       <p>The board selection changed. Capture the selected boards again to export.</p>
     </section>)}
     {result && <section aria-labelledby="capture-heading">
