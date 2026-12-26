@@ -1,5 +1,8 @@
 import { describe, expect, it, vi } from 'vitest';
+import { readFileSync } from 'node:fs';
 import type { DesignIR, Node, TokenCatalog, TokenDefinition } from '@tessera/ir';
+import { parseIR } from '@tessera/ir';
+import { compile } from './index';
 import { compileTokens, tokenIdentifier } from './tokens';
 
 const token = (name: string, value: string, type = 'color'): TokenDefinition => ({ id: name.replace(/\W/g, '-'), name, type, value });
@@ -63,5 +66,29 @@ describe('token compilation', () => {
     expect(plan.contexts[0]?.resolved.get('surface.shadow')).toMatchObject({ reference: 'shadow.raised', literal: /0px 3px .* 0px #101d3029/ });
     expect(plan.files()['src/design-system/tokens.css']).toContain(`${tokenIdentifier('surface.shadow')}: var(${tokenIdentifier('shadow.raised')})`);
     expect(report).not.toHaveBeenCalled();
+  });
+
+  it('uses a fill token for uniformly colored rich runs without replacing mixed authored paints', () => {
+    const decoded = parseIR(readFileSync(new URL('../../../fixtures/m2/evidence/selected-board.ir.json', import.meta.url), 'utf8'));
+    if (!decoded.ok) throw Error(decoded.issue);
+    const { ir } = decoded;
+    ir.tokens.catalog = { state: 'value', value: { themes: [], sets: [set('base', true, token('copy.ink', '#123456'))] } };
+    const node = ir.nodes.find(node => node.type === 'text')!;
+    if (!('value' in node.text)) throw Error('Fixture text unavailable.');
+    node.paint.fills = { state: 'absent' };
+    node.tokenBindings = { state: 'value', value: [{ property: 'fill', name: 'copy.ink' }] };
+    const run = { fontId: 'sourcesanspro', fontFamily: 'sourcesanspro', fontSize: 16, fontWeight: 400, fontStyle: 'normal',
+      lineHeight: 1.2, letterSpacing: 0, color: '#123456', opacity: 1, decoration: 'none' } as const;
+    const rich = { grow: 'auto-height', verticalAlign: 'top', paragraphs: [
+      { start: 0, end: 4, align: 'left', runs: [{ ...run, start: 0, end: 4 }] },
+      { start: 5, end: 8, align: 'left', runs: [{ ...run, start: 5, end: 8 }] },
+    ] } as const;
+    node.text.value.characters = 'Copy\nInk';
+    node.text.value.rich = { ...rich, paragraphs: rich.paragraphs.map(paragraph => ({ ...paragraph, runs: paragraph.runs.map(run => ({ ...run })) })) };
+    const styles = () => Object.entries(compile(ir, new Map()).files).filter(([path]) => path.startsWith('src/styles/')).map(([, file]) => file).join('\n');
+    expect(styles()).toContain(`color: var(${tokenIdentifier('copy.ink')})`);
+    node.text.value.rich.paragraphs[1]!.runs[0]!.color = '#e63b21';
+    expect(styles()).not.toContain(`color: var(${tokenIdentifier('copy.ink')})`);
+    expect(styles()).toContain('#e63b21');
   });
 });

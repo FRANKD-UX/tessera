@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { buildZip, prepareExport } from '@tessera/exporter';
 import type { ImagePermission } from '@tessera/exporter';
-import { responsiveRoles, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
-import type { DesignIR, ResponsiveRole } from '@tessera/ir';
+import { responsiveRoles, validateOverlayConfiguration, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
+import type { DesignIR, OverlayConfiguration, ResponsiveRole } from '@tessera/ir';
 import type { Payload } from '../protocol';
 import styles from './panel.module.css';
 import { RouteControls } from './RouteControls';
 import type { PageDraft } from './RouteControls';
+import { OverlayControls } from './OverlayControls';
 
 export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR }) {
   const assets = ir.assets;
@@ -17,27 +18,33 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
   const [routed, setRouted] = useState(false);
   const [pages, setPages] = useState<PageDraft[]>([]);
   const [landing, setLanding] = useState<number>();
+  const [overlays, setOverlays] = useState<OverlayConfiguration>({ targets: [], confirmBoardAnchors: false });
   const boardNames = useMemo(() => {
     const names = new Map(ir.nodes.map(node => [node.id, 'value' in node.name ? node.name.value : node.sourceId]));
     return ir.boards.map(board => ({ ...board, name: names.get(board.root) }));
   }, [ir]);
+  const pageBoards = useMemo(() => boardNames.filter(board => !overlays.targets.some(target => target.boardId === board.id)), [boardNames, overlays]);
+  const overlayCandidates = boardNames.filter(board => ir.overlayActions?.some(action => action.kind !== 'close-overlay' && action.destination === board.id));
   const assetChoices = useMemo(() => {
     const decodable = new Set(capture.bytes.map(attachment => attachment.id));
     return [...new Map(assets.filter(asset => decodable.has(asset.id)).map(asset => [asset.digest, asset])).values()];
   }, [assets, capture]);
   const preflight = useMemo(() => {
+    const configured = overlays.targets.length ? validateOverlayConfiguration(overlays, ir.boards) : undefined;
+    if (configured && !configured.ok) return { prepared: null, error: configured.issue };
+    const sources = { nodes: ir.nodes, boards: pageBoards };
     const minWidth = (role: ResponsiveRole) => role === 'mobile' ? 0 : /^\d+$/.test(breakpoints[role]) ? Number(breakpoints[role]) : NaN;
     const mapping = responsive ? validateResponsiveMapping(responsiveRoles.map(role => ({ role, boardId: boardChoices[role] ?? '',
-      minWidth: minWidth(role) })), ir) : undefined;
+      minWidth: minWidth(role) })), sources) : undefined;
     if (mapping && !mapping.ok) return { prepared: null, error: mapping.issue, configured: undefined };
     const routePlan = routed ? validateRoutes({ landing: landing === undefined ? '' : pages[landing]?.path,
       pages: pages.map(page => ({ name: page.name, path: page.path,
-        viewports: responsiveRoles.map(role => ({ role, boardId: page.choices[role] ?? '', minWidth: minWidth(role) })) })) }, ir) : undefined;
+        viewports: responsiveRoles.map(role => ({ role, boardId: page.choices[role] ?? '', minWidth: minWidth(role) })) })) }, sources) : undefined;
     if (routePlan && !routePlan.ok) return { prepared: null, error: routePlan.issue };
-    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions, mapping?.mapping, routePlan?.routes),
+    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions, mapping?.mapping, routePlan?.routes, configured?.configuration),
       error: '', configured: mapping?.mapping, routePlan: routePlan?.routes }; }
     catch (error) { return { prepared: null, error: error instanceof Error ? error.message : 'Export preflight failed.' }; }
-  }, [capture, permissions, responsive, routed, pages, landing, boardChoices, breakpoints, ir]);
+  }, [capture, permissions, responsive, routed, pages, landing, boardChoices, breakpoints, ir, overlays, pageBoards]);
   const [acknowledged, setAcknowledged] = useState(false);
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
@@ -109,7 +116,9 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
   return <section aria-labelledby="export-heading">
     <h2 id="export-heading">React project export</h2>
     <p>This export uses the captured board snapshot. Recapture to include newer edits.</p>
-    {ir.boards.length > 1 && <label className={styles.acknowledge}>
+    {overlayCandidates.length > 0 && <OverlayControls candidates={overlayCandidates} configuration={overlays} disabled={busy}
+      update={next => { setOverlays(next); resetPreflight(); }} />}
+    {pageBoards.length > 1 && <label className={styles.acknowledge}>
       <input type="checkbox" checked={responsive} disabled={busy} onChange={event => {
         setResponsive(event.target.checked); if (event.target.checked) setRouted(false); resetPreflight();
       }} /> Map captured boards to responsive viewports
@@ -125,7 +134,7 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
               setBoardChoices({ ...boardChoices, [role]: event.target.value }); resetPreflight();
             }}>
               <option value="">Choose a captured board</option>
-              {boardNames.map(board => <option key={board.id} value={board.id}>
+               {pageBoards.map(board => <option key={board.id} value={board.id}>
                 {board.name ?? board.root} ({Math.round(board.width)} × {Math.round(board.height)}) · {board.root.split(':').at(-1)}
               </option>)}
             </select>
@@ -141,17 +150,17 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
         <pre data-testid="responsive-ir">{JSON.stringify({ ...ir, responsive: preflight.configured }, null, 2)}</pre>
       </details>}
     </fieldset>}
-    {ir.boards.length >= 6 && <label className={styles.acknowledge}>
+    {pageBoards.length >= 6 && <label className={styles.acknowledge}>
       <input type="checkbox" checked={routed} disabled={busy} onChange={event => {
         setRouted(event.target.checked); if (event.target.checked) setResponsive(false); resetPreflight();
       }} /> Configure routed pages
     </label>}
-    {routed && <RouteControls pages={pages} landing={landing} boards={boardNames} breakpoints={breakpoints} disabled={busy}
+    {routed && <RouteControls pages={pages} landing={landing} boards={pageBoards} breakpoints={breakpoints} disabled={busy}
       updatePages={next => { setPages(next); resetPreflight(); }} updateLanding={next => { setLanding(next); resetPreflight(); }}
       updateBreakpoint={(role, value) => { setBreakpoints({ ...breakpoints, [role]: value }); resetPreflight(); }} />}
     {preflight.routePlan && <details>
       <summary>Validated routing IR</summary>
-      <pre data-testid="routing-ir">{JSON.stringify({ ...ir, routes: preflight.routePlan }, null, 2)}</pre>
+      <pre data-testid="routing-ir">{JSON.stringify({ ...ir, routes: preflight.routePlan, overlays: overlays.targets.length ? overlays : undefined }, null, 2)}</pre>
     </details>}
     {preflight.routePlan && ir.interactions.length > 0 && <details>
       <summary>Authored navigation destinations ({ir.interactions.length})</summary>

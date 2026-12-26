@@ -1,7 +1,7 @@
 import { digest, imageForPackaging, inspectImage } from '@tessera/assets';
 import { compilerVersion, compile } from '@tessera/compiler';
 import type { FilePlan, LocalImage } from '@tessera/compiler';
-import { limits, parseIR, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
+import { limits, parseIR, validateOverlayConfiguration, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
 import type { Diagnostic } from '@tessera/ir';
 import { strToU8, zipSync } from 'fflate';
 import type { Zippable } from 'fflate';
@@ -40,18 +40,24 @@ function readFont(face: FilePlan['fonts'][number]): Uint8Array<ArrayBuffer> {
 }
 
 /** Qualify captured assets and build the complete file plan before asking for acknowledgment. */
-export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map(), responsive?: unknown, routes?: unknown): PreparedExport {
+export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map(), responsive?: unknown, routes?: unknown, overlays?: unknown): PreparedExport {
   const result = parseIR(irJson);
   if (!result.ok) throw new Error(result.issue);
   const ir = result.ir;
+  if (overlays !== undefined) {
+    const verified = validateOverlayConfiguration(overlays, ir.boards);
+    if (!verified.ok) throw new Error(verified.issue);
+    ir.overlays = verified.configuration;
+  }
+  const pageSources = { boards: ir.boards.filter(board => !ir.overlays?.targets.some(target => target.boardId === board.id)), nodes: ir.nodes };
   if (responsive !== undefined) {
-    const mapping = validateResponsiveMapping(responsive, ir);
+    const mapping = validateResponsiveMapping(responsive, pageSources);
     if (!mapping.ok) throw new Error(mapping.issue);
     ir.responsive = mapping.mapping;
   }
   if (routes !== undefined) {
     if (ir.responsive) throw new Error('Choose routed pages or a single responsive composition.');
-    const verified = validateRoutes(routes, ir);
+    const verified = validateRoutes(routes, pageSources);
     if (!verified.ok) throw new Error(verified.issue);
     ir.routes = verified.routes;
   }
@@ -114,7 +120,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   }
   files.set('export-manifest.json', json({
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
-    boards: ir.boards, responsive: ir.responsive, routes: ir.routes, flows: ir.flows,
+    boards: ir.boards, responsive: ir.responsive, routes: ir.routes, overlays: ir.overlays, overlayActions: ir.overlayActions, flows: ir.flows,
     navigation: ir.interactions.length ? ir.interactions : undefined, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
     features: [ir.routes ? 'explicit responsive page routes' : ir.responsive ? 'explicit responsive viewport mapping' : 'single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
       ...plan.visualFeatures,

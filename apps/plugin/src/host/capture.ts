@@ -1,6 +1,6 @@
 import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
 import { assetId, boardId, gradientSchema, limits, nodeId, parseIR, pathDataSchema, sourceId } from '@tessera/ir';
-import type { Asset, ComponentRecord, DesignIR, Diagnostic, Fill, Navigation, Node } from '@tessera/ir';
+import type { Asset, ComponentRecord, DesignIR, Diagnostic, Fill, Navigation, Node, OverlayAction } from '@tessera/ir';
 import { digest, imageMimes, inspectImage, safeDimensions } from '@tessera/assets';
 import { payloadSchema } from '../protocol';
 import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
@@ -259,6 +259,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   const components = new Map<string, ComponentRecord>();
   const nodes: Node[] = [];
   const interactions: Navigation[] = [];
+  const overlayActions: OverlayAction[] = [];
   const richShapes: { shape: Text; node: Node; boardId: string }[] = [];
   const visited = new Set<string>();
   const fontSafe = new Set<string>();
@@ -285,7 +286,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
       const node = readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, components, report);
       nodes.push(node);
       interactions.push(...readNavigation(shape, id, scope, (code, path, reason) =>
-        report(id, code, path, reason, 'Use an unambiguous click action and a supported destination sibling.')));
+        report(id, code, path, reason, 'Use an unambiguous supported trigger and a captured destination board.'), overlayActions));
       if (shape.type === 'text' && 'value' in node.text && node.text.value.rich) richShapes.push({ shape, node, boardId: board.id });
       for (const child of [...children].reverse()) {
         if (child.parent?.id !== shape.id) throw new CaptureError('stale-selection');
@@ -330,6 +331,7 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   const ir: DesignIR = {
     schemaVersion: 1, sourceVersion: host.version, source: scope, sourceRenderer,
     boards, nodes, components: [...components.values()].sort(compareIds), tokens, assets, interactions,
+    overlayActions: overlayActions.length ? overlayActions : undefined,
     flows: selection.page.flows?.slice(0, 64).flatMap(flow => {
       const start = flow.startingBoard?.id;
       return sourceId.safeParse(start).success ? [{ name: (flow.name ?? '').slice(0, 256), startingBoard: boardId(scope, start) }] : [];

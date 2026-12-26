@@ -23,6 +23,7 @@ const pages = [{ key: 'home', name: 'Home', path: '/' }, { key: 'destinations', 
 const roles = ['mobile', 'tablet', 'desktop'];
 const widths = { mobile: 390, tablet: 768, desktop: 1280 };
 const starts = { mobile: 0, tablet: 768, desktop: 1200 };
+const portBase = Number(process.env.TESSERA_MERIDIAN_PORT_BASE ?? 19047);
 const refs = new Map();
 for (const { key } of pages) for (const role of roles) for (const theme of ['light', 'dark']) {
   const name = `${key}-${role}-${theme}`;
@@ -184,8 +185,8 @@ try {
   const stage = await mkdtemp(join('/tmp/opencode', 'meridian-verified-'));
   execFileSync('unzip', ['-q', join(output, 'meridian-react-project.zip'), '-d', stage]);
   for (const args of [['install'], ['run', 'build']]) log(execFileSync('npm', args, { cwd: stage, timeout: 120_000 }).toString().trim());
-  const dev = server(stage, 'dev', 19047);
-  const prod = server(stage, 'preview', 19048);
+  const dev = server(stage, 'dev', portBase);
+  const prod = server(stage, 'preview', portBase + 1);
   await page.goto('about:blank');
   let allowed;
   const denied = [];

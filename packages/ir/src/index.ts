@@ -5,6 +5,9 @@ import { componentPartSchema, componentRecordSchema } from './components';
 import { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
 import { responsiveSchema, validateResponsiveMapping } from './responsive';
 import { navigationSchema, prototypeFlowSchema, routesSchema, validateRoutes } from './navigation';
+import { overlayActionSchema, overlayConfigurationSchema, validateOverlayConfiguration } from './overlays';
+export { overlayPosition, validateOverlayConfiguration } from './overlays';
+export type { OverlayAction, OverlayConfiguration } from './overlays';
 export { safeExternalUrl, validateRoutes } from './navigation';
 export type { Navigation, PrototypeFlow, RouteConfiguration } from './navigation';
 export { responsiveRoles, validateResponsiveMapping } from './responsive';
@@ -188,6 +191,8 @@ export const irSchema = z.strictObject({
   })).min(1).max(limits.boards),
   responsive: responsiveSchema.optional(),
   routes: routesSchema.optional(),
+  overlays: overlayConfigurationSchema.optional(),
+  overlayActions: z.array(overlayActionSchema).max(2048).optional(),
   flows: z.array(prototypeFlowSchema).max(64).optional(),
   nodes: z.array(node).min(1).max(limits.nodes),
   components: z.array(componentRecordSchema).max(limits.nodes),
@@ -302,16 +307,22 @@ function graphIssue(ir: DesignIR): string | undefined {
     }
   }
   if (visited.size !== nodes.size) return 'Unreachable nodes are not allowed.';
+  if (ir.overlays) {
+    const configured = validateOverlayConfiguration(ir.overlays, ir.boards);
+    if (!configured.ok) return configured.issue;
+  }
+  const pageSources = { boards: ir.boards.filter(board => !ir.overlays?.targets.some(target => target.boardId === board.id)), nodes: ir.nodes };
   if (ir.responsive) {
     if (ir.routes) return 'Do not combine a single responsive composition with routed pages.';
-    const mapped = validateResponsiveMapping(ir.responsive, ir);
+    const mapped = validateResponsiveMapping(ir.responsive, pageSources);
     if (!mapped.ok) return mapped.issue;
   }
   if (ir.routes) {
-    const mapped = validateRoutes(ir.routes, ir);
+    const mapped = validateRoutes(ir.routes, pageSources);
     if (!mapped.ok) return mapped.issue;
   }
   if (ir.interactions.some(item => !nodes.has(item.sourceId))) return 'Navigation source does not exist.';
+  if (ir.overlayActions?.some(item => !nodes.has(item.sourceId))) return 'Overlay interaction source does not exist.';
   if (usedAssets.size !== assets.size) return 'Unreferenced assets are not allowed.';
   if (hasUnlinkedObservation(ir.tokens, diagnostics, ir.boards.map(board => board.id))) return 'Token observation lacks a matching diagnostic.';
   return undefined;

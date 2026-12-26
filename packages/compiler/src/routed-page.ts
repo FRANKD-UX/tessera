@@ -1,7 +1,7 @@
 import type { RouteConfiguration } from '@tessera/ir';
 import { stringLiteral } from './style-values';
 
-export function routedPage(routes: RouteConfiguration, views: string[], imports: string, gradients: boolean) {
+export function routedPage(routes: RouteConfiguration, views: string[], imports: string, gradients: boolean, overlays = false) {
   const css: string[] = [];
   const canvases: string[] = [];
   let offset = 0;
@@ -37,7 +37,8 @@ function subscribeViewport(update: () => void) {
 function PageViewport({ page }: { page: LogicalPage }) {
   const index = useSyncExternalStore(subscribeViewport, () => page.viewports.findIndex(view => queries.get(view.query)?.matches));
   const { role, Canvas, className } = page.viewports[index < 0 ? 0 : index]!;
-  return <div className={className} data-viewport-layout={role} data-logical-page={page.path}><Canvas /></div>;
+  return <div className={className} data-viewport-layout={role} data-logical-page={page.path}>${overlays
+    ? '<OverlayScope key={page.path + role}><Canvas /></OverlayScope>' : '<Canvas />'}</div>;
 }
 
 export default function BoardPage() {

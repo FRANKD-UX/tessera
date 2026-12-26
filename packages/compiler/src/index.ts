@@ -12,9 +12,11 @@ import type { Layer } from './component-emission';
 import { layoutOrder, nativeStyles, supportsAutoGrid, validContainer } from './native-layout';
 import { responsivePage } from './responsive-page';
 import { navigationCss, navigationRuntime, resolveLinks } from './navigation';
+import { resolveOverlayActions } from './overlay-actions';
+import { overlayCss, overlayRuntime } from './overlay-runtime';
 import { routedPage } from './routed-page';
 
-export const compilerVersion = '0.4.3';
+export const compilerVersion = '0.4.4';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -125,11 +127,14 @@ function rule(selector: string, declarations: string[]) {
   return `.${selector} {\n${declarations.map(declaration => `  ${declaration};`).join('\n')}\n}`;
 }
 
-function renderRich(node: Node, characters: string, rich: RichText, selector: string, rules: string[], fonts: Set<FontFace>, report: Report) {
+function renderRich(node: Node, characters: string, rich: RichText, selector: string, rules: string[], fonts: Set<FontFace>, token: PropertyToken, report: Report) {
   const baselines = rich.lineBaselines;
   const first = baselines?.[0];
   const steps = baselines && baselines.length > 1 ? baselines.slice(1).map((value, index) => value - baselines[index]!) : [];
   const runs = rich.paragraphs.flatMap(paragraph => paragraph.runs);
+  const firstRun = runs[0];
+  const uniformInk = firstRun && runs.every(run => run.color === firstRun.color && run.opacity === firstRun.opacity)
+    ? token('fill', firstRun.color, 'color') : undefined;
   const sharedHeight = runs[0] && runs.every(run => run.fontSize * run.lineHeight === runs[0]!.fontSize * runs[0]!.lineHeight);
   const mean = steps.length ? steps.reduce((total, step) => total + step, 0) / steps.length : undefined;
   const snappedHeight = sharedHeight && mean && steps.every(step => Math.abs(step - mean) <= 1) ? mean : undefined;
@@ -144,7 +149,8 @@ function renderRich(node: Node, characters: string, rich: RichText, selector: st
       rules.push(rule(name, [
         `font-family: ${face ? `"${face.family}", sans-serif` : 'sans-serif'}`, `font-size: ${run.fontSize}px`, `font-weight: ${run.fontWeight}`,
         `font-style: ${run.fontStyle}`, `line-height: ${snappedHeight === undefined ? run.lineHeight : `${snappedHeight}px`}`,
-        `letter-spacing: ${run.letterSpacing}px`, `text-decoration: ${run.decoration}`, `color: ${withOpacity(run.color, run.opacity)}`,
+        `letter-spacing: ${run.letterSpacing}px`, `text-decoration: ${run.decoration}`,
+        `color: ${uniformInk ? withTokenOpacity(uniformInk, run.opacity) : withOpacity(run.color, run.opacity)}`,
       ]));
       return `<span className={styles.${name}}>{${stringLiteral(characters.slice(run.start, run.end))}}</span>`;
     });
@@ -171,9 +177,12 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const report: Report = (id, code, path, reason, resolution, severity = 'warning') => {
     plan.diagnostics.push({ id: `export:${id}:${code}:${path}`, code, sourceIds: [id], path, reason, resolution, severity, fidelityLoss: severity !== 'info' });
   };
-  const board = ir.boards[0]!;
+  const overlayIds = new Set(ir.overlays?.targets.map(target => target.boardId));
+  const pageBoards = ir.boards.filter(board => !overlayIds.has(board.id));
+  const overlayBoards = ir.boards.filter(board => overlayIds.has(board.id));
+  const board = pageBoards[0]!;
   const mapping = ir.routes?.pages.flatMap(page => page.viewports) ?? ir.responsive;
-  if (ir.boards.length !== 1 && !mapping) {
+  if (pageBoards.length !== 1 && !mapping) {
     report(board.id, 'ONE_BOARD', 'boards', 'Multiple boards need an explicit viewport mapping.', 'Select one board or configure the three captured viewport ranges.', 'fatal');
     return plan;
   }
@@ -182,7 +191,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
   const flows = new Map(ir.nodes.filter(node => validContainer(node, node.children.map(id => nodes.get(id)!)))
     .map(node => [node.id, node.flow!]));
-  const boards = mapping ? mapping.map(item => ir.boards.find(board => board.id === item.boardId)!) : [board];
+  const boards = mapping ? mapping.map(item => pageBoards.find(board => board.id === item.boardId)!) : [board];
   if (mapping && boards.some(item => !flows.has(item.root))) {
     report(board.id, 'RESPONSIVE_FLOW_UNAVAILABLE', 'responsive', 'All mapped boards need compatible native root layout.',
       'Review transformed children, invalid cells or incomplete root layout metadata.', 'fatal');
@@ -191,6 +200,8 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const root = nodes.get(board.root)!;
   const tokens = compileTokens(ir, report);
   const links = resolveLinks(ir, report);
+  const overlayActions = resolveOverlayActions(ir, links, report);
+  const hasOverlays = overlayBoards.length > 0;
   function textBackdrop(node: Node, root: Node, parent?: Node) {
     const bounds = node.geometry.pageBounds;
     for (let ancestor = parent; ancestor; ancestor = nodes.get(ancestor.parent ?? '')) {
@@ -218,7 +229,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   let usesBaseline = false;
   let usesRichText = false;
   let usesSvgPaint = false;
-  let pageGradient = false;
+  const gradientRoots = new Set<string>();
   let layerGradient = false;
   const visualFeatures = new Set<string>();
   const fonts = new Set<FontFace>();
@@ -260,7 +271,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const declarations = native ? [...native.box, ...native.container, ...native.placement] : [parent ? 'position: absolute' : 'position: relative',
       rich?.grow === 'auto-width' ? 'width: max-content' : `width: ${width}`,
       rich && rich.grow !== 'fixed' ? `min-height: ${size.height}px` : `height: ${height}`];
-    if (mapping && !parent) declarations.splice(1, 1, 'width: 100%');
+    if (mapping && !parent && !overlayIds.has(viewport.id)) declarations.splice(1, 1, 'width: 100%');
     if (rich?.grow === 'auto-width' && !native) declarations.push(`min-width: ${size.width}px`, 'white-space: pre');
     if (rich) {
       const position = { top: 'flex-start', center: 'center', bottom: 'flex-end' }[rich.verticalAlign];
@@ -303,7 +314,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     if (svg?.markup) usesSvgPaint = true;
     if (svg?.usesGradient) {
       if (parent) layerGradient = true;
-      else pageGradient = true;
+      else gradientRoots.add(node.id);
       visualFeatures.add('editable linear and radial gradient paint');
     }
     if (svg?.markup && vector) visualFeatures.add('editable SVG paths');
@@ -347,19 +358,19 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
         }
       }
     }
-    binding.finish();
     layerRules.push(rule(selector, declarations));
     if (inset) layerRules.push(rule(inset.selector, inset.declarations));
-    plan.sourceMap[node.id] = parent ? layerPath : pagePath;
+    plan.sourceMap[node.id] = parent ? layerPath : overlayIds.has(viewport.id) ? 'src/pages/overlay-boards.tsx' : pagePath;
 
     const image = paint ? `<img className={styles.imageFill} alt="" src={new URL('../assets/${paint}', import.meta.url).href} />` : '';
     if (paint) usedImages.add(paint);
     const literal = text ? `{${stringLiteral(text.characters)}}` : '';
     if (rich) usesRichText = true;
-    const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, report)
+    const editableText = rich ? renderRich(node, text!.characters, rich, selector, layerRules, fonts, token, report)
       : baseline === undefined ? literal : `<span className={styles.baselineText}>${literal}</span>`;
-    const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : 'main';
-    const action = links.get(node.id);
+    binding.finish();
+    const tag = parent ? node.type === 'text' && !rich && node.children.length === 0 ? 'p' : 'div' : overlayIds.has(viewport.id) ? 'div' : 'main';
+    const action = overlayActions.get(node.id) ?? links.get(node.id);
     lowered.set(node.id, { node, selector, functionName: component, tag, declarations, rules: layerRules,
       image: paint, text: text?.characters, baseline: baseline !== undefined, inset, rich: Boolean(rich),
       placement: native?.placement, orderedChildren: flow ? orderedChildren.map(child => child.id) : undefined,
@@ -377,22 +388,44 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
 
   const roots = boards.map(board => nodes.get(board.root)!);
   const views = boards.map((board, index) => renderNode(roots[index]!, board));
+  const overlayRoots = overlayBoards.map(board => nodes.get(board.root)!);
+  const overlayViews = overlayBoards.map((board, index) => renderNode(overlayRoots[index]!, board));
   const reusable = emitComponents(ir, lowered, cssPath, report);
   Object.assign(plan.files, reusable.files);
   Object.assign(plan.sourceMap, reusable.sourceMap);
   if (reusable.evidence.length) visualFeatures.add('definition-backed reusable React components');
   const renderedLayers = [...layerSource].flatMap(([id, source]) => reusable.discarded.has(id) ? [] : [reusable.replaced.get(id) ?? source]);
   const layerRules = [...lowered].flatMap(([id, layer]) => reusable.sourceMap[id] ? [] : layer.rules);
-  const pageLayers = roots.flatMap(root => root.children.map(id => layerNames.get(id)!));
-  const pageImports = pageLayers.length ? `\nimport { ${pageLayers.join(', ')} } from '../components/layers';` : '';
+  const importLayers = (roots: Node[]) => {
+    const layers = roots.flatMap(root => root.children.map(id => layerNames.get(id)!));
+    return layers.length ? `\nimport { ${layers.join(', ')} } from '../components/layers';` : '';
+  };
+  const pageImports = importLayers(roots);
   const reactImport = `import { useId } from 'react';\n`;
-  const responsive = ir.responsive && responsivePage(ir.responsive, views, `${cssImport}${pageImports}`, pageGradient);
-  const routed = ir.routes && routedPage(ir.routes, views, `${cssImport}${pageImports}`, pageGradient);
-  plan.files[pagePath] = routed?.source ?? responsive?.page ?? `${pageGradient ? reactImport : ''}${cssImport}${pageImports}\n\nexport default function BoardPage() {\n${views[0]}\n}\n`;
-  if (ir.routes) {
-    plan.files['src/navigation.tsx'] = navigationRuntime(ir.routes.landing);
+  const scopeImport = hasOverlays ? `\nimport { OverlayScope } from '../overlays';` : '';
+  const imports = `${cssImport}${pageImports}${scopeImport}`;
+  const pageUsesId = roots.some(root => gradientRoots.has(root.id));
+  const responsive = ir.responsive && responsivePage(ir.responsive, views, imports, pageUsesId, hasOverlays);
+  const routed = ir.routes && routedPage(ir.routes, views, imports, pageUsesId, hasOverlays);
+  const single = hasOverlays ? `function Canvas() {\n${views[0]}\n}\n\nexport default function BoardPage() { return <OverlayScope width={${board.width}}><Canvas /></OverlayScope>; }`
+    : `export default function BoardPage() {\n${views[0]}\n}`;
+  plan.files[pagePath] = routed?.source ?? responsive?.page ?? `${pageUsesId ? reactImport : ''}${imports}\n\n${single}\n`;
+  if (ir.routes || hasOverlays) {
+    plan.files['src/navigation.tsx'] = navigationRuntime(ir.routes?.landing, hasOverlays);
     plan.files['src/navigation.module.css'] = navigationCss;
-    visualFeatures.add('authored links with accessible client routing');
+    if (ir.routes) visualFeatures.add('authored links with accessible client routing');
+  }
+  if (hasOverlays) {
+    const definitions = overlayBoards.map((board, index) => {
+      const target = ir.overlays!.targets.find(target => target.boardId === board.id)!;
+      return `  [${stringLiteral(board.id)}, { name: ${stringLiteral(target.name)}, width: ${board.width}, height: ${board.height}, modal: ${target.mode === 'modal'}, Canvas: Overlay${index} }],`;
+    });
+    const bodies = overlayViews.map((view, index) => `function Overlay${index}() {\n${view}\n}`).join('\n\n');
+    const overlayUsesId = overlayRoots.some(root => gradientRoots.has(root.id));
+    plan.files['src/pages/overlay-boards.tsx'] = `${overlayUsesId ? reactImport : ''}${cssImport}${importLayers(overlayRoots)}\n\n${bodies}\n\nexport const overlayBoards = new Map([\n${definitions.join('\n')}\n]);\n`;
+    plan.files['src/overlays.tsx'] = overlayRuntime;
+    plan.files['src/overlays.module.css'] = overlayCss;
+    visualFeatures.add('authored overlays and accessible controls');
   }
   const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
   if (renderedLayers.length) {
@@ -432,6 +465,7 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   if (tokens.available) visualFeatures.add('authored design token aliases and bindings');
   if (tokens.themeCount > 1) visualFeatures.add('authored theme presets');
   for (const viewport of boards) plan.sourceMap[viewport.id] = pagePath;
+  for (const viewport of overlayBoards) plan.sourceMap[viewport.id] = 'src/pages/overlay-boards.tsx';
   plan.images = [...usedImages].sort();
   plan.visualFeatures = [...visualFeatures].sort();
   return plan;

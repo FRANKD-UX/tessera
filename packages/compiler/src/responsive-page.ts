@@ -1,7 +1,7 @@
 import type { ResponsiveMapping } from '@tessera/ir';
 import { stringLiteral } from './style-values';
 
-export function responsivePage(mapping: ResponsiveMapping, views: string[], imports: string, gradients: boolean) {
+export function responsivePage(mapping: ResponsiveMapping, views: string[], imports: string, gradients: boolean, overlays = false) {
   const ranges = mapping.map(({ role, minWidth }, index) => {
     const next = mapping[index + 1]?.minWidth;
     const query = [minWidth ? `(width >= ${minWidth}px)` : '', next ? `(width < ${next}px)` : ''].filter(Boolean).join(' and ');
@@ -15,7 +15,7 @@ export function responsivePage(mapping: ResponsiveMapping, views: string[], impo
   const entries = ranges.map(({ role, query }) => `  { role: ${stringLiteral(role)}, query: ${stringLiteral(query)} },`).join('\n');
   const components = ranges.map(({ name }, index) => `function ${name}Canvas() {\n${views[index]}\n}`).join('\n\n');
   const variants = ranges.map(({ role, name }) =>
-    `    case ${stringLiteral(role)}: return <div className={styles.viewport${name}} data-viewport-layout=${stringLiteral(role)}><${name}Canvas /></div>;`).join('\n');
+    `    case ${stringLiteral(role)}: return <div className={styles.viewport${name}} data-viewport-layout=${stringLiteral(role)}>${overlays ? `<OverlayScope key=${stringLiteral(role)}><${name}Canvas /></OverlayScope>` : `<${name}Canvas />`}</div>;`).join('\n');
   const page = `import { useSyncExternalStore${gradients ? ', useId' : ''} } from 'react';\n${imports}\n\n${components}\n\nconst ranges = [\n${entries}\n] as const;
 const queries = ranges.map(range => window.matchMedia(range.query));
 

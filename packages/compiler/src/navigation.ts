@@ -2,7 +2,7 @@ import type { DesignIR } from '@tessera/ir';
 import { stringLiteral } from './style-values';
 
 export type LinkAction = { kind: 'internal'; href: string; preserveScroll?: boolean } | { kind: 'external'; href: string } | { kind: 'back' };
-type Finding = (id: string, code: string, path: string, reason: string, resolution: string) => void;
+export type Finding = (id: string, code: string, path: string, reason: string, resolution: string) => void;
 
 export function resolveLinks(ir: DesignIR, finding: Finding) {
   const links = new Map<string, LinkAction>();
@@ -42,23 +42,24 @@ export function resolveLinks(ir: DesignIR, finding: Finding) {
   return links;
 }
 
-export function navigationRuntime(landing: string) {
+export function navigationRuntime(landing: string | undefined, overlays = false) {
   return `import { useSyncExternalStore } from 'react';
 import type { CSSProperties, MouseEvent, ReactNode } from 'react';
 import styles from './navigation.module.css';
+${overlays ? "import { OverlayButton } from './overlays';\nimport type { OverlayControl } from './overlays';" : ''}
 
 export type NavigationAction = { kind: 'internal'; href: string; preserveScroll?: boolean }
   | { kind: 'external'; href: string }
-  | { kind: 'back' };
+  | { kind: 'back' }${overlays ? ' | OverlayControl' : ''};
 
-const landing = ${stringLiteral(landing)};
+const landing = ${landing ? stringLiteral(landing) : 'undefined'};
 const change = 'tessera:navigation';
 const depthKey = 'tesseraNavigationDepth';
 const depth = () => typeof window.history.state?.[depthKey] === 'number' ? window.history.state[depthKey] as number : 0;
-if (!window.history.state || typeof window.history.state[depthKey] !== 'number') {
+if (landing && (!window.history.state || typeof window.history.state[depthKey] !== 'number')) {
   window.history.replaceState({ ...window.history.state, [depthKey]: 0 }, '');
 }
-if (window.location.pathname === '/' && landing !== '/') window.history.replaceState(window.history.state, '', landing);
+if (landing && window.location.pathname === '/' && landing !== '/') window.history.replaceState(window.history.state, '', landing);
 
 function subscribe(update: () => void) {
   window.addEventListener('popstate', update);
@@ -85,6 +86,7 @@ type Props = { as?: 'div' | 'p'; action?: NavigationAction; className?: string; 
 export function NavigationTarget({ as: Element = 'div', action, children, className, ...props }: Props) {
   const steps = useSyncExternalStore(subscribe, depth);
   const classes = [styles.control, className].filter(Boolean).join(' ');
+  ${overlays ? "if (action?.kind === 'overlay') return <OverlayButton {...props} className={classes} action={action}>{children}</OverlayButton>;" : ''}
   if (action?.kind === 'internal') {
     return <a {...props} className={classes} href={action.href} onClick={event => follow(event, action.href, action.preserveScroll)}>{children}</a>;
   }

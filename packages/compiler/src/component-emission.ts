@@ -2,12 +2,13 @@ import { variantKey } from '@tessera/ir';
 import type { ComponentRecord, DesignIR, Node } from '@tessera/ir';
 import { observation, stringLiteral } from './style-values';
 import type { LinkAction } from './navigation';
+import type { OverlayControl } from './overlay-actions';
 
 export type Layer = {
   node: Node; selector: string; tag: string; declarations: string[]; rules: string[]; functionName: string;
   image?: string; text?: string; baseline: boolean; complex: boolean;
   rich?: boolean; placement?: string[]; orderedChildren?: string[];
-  navigation?: LinkAction;
+  navigation?: LinkAction | OverlayControl;
   inset?: { selector: string; declarations: string[] };
 };
 type Slot = { layer: Layer; nested: boolean; children: Slot[]; key: string };
