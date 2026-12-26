@@ -1,0 +1,22 @@
+{
+  "preview": "http://127.0.0.1:19056/",
+  "appearance": "Light",
+  "viewport": {
+    "width": 1280,
+    "height": 1040
+  },
+  "closedState": true,
+  "dedicatedTabCount": 1,
+  "originalZipSha256": "1b8a71f597a79a030ada335d549998acef188ed39468ebc52a22bd93e10621cf",
+  "supplemental": {
+    "transparentOutsideDismissPassed": true,
+    "manualPlacementCssPx": [
+      24,
+      155
+    ],
+    "overlayRetainedWithinMobileRange": [
+      390,
+      460
+    ]
+  }
+}

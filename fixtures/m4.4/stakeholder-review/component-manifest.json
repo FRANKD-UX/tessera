@@ -1,0 +1,432 @@
+{
+  "definitions": [
+    {
+      "id": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "libraryId": "034fec5f-a6df-812c-8009-27bb2661676c",
+      "definitionId": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "mainShapeId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "name": "Editorial Product Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d457421",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d457422",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d457423",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d457424",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d22fa8a",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d22fa8b",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d233d06",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d233d07",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76aa92ff",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76aa9300",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76aa9301",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76ab5e66",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76872b0f",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76872b10",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76872b11",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd768751c3",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f5d8518",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f5d8519",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f5d851a",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f5d851b",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f3bdf70",
+      "name": "Editorial Product Card",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd64c9d71c",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f3bdf71",
+      "name": "Product note",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd66b82a7e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f3bdf72",
+      "name": "Product name",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd6578f30c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f3bdf73",
+      "name": "Product photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "934ea83c-b51f-80b1-8009-27bd655b261f",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f3bdf70",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd7f5d8518",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76872b0f",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd76aa92ff",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d22fa8a",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd6d457421",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "family": "component:034fec5f-a6df-812c-8009-27bb2661676c:934ea83c-b51f-80b1-8009-27bd66fa62f8",
+      "file": "src/components/EditorialProductCard/EditorialProductCard.tsx",
+      "props": [
+        "editorialProductCardFlex",
+        "editorialProductCardMinWidth",
+        "editorialProductCardAlignSelf",
+        "editorialProductCardNavigation",
+        "productPhotographHeight",
+        "productPhotograph",
+        "productName",
+        "productNote"
+      ]
+    }
+  ]
+}

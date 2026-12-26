@@ -1,0 +1,53 @@
+{
+  "observations": [
+    {
+      "placement": "manual",
+      "nativePositionCssPx": [
+        127,
+        64
+      ],
+      "boardSize": [
+        960,
+        600
+      ],
+      "overlaySize": [
+        240,
+        150
+      ],
+      "getterAnchor": null
+    },
+    {
+      "placement": "board-alignment",
+      "nativePositionCssPx": [
+        360,
+        450
+      ],
+      "boardSize": [
+        960,
+        600
+      ],
+      "overlaySize": [
+        240,
+        150
+      ],
+      "getterAnchor": null
+    },
+    {
+      "placement": "custom-anchor-public-round-trip",
+      "nativePositionCssPx": [
+        720,
+        0
+      ],
+      "boardSize": [
+        960,
+        600
+      ],
+      "overlaySize": [
+        240,
+        150
+      ],
+      "getterAnchor": "e73ecaa6-141c-8051-8009-27bb53313aec"
+    }
+  ],
+  "customAnchorFinding": "The viewer placed the API-provided top-right custom anchor at the base-board top-right instead."
+}

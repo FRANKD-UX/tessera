@@ -134,6 +134,12 @@ See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md) and [acce
 
 See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [acceptance](handoffs/M4.3-ACCEPTANCE.md).
 
-## M4.4 interaction decisions
+## M4.4 interaction decisions — pending stakeholder acceptance
 
-The [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) compares native dialogs and portals, defines stack lifetime and accessibility defaults, and records the public positioning discrepancy. Live compiler and fidelity qualification are pending.
+| Decision | Implemented boundary |
+| --- | --- |
+| **M4.4-01 — Explicit overlay semantics** | Choose selected overlay boards, names and modality in the installed plugin separately from authored scoped actions. Preserve placement, dim and outside behavior as separate fields. Confirm the base board for automatic alignment; diagnose the public custom-anchor discrepancy. |
+| **M4.4-02 — One scoped portal stack** | Reuse shared React layers and theme custom properties. Keep one overlay stack per active route/viewport; use Escape, inert background, scroll lock and focus management as accessibility defaults. Close the stack on route or breakpoint changes. |
+| **M4.4-03 — Qualify native matching** | Use actual Penpot viewer states at 100% without editor hints. Preserve uniform rich-text ink from an authored token and center with a CSS offset based on the source panel height. Compare unmasked native rasters and each overlay position. |
+
+See the [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) and [live VELORA qualification](handoffs/M4.4-INTERACTIONS-AND-OVERLAYS.md).

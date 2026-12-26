@@ -1,0 +1,13 @@
+07d76bce103e23699fb54832159baf09c5b4531cf3f7a0bdece8dc024a2cd230  ../assets/alternate-desktop.jpg
+10005f16cb7b3a4e899ee5afe55507839959a5f9879e5b5004d1f9e4c5d916ca  ../assets/alternate-mobile.jpg
+512741a6ff5cb978c7662a777872b3f0ddc0e9c8fc8c8a42e09ed055e8c78b09  ../assets/alternate-tablet.jpg
+82837aebbad29021b3248aaa5eb2527a37865ace7cf46c7a5d2f778b2ba40a44  ../assets/card-desktop.jpg
+3a693d6d9a7a8ea767513e6fab64c1ed2c78d56d245add26a66505310d66b3ab  ../assets/card-mobile.jpg
+36b4cc807b4dab57629ef1fa6e5a28ab1cbb412f678a6d20f218df396837ec07  ../assets/card-tablet.jpg
+d470b91bfd87f83776d3edaf4a25643ba2e4b5fbc349d74ae71d85faa0b6f8cf  ../assets/detail-desktop.jpg
+ff244febe0da45ee8a4f40f87ee11a648e943ae7bb853cef5f0d577716618b7f  ../assets/detail-mobile.jpg
+c8340926402e7982e06a8ab84f057d0cfecd1ddd6f727c619037430f8bb59a44  ../assets/detail-tablet.jpg
+754ff3a214b7a6ad4b73963f116a7dc9e0024876809decbf32339ccaf6c5b801  ../assets/hero-desktop.jpg
+01c8b08b43169909d2b38baa55650ad44d865b3eac754389099e55f45191eee0  ../assets/hero-mobile.jpg
+638b534811377bcdaba6e06fc4957ecd57ed40c17e9dca14a77effe90ba4c213  ../assets/hero-tablet.jpg
+498d539394f99f82437083b802ea71fcc9b4e9ca55d108fe23f30cd345bfd58c  ../assets/preview.jpg

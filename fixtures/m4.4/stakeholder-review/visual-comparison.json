@@ -1,0 +1,2204 @@
+{
+  "threshold": 0.1,
+  "includeAA": true,
+  "offOriginRequests": [],
+  "browserErrors": [],
+  "comparisons": [
+    {
+      "name": "home-mobile-light",
+      "pixels": 3084,
+      "fraction": 0.0069002550677943345,
+      "maxGeometry": 0.00014495849609375,
+      "geometry": [
+        {
+          "layer": "VELORA / home / mobile",
+          "delta": 0.00002324609363313357
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527051760349423
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00012078145789473638
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00013222302368376404
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00011742114566004602
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00012159347079432337
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.000024946112148427346
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00012793151836376637
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00008389698905375553
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000091552734375
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000008167827701299757
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00006103335192619852
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.000011444091796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.0000018013847693509888
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "home-mobile-dark",
+      "pixels": 2710,
+      "fraction": 0.006063453707432765,
+      "maxGeometry": 0.00014495849609375,
+      "geometry": [
+        {
+          "layer": "VELORA / home / mobile",
+          "delta": 0.00002324609363313357
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527051760349423
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00012078145789473638
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00013222302368376404
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00011742114566004602
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00012159347079432337
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.000024946112148427346
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00012793151836376637
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00008389698905375553
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000091552734375
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000008167827701299757
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00006103335192619852
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.000011444091796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.0000018013847693509888
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "home-tablet-light",
+      "pixels": 3173,
+      "fraction": 0.005209975304749895,
+      "maxGeometry": 0.00039029113395372406,
+      "geometry": [
+        {
+          "layer": "VELORA / home / tablet",
+          "delta": 0.00003010033890404884
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527054034086177
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00002487788344751607
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00005520727268049086
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.0001606164655640896
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000021629333787132055
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00012031103165099921
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00039029113395372406
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00016832352775963955
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.0001798875050553761
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "home-tablet-dark",
+      "pixels": 2741,
+      "fraction": 0.004500643652795292,
+      "maxGeometry": 0.00039029113395372406,
+      "geometry": [
+        {
+          "layer": "VELORA / home / tablet",
+          "delta": 0.00007736682687209395
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527054034086177
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00002487788344751607
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00005520727268049086
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.0001606164655640896
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000021629333787132055
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00012031103165099921
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00039029113395372406
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00016832352775963955
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.0001798875050553761
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "home-desktop-light",
+      "pixels": 3285,
+      "fraction": 0.002756612513426423,
+      "maxGeometry": 0.00012373159313483484,
+      "geometry": [
+        {
+          "layer": "VELORA / home / desktop",
+          "delta": 0.00004196163035885547
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.000028848648071289062
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.0000244257361146083
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00010406971432530554
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00010311604000889929
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00007881599310621823
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000009671360885477043
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00008473792337326813
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00008699239651832613
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00006042370137038233
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.0000044703448338623275
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00005491427418746753
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00008022785345929151
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005472968246067467
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005777276805929432
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000040453751637414825
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "home-desktop-dark",
+      "pixels": 2793,
+      "fraction": 0.00234375,
+      "maxGeometry": 0.00012373159313483484,
+      "geometry": [
+        {
+          "layer": "VELORA / home / desktop",
+          "delta": 0.00004196163035885547
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.000028848648071289062
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.0000244257361146083
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00010406971432530554
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00010311604000889929
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00007881599310621823
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000009671360885477043
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00008473792337326813
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00008699239651832613
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00006042370137038233
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.0000044703448338623275
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00005491427418746753
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00008022785345929151
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005472968246067467
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005777276805929432
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000040453751637414825
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-mobile-light",
+      "pixels": 2039,
+      "fraction": 0.00766598992405444,
+      "maxGeometry": 0.0006914205514476635,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / mobile",
+          "delta": 0.0001373291015625
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00003636583755906031
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.0006914205514476635
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005626678466796875
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-mobile-dark",
+      "pixels": 2133,
+      "fraction": 0.008019399954883826,
+      "maxGeometry": 0.0006914205514476635,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / mobile",
+          "delta": 0.0001373291015625
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00003636583755906031
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.0006914205514476635
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005626678466796875
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-tablet-light",
+      "pixels": 2071,
+      "fraction": 0.004885171346618357,
+      "maxGeometry": 0.00027524269830792036,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / tablet",
+          "delta": 0.000141143798828125
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00017092987309297314
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005745887756347656
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-tablet-dark",
+      "pixels": 2178,
+      "fraction": 0.005137567934782609,
+      "maxGeometry": 0.00027524269830792036,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / tablet",
+          "delta": 0.000141143798828125
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00017092987309297314
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005745887756347656
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-desktop-light",
+      "pixels": 3464,
+      "fraction": 0.004169876733436055,
+      "maxGeometry": 0.00041627882683314965,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / desktop",
+          "delta": 0.00003111353044005227
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00017213820183314965
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00041627882683314965
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005006788933314965
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "detail-desktop-dark",
+      "pixels": 3780,
+      "fraction": 0.004550269645608629,
+      "maxGeometry": 0.00041627882683314965,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / desktop",
+          "delta": 0.00003111353044005227
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00017213820183314965
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00041627882683314965
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005006788933314965
+        }
+      ],
+      "overlayGeometry": [],
+      "background": []
+    },
+    {
+      "name": "open-menu",
+      "pixels": 1606,
+      "fraction": 0.0035933234886114467,
+      "maxGeometry": 0.00014495849609375,
+      "geometry": [
+        {
+          "layer": "VELORA / home / mobile",
+          "delta": 0.00002324609363313357
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527051760349423
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00012078145789473638
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00013222302368376404
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00011742114566004602
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00012159347079432337
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.000024946112148427346
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00012793151836376637
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00014495849609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00008389698905375553
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000091552734375
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000008167827701299757
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00006103335192619852
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.000030517578125
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.000011444091796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.0000018013847693509888
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+            "x": 0,
+            "y": 0,
+            "width": 284,
+            "height": 143
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+            "x": 0,
+            "y": 0,
+            "width": 284,
+            "height": 143
+          },
+          "layers": [
+            {
+              "layer": "VELORA / menu",
+              "delta": 0.00000858306884765625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000008493661880493164
+            },
+            {
+              "layer": "Shop the look",
+              "delta": 0.0000016689300537109375
+            },
+            {
+              "layer": "Home",
+              "delta": 0.0000037657910070265643
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.00000789088608144084
+            }
+          ],
+          "delta": 0.00000858306884765625
+        }
+      ],
+      "background": [
+        "rgba(0, 0, 0, 0.2)"
+      ]
+    },
+    {
+      "name": "open-preview",
+      "pixels": 6576,
+      "fraction": 0.007916024653312788,
+      "maxGeometry": 0.01562643051147461,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / desktop",
+          "delta": 0.00003111353044005227
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00017213820183314965
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00041627882683314965
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005006788933314965
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+            "x": 498,
+            "y": 143.5,
+            "width": 284,
+            "height": 362
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd546bbf2f",
+            "x": 498,
+            "y": 143.484375,
+            "width": 284,
+            "height": 362
+          },
+          "layers": [
+            {
+              "layer": "VELORA / preview",
+              "delta": 0.015625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Open size guide",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Expanded jacket photograph",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.01562643051147461
+            }
+          ],
+          "delta": 0.01562643051147461
+        }
+      ],
+      "background": [
+        "rgba(0, 0, 0, 0.2)"
+      ]
+    },
+    {
+      "name": "open-information",
+      "pixels": 2517,
+      "fraction": 0.005937216938405797,
+      "maxGeometry": 0.00027524269830792036,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / tablet",
+          "delta": 0.000141143798828125
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00017092987309297314
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00018668174743652344
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005745887756347656
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005745887756347656
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+            "x": 24,
+            "y": 155,
+            "width": 284,
+            "height": 143
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd5578fc03",
+            "x": 24,
+            "y": 155,
+            "width": 284,
+            "height": 143
+          },
+          "layers": [
+            {
+              "layer": "VELORA / information",
+              "delta": 0.00000858306884765625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000005571309884544462
+            },
+            {
+              "layer": "Dry clean only.",
+              "delta": 0.000006198883966135327
+            },
+            {
+              "layer": "Structured twill with a soft lining.",
+              "delta": 0.000009334828973805998
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.0000016689300537109375
+            }
+          ],
+          "delta": 0.000009334828973805998
+        }
+      ],
+      "background": [
+        "rgba(0, 0, 0, 0)"
+      ]
+    },
+    {
+      "name": "open-size",
+      "pixels": 1240,
+      "fraction": 0.004668850483828458,
+      "maxGeometry": 0.0006914205514476635,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / mobile",
+          "delta": 0.0001373291015625
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00003636583755906031
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.0006914205514476635
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00043201446533203125
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005626678466796875
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005626678466796875
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+            "x": 53,
+            "y": 241,
+            "width": 284,
+            "height": 199
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd57881306",
+            "x": 53,
+            "y": 241,
+            "width": 284,
+            "height": 199
+          },
+          "layers": [
+            {
+              "layer": "VELORA / size",
+              "delta": 0.000010428605378365319
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "L      96–102 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "M     90–96 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "S      86–90 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "XS    82–86 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.000013249260973680066
+            }
+          ],
+          "delta": 0.000013249260973680066
+        }
+      ],
+      "background": [
+        "rgba(0, 0, 0, 0.2)"
+      ]
+    },
+    {
+      "name": "open-categories",
+      "pixels": 3187,
+      "fraction": 0.0026743756713211602,
+      "maxGeometry": 0.00012373159313483484,
+      "geometry": [
+        {
+          "layer": "VELORA / home / desktop",
+          "delta": 0.00004196163035885547
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00006103515625
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.000028848648071289062
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.0000244257361146083
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00010406971432530554
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00010311604000889929
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00007881599310621823
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000009671360885477043
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00008473792337326813
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00008699239651832613
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00006042370137038233
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.0000044703448338623275
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00005491427418746753
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00008022785345929151
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00005472968246067467
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00005777276805929432
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000003814697265625
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000040453751637414825
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+            "x": 0,
+            "y": 0,
+            "width": 284,
+            "height": 171
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd5c640e6b",
+            "x": 0,
+            "y": 0,
+            "width": 284,
+            "height": 171
+          },
+          "layers": [
+            {
+              "layer": "VELORA / categories",
+              "delta": 0.00000858306884765625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000011920928955078125
+            },
+            {
+              "layer": "Accessories",
+              "delta": 0.000011920928955078125
+            },
+            {
+              "layer": "Evening",
+              "delta": 0.000011920928955078125
+            },
+            {
+              "layer": "Outerwear",
+              "delta": 0.000011920928955078125
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.000011920928955078125
+            }
+          ],
+          "delta": 0.000011920928955078125
+        }
+      ],
+      "background": []
+    },
+    {
+      "name": "open-bag",
+      "pixels": 3193,
+      "fraction": 0.005242814733081126,
+      "maxGeometry": 0.00039029113395372406,
+      "geometry": [
+        {
+          "layer": "VELORA / home / tablet",
+          "delta": 0.00003010033890404884
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.000009858679732133169
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.0000031527054034086177
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.0000014528632164001465
+        },
+        {
+          "layer": "Collection cards",
+          "delta": 0.00002487788344751607
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.00005520727268049086
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.0001068115234375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.0001606164655640896
+        },
+        {
+          "layer": "Editorial Product Card",
+          "delta": 0.000021629333787132055
+        },
+        {
+          "layer": "Product note",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product name",
+          "delta": 0.00007534027099609375
+        },
+        {
+          "layer": "Product photograph",
+          "delta": 0.00012031103165099921
+        },
+        {
+          "layer": "Editorial collection",
+          "delta": 0.000002003280314966105
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00021505355834960938
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00039029113395372406
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00016832352775963955
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.0001798875050553761
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.0001461505889892578
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00027524269830792036
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Bag control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Category control",
+          "delta": 6.887648851261474e-7
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.000004045375135319773
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd605434bd",
+            "x": 484,
+            "y": 0,
+            "width": 284,
+            "height": 143
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd605434bd",
+            "x": 484,
+            "y": 0,
+            "width": 284,
+            "height": 143
+          },
+          "layers": [
+            {
+              "layer": "VELORA / bag",
+              "delta": 0.00000858306884765625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000016927719116210938
+            },
+            {
+              "layer": "One piece reserved for preview.",
+              "delta": 0.000016927719116210938
+            },
+            {
+              "layer": "The Atelier Jacket",
+              "delta": 0.000016927719116210938
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.000016927719116210938
+            }
+          ],
+          "delta": 0.000016927719116210938
+        }
+      ],
+      "background": []
+    },
+    {
+      "name": "open-nested",
+      "pixels": 4279,
+      "fraction": 0.005150953389830509,
+      "maxGeometry": 0.01562643051147461,
+      "geometry": [
+        {
+          "layer": "VELORA / detail / desktop",
+          "delta": 0.00003111353044005227
+        },
+        {
+          "layer": "Storefront footer",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Showroom action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Archive action",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Product information control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Editorial lead",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Lead copy",
+          "delta": 0.00007653236389160156
+        },
+        {
+          "layer": "Size guide control",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Primary action",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Editorial description",
+          "delta": 0.00012445449829101562
+        },
+        {
+          "layer": "Headline",
+          "delta": 0.00017213820183314965
+        },
+        {
+          "layer": "Edition label",
+          "delta": 0.00041627882683314965
+        },
+        {
+          "layer": "Editorial photograph",
+          "delta": 0.00012373159313483484
+        },
+        {
+          "layer": "Editorial rule",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Boutique header",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Bag control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Category control",
+          "delta": 0.00005006788933314965
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.00005006788933314965
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+            "x": 498,
+            "y": 143.5,
+            "width": 284,
+            "height": 362
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd546bbf2f",
+            "x": 498,
+            "y": 143.484375,
+            "width": 284,
+            "height": 362
+          },
+          "layers": [
+            {
+              "layer": "VELORA / preview",
+              "delta": 0.015625
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Open size guide",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Expanded jacket photograph",
+              "delta": 0.01562643051147461
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.01562643051147461
+            }
+          ],
+          "delta": 0.01562643051147461
+        },
+        {
+          "expected": {
+            "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+            "x": 498,
+            "y": 225,
+            "width": 284,
+            "height": 199
+          },
+          "actual": {
+            "destination": "board:034fec5f-a6df-812c-8009-27bb2661676c:034fec5f-a6df-812c-8009-27bb2661676d:934ea83c-b51f-80b1-8009-27bd57881306",
+            "x": 498,
+            "y": 225,
+            "width": 284,
+            "height": 199
+          },
+          "layers": [
+            {
+              "layer": "VELORA / size",
+              "delta": 0.000010428605378365319
+            },
+            {
+              "layer": "Close overlay",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "L      96–102 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "M     90–96 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "S      86–90 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "XS    82–86 cm",
+              "delta": 0.000009059906005859375
+            },
+            {
+              "layer": "Overlay heading",
+              "delta": 0.000013249260973680066
+            }
+          ],
+          "delta": 0.000013249260973680066
+        }
+      ],
+      "background": [
+        "rgba(0, 0, 0, 0.2)",
+        "rgba(0, 0, 0, 0.2)"
+      ]
+    }
+  ]
+}

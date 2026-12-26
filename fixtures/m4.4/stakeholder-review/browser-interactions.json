@@ -1,0 +1,193 @@
+{
+  "sections": [
+    "Development server: keyboard menu open and Escape passed.",
+    "Nested modal ordering, Tab and Shift+Tab containment, dim and outside dismissal, explicit close, focus restoration and dark theme passed.",
+    "Twelve toggle cycles, listener cleanup, hover enter/leave, keyboard alternative, ambiguous and missing target handling passed.",
+    "Mobile route change and active breakpoint change clear overlays and preserve route/theme as specified."
+  ],
+  "toggleCycles": 12,
+  "baselineListeners": [
+    [
+      "keydown",
+      0
+    ],
+    [
+      "click",
+      0
+    ],
+    [
+      "focusin",
+      0
+    ]
+  ],
+  "responsive": [
+    {
+      "path": "/",
+      "role": "mobile",
+      "width": 320,
+      "availableWidth": 305,
+      "scrollWidth": 305,
+      "boardWidth": 305,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "mobile",
+      "width": 390,
+      "availableWidth": 375,
+      "scrollWidth": 375,
+      "boardWidth": 375,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "mobile",
+      "width": 767,
+      "availableWidth": 752,
+      "scrollWidth": 752,
+      "boardWidth": 752,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "tablet",
+      "width": 768,
+      "availableWidth": 753,
+      "scrollWidth": 753,
+      "boardWidth": 753,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "tablet",
+      "width": 1199,
+      "availableWidth": 1184,
+      "scrollWidth": 1184,
+      "boardWidth": 1184,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "desktop",
+      "width": 1200,
+      "availableWidth": 1185,
+      "scrollWidth": 1185,
+      "boardWidth": 1185,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "desktop",
+      "width": 1280,
+      "availableWidth": 1265,
+      "scrollWidth": 1265,
+      "boardWidth": 1265,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/",
+      "role": "desktop",
+      "width": 1920,
+      "availableWidth": 1905,
+      "scrollWidth": 1905,
+      "boardWidth": 1905,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "mobile",
+      "width": 320,
+      "availableWidth": 305,
+      "scrollWidth": 305,
+      "boardWidth": 305,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "mobile",
+      "width": 390,
+      "availableWidth": 375,
+      "scrollWidth": 375,
+      "boardWidth": 375,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "mobile",
+      "width": 767,
+      "availableWidth": 752,
+      "scrollWidth": 752,
+      "boardWidth": 752,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "tablet",
+      "width": 768,
+      "availableWidth": 753,
+      "scrollWidth": 753,
+      "boardWidth": 753,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "tablet",
+      "width": 1199,
+      "availableWidth": 1184,
+      "scrollWidth": 1184,
+      "boardWidth": 1184,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "desktop",
+      "width": 1200,
+      "availableWidth": 1185,
+      "scrollWidth": 1185,
+      "boardWidth": 1185,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "desktop",
+      "width": 1280,
+      "availableWidth": 1265,
+      "scrollWidth": 1265,
+      "boardWidth": 1265,
+      "transform": "none",
+      "mounted": 1
+    },
+    {
+      "path": "/atelier-jacket",
+      "role": "desktop",
+      "width": 1920,
+      "availableWidth": 1905,
+      "scrollWidth": 1905,
+      "boardWidth": 1905,
+      "transform": "none",
+      "mounted": 1
+    }
+  ],
+  "mobileModal": {
+    "x": 0,
+    "y": 0,
+    "width": 284,
+    "height": 143
+  },
+  "denied": [],
+  "errors": []
+}

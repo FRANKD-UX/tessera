@@ -1,0 +1,202 @@
+[
+  {
+    "key": "menu",
+    "board": "home-mobile",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+        "x": 0,
+        "y": 0,
+        "width": 284,
+        "height": 143
+      }
+    ],
+    "dim": [
+      "rgba(0, 0, 0, 0.2)"
+    ],
+    "clip": {
+      "x": 525,
+      "y": 321,
+      "width": 390,
+      "height": 1146
+    },
+    "viewerOrigin": [
+      525,
+      321
+    ],
+    "interactionHints": false,
+    "sha256": "96e7c9fb8646d996fe1d1186f784b63fb263bdfde96d22113279c14823f3d1ed"
+  },
+  {
+    "key": "preview",
+    "board": "detail-desktop",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+        "x": 498,
+        "y": 143.5,
+        "width": 284,
+        "height": 362
+      }
+    ],
+    "dim": [
+      "rgba(0, 0, 0, 0.2)"
+    ],
+    "clip": {
+      "x": 80,
+      "y": 570,
+      "width": 1280,
+      "height": 649
+    },
+    "viewerOrigin": [
+      80,
+      570
+    ],
+    "interactionHints": false,
+    "sha256": "4ea88503100d3aa753664b678df72b3f1cbbc2c762162af569aa1ed5b84b60cd"
+  },
+  {
+    "key": "information",
+    "board": "detail-tablet",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+        "x": 24,
+        "y": 155,
+        "width": 284,
+        "height": 143
+      }
+    ],
+    "dim": [
+      "rgba(0, 0, 0, 0)"
+    ],
+    "clip": {
+      "x": 336,
+      "y": 619,
+      "width": 768,
+      "height": 552
+    },
+    "viewerOrigin": [
+      336,
+      619
+    ],
+    "interactionHints": false,
+    "sha256": "758bd5c559a5c54737e4e2c9a6d22e67a2f54aed83942d00faf526d356e7c669"
+  },
+  {
+    "key": "size",
+    "board": "detail-mobile",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+        "x": 53,
+        "y": 241,
+        "width": 284,
+        "height": 199
+      }
+    ],
+    "dim": [
+      "rgba(0, 0, 0, 0.2)"
+    ],
+    "clip": {
+      "x": 525,
+      "y": 555,
+      "width": 390,
+      "height": 681
+    },
+    "viewerOrigin": [
+      525,
+      555
+    ],
+    "interactionHints": false,
+    "sha256": "1bfc82bfc725186f025e7357c5e063ee6fd301d7844bd8592b40a4aa162dea77"
+  },
+  {
+    "key": "categories",
+    "board": "home-desktop",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+        "x": 0,
+        "y": 0,
+        "width": 284,
+        "height": 171
+      }
+    ],
+    "dim": [],
+    "clip": {
+      "x": 80,
+      "y": 430,
+      "width": 1280,
+      "height": 931
+    },
+    "viewerOrigin": [
+      80,
+      430
+    ],
+    "interactionHints": false,
+    "sha256": "ce1de0cb705566dd0160db0b8acaa21d4bcb76cb80de1be64c6a43c91a5257f6"
+  },
+  {
+    "key": "bag",
+    "board": "home-tablet",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd605434bd",
+        "x": 484,
+        "y": 0,
+        "width": 284,
+        "height": 143
+      }
+    ],
+    "dim": [],
+    "clip": {
+      "x": 336,
+      "y": 499,
+      "width": 768,
+      "height": 793
+    },
+    "viewerOrigin": [
+      336,
+      499
+    ],
+    "interactionHints": false,
+    "sha256": "73cac64c4353f04eb8a7d4c4c067fdd9e9535b54648198bb0a5621d161eb0bb7"
+  },
+  {
+    "key": "nested",
+    "board": "detail-desktop",
+    "positions": [
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+        "x": 498,
+        "y": 143.5,
+        "width": 284,
+        "height": 362
+      },
+      {
+        "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+        "x": 498,
+        "y": 225,
+        "width": 284,
+        "height": 199
+      }
+    ],
+    "dim": [
+      "rgba(0, 0, 0, 0.2)",
+      "rgba(0, 0, 0, 0.2)"
+    ],
+    "clip": {
+      "x": 80,
+      "y": 571,
+      "width": 1280,
+      "height": 649
+    },
+    "viewerOrigin": [
+      80,
+      571
+    ],
+    "interactionHints": false,
+    "sha256": "090f52cb41a9a9a7427236f2c834e603097749b023ae6abb172525b185fd4f8c"
+  }
+]

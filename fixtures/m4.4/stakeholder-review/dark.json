@@ -1,0 +1,2666 @@
+{
+  "version": "2.20.0",
+  "renderer": [
+    "components/v2",
+    "design-tokens/v1",
+    "fdata/objects-map",
+    "fdata/path-data",
+    "fdata/shape-data-type",
+    "layout/grid",
+    "plugins/runtime",
+    "render-wasm/v1",
+    "styles/v2",
+    "text-editor-wasm/v1",
+    "text-editor-wasm/v1-html-paste",
+    "text-editor/v2",
+    "tokens/numeric-input",
+    "variants/v1"
+  ],
+  "theme": "Dark",
+  "boards": {
+    "home-desktop": {
+      "id": "934ea83c-b51f-80b1-8009-27bd686387c6",
+      "bounds": {
+        "x": 0,
+        "y": 0,
+        "width": 1280.0000190734863,
+        "height": 931.0000419616304
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd686387c6",
+          "name": "VELORA / home / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1280.0000190734863,
+            "height": 931.0000419616304
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6eb95566",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 42,
+            "y": 889.0000610351562,
+            "width": 235.00000985867973,
+            "height": 20.000000732285685
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6dd4364f",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 42,
+            "y": 846.0000610351562,
+            "width": 147.9999968472946,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d7394ba",
+          "name": "Archive action",
+          "bounds": {
+            "x": 42,
+            "y": 803.0000610351562,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d08fdc2",
+          "name": "Collection cards",
+          "bounds": {
+            "x": 42,
+            "y": 530,
+            "width": 1196.0000038146973,
+            "height": 251.00002884864807
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d457421",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 653.9999969464835,
+            "y": 530,
+            "width": 584.0000244257361,
+            "height": 250.9999991238601
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d457422",
+          "name": "Product note",
+          "bounds": {
+            "x": 653.9998959302857,
+            "y": 761.0000381469727,
+            "width": 229.9999700983352,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d457423",
+          "name": "Product name",
+          "bounds": {
+            "x": 653.99989688396,
+            "y": 726.0000381469727,
+            "width": 239.9999702280477,
+            "height": 28.999998612403942
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d457424",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 653.999971455965,
+            "y": 530.0000381469727,
+            "width": 583.9999211840069,
+            "height": 189.9999976158142
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d22fa8a",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 41.99999821186066,
+            "y": 530,
+            "width": 583.9999903286391,
+            "height": 250.9999991238601
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd81edf7be"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d22fa8b",
+          "name": "Product note",
+          "bounds": {
+            "x": 41.9999873638168,
+            "y": 761.0000381469727,
+            "width": 229.99991526207663,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d233d06",
+          "name": "Product name",
+          "bounds": {
+            "x": 41.9999873638168,
+            "y": 726.0000381469727,
+            "width": 239.99991300760348,
+            "height": 28.999998612403942
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6d233d07",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 41.99999561520622,
+            "y": 530.0000381469727,
+            "width": 584.0000604237014,
+            "height": 189.9999976158142
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6c4d552e",
+          "name": "Editorial collection",
+          "bounds": {
+            "x": 42,
+            "y": 474,
+            "width": 245.00000200328031,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd69fb9688",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 42,
+            "y": 96.99999815225624,
+            "width": 1196.0000038146973,
+            "height": 355.00000447034483
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6a364a0f",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 658.0000765323639,
+            "y": 97.0000042924889,
+            "width": 579.9999840460628,
+            "height": 165.99992381862984
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6c1203cc",
+          "name": "Primary action",
+          "bounds": {
+            "x": 657.9999871253967,
+            "y": 237.99996292591277,
+            "width": 223.0000549142742,
+            "height": 24.999999552965107
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd81edf7be"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6bbb29ff",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 658.0000176429749,
+            "y": 193.0000113844858,
+            "width": 278.00008022785346,
+            "height": 39.999996900558415
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6b80e272",
+          "name": "Headline",
+          "bounds": {
+            "x": 658.0000176429749,
+            "y": 121.99999272823334,
+            "width": 288.00005472968246,
+            "height": 65.99999334261977
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6a4ceb99",
+          "name": "Edition label",
+          "bounds": {
+            "x": 657.9999871253967,
+            "y": 96.99999421834946,
+            "width": 220.00005777276806,
+            "height": 19.999999540192704
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6a1b3826",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 41.99999940395355,
+            "y": 97,
+            "width": 594.0001237315931,
+            "height": 354.9999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd69e98c5a",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 42,
+            "y": 73,
+            "width": 1196.0000038146973,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd691ae7c6",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 42,
+            "y": 17,
+            "width": 1196.0000038146973,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd69b7b7c0",
+          "name": "Bag control",
+          "bounds": {
+            "x": 1186,
+            "y": 22.5,
+            "width": 52.000000611941005,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd69697e29",
+          "name": "Category control",
+          "bounds": {
+            "x": 621.5,
+            "y": 22.5,
+            "width": 94.00000047683716,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "type": "close-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd692ec546",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 42,
+            "y": 18.5,
+            "width": 108.99999595462484,
+            "height": 30.999998965433647
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "3c32017ed1895eb33dd677e894dea236d65384b761333c345b6b4be1ec720a20"
+    },
+    "home-tablet": {
+      "id": "934ea83c-b51f-80b1-8009-27bd6f4be3df",
+      "bounds": {
+        "x": 1440,
+        "y": 0,
+        "width": 767.9999828338623,
+        "height": 793.0000773668269
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6f4be3df",
+          "name": "VELORA / home / tablet",
+          "bounds": {
+            "x": 1440,
+            "y": 0,
+            "width": 767.9999828338623,
+            "height": 793.0000773668269
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd78729b1f",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 1464,
+            "y": 751,
+            "width": 235.00000985867973,
+            "height": 20.000000732285685
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd77bc8193",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 1464,
+            "y": 714,
+            "width": 147.9999968472946,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76d152da",
+          "name": "Archive action",
+          "bounds": {
+            "x": 1464,
+            "y": 677,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd766fc5b2",
+          "name": "Collection cards",
+          "bounds": {
+            "x": 1464,
+            "y": 445.00001913902724,
+            "width": 719.9999809265137,
+            "height": 216.00002487788345
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76aa92ff",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 1832.0000522027742,
+            "y": 444.99998402598646,
+            "width": 351.9999447927273,
+            "height": 215.99999036481154
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76aa9300",
+          "name": "Product note",
+          "bounds": {
+            "x": 1832.0001068115234,
+            "y": 641.0000230073938,
+            "width": 229.999983807405,
+            "height": 20.000003116471476
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76aa9301",
+          "name": "Product name",
+          "bounds": {
+            "x": 1832.0001068115234,
+            "y": 606.0000493526468,
+            "width": 239.99998453316402,
+            "height": 29.000002069473226
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76ab5e66",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 1832.0001606164656,
+            "y": 445.00005007418224,
+            "width": 351.99996033216667,
+            "height": 155.00001414825988
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76872b0f",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 1463.9999783706662,
+            "y": 444.99998438359495,
+            "width": 351.99999306862856,
+            "height": 215.99998410641098
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd8911e133"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76872b10",
+          "name": "Product note",
+          "bounds": {
+            "x": 1463.999924659729,
+            "y": 640.9999771118164,
+            "width": 229.9999975164733,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd76872b11",
+          "name": "Product name",
+          "bounds": {
+            "x": 1463.999924659729,
+            "y": 605.9999771118164,
+            "width": 239.99999883827877,
+            "height": 28.999998612403942
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd768751c3",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 1463.999909542607,
+            "y": 445.0000275436196,
+            "width": 352.00012031103165,
+            "height": 154.99999567082057
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd75b33f63",
+          "name": "Editorial collection",
+          "bounds": {
+            "x": 1464,
+            "y": 395,
+            "width": 245.00000200328031,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7367ef03",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 1464,
+            "y": 85,
+            "width": 719.9999809265137,
+            "height": 294.0000057220459
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd73889cd1",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 1839.9997849464417,
+            "y": 84.99999969583038,
+            "width": 344.0000050039175,
+            "height": 148.99998826810253
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd75770dc8",
+          "name": "Primary action",
+          "bounds": {
+            "x": 1839.999609708866,
+            "y": 208.99998474121094,
+            "width": 222.9998555367356,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd8911e133"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd752d6ed1",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 163.9999771118164,
+            "width": 277.99983167647224,
+            "height": 39.99999928474415
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd74408aca",
+          "name": "Headline",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 109.9999771118164,
+            "width": 287.99982011249494,
+            "height": 49.00000206990677
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd73996e51",
+          "name": "Edition label",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 84.9999771118164,
+            "width": 219.99986107743553,
+            "height": 20.000000732285642
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd737972e0",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 1463.9999980926514,
+            "y": 85,
+            "width": 359.9997247573017,
+            "height": 294.0000057220459
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd734741c1",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 1464,
+            "y": 67,
+            "width": 719.9999809265137,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6f7ec0e8",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 1464,
+            "y": 17,
+            "width": 719.9999809265137,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd72c447a5",
+          "name": "Bag control",
+          "bounds": {
+            "x": 2132,
+            "y": 22.5,
+            "width": 52.00000061194078,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6fc5dacc",
+          "name": "Category control",
+          "bounds": {
+            "x": 1805.5,
+            "y": 22.5,
+            "width": 94.00000047683716,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "type": "close-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6f924b43",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1464,
+            "y": 18.5,
+            "width": 108.99999595462486,
+            "height": 30.999998965433647
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "a60c89d404196966c426b671681b66bef0a4ffefc67c2a4221034c13fbb6aba3"
+    },
+    "home-mobile": {
+      "id": "934ea83c-b51f-80b1-8009-27bd78adc45a",
+      "bounds": {
+        "x": 2290,
+        "y": 0,
+        "width": 390.00000953674316,
+        "height": 1145.9999767539064
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd78adc45a",
+          "name": "VELORA / home / mobile",
+          "bounds": {
+            "x": 2290,
+            "y": 0,
+            "width": 390.00000953674316,
+            "height": 1145.9999767539064
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd81b39e7f",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 2306,
+            "y": 1104,
+            "width": 235.00000985867973,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7fe9d4db",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 2306,
+            "y": 1068,
+            "width": 147.99999684729482,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f95e70e",
+          "name": "Archive action",
+          "bounds": {
+            "x": 2306,
+            "y": 1032,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f240a95",
+          "name": "Collection cards",
+          "bounds": {
+            "x": 2306,
+            "y": 546.9998792185421,
+            "width": 357.99999237060547,
+            "height": 470.00002373016423
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f5d8518",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 2306,
+            "y": 788.9998677769763,
+            "width": 358.0000012476148,
+            "height": 228.00002769514504
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f5d8519",
+          "name": "Product note",
+          "bounds": {
+            "x": 2306,
+            "y": 996.9998825788543,
+            "width": 229.9999975164733,
+            "height": 20.000003116471362
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f5d851a",
+          "name": "Product name",
+          "bounds": {
+            "x": 2306,
+            "y": 961.9998784065292,
+            "width": 239.99999883827877,
+            "height": 29.000002069473112
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f5d851b",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 2306,
+            "y": 789.0000249461121,
+            "width": 358.0000012476148,
+            "height": 166.9999968315401
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f3bdf70",
+          "name": "Editorial Product Card",
+          "bounds": {
+            "x": 2306,
+            "y": 546.9998720684816,
+            "width": 358.0000012476148,
+            "height": 228.00003317879202
+          },
+          "visible": true,
+          "component": "934ea83c-b51f-80b1-8009-27bd66fa62f8",
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd91380467"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f3bdf71",
+          "name": "Product note",
+          "bounds": {
+            "x": 2306,
+            "y": 754.9998550415039,
+            "width": 229.9999975164733,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f3bdf72",
+          "name": "Product name",
+          "bounds": {
+            "x": 2306,
+            "y": 719.9998550415039,
+            "width": 239.99999883827877,
+            "height": 28.999998612403942
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7f3bdf73",
+          "name": "Product photograph",
+          "bounds": {
+            "x": 2306,
+            "y": 546.999916103011,
+            "width": 358.0000012476148,
+            "height": 166.99999957335626
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7dd1a14b",
+          "name": "Editorial collection",
+          "bounds": {
+            "x": 2306,
+            "y": 497.9999084472656,
+            "width": 245.00000200328031,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7b7e706e",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 2306,
+            "y": 82.9999918321723,
+            "width": 357.99999237060547,
+            "height": 400.00000168859617
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7c4f81e2",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 2306,
+            "y": 336.0000610333519,
+            "width": 357.99999237060547,
+            "height": 146.9999936858669
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7d99b929",
+          "name": "Primary action",
+          "bounds": {
+            "x": 2306,
+            "y": 458.00006103515625,
+            "width": 223.0000017469306,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd91380467"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7d5e86e3",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 2306,
+            "y": 413.00006103515625,
+            "width": 278.00001394748506,
+            "height": 39.99999928474415
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7d29cc7c",
+          "name": "Headline",
+          "bounds": {
+            "x": 2306,
+            "y": 361.0000305175781,
+            "width": 287.9999983712846,
+            "height": 47.00000042007082
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7c6f2e6c",
+          "name": "Edition label",
+          "bounds": {
+            "x": 2306,
+            "y": 336.0000305175781,
+            "width": 220.00000532067952,
+            "height": 20.000000732285628
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7c3898ce",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 2306,
+            "y": 83,
+            "width": 357.99999237060547,
+            "height": 238.0000114440918
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7b64d193",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 2306,
+            "y": 66,
+            "width": 357.99999237060547,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd79e38a59",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 2306,
+            "y": 17,
+            "width": 357.99999237060547,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7b2650d9",
+          "name": "Bag control",
+          "bounds": {
+            "x": 2612,
+            "y": 22.5,
+            "width": 52.00000061194078,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7ae3d7ae",
+          "name": "Category control",
+          "bounds": {
+            "x": 2487.5,
+            "y": 22.5,
+            "width": 52.00000180138477,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd7a0658be",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2306,
+            "y": 18.5,
+            "width": 108.99999595462486,
+            "height": 30.999998965433647
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "37774660add26302899473e768bbcb19ede00c6cf5c15713ad9497ae9d7827b3"
+    },
+    "detail-desktop": {
+      "id": "934ea83c-b51f-80b1-8009-27bd81edf7be",
+      "bounds": {
+        "x": 0,
+        "y": 1749.9999499321107,
+        "width": 1280.0000190734863,
+        "height": 649.0000311135304
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd81edf7be",
+          "name": "VELORA / detail / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 1749.9999499321107,
+            "width": 1280.0000190734863,
+            "height": 649.0000311135304
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd88cbdac8",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 42,
+            "y": 2357,
+            "width": 235.00000985867973,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8889c6dd",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 42,
+            "y": 2314,
+            "width": 147.9999968472946,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8851c025",
+          "name": "Archive action",
+          "bounds": {
+            "x": 42,
+            "y": 2271,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd86eee12c",
+          "name": "Product information control",
+          "bounds": {
+            "x": 42,
+            "y": 2224,
+            "width": 184.0000070371936,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+              "position": "manual",
+              "manual": {
+                "x": 24,
+                "y": 155
+              },
+              "dim": false,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd83bab459",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 42,
+            "y": 1847,
+            "width": 1196.0000038146973,
+            "height": 354.99998331069946
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd83ec7e86",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 658.0000765323639,
+            "y": 1846.999896258087,
+            "width": 579.9999840460628,
+            "height": 194.99999902004743
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd86b2fe0c",
+          "name": "Size guide control",
+          "bounds": {
+            "x": 658.0001244544983,
+            "y": 2017.9998779296875,
+            "width": 138.00002837180978,
+            "height": 23.999998895745648
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": true,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd867bc62f",
+          "name": "Primary action",
+          "bounds": {
+            "x": 658.0001244544983,
+            "y": 1988,
+            "width": 223.0000549142742,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8634b960",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 658.0001244544983,
+            "y": 1943,
+            "width": 278.0000776215056,
+            "height": 39.99999928474426
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd855f3cdf",
+          "name": "Headline",
+          "bounds": {
+            "x": 658.0001244544983,
+            "y": 1872.0001220703125,
+            "width": 288.00007332773885,
+            "height": 65.99999727652607
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd842109c2",
+          "name": "Edition label",
+          "bounds": {
+            "x": 658.0001244544983,
+            "y": 1847.0003662109375,
+            "width": 220.00005265376853,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd83d6869f",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 41.99999940395355,
+            "y": 1847,
+            "width": 594.0001237315931,
+            "height": 354.9999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd83a39ded",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 42,
+            "y": 1823,
+            "width": 1196.0000038146973,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd821b96af",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 42,
+            "y": 1767,
+            "width": 1196.0000038146973,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd82c4f9ad",
+          "name": "Bag control",
+          "bounds": {
+            "x": 1186,
+            "y": 1772.5,
+            "width": 52.000000611941005,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8263a72c",
+          "name": "Category control",
+          "bounds": {
+            "x": 621.5,
+            "y": 1772.5,
+            "width": 94.00000047683716,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "type": "close-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd822d4363",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 42,
+            "y": 1768.5,
+            "width": 108.99999595462484,
+            "height": 30.999998965433633
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd686387c6"
+            }
+          ]
+        }
+      ],
+      "sha256": "07d270f539fd932a42b342fe5c2b036af251842c39589f5ec383c7fd9b7b0b4c"
+    },
+    "detail-tablet": {
+      "id": "934ea83c-b51f-80b1-8009-27bd8911e133",
+      "bounds": {
+        "x": 1440,
+        "y": 1749.9999425411224,
+        "width": 767.9999828338623,
+        "height": 552.0001411437988
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8911e133",
+          "name": "VELORA / detail / tablet",
+          "bounds": {
+            "x": 1440,
+            "y": 1749.9999425411224,
+            "width": 767.9999828338623,
+            "height": 552.0001411437988
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd90624e93",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 1464,
+            "y": 2260,
+            "width": 235.00000985867973,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd9011b3ff",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 1464,
+            "y": 2223,
+            "width": 147.9999968472946,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8fd311fb",
+          "name": "Archive action",
+          "bounds": {
+            "x": 1464,
+            "y": 2186,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8f918d81",
+          "name": "Product information control",
+          "bounds": {
+            "x": 1464,
+            "y": 2145,
+            "width": 184.00000703719365,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+              "position": "manual",
+              "manual": {
+                "x": 24,
+                "y": 155
+              },
+              "dim": false,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8be9699c",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 1464,
+            "y": 1835,
+            "width": 719.9999809265137,
+            "height": 294.0000057220459
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8ca3b3cb",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 1839.9997849464417,
+            "y": 1834.999946945858,
+            "width": 344.0000050039175,
+            "height": 178.00008736551786
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8daeede9",
+          "name": "Size guide control",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 1988.9998779296875,
+            "width": 137.99990499019918,
+            "height": 23.999998895745648
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": true,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8d7d651a",
+          "name": "Primary action",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 1959,
+            "width": 222.9998555367356,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8d47e945",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 1914,
+            "width": 277.9998290701269,
+            "height": 39.99999928474426
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8d07c7e3",
+          "name": "Headline",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 1859.999755859375,
+            "width": 287.99981904029346,
+            "height": 49.000002069906714
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8cbe848e",
+          "name": "Edition label",
+          "bounds": {
+            "x": 1839.999853849411,
+            "y": 1834.999755859375,
+            "width": 219.999855958441,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8c8cc04d",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 1463.9999980926514,
+            "y": 1835,
+            "width": 359.9997247573017,
+            "height": 294.0000057220459
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8b4809d7",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 1464,
+            "y": 1817,
+            "width": 719.9999809265137,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8a51b9f4",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 1464,
+            "y": 1767,
+            "width": 719.9999809265137,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8afd17d6",
+          "name": "Bag control",
+          "bounds": {
+            "x": 2132,
+            "y": 1772.5,
+            "width": 52.00000061194078,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8ab7007f",
+          "name": "Category control",
+          "bounds": {
+            "x": 1805.5,
+            "y": 1772.5,
+            "width": 94.00000047683716,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-enter",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+              "position": "top-left",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "mouse-leave",
+              "type": "close-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5c640e6b"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd8a71f937",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1464,
+            "y": 1768.5,
+            "width": 108.99999595462486,
+            "height": 30.999998965433633
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd6f4be3df"
+            }
+          ]
+        }
+      ],
+      "sha256": "e766f265dee60c8a8078654c186b5993c23a8fae678ac63437d1509415c536dc"
+    },
+    "detail-mobile": {
+      "id": "934ea83c-b51f-80b1-8009-27bd91380467",
+      "bounds": {
+        "x": 2290,
+        "y": 1750.0000562667847,
+        "width": 390.00000953674316,
+        "height": 681.0001373291016
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd91380467",
+          "name": "VELORA / detail / mobile",
+          "bounds": {
+            "x": 2290,
+            "y": 1750.0000562667847,
+            "width": 390.00000953674316,
+            "height": 681.0001373291016
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd9a1bf752",
+          "name": "Storefront footer",
+          "bounds": {
+            "x": 2306,
+            "y": 2389,
+            "width": 235.00000985867973,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd99d9685f",
+          "name": "Showroom action",
+          "bounds": {
+            "x": 2306,
+            "y": 2353,
+            "width": 147.99999684729482,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            },
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd999ab8b9",
+          "name": "Archive action",
+          "bounds": {
+            "x": 2306,
+            "y": 2317,
+            "width": 156.00000145286322,
+            "height": 21.000000078231096
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd64b2bf24",
+              "position": "center",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd98435e35",
+          "name": "Product information control",
+          "bounds": {
+            "x": 2306,
+            "y": 2277,
+            "width": 184.00000703719343,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+              "position": "manual",
+              "manual": {
+                "x": 24,
+                "y": 137
+              },
+              "dim": false,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd9511a211",
+          "name": "Editorial lead",
+          "bounds": {
+            "x": 2306,
+            "y": 1833.0000424793704,
+            "width": 357.99999237060547,
+            "height": 429.00003636583756
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd953e43eb",
+          "name": "Lead copy",
+          "bounds": {
+            "x": 2306,
+            "y": 2086.000747687336,
+            "width": 357.99999237060547,
+            "height": 175.99999551909923
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd97491b2f",
+          "name": "Size guide control",
+          "bounds": {
+            "x": 2306,
+            "y": 2238.00048828125,
+            "width": 137.999995470047,
+            "height": 23.999998895745648
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": true,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd970c607a",
+          "name": "Primary action",
+          "bounds": {
+            "x": 2306,
+            "y": 2208.00048828125,
+            "width": 223.0000017469306,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+              "position": "center",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd96b50461",
+          "name": "Editorial description",
+          "bounds": {
+            "x": 2306,
+            "y": 2163.00048828125,
+            "width": 278.0000113411379,
+            "height": 39.99999928474426
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd95967881",
+          "name": "Headline",
+          "bounds": {
+            "x": 2306,
+            "y": 2111,
+            "width": 287.9999943600228,
+            "height": 47.000000420071046
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd955d6fba",
+          "name": "Edition label",
+          "bounds": {
+            "x": 2306,
+            "y": 2086,
+            "width": 220.00000020168136,
+            "height": 20.00000073228557
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd95290bfe",
+          "name": "Editorial photograph",
+          "bounds": {
+            "x": 2306,
+            "y": 1833,
+            "width": 357.99999237060547,
+            "height": 238.0000114440918
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd94181869",
+          "name": "Editorial rule",
+          "bounds": {
+            "x": 2306,
+            "y": 1816,
+            "width": 357.99999237060547,
+            "height": 1.9999999552965164
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd925a6c53",
+          "name": "Boutique header",
+          "bounds": {
+            "x": 2306,
+            "y": 1767,
+            "width": 357.99999237060547,
+            "height": 34.00000035762787
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd92e37555",
+          "name": "Bag control",
+          "bounds": {
+            "x": 2612,
+            "y": 1772.5,
+            "width": 52.00000061194078,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "toggle-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd605434bd",
+              "position": "top-right",
+              "dim": false,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd92ab71e1",
+          "name": "Category control",
+          "bounds": {
+            "x": 2487.5,
+            "y": 1772.5,
+            "width": 52.00000180138477,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+              "position": "top-left",
+              "dim": true,
+              "outside": true
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd9275c28c",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2306,
+            "y": 1768.5,
+            "width": 108.99999595462486,
+            "height": 30.999998965433633
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd78adc45a"
+            }
+          ]
+        }
+      ],
+      "sha256": "36320251434507f42e069abfd0f27215c599c5515ec4ac4adab34fd42c5aa9c8"
+    },
+    "menu": {
+      "id": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+      "bounds": {
+        "x": 3250,
+        "y": 50.000001668930054,
+        "width": 283.99999141693115,
+        "height": 143.00000741305183
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd52c6ab4a",
+          "name": "VELORA / menu",
+          "bounds": {
+            "x": 3250,
+            "y": 50.000001668930054,
+            "width": 283.99999141693115,
+            "height": 143.00000741305183
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd542743b3",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3264,
+            "y": 157,
+            "width": 190.00000849366188,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd53f05088",
+          "name": "Shop the look",
+          "bounds": {
+            "x": 3264,
+            "y": 129,
+            "width": 247.99999898130227,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd91380467"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd539769a2",
+          "name": "Home",
+          "bounds": {
+            "x": 3264,
+            "y": 101,
+            "width": 247.999996234209,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "navigate-to",
+              "destination": "934ea83c-b51f-80b1-8009-27bd78adc45a"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd533fcd4d",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3264,
+            "y": 62,
+            "width": 239.99999210911392,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "ed247dc8f89416e6381b9b362146c8222fac24d2bbbc40263023b20b555dff0d"
+    },
+    "preview": {
+      "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+      "bounds": {
+        "x": 3575,
+        "y": 49.999998569488525,
+        "width": 283.99999141693115,
+        "height": 362.00002236719513
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd546bbf2f",
+          "name": "VELORA / preview",
+          "bounds": {
+            "x": 3575,
+            "y": 49.999998569488525,
+            "width": 283.99999141693115,
+            "height": 362.00002236719513
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd55339216",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3589,
+            "y": 376,
+            "width": 190.0000054661814,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd54f16f54",
+          "name": "Open size guide",
+          "bounds": {
+            "x": 3589,
+            "y": 346,
+            "width": 159.99999404281652,
+            "height": 25.000001043081284
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "open-overlay",
+              "destination": "934ea83c-b51f-80b1-8009-27bd57881306",
+              "position": "center",
+              "dim": true,
+              "outside": false
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd54d53138",
+          "name": "Expanded jacket photograph",
+          "bounds": {
+            "x": 3589,
+            "y": 101,
+            "width": 255.9999942779541,
+            "height": 240.00000953674316
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd54997eae",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3589,
+            "y": 62,
+            "width": 239.99999736184645,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "74d72e7f0fb0d58e47b3b89676fcecbbe07923c1b399bf20238912ae99919e63"
+    },
+    "information": {
+      "id": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+      "bounds": {
+        "x": 3900,
+        "y": 50.000001668930054,
+        "width": 283.99999141693115,
+        "height": 143.00000741305183
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5578fc03",
+          "name": "VELORA / information",
+          "bounds": {
+            "x": 3900,
+            "y": 50.000001668930054,
+            "width": 283.99999141693115,
+            "height": 143.00000741305183
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5707341a",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3914,
+            "y": 157,
+            "width": 190.00000557130988,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd56d1e87a",
+          "name": "Dry clean only.",
+          "bounds": {
+            "x": 3914,
+            "y": 129,
+            "width": 247.99999380111603,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd564413c5",
+          "name": "Structured twill with a soft lining.",
+          "bounds": {
+            "x": 3914,
+            "y": 101,
+            "width": 247.99999066517103,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd560efece",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3914,
+            "y": 62,
+            "width": 240.00000095935047,
+            "height": 33.9999999192453
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "62e7edc76036cadfa816ba4148e280b1419637325aa2e8a68861b852a23115c6"
+    },
+    "size": {
+      "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+      "bounds": {
+        "x": 3250,
+        "y": 530.000009059906,
+        "width": 283.99999141693115,
+        "height": 199.00001042860538
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd57881306",
+          "name": "VELORA / size",
+          "bounds": {
+            "x": 3250,
+            "y": 530.000009059906,
+            "width": 283.99999141693115,
+            "height": 199.00001042860538
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5b77685c",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3264,
+            "y": 693,
+            "width": 189.99999922012557,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5a60d1bd",
+          "name": "L      96–102 cm",
+          "bounds": {
+            "x": 3264,
+            "y": 665,
+            "width": 248.0000054278271,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd59360e63",
+          "name": "M     90–96 cm",
+          "bounds": {
+            "x": 3264,
+            "y": 637,
+            "width": 247.99999147448034,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd59046080",
+          "name": "S      86–90 cm",
+          "bounds": {
+            "x": 3264,
+            "y": 609,
+            "width": 247.99999147448034,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd58d1f96d",
+          "name": "XS    82–86 cm",
+          "bounds": {
+            "x": 3264,
+            "y": 581,
+            "width": 247.99999898130227,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd581344cf",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3264,
+            "y": 542,
+            "width": 239.99998675073903,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "1ca255c415c35856821c44811d6d1b73da5646a821b4786d006114d580d96c5b"
+    },
+    "categories": {
+      "id": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+      "bounds": {
+        "x": 3575,
+        "y": 530.000011920929,
+        "width": 283.99999141693115,
+        "height": 171.00000087420142
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5c640e6b",
+          "name": "VELORA / categories",
+          "bounds": {
+            "x": 3575,
+            "y": 530.000011920929,
+            "width": 283.99999141693115,
+            "height": 171.00000087420142
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5fd34974",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3589,
+            "y": 665,
+            "width": 189.99999373609353,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5f64c8ca",
+          "name": "Accessories",
+          "bounds": {
+            "x": 3589,
+            "y": 637,
+            "width": 248.00000796579297,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5e6746c3",
+          "name": "Evening",
+          "bounds": {
+            "x": 3589,
+            "y": 609,
+            "width": 248.00000953674316,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5d6c70a7",
+          "name": "Outerwear",
+          "bounds": {
+            "x": 3589,
+            "y": 581,
+            "width": 247.99999332427979,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd5ca79157",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3589,
+            "y": 542,
+            "width": 240.00000904735725,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "b78b647d3543d1f3f24869e6d1c9bbcbd286c4c997bf76269a84836c3df1606a"
+    },
+    "bag": {
+      "id": "934ea83c-b51f-80b1-8009-27bd605434bd",
+      "bounds": {
+        "x": 3900,
+        "y": 530.0000169277191,
+        "width": 283.99999141693115,
+        "height": 143.0000074130519
+      },
+      "layers": [
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd605434bd",
+          "name": "VELORA / bag",
+          "bounds": {
+            "x": 3900,
+            "y": 530.0000169277191,
+            "width": 283.99999141693115,
+            "height": 143.0000074130519
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd63c9784a",
+          "name": "Close overlay",
+          "bounds": {
+            "x": 3914,
+            "y": 637,
+            "width": 190.00000007947256,
+            "height": 23.999998895745534
+          },
+          "visible": true,
+          "actions": [
+            {
+              "trigger": "click",
+              "type": "close-overlay"
+            }
+          ]
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd635f5493",
+          "name": "One piece reserved for preview.",
+          "bounds": {
+            "x": 3914,
+            "y": 609,
+            "width": 247.99999117790594,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd62742ef1",
+          "name": "The Atelier Jacket",
+          "bounds": {
+            "x": 3914,
+            "y": 581,
+            "width": 247.9999946619555,
+            "height": 22.999999311235115
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "934ea83c-b51f-80b1-8009-27bd6146c701",
+          "name": "Overlay heading",
+          "bounds": {
+            "x": 3914,
+            "y": 542,
+            "width": 239.9999930984095,
+            "height": 33.99999991924528
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "95d4dde85054ad450c6ac75e4f544b5a602989e3cabbd444b6a0d8e90e181653"
+    }
+  }
+}

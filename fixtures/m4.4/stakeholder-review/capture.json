@@ -1,0 +1,9 @@
+{
+  "sha256": "1b8a71f597a79a030ada335d549998acef188ed39468ebc52a22bd93e10621cf",
+  "pluginPermissions": [
+    "content:read",
+    "library:read",
+    "allow:downloads"
+  ],
+  "byteIdenticalDownloads": 2
+}

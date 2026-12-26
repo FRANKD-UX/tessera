@@ -1,0 +1,52 @@
+{
+  "version": "2.20.0",
+  "copy": [
+    {
+      "id": "e73ecaa6-141c-8051-8009-27bb53b604db",
+      "name": "Component trigger",
+      "bounds": {
+        "x": 580,
+        "y": 410,
+        "width": 95.99999785423279,
+        "height": 36.000001430511475
+      },
+      "visible": true,
+      "component": "e73ecaa6-141c-8051-8009-27bb53b344b4",
+      "actions": []
+    },
+    {
+      "id": "e73ecaa6-141c-8051-8009-27bb53b604dc",
+      "name": "Component trigger",
+      "bounds": {
+        "x": 580,
+        "y": 410,
+        "width": 95.99999785423279,
+        "height": 36.000001430511475
+      },
+      "visible": true,
+      "actions": [
+        {
+          "trigger": "mouse-enter",
+          "type": "open-overlay",
+          "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+          "position": "top-right",
+          "dim": true,
+          "outside": true
+        },
+        {
+          "trigger": "mouse-leave",
+          "type": "close-overlay",
+          "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f"
+        },
+        {
+          "trigger": "click",
+          "type": "open-overlay",
+          "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+          "position": "top-right",
+          "dim": true,
+          "outside": true
+        }
+      ]
+    }
+  ]
+}

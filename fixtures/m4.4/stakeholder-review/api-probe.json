@@ -1,0 +1,154 @@
+{
+  "version": "2.20.0",
+  "source": "e73ecaa6-141c-8051-8009-27bb52dde282",
+  "destinations": {
+    "overlay": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+    "nested": "e73ecaa6-141c-8051-8009-27bb532a8442"
+  },
+  "requestedAnchor": "e73ecaa6-141c-8051-8009-27bb53313aec",
+  "requestedManual": {
+    "x": 127,
+    "y": 64
+  },
+  "main": [
+    {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "type": "open-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+      "relativeTo": "e73ecaa6-141c-8051-8009-27bb53313aec",
+      "position": "top-right",
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": true,
+      "addBackgroundOverlay": true
+    },
+    {
+      "trigger": "mouse-leave",
+      "delay": null,
+      "type": "close-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+      "relativeTo": null,
+      "position": null,
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": null,
+      "addBackgroundOverlay": null
+    },
+    {
+      "trigger": "click",
+      "delay": null,
+      "type": "open-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+      "relativeTo": "e73ecaa6-141c-8051-8009-27bb53313aec",
+      "position": "top-right",
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": true,
+      "addBackgroundOverlay": true
+    }
+  ],
+  "component": {
+    "definition": "e73ecaa6-141c-8051-8009-27bb53b344b4",
+    "instance": "e73ecaa6-141c-8051-8009-27bb53b604db",
+    "interactions": []
+  },
+  "manual": [
+    {
+      "trigger": "click",
+      "delay": null,
+      "type": "toggle-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+      "relativeTo": null,
+      "position": "manual",
+      "manualPositionLocation": {
+        "x": 127,
+        "y": 64
+      },
+      "closeWhenClickOutside": false,
+      "addBackgroundOverlay": false
+    }
+  ],
+  "automatic": [
+    {
+      "trigger": "click",
+      "delay": null,
+      "type": "open-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+      "relativeTo": null,
+      "position": "bottom-center",
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": null,
+      "addBackgroundOverlay": null
+    }
+  ],
+  "nested": [
+    {
+      "trigger": "click",
+      "delay": null,
+      "type": "open-overlay",
+      "destination": "e73ecaa6-141c-8051-8009-27bb532a8442",
+      "relativeTo": null,
+      "position": "center",
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": null,
+      "addBackgroundOverlay": true
+    }
+  ],
+  "closeCurrent": [
+    {
+      "trigger": "click",
+      "delay": null,
+      "type": "close-overlay",
+      "destination": null,
+      "relativeTo": null,
+      "position": null,
+      "manualPositionLocation": null,
+      "closeWhenClickOutside": null,
+      "addBackgroundOverlay": null
+    }
+  ],
+  "extraTriggers": {
+    "mouse-over": {
+      "rejected": false,
+      "readback": [
+        {
+          "trigger": "mouse-over",
+          "delay": null,
+          "type": "open-overlay",
+          "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+          "relativeTo": null,
+          "position": "center",
+          "manualPositionLocation": null,
+          "closeWhenClickOutside": null,
+          "addBackgroundOverlay": null
+        }
+      ]
+    },
+    "mouse-press": {
+      "rejected": false,
+      "readback": [
+        {
+          "trigger": "mouse-press",
+          "delay": null,
+          "type": "open-overlay",
+          "destination": "e73ecaa6-141c-8051-8009-27bb53237b8f",
+          "relativeTo": null,
+          "position": "center",
+          "manualPositionLocation": null,
+          "closeWhenClickOutside": null,
+          "addBackgroundOverlay": null
+        }
+      ]
+    },
+    "hover": {
+      "rejected": true,
+      "reason": "Error: [PENPOT PLUGIN] Value not valid. Code: :addInteraction"
+    },
+    "pointer-enter": {
+      "rejected": true,
+      "reason": "Error: [PENPOT PLUGIN] Value not valid. Code: :addInteraction"
+    },
+    "pointer-leave": {
+      "rejected": true,
+      "reason": "Error: [PENPOT PLUGIN] Value not valid. Code: :addInteraction"
+    }
+  }
+}
