@@ -8,6 +8,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { saveBoardPng } from './screenshot.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const { TESSERA_WORKSPACE_URL: workspace, TESSERA_CDP_URL: cdp, TESSERA_NATIVE_REFERENCE_DIR: references, TESSERA_EVIDENCE_DIR: evidence } = process.env;
 assert(workspace && cdp && references && evidence, 'Set the local fixture workspace, CDP, native reference and evidence paths.');
@@ -75,11 +76,8 @@ async function capture() {
     await ui.getByRole('button', { name: 'Build project ZIP' }).dispatchEvent('click');
     await ui.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
     const link = ui.getByRole('link', { name: 'Download project ZIP' });
-    const pending = page.waitForEvent('download');
-    await link.click({ force: true });
-    const item = await pending;
-    assert.equal(await item.failure(), null);
-    return { ir, archive: await readFile(await item.path()) };
+    const { bytes } = await downloadThroughUi(page, () => link.click({ force: true }));
+    return { ir, archive: bytes };
   }
   const first = await download();
   const second = await download();

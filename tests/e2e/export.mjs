@@ -10,6 +10,7 @@ import pixelmatch from 'pixelmatch';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import { saveBoardPng } from './screenshot.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const profile = process.env.TESSERA_CHROME_PROFILE;
@@ -118,11 +119,7 @@ async function getExports() {
 
   async function download(link) {
     await link.waitFor({ state: 'visible' });
-    const pending = page.waitForEvent('download');
-    await link.click({ force: true });
-    const output = await pending;
-    assert.equal(await output.failure(), null);
-    return { name: output.suggestedFilename(), bytes: await readFile(await output.path()) };
+    return downloadThroughUi(page, () => link.click({ force: true }));
   }
 
   try {

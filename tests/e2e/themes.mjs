@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { saveBoardPng } from './screenshot.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const cdp = process.env.TESSERA_CDP_URL;
@@ -69,11 +70,8 @@ async function open(page, port, reinstall = false) {
   return iframe;
 }
 async function download(page, control) {
-  const pending = page.waitForEvent('download', { timeout: 75_000 });
-  await control.click();
-  const file = await pending;
-  assert.equal(await file.failure(), null);
-  return readFile(await file.path());
+  const { bytes } = await downloadThroughUi(page, () => control.click(), { timeout: 75_000 });
+  return bytes;
 }
 async function choose(editor, theme) {
   let iframe = editor.locator(`iframe[src*="${fixturePort}"]`);

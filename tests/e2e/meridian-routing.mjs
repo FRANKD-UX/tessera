@@ -8,6 +8,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { saveBoardPng } from './screenshot.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const { TESSERA_CDP_URL: cdp, TESSERA_WORKSPACE_URL: workspace, TESSERA_NATIVE_REFERENCE_DIR: native, TESSERA_EVIDENCE_DIR: output } = process.env;
 assert(cdp && workspace && native && output);
@@ -124,11 +125,8 @@ async function capture() {
     if (await confirm.count() && !await confirm.isChecked()) await confirm.dispatchEvent('click');
     await ui.getByRole('button', { name: 'Build project ZIP' }).dispatchEvent('click');
     await ui.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
-    const pending = page.waitForEvent('download');
-    await ui.getByRole('link', { name: 'Download project ZIP' }).click({ force: true });
-    const result = await pending;
-    assert.equal(await result.failure(), null);
-    return { ir: configured, archive: await readFile(await result.path()) };
+    const { bytes } = await downloadThroughUi(page, () => ui.getByRole('link', { name: 'Download project ZIP' }).click({ force: true }));
+    return { ir: configured, archive: bytes };
   }
   const first = await exportOne(true);
   assert.deepEqual(first, await exportOne(false));

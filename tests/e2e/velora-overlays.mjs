@@ -8,6 +8,7 @@ import pixelmatch from 'pixelmatch';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import { openCases, overlayTargets, pages, roles, widths } from './velora-cases.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const { TESSERA_CDP_URL: cdp, TESSERA_WORKSPACE_URL: workspace, TESSERA_NATIVE_REFERENCE_DIR: native, TESSERA_EVIDENCE_DIR: output } = process.env;
 assert(cdp && workspace && native && output);
@@ -51,8 +52,6 @@ async function capture() {
   await ui.getByTestId('selection').filter({ hasText: /Capture will include only/ }).waitFor();
   const images = ui.getByLabel('Read Penpot-hosted image fills');
   if (!await images.isChecked()) await images.dispatchEvent('click');
-  const archiveDirectory = await mkdtemp(join('/tmp/opencode', 'velora-downloads-'));
-  let downloadIndex = 0;
   async function exportOne() {
     const button = ui.getByRole('button', { name: 'Capture selected boards' });
     const state = ui.getByRole('status').filter({ hasText: /Capture complete|Capture stopped/ });
@@ -99,19 +98,8 @@ async function capture() {
     if (await accept.count() && !await accept.isChecked()) await accept.dispatchEvent('click');
     await ui.getByRole('button', { name: 'Build project ZIP' }).dispatchEvent('click');
     await ui.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
-    for (let attempt = 0; ; attempt++) {
-      const pending = page.waitForEvent('download');
-      await ui.getByRole('link', { name: 'Download project ZIP' }).click({ force: true });
-      const result = await pending;
-      assert.equal(await result.failure(), null);
-      const downloaded = join(archiveDirectory, `${++downloadIndex}.zip`);
-      try {
-        await result.saveAs(downloaded);
-        return { ir: configured, archive: await readFile(downloaded) };
-      } catch (error) {
-        if (attempt >= 2 || !String(error).includes('ENOENT')) throw error;
-      }
-    }
+    const { bytes } = await downloadThroughUi(page, () => ui.getByRole('link', { name: 'Download project ZIP' }).click({ force: true }));
+    return { ir: configured, archive: bytes };
   }
   const first = await exportOne();
   assert.deepEqual(first, await exportOne());

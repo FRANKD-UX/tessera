@@ -8,6 +8,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { saveBoardPng } from './screenshot.mjs';
+import { downloadThroughUi } from './download.mjs';
 
 const { TESSERA_CDP_URL: cdp, TESSERA_WORKSPACE_URL: workspace, TESSERA_NATIVE_REFERENCE_DIR: nativeDir, TESSERA_EVIDENCE_DIR: evidence } = process.env;
 assert(cdp && workspace && nativeDir && evidence, 'Set the dedicated CDP, MONOGRAPH workspace, references and evidence paths.');
@@ -129,11 +130,8 @@ async function capture() {
     if (await acknowledge.count() && !await acknowledge.isChecked()) await acknowledge.dispatchEvent('click');
     await panel.getByRole('button', { name: 'Build project ZIP' }).dispatchEvent('click');
     await panel.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();
-    const pending = page.waitForEvent('download');
-    await panel.getByRole('link', { name: 'Download project ZIP' }).click({ force: true });
-    const output = await pending;
-    assert.equal(await output.failure(), null);
-    return { ir: configured, archive: await readFile(await output.path()) };
+    const { bytes } = await downloadThroughUi(page, () => panel.getByRole('link', { name: 'Download project ZIP' }).click({ force: true }));
+    return { ir: configured, archive: bytes };
   }
   const first = await download(true);
   const second = await download(false);
