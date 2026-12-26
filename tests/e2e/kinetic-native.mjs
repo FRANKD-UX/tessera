@@ -107,6 +107,29 @@ try {
     }
   }
 
+  if (process.env.TESSERA_NATIVE_INTERRUPT === '1') {
+    const scenario = cases.find(item => item.key === 'preview-dissolve');
+    const scene = await prepare(scenario);
+    await page.evaluate(() => window.kineticMotion.arm('frames'));
+    await clickLayer(scene.input, scenario.source, scene.box);
+    const panelBoard = boards.preview;
+    const panel = overlay(panelBoard.id);
+    await panel.waitFor();
+    await panel.locator('svg rect[pointer-events="all"]').first().waitFor();
+    const [opening] = await page.evaluate(() => window.kineticMotion.report());
+    assert(opening && opening.duration === 560);
+    const midflight = await page.evaluate(duration => window.kineticMotion.seek(.25, duration), opening.duration);
+    assert.equal(midflight[0].sampledClock, opening.duration / 4);
+    const panelBounds = await panel.boundingBox();
+    const closing = await liveMotion(page, () => clickLayer(panelBoard, 'Panel close', panelBounds), 1, true);
+    await panel.waitFor({ state: 'detached' });
+    await writeFile(join(out, 'native-interruption.json'), `${JSON.stringify({ method: 'Pause the actual native opening, seek to 25%, then click the authored close control',
+      opening, midflight, closing, nativePanelClosed: true,
+      remainingViewerPlayers: await page.evaluate(() => document.getAnimations().filter(item => item.effect?.target?.closest('#viewer-section')).length),
+    }, null, 2)}\n`);
+    console.log('Native overlay interruption at the observed opening clock reached its authored close state.');
+  }
+
   if (probeFile) {
     const probe = JSON.parse(await readFile(probeFile, 'utf8'));
     await page.addInitScript((id) => {

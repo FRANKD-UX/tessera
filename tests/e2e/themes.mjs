@@ -9,6 +9,7 @@ import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { saveBoardPng } from './screenshot.mjs';
 import { downloadThroughUi } from './download.mjs';
+import { openWorkspace } from './penpot-workspace.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const cdp = process.env.TESSERA_CDP_URL;
@@ -37,7 +38,7 @@ let keep = false;
 const networks = new WeakMap();
 async function visit(page) {
   await page.bringToFront();
-  await page.goto(workspace, { waitUntil: 'commit', timeout: 60_000 });
+  await openWorkspace(page, workspace, { waitUntil: 'commit', timeout: 60_000 });
   const layer = page.getByTestId('layer-tree').getByText(boardName, { exact: true });
   await layer.dispatchEvent('click', {}, { timeout: 90_000 });
 }
@@ -317,7 +318,7 @@ try {
   const editor = context.pages().find(page => new URL(page.url()).searchParams.get('file-id') === fileId)
     ?? context.pages()[0] ?? await context.newPage();
   if (vertex && process.env.TESSERA_AUTHOR_FIXTURE === '1') {
-    await editor.goto(workspace, { waitUntil: 'domcontentloaded' });
+    await openWorkspace(editor, workspace, { waitUntil: 'domcontentloaded' });
     const ui = (await open(editor, fixturePort)).contentFrame();
     await ui.getByRole('button', { name: 'Author VERTEX' }).dispatchEvent('click');
     const result = JSON.parse(await ui.locator('pre').filter({ hasText: /"version"|"error"/ }).innerText({ timeout: 180_000 }));

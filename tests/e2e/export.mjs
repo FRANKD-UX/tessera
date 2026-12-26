@@ -11,6 +11,7 @@ import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import { saveBoardPng } from './screenshot.mjs';
 import { downloadThroughUi } from './download.mjs';
+import { openWorkspace } from './penpot-workspace.mjs';
 
 const workspace = process.env.TESSERA_WORKSPACE_URL;
 const profile = process.env.TESSERA_CHROME_PROFILE;
@@ -93,7 +94,7 @@ async function getExports() {
     const manifest = await (await fetch(url)).json();
     if (port === 19003) assert.deepEqual(manifest.permissions, ['content:read', 'library:read', 'allow:downloads']);
     await page.bringToFront();
-    await page.goto(workspace, { waitUntil: 'domcontentloaded', timeout: 65_000 });
+    await openWorkspace(page, workspace, { waitUntil: 'domcontentloaded', timeout: 65_000 });
     await page.getByText('Layers', { exact: true }).first().dispatchEvent('click');
     await page.getByTestId('layer-tree').getByText(boardName, { exact: true }).dispatchEvent('click');
     const input = page.getByPlaceholder('Write a plugin URL');
