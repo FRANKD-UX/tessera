@@ -129,20 +129,33 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
     const names = new Set(['sourceids', 'variant']);
     const classes = new Set<string>();
     const functionNames = new Set<string>([name.toLowerCase()]);
+    const coverageRules = (layer: Layer) => layer.rules.filter(rule => rule.startsWith(':global(')).map(rule => rule.replace(`.${layer.selector}`, '.layer'));
     const signature = (slot: Slot): string => JSON.stringify([slot.key, slot.layer.tag, slot.nested || slot.layer.baseline,
-      slot.layer.inset?.declarations.map(precise), slot.layer.rules.filter(rule => rule.startsWith(':global(')).map(rule => rule.replace(`.${slot.layer.selector}`, '.layer')),
-      slot.children.map(signature)]);
+      slot.layer.inset?.declarations.map(precise), coverageRules(slot.layer), slot.children.map(signature)]);
+    function projection(slot: Slot, root = false): unknown {
+      const { layer } = slot;
+      if (slot.nested) return ['component', slot.key];
+      const declarations = layer.declarations.filter(value => !root || !/^(left|top): /.test(value)).map(precise);
+      return [layer.tag, layer.text, layer.image, layer.baseline, declarations,
+        layer.inset?.declarations.map(precise), coverageRules(layer), slot.children.map(child => projection(child))];
+    }
 
     for (const copies of shared.values()) {
       const canonical = copies[0]!;
-      if (copies.length > 1 && copies.some(item => {
+      const lacksCounterparts = copies.length > 1 && copies.some(item => {
         const owned = item.slots.filter(slot => !slot.nested);
         return item.slots.some(slot => !slot.key) || new Set(owned.map(slot => slot.key)).size !== owned.length;
-      })) {
+      });
+      // The public definition identity is already established at the head. When Penpot omits
+      // child references, share only the identical resolved body; never derive overrides through it.
+      const canonicalProjection = lacksCounterparts ? JSON.stringify(projection(canonical.tree, true)) : undefined;
+      const disagreeingRefs = lacksCounterparts && canonical.slots.some((_, index) =>
+        new Set(copies.map(item => item.slots[index]?.key).filter(Boolean)).size > 1);
+      if (lacksCounterparts && (disagreeingRefs || copies.some(item => JSON.stringify(projection(item.tree, true)) !== canonicalProjection))) {
         for (const item of copies) fallback(item.root.node.id, 'COMPONENT_COUNTERPART_UNVERIFIED', 'Repeated copies have missing or ambiguous public layer correspondence.');
         continue;
       }
-      const matching = copies.filter(item => {
+      const matching = lacksCounterparts ? copies : copies.filter(item => {
         if (signature(canonical.tree) === signature(item.tree)) return true;
         fallback(item.root.node.id, 'COMPONENT_STRUCTURE_DIFFERENT', 'The ordered public counterpart tree differs from the reusable definition projection.');
         return false;
@@ -186,6 +199,8 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
           const field = property(`${nameHint} ${key}`, 'string', options.map(value => quotes(value ?? 'revert')), quotes(common ?? 'revert'));
           const cssVar = `--override-${field}`;
           styles.push(`${quotes(cssVar)}: ${field}`);
+          // A missing override uses this layer's fallback, never an inherited override from a nested instance.
+          declarations.push(`${cssVar}: initial`);
           declarations.push(`${key}: var(${cssVar}, ${common ?? 'revert'})`);
         }
         rules.push(`.${className} {\n${declarations.map(value => `  ${value};`).join('\n')}\n}`);

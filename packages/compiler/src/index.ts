@@ -176,9 +176,21 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
 
   const nodes = new Map(ir.nodes.map(node => [node.id, node]));
   const root = nodes.get(board.root)!;
-  const background = opaqueFillColor(root);
-  const darkBoard = background !== undefined && luminance(background) <= 0.1;
   const tokens = compileTokens(ir, report);
+  function textBackdrop(node: Node, parent?: Node) {
+    const bounds = node.geometry.pageBounds;
+    for (let ancestor = parent; ancestor; ancestor = nodes.get(ancestor.parent ?? '')) {
+      if (ancestor === root) break;
+      const { opacity, blur, blend } = ancestor.paint;
+      if ((observation(opacity) ?? 1) !== 1 || observation(blur) || observation(blend) || hasTransform(ancestor)) break;
+      const color = opaqueFillColor(ancestor);
+      const box = ancestor.geometry.pageBounds;
+      const contained = bounds.x >= box.x - .02 && bounds.y >= box.y - .02 &&
+        bounds.x + bounds.width <= box.x + box.width + .02 && bounds.y + bounds.height <= box.y + box.height + .02;
+      if (color && contained) return { node: ancestor, color };
+    }
+    return { node: root, color: opaqueFillColor(root) };
+  }
   const stem = boardFile(root);
   const pagePath = `src/pages/${stem}.tsx`;
   const layerPath = 'src/components/layers.tsx';
@@ -293,14 +305,17 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
           // Chrome's composited light glyph edges are softer than the Penpot WebGL reference.
           // Overlap the same ink at zero offset to increase edge coverage without changing glyph geometry.
           const ink = opaqueFillColor(node);
-          if (ink && background && tokens.themeCount > 1) {
+          const backdrop = textBackdrop(node, parent);
+          if (ink && backdrop.color && tokens.themeCount > 1) {
             for (const context of tokens.contexts) {
-              if (luminance(tokens.appearance(root, 'fill', background, context)) <= 0.1 &&
+              if (luminance(tokens.appearance(backdrop.node, 'fill', backdrop.color, context)) <= 0.1 &&
                   luminance(tokens.appearance(node, 'fill', ink, context)) >= 0.45) {
                 layerRules.push(`:global([data-tessera-theme="${context.key}"]) .${selector} { --tessera-glyph-coverage: 0 0 currentColor; }`);
               }
             }
-          } else if (darkBoard && ink && luminance(ink) >= 0.45) declarations.push('--tessera-glyph-coverage: 0 0 currentColor');
+          } else if (ink && backdrop.color && luminance(backdrop.color) <= 0.1 && luminance(ink) >= 0.45) {
+            declarations.push('--tessera-glyph-coverage: 0 0 currentColor');
+          }
           usesBaseline = true;
         }
       }

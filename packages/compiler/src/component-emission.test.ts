@@ -47,6 +47,19 @@ describe('definition-backed component emission', () => {
     expect(result.report).toHaveBeenCalledWith('3', 'COMPONENT_STRUCTURE_DIFFERENT', 'component', expect.any(String), expect.any(String));
   });
 
+  it('can share an identical resolved body for a known definition without inventing child overrides', () => {
+    const card = definition('card');
+    const first = layer('2', card, { parent: '1', slot: 'slot', text: 'Same' });
+    const second = layer('4', card, { parent: '3', slot: 'slot', text: 'Same' });
+    second.node.componentPart = { head: false, main: false, comparison: 'unavailable', differences: [] };
+    const layers = [layer('1', card, { children: ['2'] }), first, layer('3', card, { children: ['4'], left: '52px' }), second];
+    expect(emit([card], layers).replaced.size).toBe(2);
+    second.text = 'Different';
+    const result = emit([card], layers);
+    expect(result.replaced.size).toBe(0);
+    expect(result.report).toHaveBeenCalledWith('3', 'COMPONENT_COUNTERPART_UNVERIFIED', 'component', expect.any(String), expect.any(String));
+  });
+
   it('diagnoses recursive families even when the resolved instance tree is finite', () => {
     const a = definition('a');
     const b = definition('b');
