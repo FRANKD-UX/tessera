@@ -1,9 +1,17 @@
 import type { Shape } from '@penpot/plugin-types';
-import { boardId, nodeId, overlayPosition, safeExternalUrl, sourceId } from '@tessera/ir';
+import { boardId, motionSchema, motionTime, nodeId, overlayPosition, safeExternalUrl, sourceId } from '@tessera/ir';
 import type { Navigation, OverlayAction } from '@tessera/ir';
 
 type Scope = { fileId: string; pageId: string };
 type Finding = (code: string, path: string, reason: string) => void;
+
+function animationOf(value: unknown, path: string, finding: Finding) {
+  if (value == null) return undefined;
+  const parsed = motionSchema.safeParse(value);
+  if (parsed.success) return parsed.data;
+  finding('ANIMATION_UNSUPPORTED', `${path}.animation`, 'The authored motion type or metadata is outside the validated timing and easing subset. The underlying action remains available.');
+  return undefined;
+}
 
 export function readNavigation(shape: Shape, scopedId: string, scope: Scope, finding: Finding, overlays: OverlayAction[]): Navigation[] {
   const interactions = shape.interactions ?? [];
@@ -22,10 +30,10 @@ export function readNavigation(shape: Shape, scopedId: string, scope: Scope, fin
       }
       const target = action.destination?.id;
       const destination = typeof target === 'string' && sourceId.safeParse(target).success ? boardId(scope, target) : undefined;
-      if (action.animation) finding('OVERLAY_ANIMATION_DEFERRED', path, 'The authored animation is outside this export scope.');
+      const animation = animationOf(action.animation, path, finding);
       if (action.type === 'close-overlay') {
         if (target != null && !destination) finding('OVERLAY_TARGET_UNAVAILABLE', path, 'The authored close target is unavailable.');
-        else overlays.push({ kind: action.type, trigger, sourceId: scopedId, destination });
+        else overlays.push({ kind: action.type, trigger, sourceId: scopedId, destination, animation });
         return [];
       }
       const position = overlayPosition.safeParse(action.position);
@@ -42,11 +50,12 @@ export function readNavigation(shape: Shape, scopedId: string, scope: Scope, fin
       }
       overlays.push({ kind: action.type, trigger, sourceId: scopedId, destination, position: position.data, manual,
         relativeTo: anchor && sourceId.safeParse(anchor).success ? nodeId(scope, anchor) : undefined,
-        dim: action.addBackgroundOverlay ?? undefined, outside: action.closeWhenClickOutside ?? undefined });
+        dim: action.addBackgroundOverlay ?? undefined, outside: action.closeWhenClickOutside ?? undefined, animation });
       return [];
     }
-    if (item.trigger !== 'click') {
-      finding('TRIGGER_UNSUPPORTED', path, 'Only the public click trigger is emitted as an accessible navigation activation.');
+    const delayed = item.trigger === 'after-delay' && shape.type === 'board' && action?.type === 'navigate-to';
+    if (item.trigger !== 'click' && !delayed) {
+      finding('TRIGGER_UNSUPPORTED', path, 'This action needs an authored click or a supported delayed board navigation.');
       return [];
     }
     if (action?.type === 'navigate-to') {
@@ -55,9 +64,13 @@ export function readNavigation(shape: Shape, scopedId: string, scope: Scope, fin
         finding('NAV_TARGET_UNAVAILABLE', path, 'Penpot did not expose a usable authored destination board.');
         return [];
       }
-      if (action.animation) finding('NAV_ANIMATION_DEFERRED', path, 'The authored destination can be preserved, but its animation is deferred.');
+      const delay = delayed ? motionTime.safeParse(item.delay) : undefined;
+      if (delay && !delay.success) {
+        finding('DELAY_UNSUPPORTED', `${path}.delay`, 'The delayed navigation has no usable authored delay in milliseconds.');
+        return [];
+      }
       return [{ sourceId: scopedId, kind: 'navigate', destination: boardId(scope, destination),
-        preserveScroll: action.preserveScrollPosition ?? undefined }];
+        preserveScroll: action.preserveScrollPosition ?? undefined, animation: animationOf(action.animation, path, finding), delay: delay?.data }];
     }
     if (action?.type === 'previous-screen') return [{ sourceId: scopedId, kind: 'back' }];
     if (action?.type === 'open-url') {

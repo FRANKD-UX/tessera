@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { responsiveSchema, validateResponsiveMapping } from './responsive';
+import { motionSchema, motionTime } from './motion';
 
 const key = z.string().min(1).max(320).regex(/^[a-zA-Z0-9_:.-]+$/);
 const path = z.string().max(160).regex(/^\/$|^\/[a-z0-9]+(?:[-/][a-z0-9]+)*$/);
@@ -15,7 +16,8 @@ export function safeExternalUrl(value: string) {
   return `${match[1]!.toLowerCase()}://${match[2]!.toLowerCase()}${tail.startsWith('/') ? tail : `/${tail}`}`;
 }
 export const navigationSchema = z.discriminatedUnion('kind', [
-  z.strictObject({ sourceId: key, kind: z.literal('navigate'), destination: key, preserveScroll: z.boolean().optional() }),
+  z.strictObject({ sourceId: key, kind: z.literal('navigate'), destination: key, preserveScroll: z.boolean().optional(),
+    animation: motionSchema.optional(), delay: motionTime.optional() }),
   z.strictObject({ sourceId: key, kind: z.literal('back') }),
   z.strictObject({ sourceId: key, kind: z.literal('external'), url: z.string().refine(url => safeExternalUrl(url) === url) }),
 ]);

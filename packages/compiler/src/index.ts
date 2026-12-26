@@ -11,12 +11,13 @@ import { emitComponents } from './component-emission';
 import type { Layer } from './component-emission';
 import { layoutOrder, nativeStyles, supportsAutoGrid, validContainer } from './native-layout';
 import { responsivePage } from './responsive-page';
-import { navigationCss, navigationRuntime, resolveLinks } from './navigation';
+import { navigationCss, navigationRuntime, resolveDelays, resolveLinks } from './navigation';
 import { resolveOverlayActions } from './overlay-actions';
 import { overlayCss, overlayRuntime } from './overlay-runtime';
+import { motionRuntime } from './motion-runtime';
 import { routedPage } from './routed-page';
 
-export const compilerVersion = '0.4.4';
+export const compilerVersion = '0.4.5';
 
 export type LocalImage = { file: string; width: number; height: number } | { issue: 'missing' | 'invalid' | 'not-approved' };
 export type FilePlan = {
@@ -201,6 +202,10 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const tokens = compileTokens(ir, report);
   const links = resolveLinks(ir, report);
   const overlayActions = resolveOverlayActions(ir, links, report);
+  const delays = resolveDelays(ir, report);
+  const routeMotion = delays.size > 0 || [...links.values()].some(action => action.kind === 'internal' && action.animation);
+  const overlayMotion = [...overlayActions.values()].some(action => [action.click, action.enter, action.leave].some(command =>
+    command && (command.kind === 'close-overlay' ? command.animation : command.placement.animation)));
   const hasOverlays = overlayBoards.length > 0;
   function textBackdrop(node: Node, root: Node, parent?: Node) {
     const bounds = node.geometry.pageBounds;
@@ -406,12 +411,12 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
   const imports = `${cssImport}${pageImports}${scopeImport}`;
   const pageUsesId = roots.some(root => gradientRoots.has(root.id));
   const responsive = ir.responsive && responsivePage(ir.responsive, views, imports, pageUsesId, hasOverlays);
-  const routed = ir.routes && routedPage(ir.routes, views, imports, pageUsesId, hasOverlays);
+  const routed = ir.routes && routedPage(ir.routes, views, imports, pageUsesId, hasOverlays, routeMotion ? { delays } : undefined);
   const single = hasOverlays ? `function Canvas() {\n${views[0]}\n}\n\nexport default function BoardPage() { return <OverlayScope width={${board.width}}><Canvas /></OverlayScope>; }`
     : `export default function BoardPage() {\n${views[0]}\n}`;
   plan.files[pagePath] = routed?.source ?? responsive?.page ?? `${pageUsesId ? reactImport : ''}${imports}\n\n${single}\n`;
   if (ir.routes || hasOverlays) {
-    plan.files['src/navigation.tsx'] = navigationRuntime(ir.routes?.landing, hasOverlays);
+    plan.files['src/navigation.tsx'] = navigationRuntime(ir.routes?.landing, hasOverlays, routeMotion);
     plan.files['src/navigation.module.css'] = navigationCss;
     if (ir.routes) visualFeatures.add('authored links with accessible client routing');
   }
@@ -423,9 +428,13 @@ export function compile(ir: DesignIR, images: ReadonlyMap<string, LocalImage>): 
     const bodies = overlayViews.map((view, index) => `function Overlay${index}() {\n${view}\n}`).join('\n\n');
     const overlayUsesId = overlayRoots.some(root => gradientRoots.has(root.id));
     plan.files['src/pages/overlay-boards.tsx'] = `${overlayUsesId ? reactImport : ''}${cssImport}${importLayers(overlayRoots)}\n\n${bodies}\n\nexport const overlayBoards = new Map([\n${definitions.join('\n')}\n]);\n`;
-    plan.files['src/overlays.tsx'] = overlayRuntime;
+    plan.files['src/overlays.tsx'] = overlayRuntime(overlayMotion);
     plan.files['src/overlays.module.css'] = overlayCss;
     visualFeatures.add('authored overlays and accessible controls');
+  }
+  if (routeMotion || overlayMotion) {
+    plan.files['src/motion.ts'] = motionRuntime;
+    visualFeatures.add('authored motion or delayed navigation with scoped cleanup');
   }
   const richImport = usesRichText ? '\nimport { TextFlow } from \'./TextFlow\';' : '';
   if (renderedLayers.length) {

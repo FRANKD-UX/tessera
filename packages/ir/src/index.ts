@@ -8,6 +8,8 @@ import { navigationSchema, prototypeFlowSchema, routesSchema, validateRoutes } f
 import { overlayActionSchema, overlayConfigurationSchema, validateOverlayConfiguration } from './overlays';
 export { overlayPosition, validateOverlayConfiguration } from './overlays';
 export type { OverlayAction, OverlayConfiguration } from './overlays';
+export { motionSchema, motionTime } from './motion';
+export type { Motion } from './motion';
 export { safeExternalUrl, validateRoutes } from './navigation';
 export type { Navigation, PrototypeFlow, RouteConfiguration } from './navigation';
 export { responsiveRoles, validateResponsiveMapping } from './responsive';

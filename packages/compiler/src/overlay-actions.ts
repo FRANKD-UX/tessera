@@ -1,9 +1,9 @@
-import type { DesignIR, OverlayAction } from '@tessera/ir';
+import type { DesignIR, Motion, OverlayAction } from '@tessera/ir';
 import type { Finding, LinkAction } from './navigation';
 
 type Opening = Exclude<OverlayAction, { kind: 'close-overlay' }>;
-type Placement = Pick<Opening, 'destination' | 'position' | 'manual' | 'dim' | 'outside'>;
-export type OverlayCommand = { kind: Opening['kind']; placement: Placement } | { kind: 'close-overlay'; destination: string };
+type Placement = Pick<Opening, 'destination' | 'position' | 'manual' | 'dim' | 'outside' | 'animation'>;
+export type OverlayCommand = { kind: Opening['kind']; placement: Placement } | { kind: 'close-overlay'; destination: string; animation?: Motion };
 export type OverlayControl = { kind: 'overlay'; click: OverlayCommand; enter?: OverlayCommand; leave?: OverlayCommand };
 
 export function resolveOverlayActions(ir: DesignIR, links: Map<string, LinkAction>, report: Finding) {
@@ -43,7 +43,9 @@ export function resolveOverlayActions(ir: DesignIR, links: Map<string, LinkActio
       const destination = action.destination ?? owner;
       const target = targets.get(destination);
       if (!target) { warn(id, 'OVERLAY_TARGET_NOT_CONFIGURED', 'The authored overlay destination is unavailable or is not a configured overlay board.'); continue; }
-      if (action.kind === 'close-overlay') { events.set(action.trigger, { kind: action.kind, destination }); continue; }
+      const animation = action.animation?.type === 'push' ? undefined : action.animation;
+      if (action.animation?.type === 'push') warn(id, 'OVERLAY_PUSH_UNSUPPORTED', 'Penpot does not play push on overlay actions.');
+      if (action.kind === 'close-overlay') { events.set(action.trigger, { kind: action.kind, destination, animation }); continue; }
       if (owner === destination || targets.get(owner)?.mode === 'modal' && target.mode === 'nonmodal') {
         warn(id, 'OVERLAY_STACK_UNSUPPORTED', 'An overlay cannot open itself, or open a nonmodal sibling above a modal dialog.'); continue;
       }
@@ -56,7 +58,7 @@ export function resolveOverlayActions(ir: DesignIR, links: Map<string, LinkActio
         warn(id, 'OVERLAY_MANUAL_UNQUALIFIED', 'Manual coordinates are supported only in the source root frame.'); continue;
       }
       events.set(action.trigger, { kind: action.kind, placement: { destination, position: action.position,
-        manual: action.manual, dim: action.dim, outside: action.outside } });
+        manual: action.manual, dim: action.dim, outside: action.outside, animation } });
     }
     const click = events.get('click');
     const over = events.get('mouse-over');

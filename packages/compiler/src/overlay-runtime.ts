@@ -1,12 +1,14 @@
-export const overlayRuntime = `import { createContext, useContext, useLayoutEffect, useRef, useState } from 'react';
+export function overlayRuntime(motion = false) {
+  return `import { createContext, useContext, useLayoutEffect, useRef, useState } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { overlayBoards } from './pages/overlay-boards';
 import styles from './overlays.module.css';
+${motion ? "import { animateOverlay, canAnimate, reverse } from './motion';\nimport type { Motion } from './motion';" : ''}
 
 type Position = 'manual' | 'center' | 'top-left' | 'top-right' | 'top-center' | 'bottom-left' | 'bottom-right' | 'bottom-center';
-type Placement = { destination: string; position: Position; manual?: { x: number; y: number }; dim?: boolean; outside?: boolean };
-type Command = { kind: 'open-overlay' | 'toggle-overlay'; placement: Placement } | { kind: 'close-overlay'; destination: string };
+type Placement = { destination: string; position: Position; manual?: { x: number; y: number }; dim?: boolean; outside?: boolean${motion ? '; animation?: Motion' : ''} };
+type Command = { kind: 'open-overlay' | 'toggle-overlay'; placement: Placement } | { kind: 'close-overlay'; destination: string${motion ? '; animation?: Motion' : ''} };
 export type OverlayControl = { kind: 'overlay'; click: Command; enter?: Command; leave?: Command };
 type Entry = { placement: Placement; opener: HTMLButtonElement; parent?: string };
 
@@ -34,6 +36,16 @@ export function OverlayScope({ children, width }: { children: ReactNode; width?:
   const current = useRef<Entry[]>([]);
   const restoration = useRef<HTMLButtonElement | null>(null);
   const panels = useRef(new Map<string, HTMLElement>());
+  ${motion ? `const players = useRef(new Map<string, { cancel: () => void; closing: boolean }>()).current;
+  const started = useRef(new WeakSet<Entry>()).current;
+  function cancelPanel(destination: string) {
+    players.get(destination)?.cancel();
+    players.delete(destination);
+  }
+  useLayoutEffect(() => () => {
+    for (const player of players.values()) player.cancel();
+    players.clear();
+  }, [players]);` : ''}
   const top = entries.at(-1);
   const modalIndex = entries.reduce((last, entry, index) => overlayBoards.get(entry.placement.destination)?.modal ? index : last, -1);
   const modal = entries[modalIndex];
@@ -49,15 +61,43 @@ export function OverlayScope({ children, width }: { children: ReactNode; width?:
       if (entry.parent && removed.has(entry.parent)) removed.add(entry.placement.destination);
       return !removed.has(entry.placement.destination);
     });
+    ${motion ? 'for (const id of removed) cancelPanel(id);' : ''}
     if (restore) restoration.current = closed.opener;
     update(remaining);
   }
 
+  ${motion ? `function close(destination: string, restore: boolean, animation?: Motion) {
+    const panel = panels.current.get(destination);
+    if (!animation || !host || !panel || !canAnimate(animation)) { dismiss(destination, restore); return; }
+    if (players.get(destination)?.closing) return;
+    cancelPanel(destination);
+    const entry = { cancel: () => {}, closing: true };
+    players.set(destination, entry);
+    entry.cancel = animateOverlay(animation, panel, host, false, () => {
+      if (players.get(destination) === entry) dismiss(destination, restore);
+    });
+  }
+
+  useLayoutEffect(() => {
+    if (!host) return;
+    for (const entry of entries) {
+      const { destination, animation } = entry.placement;
+      const panel = panels.current.get(destination);
+      if (!panel || !animation || started.has(entry) || players.get(destination)?.closing) continue;
+      started.add(entry);
+      const player = { cancel: () => {}, closing: false };
+      players.set(destination, player);
+      player.cancel = animateOverlay(animation, panel, host, true, () => {
+        if (players.get(destination) === player) players.delete(destination);
+      });
+    }
+  }, [entries, host, players, started]);` : ''}
+
   function apply(command: Command, opener: HTMLButtonElement, hover = false) {
     const destination = command.kind === 'close-overlay' ? command.destination : command.placement.destination;
-    if (command.kind === 'close-overlay') { dismiss(destination, !hover); return; }
+    if (command.kind === 'close-overlay') { ${motion ? 'close(destination, !hover, command.animation)' : 'dismiss(destination, !hover)'}; return; }
     if (current.current.some(entry => entry.placement.destination === destination)) {
-      if (command.kind === 'toggle-overlay') dismiss(destination, true);
+      if (command.kind === 'toggle-overlay') ${motion ? 'close(destination, true, reverse(command.placement.animation))' : 'dismiss(destination, true)'};
       return;
     }
     if (!overlayBoards.has(destination)) return;
@@ -129,7 +169,7 @@ export function OverlayScope({ children, width }: { children: ReactNode; width?:
 
   return <OverlayContext.Provider value={{ entries, apply }}><div className={styles.scope} style={{ maxWidth: width }}>
     <div className={styles.document} inert={modalIndex >= 0 || undefined}>{children}</div>
-    <div className={styles.host} ref={setHost} />
+    <div className={styles.host} ${motion ? 'data-motion-host="true" ' : ''}ref={setHost} />
     {host && createPortal(entries.map((entry, index) => {
       const { placement } = entry;
       const board = overlayBoards.get(placement.destination)!;
@@ -138,7 +178,9 @@ export function OverlayScope({ children, width }: { children: ReactNode; width?:
         {(placement.dim || board.modal || placement.outside) && <div aria-hidden="true" data-overlay-backdrop="true"
           className={placement.dim ? styles.dim : styles.block}
           onPointerDown={event => { if (board.modal) event.preventDefault(); }}
-          onClick={topmost && placement.outside ? () => dismiss(placement.destination, true) : undefined} />}
+          onClick={topmost && placement.outside ? () => ${motion
+            ? `close(placement.destination, true, reverse(placement.animation))`
+            : 'dismiss(placement.destination, true)'} : undefined} />}
         <div id={placement.destination} role="dialog" aria-modal={board.modal && topmost || undefined} aria-label={board.name}
           tabIndex={-1} data-overlay-board={placement.destination} className={styles.panel} style={placementStyle(placement, board.width, board.height)}
           ref={element => { if (element) panels.current.set(placement.destination, element); else panels.current.delete(placement.destination); }}>
@@ -163,11 +205,13 @@ export function OverlayButton({ action, ...props }: ButtonProps) {
     onPointerLeave={event => { if (action.leave && event.pointerType === 'mouse') context?.apply(action.leave, event.currentTarget, true); }} />;
 }
 `;
+}
 
 export const overlayCss = `.scope { position: relative; isolation: isolate; }
 .document { position: relative; z-index: 0; }
 .host, .entry { position: absolute; inset: 0; pointer-events: none; }
 .host { z-index: 1; }
+.host[data-motion-host] { overflow: clip; }
 .dim, .block { position: absolute; inset: 0; pointer-events: auto; }
 .dim { background: rgb(0 0 0 / 20%); }
 .panel { position: absolute; max-block-size: 100%; overflow: auto; pointer-events: auto; }

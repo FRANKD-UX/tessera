@@ -60,7 +60,7 @@ async function readSavedExport() {
     assert.equal(metadata.archiveSha256, sha256(archive));
     assert.equal(metadata.referenceSha256, sha256(reference));
     log(`Resumed from the verified packaged downloads and native reference: ${metadata.archiveSha256}.`);
-    return { archive, ir, nativeBaselines: metadata.nativeBaselines, original };
+    return { archive, ir, nativeBaselines: metadata.baselineEvidence === 'published-raster-only' ? undefined : metadata.nativeBaselines, original };
   }
   assert(componentsFixture && directory, 'The saved capture metadata or original FORMA reference directory is required.');
   const board = ir.nodes.find(node => node.id === ir.boards[0].root);
@@ -405,10 +405,10 @@ async function compareApp(browser, server, kind, ir, original, nativeBaselines) 
       return { name: node.name.value, expected, actual: { x: box.x, y: box.y, width: box.width, height: box.height }, maxDeviationCssPx: max };
     });
     const baselineByLabel = new Map();
-    for (const [label, y] of nativeBaselines) baselineByLabel.set(label, [...baselineByLabel.get(label) ?? [], y]);
+    for (const [label, y] of nativeBaselines ?? []) baselineByLabel.set(label, [...baselineByLabel.get(label) ?? [], y]);
     const baselineEdges = new Map(metrics.baselineEdges);
-    if (!componentsFixture) assert.equal(baselineEdges.size, nativeBaselines.length, 'Expected a qualified baseline anchor for each fixture line.');
-    const textBaselines = ir.nodes.filter(node => node.type === 'text' && (!componentsFixture ||
+    if (nativeBaselines && !componentsFixture) assert.equal(baselineEdges.size, nativeBaselines.length, 'Expected a qualified baseline anchor for each fixture line.');
+    const textBaselines = ir.nodes.filter(node => nativeBaselines && node.type === 'text' && (!componentsFixture ||
       keyed.get(node.id).display !== 'none' && !node.text.value.rich)).map(node => {
       const label = node.text.value.characters.trim().replace(/\s+/g, ' ');
       const { y, height } = node.geometry.pageBounds;
