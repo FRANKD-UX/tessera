@@ -19,6 +19,7 @@ const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 const write = (file, value) => writeFile(join(dir, file), `${JSON.stringify(value, null, 2)}\n`);
 const roles = ['mobile', 'tablet', 'desktop'];
 const minimum = { mobile: 0, tablet: 768, desktop: 1200 };
+const basePort = Number(process.env.TESSERA_RESPONSIVE_PORT_BASE ?? 19039);
 const widths = [320, 390, 480, 767, 768, 1024, 1199, 1200, 1440, 1920];
 const nominal = { mobile: 390, tablet: 768, desktop: 1440 };
 const columns = { mobile: 1, tablet: 2, desktop: 3 };
@@ -199,8 +200,8 @@ try {
   const stage = await mkdtemp(join('/tmp/opencode', 'monograph-'));
   execFileSync('unzip', ['-q', join(dir, 'monograph-react-project.zip'), '-d', stage]);
   for (const command of [['install'], ['run', 'build']]) log(execFileSync('npm', command, { cwd: stage, timeout: 120_000 }).toString().trim());
-  const dev = start(stage, 'dev', 19039);
-  const prod = start(stage, 'preview', 19040);
+  const dev = start(stage, 'dev', basePort);
+  const prod = start(stage, 'preview', basePort + 1);
   await page.goto('about:blank');
   let origin;
   const denied = [];

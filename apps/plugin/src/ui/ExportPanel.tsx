@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { buildZip, prepareExport } from '@tessera/exporter';
 import type { ImagePermission } from '@tessera/exporter';
-import { responsiveRoles, validateResponsiveMapping } from '@tessera/ir';
+import { responsiveRoles, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
 import type { DesignIR, ResponsiveRole } from '@tessera/ir';
 import type { Payload } from '../protocol';
 import styles from './panel.module.css';
+import { RouteControls } from './RouteControls';
+import type { PageDraft } from './RouteControls';
 
 export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR }) {
   const assets = ir.assets;
@@ -12,6 +14,9 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
   const [responsive, setResponsive] = useState(false);
   const [boardChoices, setBoardChoices] = useState<Partial<Record<ResponsiveRole, string>>>({});
   const [breakpoints, setBreakpoints] = useState({ tablet: '', desktop: '' });
+  const [routed, setRouted] = useState(false);
+  const [pages, setPages] = useState<PageDraft[]>([]);
+  const [landing, setLanding] = useState<number>();
   const boardNames = useMemo(() => {
     const names = new Map(ir.nodes.map(node => [node.id, 'value' in node.name ? node.name.value : node.sourceId]));
     return ir.boards.map(board => ({ ...board, name: names.get(board.root) }));
@@ -21,12 +26,18 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
     return [...new Map(assets.filter(asset => decodable.has(asset.id)).map(asset => [asset.digest, asset])).values()];
   }, [assets, capture]);
   const preflight = useMemo(() => {
+    const minWidth = (role: ResponsiveRole) => role === 'mobile' ? 0 : /^\d+$/.test(breakpoints[role]) ? Number(breakpoints[role]) : NaN;
     const mapping = responsive ? validateResponsiveMapping(responsiveRoles.map(role => ({ role, boardId: boardChoices[role] ?? '',
-      minWidth: role === 'mobile' ? 0 : /^\d+$/.test(breakpoints[role]) ? Number(breakpoints[role]) : NaN })), ir) : undefined;
+      minWidth: minWidth(role) })), ir) : undefined;
     if (mapping && !mapping.ok) return { prepared: null, error: mapping.issue, configured: undefined };
-    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions, mapping?.mapping), error: '', configured: mapping?.mapping }; }
+    const routePlan = routed ? validateRoutes({ landing: landing === undefined ? '' : pages[landing]?.path,
+      pages: pages.map(page => ({ name: page.name, path: page.path,
+        viewports: responsiveRoles.map(role => ({ role, boardId: page.choices[role] ?? '', minWidth: minWidth(role) })) })) }, ir) : undefined;
+    if (routePlan && !routePlan.ok) return { prepared: null, error: routePlan.issue };
+    try { return { prepared: prepareExport(capture.irJson, capture.bytes, permissions, mapping?.mapping, routePlan?.routes),
+      error: '', configured: mapping?.mapping, routePlan: routePlan?.routes }; }
     catch (error) { return { prepared: null, error: error instanceof Error ? error.message : 'Export preflight failed.' }; }
-  }, [capture, permissions, responsive, boardChoices, breakpoints, ir]);
+  }, [capture, permissions, responsive, routed, pages, landing, boardChoices, breakpoints, ir]);
   const [acknowledged, setAcknowledged] = useState(false);
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
@@ -100,7 +111,7 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
     <p>This export uses the captured board snapshot. Recapture to include newer edits.</p>
     {ir.boards.length > 1 && <label className={styles.acknowledge}>
       <input type="checkbox" checked={responsive} disabled={busy} onChange={event => {
-        setResponsive(event.target.checked); resetPreflight();
+        setResponsive(event.target.checked); if (event.target.checked) setRouted(false); resetPreflight();
       }} /> Map captured boards to responsive viewports
     </label>}
     {responsive && <fieldset disabled={busy}>
@@ -130,6 +141,26 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
         <pre data-testid="responsive-ir">{JSON.stringify({ ...ir, responsive: preflight.configured }, null, 2)}</pre>
       </details>}
     </fieldset>}
+    {ir.boards.length >= 6 && <label className={styles.acknowledge}>
+      <input type="checkbox" checked={routed} disabled={busy} onChange={event => {
+        setRouted(event.target.checked); if (event.target.checked) setResponsive(false); resetPreflight();
+      }} /> Configure routed pages
+    </label>}
+    {routed && <RouteControls pages={pages} landing={landing} boards={boardNames} breakpoints={breakpoints} disabled={busy}
+      updatePages={next => { setPages(next); resetPreflight(); }} updateLanding={next => { setLanding(next); resetPreflight(); }}
+      updateBreakpoint={(role, value) => { setBreakpoints({ ...breakpoints, [role]: value }); resetPreflight(); }} />}
+    {preflight.routePlan && <details>
+      <summary>Validated routing IR</summary>
+      <pre data-testid="routing-ir">{JSON.stringify({ ...ir, routes: preflight.routePlan }, null, 2)}</pre>
+    </details>}
+    {preflight.routePlan && ir.interactions.length > 0 && <details>
+      <summary>Authored navigation destinations ({ir.interactions.length})</summary>
+      <ul>{ir.interactions.map((item, index) => <li key={`${item.sourceId}:${index}`}>
+        <code>{item.sourceId}</code>{' → '}{item.kind === 'navigate'
+          ? preflight.routePlan?.pages.find(page => page.viewports.some(view => view.boardId === item.destination))?.path ?? 'Unselected authored board'
+          : item.kind === 'external' ? item.url : 'Previous screen'}
+      </li>)}</ul>
+    </details>}
     {preflight.error && <p role="alert">{preflight.error}</p>}
     {prepared && <>
       <p data-testid="export-preflight">{prepared.blocked ? 'Export blocked. Resolve the blocking findings.'

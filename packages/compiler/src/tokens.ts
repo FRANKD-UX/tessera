@@ -209,13 +209,16 @@ export function compileTokens(ir: Pick<DesignIR, 'boards' | 'nodes' | 'tokens'>,
       'src/design-system/README.md': '# Exported design system\n\n`tokens.css` defines shared custom properties. `themes.css` defines the authored set configurations. Aliases use `var()` so a change to a semantic variable or its referenced value propagates to bound layers. `tokens.json` records Penpot set order, definitions, configurations, resolved values, and authored source bindings.\n\nTheme selection starts with the captured active sets. Each alternate selects that authored preset alongside captured active presets from its other groups. Properties outside qualified mappings retain captured values and have findings.\n',
     };
   }
-  function app(stem: string) {
+  function app(stem: string, storageKey?: string) {
     const page = `import BoardPage from './pages/${stem}';`;
     if (!captured) return `${page}\n\nexport default function App() {\n  return <BoardPage />;\n}\n`;
     const imports = `${page}\nimport './design-system/tokens.css';\nimport './design-system/themes.css';`;
     if (contexts.length < 2) return `${imports}\n\nexport default function App() {\n  return <div data-tessera-theme="captured"><BoardPage /></div>;\n}\n`;
     const choices = contexts.map(({key, label}) => `{ id: ${stringLiteral(key)}, label: ${stringLiteral(label)} }`).join(',\n  ');
-    return `import { useState } from 'react';\n${imports}\n\nconst themes = [\n  ${choices},\n];\n\nexport default function App() {\n  const [theme, setTheme] = useState(themes[0]!.id);\n  return (\n    <div data-tessera-theme={theme}>\n      <BoardPage />\n      <label style={{ display: 'inline-flex', gap: '0.5rem', padding: '1rem', fontFamily: 'system-ui' }}>\n        Preview theme\n        <select value={theme} onChange={event => setTheme(event.target.value)}>\n          {themes.map(option => <option key={option.id} value={option.id}>{option.label}</option>)}\n        </select>\n      </label>\n    </div>\n  );\n}\n`;
+    const storage = storageKey ? `\nconst storageKey = ${stringLiteral(storageKey)};\nfunction initialTheme() {\n  try {\n    const saved = localStorage.getItem(storageKey);\n    if (saved && themes.some(option => option.id === saved)) return saved;\n  } catch { /* Storage is optional. */ }\n  return themes[0]!.id;\n}\n` : '';
+    const setting = storageKey ? 'updateTheme(event.target.value)' : 'setTheme(event.target.value)';
+    const update = storageKey ? '\n  function updateTheme(value: string) {\n    setTheme(value);\n    try { localStorage.setItem(storageKey, value); } catch { /* Keep in-memory selection. */ }\n  }' : '';
+    return `import { useState } from 'react';\n${imports}\n\nconst themes = [\n  ${choices},\n];\n${storage}\nexport default function App() {\n  const [theme, setTheme] = useState(${storageKey ? 'initialTheme' : 'themes[0]!.id'});${update}\n  return (\n    <div data-tessera-theme={theme}>\n      <BoardPage />\n      <label style={{ display: 'inline-flex', gap: '0.5rem', padding: '1rem', fontFamily: 'system-ui' }}>\n        Preview theme\n        <select value={theme} onChange={event => ${setting}}>\n          {themes.map(option => <option key={option.id} value={option.id}>{option.label}</option>)}\n        </select>\n      </label>\n    </div>\n  );\n}\n`;
   }
   function appearance(node: Node, property: string, fallback: string, context: Context) {
     const binding = bindingEvidence.find(item => item.sourceId === node.id && item.property === property);

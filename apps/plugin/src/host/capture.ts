@@ -1,6 +1,6 @@
 import type { Board, Fill as PenpotFill, ImageData, Penpot, Shape, Text } from '@penpot/plugin-types';
 import { assetId, boardId, gradientSchema, limits, nodeId, parseIR, pathDataSchema, sourceId } from '@tessera/ir';
-import type { Asset, ComponentRecord, DesignIR, Diagnostic, Fill, Node } from '@tessera/ir';
+import type { Asset, ComponentRecord, DesignIR, Diagnostic, Fill, Navigation, Node } from '@tessera/ir';
 import { digest, imageMimes, inspectImage, safeDimensions } from '@tessera/assets';
 import { payloadSchema } from '../protocol';
 import type { CaptureRequest, JobError, Payload, Response } from '../protocol';
@@ -11,6 +11,7 @@ import { readEffects } from './effects';
 import { readBindings, readCatalog } from './tokens';
 import { readComponent } from './components';
 import { readNativeLayout } from './native-layout';
+import { readNavigation } from './navigation';
 
 type Selection = Extract<ReadSelection, { boards: Board[] }>;
 type Progress = (phase: Extract<Response, { kind: 'progress' }>['phase'], count: number) => void;
@@ -115,7 +116,6 @@ function readNode(shape: Shape, id: string, parent: string | null, children: str
   const pathData = vector?.success ? value(vector.data) : vector ? unsupported(report(id, 'VECTOR_GEOMETRY', 'geometry.pathData',
     'The vector is outside the supported absolute move, line, cubic and close commands.', 'Review the original vector in Penpot.')) : undefined;
   if (shape.fixedWhenScrolling) report(id, 'SCROLL_FIXED', 'layout.fixed', 'Fixed scrolling behavior is not captured.', 'Review this node with the prototype behavior fixtures.');
-  if (shape.interactions?.length) report(id, 'INTERACTIONS', 'interactions', 'Authored prototype interactions are present but not captured in M1.', 'Qualify the behavior separately before compiling it.');
 
   const nativeLayout = readNativeLayout(shape, (code, path, reason) =>
     report(id, code, path, reason, 'Review the source layout. Measured placement is retained if native layout cannot be used.'));
@@ -258,7 +258,8 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   const media: Images = new Map();
   const components = new Map<string, ComponentRecord>();
   const nodes: Node[] = [];
-  const richShapes: { shape: Text; node: Node }[] = [];
+  const interactions: Navigation[] = [];
+  const richShapes: { shape: Text; node: Node; boardId: string }[] = [];
   const visited = new Set<string>();
   const fontSafe = new Set<string>();
   const boardRoots = [...selection.boards].sort(compareIds);
@@ -283,7 +284,9 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
       }
       const node = readNode(shape, id, parent, children.map(child => nodeId(scope, child.id)), media, components, report);
       nodes.push(node);
-      if (shape.type === 'text' && 'value' in node.text && node.text.value.rich) richShapes.push({ shape, node });
+      interactions.push(...readNavigation(shape, id, scope, (code, path, reason) =>
+        report(id, code, path, reason, 'Use an unambiguous click action and a supported destination sibling.')));
+      if (shape.type === 'text' && 'value' in node.text && node.text.value.rich) richShapes.push({ shape, node, boardId: board.id });
       for (const child of [...children].reverse()) {
         if (child.parent?.id !== shape.id) throw new CaptureError('stale-selection');
         pending.push({ shape: child, parent: id, depth: depth + 1 });
@@ -299,11 +302,16 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   await pause();
   progress('assets', 0);
   const { assets, bytes } = await resolveAssets(media, request, job, report, progress);
-  for (const [index, { shape, node }] of richShapes.entries()) {
+  const baselineReads = new Map<string, number>();
+  let totalBaselineReads = 0;
+  for (const { shape, node, boardId } of richShapes) {
     job.throwIfCancelled();
     if (!('value' in node.text) || !node.text.value.rich) continue;
     const { characters, rich } = node.text.value;
-    if (sourceRenderer === 'wasm' && index < 8 && !shape.rotation && !shape.flipX && !shape.flipY) {
+    const boardReads = baselineReads.get(boardId) ?? 0;
+    if (sourceRenderer === 'wasm' && boardReads < 8 && totalBaselineReads < 64 && !shape.rotation && !shape.flipX && !shape.flipY) {
+      baselineReads.set(boardId, boardReads + 1);
+      totalBaselineReads++;
       try {
         const svg = await waitFor(shape.export({ type: 'svg', scale: 1 }), job);
         rich.lineBaselines = readSvgBaselines(svg, characters);
@@ -321,7 +329,12 @@ export async function capture(host: Penpot, selection: Selection, request: Captu
   }
   const ir: DesignIR = {
     schemaVersion: 1, sourceVersion: host.version, source: scope, sourceRenderer,
-    boards, nodes, components: [...components.values()].sort(compareIds), tokens, assets, interactions: [], diagnostics: diagnostics.sort(compareIds),
+    boards, nodes, components: [...components.values()].sort(compareIds), tokens, assets, interactions,
+    flows: selection.page.flows?.slice(0, 64).flatMap(flow => {
+      const start = flow.startingBoard?.id;
+      return sourceId.safeParse(start).success ? [{ name: (flow.name ?? '').slice(0, 256), startingBoard: boardId(scope, start) }] : [];
+    }),
+    diagnostics: diagnostics.sort(compareIds),
   };
   const payload = { irJson: JSON.stringify(ir, null, 2), bytes, native };
   if (!parseIR(payload.irJson).ok || !payloadSchema.safeParse(payload).success) throw new CaptureError('capture-failed');

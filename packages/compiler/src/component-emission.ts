@@ -1,16 +1,18 @@
 import { variantKey } from '@tessera/ir';
 import type { ComponentRecord, DesignIR, Node } from '@tessera/ir';
 import { observation, stringLiteral } from './style-values';
+import type { LinkAction } from './navigation';
 
 export type Layer = {
   node: Node; selector: string; tag: string; declarations: string[]; rules: string[]; functionName: string;
   image?: string; text?: string; baseline: boolean; complex: boolean;
   rich?: boolean; placement?: string[]; orderedChildren?: string[];
+  navigation?: LinkAction;
   inset?: { selector: string; declarations: string[] };
 };
 type Slot = { layer: Layer; nested: boolean; children: Slot[]; key: string };
 type Instance = { root: Layer; tree: Slot; slots: Slot[]; definition: ComponentRecord };
-type PropType = 'string' | 'string | null' | 'ReactNode';
+type PropType = 'string' | 'string | null' | 'ReactNode' | 'NavigationAction';
 type Finding = (id: string, code: string, path: string, reason: string, resolution: string) => void;
 const compare = (a: string, b: string) => a < b ? -1 : a > b ? 1 : 0;
 const quotes = (value: string) => stringLiteral(value);
@@ -137,7 +139,7 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
       const { layer } = slot;
       if (slot.nested) return ['component', slot.key];
       const declarations = layer.declarations.filter(value => !root || !/^(left|top): /.test(value)).map(precise);
-      return [layer.tag, layer.text, layer.image, layer.baseline, declarations,
+      return [layer.tag, layer.text, layer.image, layer.baseline, declarations, root ? undefined : layer.navigation,
         layer.inset?.declarations.map(precise), coverageRules(layer), slot.children.map(child => projection(child))];
     }
 
@@ -229,11 +231,15 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
           image = `{${field} && <img alt="" className={boardStyles.imageFill} src={${field}} />}`;
         }
         const ownStyle = styles.length ? ` style={{ ${styles.join(', ')} } as CSSProperties}` : '';
+        const action = aligned.some(item => item.layer.navigation) ? property(`${label} navigation`, 'NavigationAction',
+          aligned.map(item => item.layer.navigation ? JSON.stringify(item.layer.navigation) : undefined)) : undefined;
+        const tag = action ? 'NavigationTarget' : source.tag;
+        const linkage = action ? ` as=${quotes(source.tag)} action={${action}}` : '';
         const indent = '  '.repeat(depth);
         const content = [image, inset ? `<div aria-hidden="true" className={styles.${inset}} />` : '', text]
           .filter(Boolean).map(fragment => `${indent}  ${fragment}`);
-        return [`${indent}<${source.tag} className={styles.${className}} data-source-id={sourceIds[${index}]}${ownStyle}>`,
-          ...content, ...slot.children.map(child => block(child, depth + 1)), `${indent}</${source.tag}>`].join('\n');
+        return [`${indent}<${tag}${linkage} className={styles.${className}} data-source-id={sourceIds[${index}]}${ownStyle}>`,
+          ...content, ...slot.children.map(child => block(child, depth + 1)), `${indent}</${tag}>`].join('\n');
       }
       const markup = block(canonical.tree, 3);
       for (const entry of props) allProps.set(...entry);
@@ -261,7 +267,8 @@ export function emitComponents(ir: DesignIR, layers: Map<string, Layer>, boardCs
       `  if (${choice.axes.map(axis => `props.variant[${quotes(axis.name)}] === ${quotes(axis.value)}`).join(' && ')}) return <${choice.name} {...props} />;`).join('\n')}\n  return null;\n}` : '';
     const body = definitionsSource.join('\n\n');
     const typeImports = [body.includes(' as CSSProperties') ? 'CSSProperties' : '', [...allProps.values()].includes('ReactNode') ? 'ReactNode' : ''].filter(Boolean);
-    files[path] = `${typeImports.length ? `import type { ${typeImports.join(', ')} } from 'react';\n` : ''}import styles from './${name}.module.css';\n${body.includes('boardStyles.') ? `import boardStyles from '../../${boardCss.slice(4)}';\n` : ''}\nexport type ${name}Props = {\n${props.join('\n')}\n};\n\n${body}${dispatcher}\n`;
+    const navigationImport = [...allProps.values()].includes('NavigationAction') ? "import { NavigationTarget } from '../../navigation';\nimport type { NavigationAction } from '../../navigation';\n" : '';
+    files[path] = `${typeImports.length ? `import type { ${typeImports.join(', ')} } from 'react';\n` : ''}${navigationImport}import styles from './${name}.module.css';\n${body.includes('boardStyles.') ? `import boardStyles from '../../${boardCss.slice(4)}';\n` : ''}\nexport type ${name}Props = {\n${props.join('\n')}\n};\n\n${body}${dispatcher}\n`;
     files[base] = `${rules.join('\n\n')}\n`;
     imports.push(`import { ${name} } from './${name}/${name}';`);
   }

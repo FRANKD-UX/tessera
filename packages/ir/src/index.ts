@@ -4,6 +4,9 @@ import { tokenBindingsSchema, tokenCatalogSchema } from './tokens';
 import { componentPartSchema, componentRecordSchema } from './components';
 import { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
 import { responsiveSchema, validateResponsiveMapping } from './responsive';
+import { navigationSchema, prototypeFlowSchema, routesSchema, validateRoutes } from './navigation';
+export { safeExternalUrl, validateRoutes } from './navigation';
+export type { Navigation, PrototypeFlow, RouteConfiguration } from './navigation';
 export { responsiveRoles, validateResponsiveMapping } from './responsive';
 export type { ResponsiveMapping, ResponsiveRole } from './responsive';
 export { constraintsSchema, flowItemSchema, flowSchema } from './native-layout';
@@ -184,11 +187,13 @@ export const irSchema = z.strictObject({
     id: scopedId, root: scopedId, pageId: sourceId, width: length.positive(), height: length.positive(),
   })).min(1).max(limits.boards),
   responsive: responsiveSchema.optional(),
+  routes: routesSchema.optional(),
+  flows: z.array(prototypeFlowSchema).max(64).optional(),
   nodes: z.array(node).min(1).max(limits.nodes),
   components: z.array(componentRecordSchema).max(limits.nodes),
   tokens: z.strictObject({ catalog: observed(z.union([z.tuple([]), tokenCatalogSchema])) }),
   assets: z.array(asset).max(limits.assets),
-  interactions: z.tuple([]),
+  interactions: z.array(navigationSchema).max(2048),
   diagnostics: z.array(diagnosticSchema).max(limits.diagnostics),
 });
 
@@ -298,9 +303,15 @@ function graphIssue(ir: DesignIR): string | undefined {
   }
   if (visited.size !== nodes.size) return 'Unreachable nodes are not allowed.';
   if (ir.responsive) {
+    if (ir.routes) return 'Do not combine a single responsive composition with routed pages.';
     const mapped = validateResponsiveMapping(ir.responsive, ir);
     if (!mapped.ok) return mapped.issue;
   }
+  if (ir.routes) {
+    const mapped = validateRoutes(ir.routes, ir);
+    if (!mapped.ok) return mapped.issue;
+  }
+  if (ir.interactions.some(item => !nodes.has(item.sourceId))) return 'Navigation source does not exist.';
   if (usedAssets.size !== assets.size) return 'Unreferenced assets are not allowed.';
   if (hasUnlinkedObservation(ir.tokens, diagnostics, ir.boards.map(board => board.id))) return 'Token observation lacks a matching diagnostic.';
   return undefined;

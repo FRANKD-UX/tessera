@@ -1,7 +1,7 @@
 import { digest, imageForPackaging, inspectImage } from '@tessera/assets';
 import { compilerVersion, compile } from '@tessera/compiler';
 import type { FilePlan, LocalImage } from '@tessera/compiler';
-import { limits, parseIR, validateResponsiveMapping } from '@tessera/ir';
+import { limits, parseIR, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
 import type { Diagnostic } from '@tessera/ir';
 import { strToU8, zipSync } from 'fflate';
 import type { Zippable } from 'fflate';
@@ -40,7 +40,7 @@ function readFont(face: FilePlan['fonts'][number]): Uint8Array<ArrayBuffer> {
 }
 
 /** Qualify captured assets and build the complete file plan before asking for acknowledgment. */
-export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map(), responsive?: unknown): PreparedExport {
+export function prepareExport(irJson: string, attachments: readonly Attachment[], permissions: ReadonlyMap<string, ImagePermission> = new Map(), responsive?: unknown, routes?: unknown): PreparedExport {
   const result = parseIR(irJson);
   if (!result.ok) throw new Error(result.issue);
   const ir = result.ir;
@@ -48,6 +48,12 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     const mapping = validateResponsiveMapping(responsive, ir);
     if (!mapping.ok) throw new Error(mapping.issue);
     ir.responsive = mapping.mapping;
+  }
+  if (routes !== undefined) {
+    if (ir.responsive) throw new Error('Choose routed pages or a single responsive composition.');
+    const verified = validateRoutes(routes, ir);
+    if (!verified.ok) throw new Error(verified.issue);
+    ir.routes = verified.routes;
   }
   const byId = new Map(attachments.map(attachment => [attachment.id, attachment.data]));
   if (byId.size !== attachments.length) throw new Error('Duplicate image attachments.');
@@ -84,7 +90,7 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
 
   const files = new Map<string, FileData>([
     ['package.json', packageJson], ['package-lock.json', packageLock], ['index.html', indexHtml],
-    ['vite.config.ts', viteConfig], ['tsconfig.json', tsconfig], ['src/main.tsx', main],
+    ['vite.config.ts', ir.routes ? viteConfig.replace("base: './'", "base: '/'") : viteConfig], ['tsconfig.json', tsconfig], ['src/main.tsx', main],
     ['README.md', `# Tessera board export\n\n${partial ? '**Partial export.** Review the source-linked findings in \`export-diagnostics.json\`.\n\n' : ''}Use Node 22.12 or newer within Node 22.\n\n\`\`\`sh\nnpm install\nnpm run dev\n\`\`\`\n\nOpen the URL printed by Vite. Use \`npm run build\` to type-check and build, and \`npm run preview\` to serve the production build locally.\n\nThe design is editable in \`src/pages/\` and \`src/components/\`, with CSS Modules in \`src/styles/\`. ${ir.responsive ? 'Explicit viewport ranges and source board IDs are in the manifest. Only the current authored composition is mounted; native CSS handles layout inside each range.' : 'This project uses a single captured viewport.'} Images and fonts, when included, are local and have notices under \`licenses/\`. See \`export-manifest.json\` for source mappings and supported features.\n`],
     ...Object.entries(plan.files),
   ]);
@@ -108,14 +114,16 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   }
   files.set('export-manifest.json', json({
     schemaVersion: ir.schemaVersion, sourceVersion: ir.sourceVersion, sourceRenderer: ir.sourceRenderer, compilerVersion, partial,
-    boards: ir.boards, responsive: ir.responsive, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
-    features: [ir.responsive ? 'explicit responsive viewport mapping' : 'single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
+    boards: ir.boards, responsive: ir.responsive, routes: ir.routes, flows: ir.flows,
+    navigation: ir.interactions.length ? ir.interactions : undefined, sourceMap: Object.fromEntries(Object.entries(plan.sourceMap).sort(sortByKey)),
+    features: [ir.routes ? 'explicit responsive page routes' : ir.responsive ? 'explicit responsive viewport mapping' : 'single captured viewport', 'editable React layers', 'CSS Modules', 'basic paint and geometry',
       ...plan.visualFeatures,
       ...(plan.usesFont ? ['uniform text with bundled Source Sans Pro Regular'] : []), ...(plan.images.length ? ['permission-confirmed local raster images'] : [])],
     assets: includedAssets,
     warnings: diagnostics.filter(diagnostic => diagnostic.severity === 'warning').map(diagnostic => diagnostic.code),
   }));
   files.set('export-diagnostics.json', json({ partial, diagnostics }));
+  if (ir.routes) files.set('HOSTING.md', '# Hosting the routed application\n\nServe `dist/` from the origin root. Serve existing built assets directly and fall back to `index.html` for document paths such as `/destinations/alpine`. Vite dev and preview provide this SPA fallback locally. Do not redirect a document URL to `/` on refresh; the client router selects the explicitly configured page from the original path. Unknown client routes display a not-found view. No backend or hosting dependency is included.\n');
   validateFiles(files);
   return { files, diagnostics, partial, blocked };
 }
