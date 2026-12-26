@@ -1,0 +1,47 @@
+[
+  {
+    "name": "services-mobile-light",
+    "key": "services-mobile",
+    "file": "viewer-services-mobile-light.png",
+    "sha256": "950c964a6667a7f2e93fa45c3e68911a5b3d7d4305a46956fd990d00d5a89f1d",
+    "viewerVsBoardExport": 0,
+    "viewerVsBaselineReact": 0.013559496803464632,
+    "viewerVsCandidateReact": 0.009324946724410532
+  },
+  {
+    "name": "about-mobile-light",
+    "key": "about-mobile",
+    "file": "viewer-about-mobile-light.png",
+    "sha256": "663fb84aae7a3d99273cf67e873926db78648eb424bed9c01e15fbed55e3c44f",
+    "viewerVsBoardExport": 0,
+    "viewerVsBaselineReact": 0.010689489241768062,
+    "viewerVsCandidateReact": 0.004756994569327009
+  },
+  {
+    "name": "services-mobile-dark",
+    "key": "services-mobile",
+    "file": "viewer-services-mobile-dark.png",
+    "sha256": "42cfda96fd2b1f77f73d01accf461711bb125a23e120279f7c95001eb4023b20",
+    "viewerVsBoardExport": 0,
+    "viewerVsBaselineReact": 0.02280538942737334,
+    "viewerVsCandidateReact": 0.008132260947274352
+  },
+  {
+    "name": "services-tablet-dark",
+    "key": "services-tablet",
+    "file": "viewer-services-tablet-dark.png",
+    "sha256": "f1c5cdc068af0e78c089d76db0dbbf226d54844f9bd712b78e7a671be0054f60",
+    "viewerVsBoardExport": 0,
+    "viewerVsBaselineReact": 0.013758180235350624,
+    "viewerVsCandidateReact": 0.0055498018731988475
+  },
+  {
+    "name": "about-mobile-dark",
+    "key": "about-mobile",
+    "file": "viewer-about-mobile-dark.png",
+    "sha256": "607cc78995782b5a69a0fa87f69bcaf7274982709165dbd9e29dd484a8a3edbb",
+    "viewerVsBoardExport": 0,
+    "viewerVsBaselineReact": 0.013800096239774524,
+    "viewerVsCandidateReact": 0.004011136316766343
+  }
+]

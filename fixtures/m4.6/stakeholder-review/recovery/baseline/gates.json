@@ -1,0 +1,14 @@
+{
+  "visualFailed": [
+    "services-mobile-light",
+    "services-mobile-dark",
+    "services-tablet-dark",
+    "about-mobile-light",
+    "about-mobile-dark"
+  ],
+  "motionFailed": [
+    "home-dissolve",
+    "case-services"
+  ],
+  "passes": false
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "key": "services-mobile",
+    "file": "viewer-services-mobile-light.png",
+    "sha256": "950c964a6667a7f2e93fa45c3e68911a5b3d7d4305a46956fd990d00d5a89f1d"
+  },
+  {
+    "key": "about-mobile",
+    "file": "viewer-about-mobile-light.png",
+    "sha256": "663fb84aae7a3d99273cf67e873926db78648eb424bed9c01e15fbed55e3c44f"
+  }
+]

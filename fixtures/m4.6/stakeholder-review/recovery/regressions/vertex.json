@@ -1,0 +1,7 @@
+{
+  "method": "recompiled published capture",
+  "originalSha256": "40565c7c922502730eab8e460f04fcddf9c03395175477dfa14dc751145d2e9a",
+  "sha256": "6085a38c88871cd6607659151675c8f0351b710e14ad4833bd82a63085cff97e",
+  "byteIdenticalCompilations": 2,
+  "matchesControl": false
+}

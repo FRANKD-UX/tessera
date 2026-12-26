@@ -1,0 +1,1479 @@
+[
+  {
+    "name": "services-mobile-light",
+    "build": "baseline",
+    "nativeSha256": "7aafdb1523bb5b72cd4b1a9dc3912d19695d6c6d170236acd2de29754f401212",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 3922,
+        "fraction": 0.01348044270296281,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "services-mobile-light",
+    "build": "candidate",
+    "nativeSha256": "7aafdb1523bb5b72cd4b1a9dc3912d19695d6c6d170236acd2de29754f401212",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 2717,
+        "fraction": 0.00933869526362824,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-24312d-faf8f0\")",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-57655d-f0eee5\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "alpha-coverage-disabled",
+        "pixels": 3922,
+        "fraction": 0.01348044270296281,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "services-mobile-dark",
+    "build": "baseline",
+    "nativeSha256": "95de3f2805f0e23cfa37ee7598cb644c3409a97061cf03ef8a293436681e4208",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 6618,
+        "fraction": 0.022746958135698082,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "services-mobile-dark",
+    "build": "candidate",
+    "nativeSha256": "95de3f2805f0e23cfa37ee7598cb644c3409a97061cf03ef8a293436681e4208",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 2361,
+        "fraction": 0.008115075273252217,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-eef4e8-2f3b36\")",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-c6d3c4-1f2523\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "alpha-coverage-disabled",
+        "pixels": 6618,
+        "fraction": 0.022746958135698082,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9feaf580a",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 28,
+              "y": 301,
+              "width": 334,
+              "height": 100
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 28,
+                "y": 300,
+                "width": 292.8125,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 320,
+                "width": 308.84375,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 340,
+                "width": 260.875,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 360,
+                "width": 299.765625,
+                "height": 22
+              },
+              {
+                "x": 28,
+                "y": 380,
+                "width": 220.328125,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f6d086c8",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 340.1875,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 164,
+                "width": 321.953125,
+                "height": 20
+              },
+              {
+                "x": 16,
+                "y": 183,
+                "width": 100.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9f38acde6",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 209.984375,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "services-tablet-dark",
+    "build": "baseline",
+    "nativeSha256": "a38e736b80e1a7c23fefc801f850d7dca3ffd12a08de198846610049f81e9217",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 7320,
+        "fraction": 0.01373378962536023,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9e6723cd4",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 36,
+              "y": 300,
+              "width": 696,
+              "height": 40
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 36,
+                "y": 299,
+                "width": 691.734375,
+                "height": 22
+              },
+              {
+                "x": 36,
+                "y": 319,
+                "width": 690.859375,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9ddc35500",
+            "name": "Editorial body",
+            "box": {
+              "x": 24,
+              "y": 160,
+              "width": 720,
+              "height": 38
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 24,
+                "y": 159,
+                "width": 699.140625,
+                "height": 20
+              },
+              {
+                "x": 24,
+                "y": 178,
+                "width": 63.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9dd82609b",
+            "name": "Page title",
+            "box": {
+              "x": 24,
+              "y": 106,
+              "width": 610,
+              "height": 52
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "43px",
+            "weight": "400",
+            "lineHeight": "51.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 24,
+                "y": 104,
+                "width": 273.609375,
+                "height": 56
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "services-tablet-dark",
+    "build": "candidate",
+    "nativeSha256": "a38e736b80e1a7c23fefc801f850d7dca3ffd12a08de198846610049f81e9217",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 2948,
+        "fraction": 0.0055310398655139285,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9e6723cd4",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 36,
+              "y": 300,
+              "width": 696,
+              "height": 40
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-eef4e8-2f3b36\")",
+            "lines": [
+              {
+                "x": 36,
+                "y": 299,
+                "width": 691.734375,
+                "height": 22
+              },
+              {
+                "x": 36,
+                "y": 319,
+                "width": 690.859375,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9ddc35500",
+            "name": "Editorial body",
+            "box": {
+              "x": 24,
+              "y": 160,
+              "width": 720,
+              "height": 38
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-c6d3c4-1f2523\")",
+            "lines": [
+              {
+                "x": 24,
+                "y": 159,
+                "width": 699.140625,
+                "height": 20
+              },
+              {
+                "x": 24,
+                "y": 178,
+                "width": 63.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9dd82609b",
+            "name": "Page title",
+            "box": {
+              "x": 24,
+              "y": 106,
+              "width": 610,
+              "height": 52
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "43px",
+            "weight": "400",
+            "lineHeight": "51.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 24,
+                "y": 104,
+                "width": 273.609375,
+                "height": 56
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "alpha-coverage-disabled",
+        "pixels": 7320,
+        "fraction": 0.01373378962536023,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27e9e6723cd4",
+            "name": "Natural wrapping",
+            "box": {
+              "x": 36,
+              "y": 300,
+              "width": 696,
+              "height": 40
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "17px",
+            "weight": "400",
+            "lineHeight": "20px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 36,
+                "y": 299,
+                "width": 691.734375,
+                "height": 22
+              },
+              {
+                "x": 36,
+                "y": 319,
+                "width": 690.859375,
+                "height": 22
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9ddc35500",
+            "name": "Editorial body",
+            "box": {
+              "x": 24,
+              "y": 160,
+              "width": 720,
+              "height": 38
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 24,
+                "y": 159,
+                "width": 699.140625,
+                "height": 20
+              },
+              {
+                "x": 24,
+                "y": 178,
+                "width": 63.5625,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27e9dd82609b",
+            "name": "Page title",
+            "box": {
+              "x": 24,
+              "y": 106,
+              "width": 610,
+              "height": 52
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "43px",
+            "weight": "400",
+            "lineHeight": "51.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "pre",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 24,
+                "y": 104,
+                "width": 273.609375,
+                "height": 56
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "about-mobile-light",
+    "build": "baseline",
+    "nativeSha256": "6e27769c7caed7b19f6238cc5bf168842e28acd4f2a58ae2d0f166fd89b5bf14",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 3073,
+        "fraction": 0.010562315254004261,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "none",
+            "lines": [
+              {
+                "x": 16,
+                "y": 100,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 139.59375,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "about-mobile-light",
+    "build": "candidate",
+    "nativeSha256": "6e27769c7caed7b19f6238cc5bf168842e28acd4f2a58ae2d0f166fd89b5bf14",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 1387,
+        "fraction": 0.00476730597374029,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-57655d-f0eee5\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "40px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-24312d-f0eee5\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 141,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "alpha-coverage-disabled",
+        "pixels": 1468,
+        "fraction": 0.005045713892898879,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(87, 101, 93)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "40px",
+            "letterSpacing": "normal",
+            "color": "rgb(36, 49, 45)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 141,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "about-mobile-dark",
+    "build": "baseline",
+    "nativeSha256": "369eef7c9b99c8d40b0961449a682130f4b256657fc48e4f28bcc46020792f56",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 4011,
+        "fraction": 0.013786347700556817,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "39.6px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "none",
+            "lines": [
+              {
+                "x": 16,
+                "y": 100,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 139.59375,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "about-mobile-dark",
+    "build": "candidate",
+    "nativeSha256": "369eef7c9b99c8d40b0961449a682130f4b256657fc48e4f28bcc46020792f56",
+    "modes": [
+      {
+        "mode": "unaltered",
+        "pixels": 1168,
+        "fraction": 0.004014573451570771,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-c6d3c4-1f2523\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "40px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "url(\"#tessera-ink-eef4e8-1f2523\")",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 141,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "alpha-coverage-disabled",
+        "pixels": 2826,
+        "fraction": 0.009713342957310786,
+        "typography": [
+          {
+            "id": "10948855-1393-8049-8009-27ea380847d5",
+            "name": "Editorial body",
+            "box": {
+              "x": 16,
+              "y": 146,
+              "width": 358,
+              "height": 57
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "16px",
+            "weight": "400",
+            "lineHeight": "19px",
+            "letterSpacing": "normal",
+            "color": "rgb(198, 211, 196)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 145,
+                "width": 249.859375,
+                "height": 20
+              }
+            ]
+          },
+          {
+            "id": "10948855-1393-8049-8009-27ea3498c0c0",
+            "name": "Page title",
+            "box": {
+              "x": 16,
+              "y": 102,
+              "width": 281,
+              "height": 42
+            },
+            "font": "\"Tessera Source Sans Pro\", sans-serif",
+            "fontSize": "33px",
+            "weight": "400",
+            "lineHeight": "40px",
+            "letterSpacing": "normal",
+            "color": "rgb(238, 244, 232)",
+            "whiteSpace": "break-spaces",
+            "flowFilter": "opacity(1)",
+            "lines": [
+              {
+                "x": 16,
+                "y": 101,
+                "width": 224.84375,
+                "height": 42
+              },
+              {
+                "x": 16,
+                "y": 141,
+                "width": 99.46875,
+                "height": 42
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

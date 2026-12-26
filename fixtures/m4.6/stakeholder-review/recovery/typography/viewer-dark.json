@@ -1,0 +1,17 @@
+[
+  {
+    "key": "services-mobile",
+    "file": "viewer-services-mobile-dark.png",
+    "sha256": "42cfda96fd2b1f77f73d01accf461711bb125a23e120279f7c95001eb4023b20"
+  },
+  {
+    "key": "services-tablet",
+    "file": "viewer-services-tablet-dark.png",
+    "sha256": "f1c5cdc068af0e78c089d76db0dbbf226d54844f9bd712b78e7a671be0054f60"
+  },
+  {
+    "key": "about-mobile",
+    "file": "viewer-about-mobile-dark.png",
+    "sha256": "607cc78995782b5a69a0fa87f69bcaf7274982709165dbd9e29dd484a8a3edbb"
+  }
+]

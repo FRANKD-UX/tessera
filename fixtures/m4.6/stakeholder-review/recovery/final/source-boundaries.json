@@ -1,0 +1,31 @@
+{
+  "archiveSha256": "6a14947d7394038450f20f9bb7a85326f418a9d91b0b99813e46ffa88d2a01ea",
+  "inspectedSourceEntries": 23,
+  "sensitivePatternMatches": [],
+  "envFiles": [],
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "imageAssetCount": 16,
+  "minPageHeight": 694.0000057220459,
+  "maxPhotoHeight": 296,
+  "runtime": [
+    {
+      "path": "src/navigation.tsx",
+      "bytes": 3687
+    },
+    {
+      "path": "src/overlays.tsx",
+      "bytes": 11529
+    },
+    {
+      "path": "src/motion.ts",
+      "bytes": 4989
+    },
+    {
+      "path": "src/components/TextFlow.tsx",
+      "bytes": 1172
+    }
+  ]
+}

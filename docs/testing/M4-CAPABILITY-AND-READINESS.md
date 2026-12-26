@@ -1,5 +1,7 @@
 # M4 capability and readiness matrix
 
+The [M4.6.1 recovery](../../fixtures/m4.6/stakeholder-review/recovery/) verified all 38 AETHER settled states and the original generated cadence gate. The typography correction uses measured automatic-wrap baselines and alpha coverage for eligible opaque WebGL text. Route preparation shifts known local asset decoding ahead of authored playback where possible. Native elapsed timing remains inconclusive; traced diagnostics do not qualify frame cadence on every host.
+
 Classifications below describe the accepted M1–M4.5 scope. The [M4.6 handoff](../handoffs/M4.6-INTEGRATED-QUALIFICATION.md) records which AETHER integration gates have live evidence. See the [M3 matrix](M3-CAPABILITY-AND-READINESS.md) for detail on the static export controls.
 
 | Capability | Classification and scope | Implementation and evidence | Limit, diagnostic and hardening implication |

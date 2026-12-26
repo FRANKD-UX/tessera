@@ -1,0 +1,27 @@
+{
+  "sha256": "6a14947d7394038450f20f9bb7a85326f418a9d91b0b99813e46ffa88d2a01ea",
+  "byteIdenticalDownloads": 2,
+  "installedPermissions": [
+    "content:read",
+    "library:read",
+    "allow:downloads"
+  ],
+  "timings": [
+    {
+      "captureMs": 6031.806267,
+      "scriptedConfigurationMs": 11410.13793,
+      "buildZipMs": 339.57409499999994,
+      "downloadMs": 235.02488799999992,
+      "captureRetries": 0
+    },
+    {
+      "captureMs": 3668.639583,
+      "scriptedConfigurationMs": 8586.695459000002,
+      "buildZipMs": 328.41863199999716,
+      "downloadMs": 220.795269000002,
+      "captureRetries": 0
+    }
+  ],
+  "selectedBoards": 19,
+  "nodes": 313
+}
