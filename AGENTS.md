@@ -8,8 +8,8 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## Execution
 
-- M3.5 is accepted within its [qualified scope](docs/handoffs/M3.5-ACCEPTANCE.md). Preserve all baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- Execute M3.6 according to Frank's supplied specification. Stop for M3.6 stakeholder acceptance; M4 requires separate authorization.
+- M3 is closed within its [qualified scope](docs/handoffs/M3.6-ACCEPTANCE.md). Preserve all baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
+- Execute M4.1 only, on `feature/m4-responsive-interactions`. Stop for stakeholder review before extending into explicit responsive mappings or interactions.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -25,4 +25,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## First task
 
-Deliver [M3.6 Integrated Qualification](docs/specifications/M3.6-INTEGRATED-QUALIFICATION.md), including VERTEX, the generated code audit, and M3 closure readiness. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Deliver [M4.1 Native CSS Flexbox and Grid](docs/specifications/M4.1-NATIVE-LAYOUT.md), including live ATLAS qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
