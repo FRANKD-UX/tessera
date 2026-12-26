@@ -171,6 +171,7 @@ try {
   const tokens = JSON.parse(strFromU8(files['src/design-system/tokens.json']));
   const theme = Object.fromEntries(tokens.contexts.map(item => [item.label === 'Light' ? 'light' : 'dark', item.key]));
   async function visit(board, appearance = 'light', origin = prod) {
+    if (allowed && allowed !== origin) await page.goto('about:blank');
     allowed = origin;
     const [key, role] = board.split('-');
     const path = pages.find(item => item.key === key).path;

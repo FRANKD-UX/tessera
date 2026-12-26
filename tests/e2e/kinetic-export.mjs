@@ -210,6 +210,7 @@ try {
   await liveMotion(page, () => action('Explore the K1 concept', 'link').click(), 2);
   await verifyPath('/concept'); await noPlayers();
   console.log('Development: authored dissolve played and settled.');
+  await page.goto('about:blank');
   origin = prod;
   const behavior = [];
   await visit('studio-desktop', 'dark');
