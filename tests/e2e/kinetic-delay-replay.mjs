@@ -16,7 +16,7 @@ const captured = await read(join(evidence, 'motion.ir.json'));
 const boards = new Map(captured.boards.map(board => [board.id, board]));
 const view = (path, role) => captured.routes.pages.find(page => page.path === path).viewports.find(item => item.role === role).boardId;
 // Add the separately observed Penpot timer to a supplemental source IR; the original KINETIC ZIP stays untouched.
-const timer = { kind: observation.kind, sourceId: boards.get(view('/', 'mobile')).root, destination: view('/concept', 'mobile'),
+const timer = { kind: 'navigate', sourceId: boards.get(view('/', 'mobile')).root, destination: view('/concept', 'mobile'),
   delay: observation.delay, animation: observation.animation };
 const stage = await mkdtemp(join('/tmp/opencode', 'kinetic-delay-'));
 const ir = join(stage, 'supplemental.ir.json'), archive = join(stage, 'supplemental.zip');
@@ -83,9 +83,11 @@ try {
   const clean = () => page.waitForFunction(() => !document.getAnimations().length && !window.kineticMotion.preferenceListeners());
   await press('link', 'K1 concept'); await active();
   const theme = page.getByLabel('Preview theme');
-  await theme.selectOption({ label: 'Dark' }); await clean();
+  const dark = await theme.locator('option').filter({ hasText: /Dark$/ }).first().getAttribute('value');
+  assert(dark);
+  await theme.selectOption(dark); await clean();
   assert.equal(new URL(page.url()).pathname, '/concept');
-  assert.equal(await theme.locator('option:checked').innerText(), 'Dark');
+  assert.equal(await theme.inputValue(), dark);
   await press('button', 'View vehicle angle'); await active();
   await page.emulateMedia({ reducedMotion: 'reduce' }); await clean();
   const modal = page.getByRole('dialog', { name: 'Vehicle preview', exact: true });
@@ -97,8 +99,8 @@ try {
   await page.locator('[data-viewport-layout="mobile"]').waitFor(); await clean();
   assert.equal(await page.locator('[data-overlay-board], [data-overlay-backdrop]').count(), 0);
   assert.equal(await page.evaluate(() => document.documentElement.style.overflow), '');
-  assert.equal(await theme.locator('option:checked').innerText(), 'Dark');
-  await writeFile(join(evidence, 'motion-lifecycle-supplement.json'), `${JSON.stringify({ originalIp: original,
+  assert.equal(await theme.inputValue(), dark);
+  await writeFile(join(evidence, 'motion-lifecycle-supplement.json'), `${JSON.stringify({ previewOrigin: original,
     switchedThemeDuringPush: true, reducedMotionDuringPlaybackSettledOpen: true, breakpointDuringPlaybackReleasedOverlay: true,
     noLingeringPlayersOrPreferenceListeners: true, originalZipSha256: recompiled.originalSha256 }, null, 2)}\n`);
   console.log('Original package: theme, reduced-motion and breakpoint changes during playback passed.');
