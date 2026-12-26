@@ -1,0 +1,24 @@
+{
+  "method": "supplemental compilation replay of public timer parameters",
+  "timer": {
+    "kind": "navigate",
+    "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d856b2b59b",
+    "destination": "board:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86c87b3d8",
+    "delay": 500,
+    "animation": {
+      "type": "dissolve",
+      "duration": 600,
+      "easing": "ease-in-out"
+    }
+  },
+  "elapsed": 508.70000000018626,
+  "clock": {
+    "entry": 69.70000000018626,
+    "destination": 578.4000000003725,
+    "running": 0
+  },
+  "canceledOnBreakpointUnmount": true,
+  "reducedMotionPreservedTimer": true,
+  "supplementalZipSha256": "1c83675775b2bde6d35bab007f0d1ac0b0a76e9e5a16332f81206ee880096000",
+  "originalZipSha256": "7c524c3f04ee5cb4d29889f751eb785490e2b42ab65f26d8877326295a8dcbb0"
+}

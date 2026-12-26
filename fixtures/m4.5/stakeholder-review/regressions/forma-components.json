@@ -1,0 +1,665 @@
+{
+  "definitions": [
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e0002111b2",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27dfff98f3eb",
+      "name": "Button",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e0015142ab",
+        "name": "Button",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Primary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e000a0a904",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e000647271",
+      "name": "Button",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e0015142ab",
+        "name": "Button",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Secondary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e0012525b8",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e000b87c9d",
+      "name": "Button",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e0015142ab",
+        "name": "Button",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Outline"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e001e9ca38",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e001b21aee",
+      "name": "Badge",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e00284455e",
+        "name": "Badge",
+        "axes": [
+          {
+            "name": "Kind",
+            "value": "New"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e0023b65cc",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e00201317b",
+      "name": "Badge",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e00284455e",
+        "name": "Badge",
+        "axes": [
+          {
+            "name": "Kind",
+            "value": "Studio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e0027c040f",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e0024614ff",
+      "name": "Badge",
+      "path": "",
+      "variant": {
+        "setId": "dc93f594-ee61-80e8-8009-27e00284455e",
+        "name": "Badge",
+        "axes": [
+          {
+            "name": "Kind",
+            "value": "Limited"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e002a43399",
+      "name": "Navigation",
+      "path": ""
+    },
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "libraryId": "2d7efa44-39d6-809d-8009-27dfefeced63",
+      "definitionId": "dc93f594-ee61-80e8-8009-27e00338605f",
+      "mainShapeId": "dc93f594-ee61-80e8-8009-27e002e12588",
+      "name": "Product Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e7f",
+      "name": "Product Card",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002e12588",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e80",
+      "name": "Product image",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002ed3ea7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e81",
+      "name": "Badge",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e001b21aee",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e82",
+      "name": "Caption",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e83",
+      "name": "Product name",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002feb89b",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e84",
+      "name": "Material",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0030f7eca",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e85",
+      "name": "Price",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0032186d7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003536839",
+      "name": "Product Card",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002e12588",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353683a",
+      "name": "Product image",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002ed3ea7",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6ac",
+      "name": "Badge",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e00201317b",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0036e88d2",
+      "name": "Caption",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6ae",
+      "name": "Product name",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002feb89b",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6af",
+      "name": "Material",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0030f7eca",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "paint"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6b0",
+      "name": "Price",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0032186d7",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d0",
+      "name": "Product Card",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002e12588",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d1",
+      "name": "Product image",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002ed3ea7",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d2",
+      "name": "Badge",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0024614ff",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0038f6ada",
+      "name": "Caption",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+      "file": "src/components/Badge/Badge.tsx",
+      "head": false,
+      "main": false,
+      "comparison": "unavailable",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d4",
+      "name": "Product name",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002feb89b",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d5",
+      "name": "Material",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0030f7eca",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "visibility"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d6",
+      "name": "Price",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0032186d7",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0f8",
+      "name": "Navigation",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002a43399",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0f9",
+      "name": "Collection link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002abfd4a",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0fa",
+      "name": "Studio link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002bc5a0f",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0fb",
+      "name": "Journal link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002cbec75",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003f9d86a",
+      "name": "Button",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+      "file": "src/components/Button/Button.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27dfff98f3eb",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003f9d86b",
+      "name": "Label",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+      "file": "src/components/Button/Button.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27dfffc27eaf",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003ff3d69",
+      "name": "Button",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+      "file": "src/components/Button/Button.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e000647271",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003ff3d6a",
+      "name": "Label",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+      "file": "src/components/Button/Button.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e0007cf6d6",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0042337c3",
+      "name": "Button",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+      "file": "src/components/Button/Button.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e000b87c9d",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0042337c4",
+      "name": "Label",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+      "file": "src/components/Button/Button.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e000cfb8bc",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044ec600",
+      "name": "Navigation",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002a43399",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044ec601",
+      "name": "Collection link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002abfd4a",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044f1be2",
+      "name": "Studio link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002bc5a0f",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044f1be3",
+      "name": "Journal link",
+      "component": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc93f594-ee61-80e8-8009-27e002cbec75",
+      "comparison": "derived",
+      "differences": []
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0f8",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "family": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "props": [
+        "navigationLeft",
+        "navigationTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044ec600",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "family": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+      "file": "src/components/Navigation/Navigation.tsx",
+      "props": [
+        "navigationLeft",
+        "navigationTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e7f",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "family": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "props": [
+        "productCardLeft",
+        "productCardTop",
+        "productImage",
+        "badge",
+        "productName",
+        "materialColor",
+        "materialDisplay",
+        "material",
+        "price"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003536839",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "family": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "props": [
+        "productCardLeft",
+        "productCardTop",
+        "productImage",
+        "badge",
+        "productName",
+        "materialColor",
+        "materialDisplay",
+        "material",
+        "price"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d0",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "family": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+      "file": "src/components/ProductCard/ProductCard.tsx",
+      "props": [
+        "productCardLeft",
+        "productCardTop",
+        "productImage",
+        "badge",
+        "productName",
+        "materialColor",
+        "materialDisplay",
+        "material",
+        "price"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003f9d86a",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0015142ab",
+      "file": "src/components/Button/Button.tsx",
+      "props": [
+        "buttonPrimaryLeft",
+        "buttonPrimaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003ff3d69",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0015142ab",
+      "file": "src/components/Button/Button.tsx",
+      "props": [
+        "buttonSecondaryLeft",
+        "buttonSecondaryTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0042337c3",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0015142ab",
+      "file": "src/components/Button/Button.tsx",
+      "props": [
+        "buttonOutlineLeft",
+        "buttonOutlineTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e81",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00284455e",
+      "file": "src/components/Badge/Badge.tsx",
+      "props": [
+        "badgeNewLeft",
+        "badgeNewTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6ac",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00284455e",
+      "file": "src/components/Badge/Badge.tsx",
+      "props": [
+        "badgeStudioLeft",
+        "badgeStudioTop"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d2",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+      "family": "variant:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00284455e",
+      "file": "src/components/Badge/Badge.tsx",
+      "props": [
+        "badgeLimitedLeft",
+        "badgeLimitedTop"
+      ]
+    }
+  ]
+}

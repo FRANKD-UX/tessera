@@ -21,7 +21,9 @@ for (const asset of assets) {
   assert(published && files[published.path], `No published asset matches ${asset.id}`);
   const data = files[published.path];
   assert.equal(sha(data), asset.digest, 'A normalized derivative cannot stand in for different captured bytes');
-  const permission = published.sources?.find(source => source.assetId === asset.id)?.permission ?? 'redistribution-permitted';
+  const legacySwatch = published.rights === 'Original Tessera synthetic solid-color swatch' && published.notice === 'licenses/fixture-image.txt';
+  const permission = published.sources?.find(source => source.assetId === asset.id)?.permission ?? (legacySwatch ? 'owned' : undefined);
+  assert(permission === 'owned' || permission === 'redistribution-permitted', `No attested rights for ${asset.id}`);
   attachments.push({ id: asset.id, data });
   permissions.set(asset.digest, permission);
 }

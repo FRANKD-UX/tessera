@@ -46,7 +46,7 @@ if (( first <= 4 )); then
   trap - EXIT
 fi
 if (( first <= 5 )); then
-  vertex=$(node tests/e2e/create-synthetic-draft.mjs)
+  vertex=${TESSERA_VERTEX_WORKSPACE_URL:-$(node tests/e2e/create-synthetic-draft.mjs)}
   VERTEX_PAGE=$(node -p 'new URL(process.argv[1]).searchParams.get("page-id")' "$vertex") node fixtures/m3.6/serve-author.mjs &
   author=$!
   trap 'kill "$author" 2>/dev/null || true' EXIT
@@ -55,7 +55,7 @@ if (( first <= 5 )); then
   trap - EXIT
 fi
 if (( first <= 6 )); then
-  forma=$(node tests/e2e/create-synthetic-draft.mjs)
+  forma=${TESSERA_FORMA_WORKSPACE_URL:-$(node tests/e2e/create-synthetic-draft.mjs)}
   FORMA_PAGE=$(node -p 'new URL(process.argv[1]).searchParams.get("page-id")' "$forma") node fixtures/m3.5/serve-author.mjs &
   author=$!
   trap 'kill "$author" 2>/dev/null || true' EXIT

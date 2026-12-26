@@ -1,0 +1,451 @@
+
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 28 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.25 kB
+dist/assets/image-36b4cc807b4dab57629ef1fa6e5a28ab1cbb412f678a6d20f218df396837ec07-CcsHGIGz.jpg   12.57 kB
+dist/assets/image-3a693d6d9a7a8ea767513e6fab64c1ed2c78d56d245add26a66505310d66b3ab-CRvRwViB.jpg   13.57 kB
+dist/assets/image-512741a6ff5cb978c7662a777872b3f0ddc0e9c8fc8c8a42e09ed055e8c78b09-XfODVyJC.jpg   14.51 kB
+dist/assets/image-10005f16cb7b3a4e899ee5afe55507839959a5f9879e5b5004d1f9e4c5d916ca-CaSXxLVO.jpg   15.65 kB
+dist/assets/image-498d539394f99f82437083b802ea71fcc9b4e9ca55d108fe23f30cd345bfd58c-KmgFGOjp.jpg   15.89 kB
+dist/assets/image-ff244febe0da45ee8a4f40f87ee11a648e943ae7bb853cef5f0d577716618b7f-Dkw4rq7q.jpg   19.04 kB
+dist/assets/image-82837aebbad29021b3248aaa5eb2527a37865ace7cf46c7a5d2f778b2ba40a44-Cv0Wujhr.jpg   20.75 kB
+dist/assets/image-c8340926402e7982e06a8ab84f057d0cfecd1ddd6f727c619037430f8bb59a44-gPlu-OUO.jpg   23.20 kB
+dist/assets/image-07d76bce103e23699fb54832159baf09c5b4531cf3f7a0bdece8dc024a2cd230-BRCu9Qf8.jpg   23.39 kB
+dist/assets/image-01c8b08b43169909d2b38baa55650ad44d865b3eac754389099e55f45191eee0-Dt-vCxW-.jpg   27.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-638b534811377bcdaba6e06fc4957ecd57ed40c17e9dca14a77effe90ba4c213-9mZMB5H1.jpg   31.85 kB
+dist/assets/image-d470b91bfd87f83776d3edaf4a25643ba2e4b5fbc349d74ae71d85faa0b6f8cf-J1YFBMX-.jpg   43.31 kB
+dist/assets/image-754ff3a214b7a6ad4b73963f116a7dc9e0024876809decbf32339ccaf6c5b801-TPGOiKbv.jpg   58.19 kB
+dist/assets/index-aomaDaab.css                                                                    63.57 kB │ gzip:  4.29 kB
+dist/assets/index-DbIv_y3f.js                                                                    291.91 kB │ gzip: 79.45 kB
+
+✓ built in 510ms
+
+home-mobile-light: 0.690%; 0.0001 CSS px.
+home-mobile-dark: 0.606%; 0.0001 CSS px.
+home-tablet-light: 0.521%; 0.0004 CSS px.
+home-tablet-dark: 0.450%; 0.0004 CSS px.
+home-desktop-light: 0.276%; 0.0001 CSS px.
+home-desktop-dark: 0.234%; 0.0001 CSS px.
+detail-mobile-light: 0.767%; 0.0007 CSS px.
+detail-mobile-dark: 0.802%; 0.0007 CSS px.
+detail-tablet-light: 0.489%; 0.0003 CSS px.
+detail-tablet-dark: 0.514%; 0.0003 CSS px.
+detail-desktop-light: 0.417%; 0.0004 CSS px.
+detail-desktop-dark: 0.455%; 0.0004 CSS px.
+open-menu: 0.359%; 0.0001 CSS px.
+open-preview: 0.792%; 0.0156 CSS px.
+open-information: 0.594%; 0.0003 CSS px.
+open-size: 0.467%; 0.0007 CSS px.
+open-categories: 0.267%; 0.0001 CSS px.
+open-bag: 0.524%; 0.0004 CSS px.
+open-nested: 0.515%; 0.0156 CSS px.
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'http://127.0.0.1:19055',
++   'http://127.0.0.1:19055',
++   'http://127.0.0.1:19055'
++ ]
+- []
+
+    at file:///home/frankd/RiderProjects/tessera/tests/e2e/velora-overlays.mjs:365:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'http://127.0.0.1:19055',
+    'http://127.0.0.1:19055',
+    'http://127.0.0.1:19055'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.4
+
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 28 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.25 kB
+dist/assets/image-36b4cc807b4dab57629ef1fa6e5a28ab1cbb412f678a6d20f218df396837ec07-CcsHGIGz.jpg   12.57 kB
+dist/assets/image-3a693d6d9a7a8ea767513e6fab64c1ed2c78d56d245add26a66505310d66b3ab-CRvRwViB.jpg   13.57 kB
+dist/assets/image-512741a6ff5cb978c7662a777872b3f0ddc0e9c8fc8c8a42e09ed055e8c78b09-XfODVyJC.jpg   14.51 kB
+dist/assets/image-10005f16cb7b3a4e899ee5afe55507839959a5f9879e5b5004d1f9e4c5d916ca-CaSXxLVO.jpg   15.65 kB
+dist/assets/image-498d539394f99f82437083b802ea71fcc9b4e9ca55d108fe23f30cd345bfd58c-KmgFGOjp.jpg   15.89 kB
+dist/assets/image-ff244febe0da45ee8a4f40f87ee11a648e943ae7bb853cef5f0d577716618b7f-Dkw4rq7q.jpg   19.04 kB
+dist/assets/image-82837aebbad29021b3248aaa5eb2527a37865ace7cf46c7a5d2f778b2ba40a44-Cv0Wujhr.jpg   20.75 kB
+dist/assets/image-c8340926402e7982e06a8ab84f057d0cfecd1ddd6f727c619037430f8bb59a44-gPlu-OUO.jpg   23.20 kB
+dist/assets/image-07d76bce103e23699fb54832159baf09c5b4531cf3f7a0bdece8dc024a2cd230-BRCu9Qf8.jpg   23.39 kB
+dist/assets/image-01c8b08b43169909d2b38baa55650ad44d865b3eac754389099e55f45191eee0-Dt-vCxW-.jpg   27.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-638b534811377bcdaba6e06fc4957ecd57ed40c17e9dca14a77effe90ba4c213-9mZMB5H1.jpg   31.85 kB
+dist/assets/image-d470b91bfd87f83776d3edaf4a25643ba2e4b5fbc349d74ae71d85faa0b6f8cf-J1YFBMX-.jpg   43.31 kB
+dist/assets/image-754ff3a214b7a6ad4b73963f116a7dc9e0024876809decbf32339ccaf6c5b801-TPGOiKbv.jpg   58.19 kB
+dist/assets/index-aomaDaab.css                                                                    63.57 kB │ gzip:  4.29 kB
+dist/assets/index-DbIv_y3f.js                                                                    291.91 kB │ gzip: 79.45 kB
+
+✓ built in 524ms
+
+home-mobile-light: 0.690%; 0.0001 CSS px.
+home-mobile-dark: 0.606%; 0.0001 CSS px.
+home-tablet-light: 0.521%; 0.0004 CSS px.
+home-tablet-dark: 0.450%; 0.0004 CSS px.
+home-desktop-light: 0.276%; 0.0001 CSS px.
+home-desktop-dark: 0.234%; 0.0001 CSS px.
+detail-mobile-light: 0.767%; 0.0007 CSS px.
+detail-mobile-dark: 0.802%; 0.0007 CSS px.
+detail-tablet-light: 0.489%; 0.0003 CSS px.
+detail-tablet-dark: 0.514%; 0.0003 CSS px.
+detail-desktop-light: 0.417%; 0.0004 CSS px.
+detail-desktop-dark: 0.455%; 0.0004 CSS px.
+open-menu: 0.359%; 0.0001 CSS px.
+open-preview: 0.792%; 0.0156 CSS px.
+open-information: 0.594%; 0.0003 CSS px.
+open-size: 0.467%; 0.0007 CSS px.
+open-categories: 0.267%; 0.0001 CSS px.
+open-bag: 0.524%; 0.0004 CSS px.
+open-nested: 0.515%; 0.0156 CSS px.
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-9a4dedf46741731a5d17e31b6c8bed5547678827057898e29d0f9adc5f2c4ec7-CoCDeZnv.jpg   18.56 kB
+dist/assets/image-4b3635661c446003e6eaf1cc8628a2690005ecf5ce37420ea0440c618b210d41-DFRzeLRQ.jpg   21.83 kB
+dist/assets/image-9db503b1a5c2eabdc0d2c1101ccc8df445b01fcd68188714f52f6de43371da8c-DRKw3Dc3.jpg   22.51 kB
+dist/assets/image-8cb223dd7732dbd3bf3a488a7a3bf97ff4a97ec4a3d739e4b97e19c6b1c2db4f-Cusjo3iH.jpg   23.40 kB
+dist/assets/image-4411e59bf56554a6ed069ce7f2159b9a6274f5375672f9b30120c61986caff3b-CcTVMQAi.jpg   29.04 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-680f8055975fdd9e977a588f8279e08516324a60ea11b2d8774b796b0bbf1a7a-DtvqXQEU.jpg   30.14 kB
+dist/assets/image-beb1f228e85db7cabc07eec2266710d3118e1cb9408e7266cd73e40aa2e0f9d4-BQLpdvdV.jpg   33.06 kB
+dist/assets/image-57bb31afacabf1c9cf80a9ab1989696e41f4f8f4194816a6a4792d40dbca44db-M2AHWrMq.jpg   36.48 kB
+dist/assets/image-b5099e9d76ae6e97c0378a13c184bb68a2fd78941d99613a0b9356e35a066e40-DBqlm2Ry.jpg   50.48 kB
+dist/assets/image-382aff4c695df34a7bcfeb9524cfa9685954439676f566611fa465613ee11c78-B1JRZ9pE.jpg   54.56 kB
+dist/assets/image-81c7bf9d4269b1200782df29be3d68b212811de00292c7cf1f655222478d592c-eYf2ntxD.jpg   62.97 kB
+dist/assets/image-77d7ca73a5d606c694b35ebed8cfb4936c60b1f515ae6d5d243d12c8e14439d5-B5S4U0RV.jpg   66.41 kB
+dist/assets/image-97c4db27ee0fa138d5f957bc61069faf1f580740ac0926b24aaefb813b1cc1dc-D1rrEMZj.jpg   77.00 kB
+dist/assets/image-2092317462646d7f0dcc5fc957f81b7a61d7d1229108b3c653da73e1651da99f-BQHb5c5-.jpg   96.03 kB
+dist/assets/image-10d4b5204c45e7b5241874bf53a87a233675d0ca61e21171f9634472911a3533-CxMHP3ru.jpg  103.28 kB
+dist/assets/index-HBhdweyc.css                                                                    63.00 kB │ gzip:  4.52 kB
+dist/assets/index-DyHA0ag-.js                                                                    298.58 kB │ gzip: 78.40 kB
+
+✓ built in 491ms
+Development server: authored Home action navigated to Destinations.
+Production: authored routes, keyboard focus, authored back, browser history, all deep links, refresh, not-found and persistent theme passed.
+home-mobile-light: 1667/188760 flagged, 0.000030517578125 CSS px max deviation.
+home-mobile-dark: 1356/188760 flagged, 0.000030517578125 CSS px max deviation.
+home-tablet-light: 1783/457728 flagged, 0.0000193583491636673 CSS px max deviation.
+home-tablet-dark: 1427/457728 flagged, 0.0000193583491636673 CSS px max deviation.
+home-desktop-light: 1893/865280 flagged, 0.000029601058486150578 CSS px max deviation.
+home-desktop-dark: 1540/865280 flagged, 0.000029601058486150578 CSS px max deviation.
+destinations-mobile-light: 2091/358410 flagged, 0.000042240416405547876 CSS px max deviation.
+destinations-mobile-dark: 1853/358410 flagged, 0.000042240416405547876 CSS px max deviation.
+destinations-tablet-light: 2141/628224 flagged, 0.00038504600888700224 CSS px max deviation.
+destinations-tablet-dark: 1900/628224 flagged, 0.00038504600888700224 CSS px max deviation.
+destinations-desktop-light: 2262/1176320 flagged, 0.00009888059685181361 CSS px max deviation.
+destinations-desktop-dark: 1967/1176320 flagged, 0.0002608299255371094 CSS px max deviation.
+detail-mobile-light: 1494/188760 flagged, 0.015597138214161532 CSS px max deviation.
+detail-mobile-dark: 1440/188760 flagged, 0.015597138214161532 CSS px max deviation.
+detail-tablet-light: 1549/457728 flagged, 0.0008452780093648471 CSS px max deviation.
+detail-tablet-dark: 1491/457728 flagged, 0.0008452780093648471 CSS px max deviation.
+detail-desktop-light: 1559/865280 flagged, 0.000697283187037101 CSS px max deviation.
+detail-desktop-dark: 1521/865280 flagged, 0.000697283187037101 CSS px max deviation.
+about-mobile-light: 1695/233610 flagged, 0.00048176548716583056 CSS px max deviation.
+about-mobile-dark: 1476/233610 flagged, 0.00048176548716583056 CSS px max deviation.
+about-tablet-light: 1784/550656 flagged, 0.00047604947758372873 CSS px max deviation.
+about-tablet-dark: 1569/550656 flagged, 0.00047604947758372873 CSS px max deviation.
+about-desktop-light: 1860/1035520 flagged, 0.0007389268685074057 CSS px max deviation.
+about-desktop-dark: 1659/1035520 flagged, 0.0007389268685074057 CSS px max deviation.
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-84bf5784ea113b1064b9c0befd1c60338e37ff78944e4aab5404d236d1067309-UCLWqsTG.jpg   36.65 kB
+dist/assets/image-32f741cbf0ed9a168a9326ae65d8d7f15740459731a7d7226759726250a2d48b-BFw7JX1s.jpg   36.76 kB
+dist/assets/image-85f74fa957911ef7255ab5e22ea8de81ed76363708db162a040f2657f039f7ac-BHVjauY-.jpg   38.47 kB
+dist/assets/image-7be13df34c05206c0f6eb42ecea484a87efb89806ef8ea9a3f225f79a8bc6890-DMj8BWyU.jpg   38.75 kB
+dist/assets/image-46da6483bf6798a20c83ebf8ad1cbf5fc8e3693acf8d0f17dfebd82cb81df389-D4NKIfA_.jpg   47.57 kB
+dist/assets/image-815b39ba0684aa6c9abeda0401b1b48ed0811d0706a6bcbaf11cb26e18922558-B5xlqKDC.jpg   47.77 kB
+dist/assets/image-1a3047763c87c08a09d7ed2613ee07b62feac65135c48c8c431df4069828c9d7-DrIOSB6N.jpg   48.24 kB
+dist/assets/image-bd55bf332c04018dbb28587c094b88e2f2e224f2f4f3d49f5ba5c92768cbeac3-C2x7bkES.jpg   50.70 kB
+dist/assets/image-3f72a4208963e76c5b4a82676ac85fd453177e95ad979de398d90b253e35140b-CO3oaFmB.jpg   53.89 kB
+dist/assets/image-e76337ebf920ea8a4ef7b676cc52e7927a9dfe572ff1812ff2d44b827c3695ab-CPHnIyPn.jpg   63.22 kB
+dist/assets/image-1a809d44d5626bf458ccccb812c857381865bcf603cf2d70818a0aded64c5ccc-DgNeVU0b.jpg  129.83 kB
+dist/assets/image-45e1617bd22ccd54935a6e84b2b4aaffb1c6062ea1fdcd5b722de0b41f969f22-luXlO52m.jpg  276.91 kB
+dist/assets/index-B764OF9K.css                                                                    28.76 kB │ gzip:  3.20 kB
+dist/assets/index-B1YUOoW2.js                                                                    257.30 kB │ gzip: 74.32 kB
+
+✓ built in 376ms
+development/mobile-light: 5461/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+development/mobile-dark: 5081/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+development/tablet-light: 4667/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+development/tablet-dark: 3756/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+development/desktop-light: 4875/1774080 flagged; 0.015681010563980635 CSS px worst geometry.
+development/desktop-dark: 4293/1774080 flagged; 0.015680357910923703 CSS px worst geometry.
+development/tablet-1024: 5437/1410048 flagged; 0.0004904243105556816 CSS px worst geometry.
+production/mobile-light: 5461/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+production/mobile-dark: 5081/631020 flagged; 0.00012230873107910156 CSS px worst geometry.
+production/tablet-light: 4667/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+production/tablet-dark: 3756/1057536 flagged; 0.0006428957917705702 CSS px worst geometry.
+production/desktop-light: 4678/1774080 flagged; 0.00012230871652718633 CSS px worst geometry.
+production/desktop-dark: 4029/1774080 flagged; 0.00012230871652718633 CSS px worst geometry.
+production/tablet-1024: 5437/1410048 flagged; 0.0004904243105556816 CSS px worst geometry.
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff   29.83 kB
+dist/assets/index-Duc9oRFG.css                    25.89 kB │ gzip:  2.72 kB
+dist/assets/index-CT86jK4C.js                    240.13 kB │ gzip: 72.04 kB
+
+✓ built in 326ms
+development/light: 5867/953520 flagged; maximum geometry 0.03125 CSS px.
+development/dark: 3970/953520 flagged; maximum geometry 0.03131103515625 CSS px.
+development/compact: 6477/769392 flagged; maximum geometry 0.031494140625 CSS px.
+production/light: 5757/953520 flagged; maximum geometry 0.0002842914825578191 CSS px.
+production/dark: 2318/953520 flagged; maximum geometry 0.00035607811162208236 CSS px.
+production/compact: 5099/769392 flagged; maximum geometry 0.010310649842722341 CSS px.
+Review: http://127.0.0.1:19043; the unchanged ATLAS preview remains on the single automation tab.
+A longer description added 38 CSS px to a shared card and moved both later cards by the same amount; original ZIP and preview unchanged.
+
+> test:themes
+> node tests/e2e/themes.mjs
+
+Authored VERTEX with 15 public component heads.
+Penpot applied Light; bound canvas is #edf3f7.
+Penpot applied Dark; bound canvas is #0e1728.
+Captured distinct native 1200 × 1056 light and dark PNGs at 1×.
+Penpot applied Light; bound canvas is #edf3f7.
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.dispatchEvent: Timeout 90000ms exceeded.
+Call log:
+  - waiting for getByTestId('layer-tree').getByText('VERTEX — Terrain intelligence', { exact: true })
+
+    at visit (/home/frankd/RiderProjects/tessera/tests/e2e/themes.mjs:42:15)
+    at async capture (/home/frankd/RiderProjects/tessera/tests/e2e/themes.mjs:120:3)
+    at async file:///home/frankd/RiderProjects/tessera/tests/e2e/themes.mjs:340:27 {
+  log: [
+    "  - waiting for getByTestId('layer-tree').getByText('VERTEX — Terrain intelligence', { exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.4
+
+> test:themes
+> node tests/e2e/themes.mjs
+
+Authored VERTEX with 15 public component heads.
+Penpot applied Light; bound canvas is #edf3f7.
+Penpot applied Dark; bound canvas is #0e1728.
+Captured distinct native 1200 × 1056 light and dark PNGs at 1×.
+Penpot applied Light; bound canvas is #edf3f7.
+Two packaged-plugin downloads matched: 40565c7c922502730eab8e460f04fcddf9c03395175477dfa14dc751145d2e9a
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 31 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-59819a7da192c3ca33d0c76bd0c524d7dec90dbc4efd5e9ce06bb6a412584a76-CTnvdTGM.jpg   12.77 kB
+dist/assets/image-16c3e47a0e159228fce168edf8d8bb958985650d98b620248055056148423088-roa3B4j9.jpg   19.27 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-d33c8b28712e543ba7e4b5cefb9a0817a3afda8a56f8b23b2c090afa29c53fb7-BLKipuhi.jpg   51.24 kB
+dist/assets/index-B5VlqPqV.css                                                                    17.87 kB │ gzip:  2.70 kB
+dist/assets/index-D3C7jNQD.js                                                                    241.14 kB │ gzip: 72.77 kB
+
+✓ built in 361ms
+development light: 9718/1267200 differing pixels; 0.015625 CSS px maximum geometry delta.
+development dark: 5004/1267200 differing pixels; 0.015625 CSS px maximum geometry delta.
+production light: 9718/1267200 differing pixels; 0.015625476837158203 CSS px maximum geometry delta.
+production dark: 5004/1267200 differing pixels; 0.015625476837158203 CSS px maximum geometry delta.
+FORMA author: verified public Penpot 2.20.0 readback.
+FORMA reference: verified public Penpot 2.20.0 readback.
+
+> test:export
+> node tests/e2e/export.mjs
+
+Two actual plugin downloads were byte-identical: 1dec0d7870340871753c74de1167b258f560762edde73948949e7bbf797b069c.
+Public Penpot export captured the selected board at 1× as the visual reference.
+Verified shared React modules, typed authored variant tuples, nested Badge slots and source-linked derived asset differences.
+unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.
+npm install in the clean extraction: exit 0.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.
+npm run build: exit 0.
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-efc22b01c397c14ca6f55ee0965b35b6227bca7b3785b66c36cfef4274998ed6-CtCPSxYr.jpg   18.84 kB
+dist/assets/image-9624a2cbe44dd82a825dc6cac385df8a6875b67bd94379c1be10b5e4310bb15a-Duda31PQ.jpg   19.91 kB
+dist/assets/image-9af107a4d2c7a21da97762ce077ad2bf269afdd1a51d94def709cc1cc9781220-C0KCgJJz.jpg   23.28 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-c430e7e00574f0d602de75fb8baf805f3e046dbd04cf237a5d630d8e100b3819-ph3Iepq7.jpg   32.74 kB
+dist/assets/index-DoSRmnMc.css                                                                    10.92 kB │ gzip:  1.91 kB
+dist/assets/index-0-8Ff9Hu.js                                                                    234.28 kB │ gzip: 71.51 kB
+
+✓ built in 378ms
+npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.
+dev: 3892/940800 differing pixels; maximum key geometry deviation 0.015625 CSS px.
+production: 3892/940800 differing pixels; maximum key geometry deviation 0.0000209808349609375 CSS px.
+
+> test:export
+> node tests/e2e/export.mjs
+
+Resumed from the verified packaged downloads and native reference: dceb6a68c4f9e62b2cdf6fe39ef38f2f463ee19298fd456f8c643c8aef47e769.
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(images.every(asset => asset.rights === 'User-confirmed image permissions' &&
+
+    at file:///home/frankd/RiderProjects/tessera/tests/e2e/export.mjs:473:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v22.23.4
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('heading', { name: 'Drafts', exact: true }) to be visible
+
+    at /home/frankd/RiderProjects/tessera/tests/e2e/create-synthetic-draft.mjs:17:68 {
+  log: [
+    "  - waiting for getByRole('heading', { name: 'Drafts', exact: true }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.4
+
+> test:export
+> node tests/e2e/export.mjs
+
+Resumed from the verified packaged downloads and native reference: 3a816ad9840ffff7d5e1336085c10a059eee65ab69bcabea03ecbeb6a559c323.
+unzip -q tessera-react-project.zip -d <fresh directory>: exit 0.
+npm install in the clean extraction: exit 0.
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm run dev -- --host 127.0.0.1 --port 19004 --strictPort: browser check completed.
+npm run build: exit 0.
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 18 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/image-e8eec0d4fd5e30636177b752c42f0809c112f3dea487abb6e805dcdf6b14f229-NVMjY36C.png    0.10 kB
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/index-CQ-j7sSV.css                                                                     0.86 kB │ gzip:  0.46 kB
+dist/assets/index-C0-zB27_.js                                                                    219.43 kB │ gzip: 68.73 kB
+
+✓ built in 175ms
+npm run preview -- --host 127.0.0.1 --port 19005 --strictPort: browser check completed.
+dev: 375/120000 differing pixels; maximum key geometry deviation 1 CSS px.
+production: 375/120000 differing pixels; maximum key geometry deviation 1 CSS px.

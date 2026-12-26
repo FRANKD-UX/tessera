@@ -1,0 +1,161 @@
+{
+  "preview": "http://127.0.0.1:19063/",
+  "theme": "Light",
+  "tabCount": 1,
+  "originalZipSha256": "7c524c3f04ee5cb4d29889f751eb785490e2b42ab65f26d8877326295a8dcbb0",
+  "viewport": {
+    "width": 1280,
+    "height": 1040
+  },
+  "active": {
+    "players": 1,
+    "document": 390,
+    "scroll": 390
+  },
+  "viewportChecks": [
+    {
+      "path": "/",
+      "width": 320,
+      "role": "mobile",
+      "document": 305,
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "role": "mobile",
+      "document": 375,
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 767,
+      "role": "mobile",
+      "document": 752,
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "role": "tablet",
+      "document": 753,
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1199,
+      "role": "tablet",
+      "document": 1184,
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1200,
+      "role": "desktop",
+      "document": 1185,
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1280,
+      "role": "desktop",
+      "document": 1265,
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/",
+      "width": 1920,
+      "role": "desktop",
+      "document": 1905,
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 320,
+      "role": "mobile",
+      "document": 305,
+      "scroll": 305,
+      "board": 305,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 390,
+      "role": "mobile",
+      "document": 375,
+      "scroll": 375,
+      "board": 375,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 767,
+      "role": "mobile",
+      "document": 752,
+      "scroll": 752,
+      "board": 752,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 768,
+      "role": "tablet",
+      "document": 753,
+      "scroll": 753,
+      "board": 753,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 1199,
+      "role": "tablet",
+      "document": 1184,
+      "scroll": 1184,
+      "board": 1184,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 1200,
+      "role": "desktop",
+      "document": 1185,
+      "scroll": 1185,
+      "board": 1185,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 1280,
+      "role": "desktop",
+      "document": 1265,
+      "scroll": 1265,
+      "board": 1265,
+      "transform": "none"
+    },
+    {
+      "path": "/concept",
+      "width": 1920,
+      "role": "desktop",
+      "document": 1905,
+      "scroll": 1905,
+      "board": 1905,
+      "transform": "none"
+    }
+  ]
+}

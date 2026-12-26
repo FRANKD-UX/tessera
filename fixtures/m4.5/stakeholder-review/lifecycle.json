@@ -1,0 +1,10 @@
+{
+  "behavior": [
+    "Rapid navigation and browser history completed with one logical board, no reload and unchanged Dark.",
+    "Escape during opening, repeated open, nested interruption, responsive unmount, focus and scroll cleanup passed.",
+    "Mobile overlay navigation removed the old stack and played the authored transition.",
+    "Reduced motion preserved final route, open and close states with zero players."
+  ],
+  "unauthorizedRequests": [],
+  "errors": []
+}

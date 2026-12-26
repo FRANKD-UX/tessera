@@ -1,0 +1,55 @@
+Actual installed-plugin ZIPs match: 7c524c3f04ee5cb4d29889f751eb785490e2b42ab65f26d8877326295a8dcbb0.
+
+added 24 packages, and audited 25 packages in 1s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-263e7d780c1cf5ace9eba82ec40dc3f554f75a3bc36f64d33bda48b9f880ea9a-P9W-_SoJ.jpg   20.78 kB
+dist/assets/image-432644a96bc011ad8cfb5849c4e011bc6aedb5d66ac38011b5c57ecfefc8f370-BbQK9c0C.jpg   26.75 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-ae4daafafd778e1fea052cc7bfd83634a00dca25d8ada0219661539ac3e21908-BEstmfLB.jpg   34.06 kB
+dist/assets/image-da174e153e6ec1da68c5b268db28dd2fa29b3fad67a7049ac656443c556c23c1-cUREYGrC.jpg   38.75 kB
+dist/assets/image-ab412242277cbcc9d1d5045468c0cc877fe97425bc29f2b43c2d856a5ba67f23-Bl5h-_qh.jpg   57.15 kB
+dist/assets/image-1908c72884de8d2f155467cf40325475ce9f194ffb793b3fff350ada934833b7-ByecTSzf.jpg   65.07 kB
+dist/assets/image-02f2e902f3c0ac4c61f00fbfbe32c31c76829c7a4bf7f01247990e323127fb2b-xlORXXcK.jpg  121.75 kB
+dist/assets/index-Cn88qE2M.css                                                                    46.34 kB │ gzip:  3.74 kB
+dist/assets/index-C_Q_cOCv.js                                                                    281.26 kB │ gzip: 79.29 kB
+
+✓ built in 373ms
+
+Development: authored dissolve played and settled.
+studio-mobile-light: 0.621%; 0.0002 CSS px.
+studio-mobile-dark: 0.722%; 0.0002 CSS px.
+studio-tablet-light: 0.375%; 0.0003 CSS px.
+studio-tablet-dark: 0.434%; 0.0003 CSS px.
+studio-desktop-light: 0.211%; 0.0002 CSS px.
+studio-desktop-dark: 0.232%; 0.0002 CSS px.
+concept-mobile-light: 0.608%; 0.0002 CSS px.
+concept-mobile-dark: 0.744%; 0.0002 CSS px.
+concept-tablet-light: 0.363%; 0.0003 CSS px.
+concept-tablet-dark: 0.446%; 0.0003 CSS px.
+concept-desktop-light: 0.201%; 0.0005 CSS px.
+concept-desktop-dark: 0.236%; 0.0005 CSS px.
+route-dissolve-settled: 0.198%; 0.0005 CSS px.
+route-push-settled: 0.361%; 0.0003 CSS px.
+route-slide-in-settled: 0.376%; 0.0003 CSS px.
+route-slide-out-settled: 0.206%; 0.0002 CSS px.
+menu-slide-settled: 0.314%; 0.0002 CSS px.
+preview-dissolve-settled: 0.966%; 0.0156 CSS px.
+preview-close-settled: 0.361%; 0.0003 CSS px.
+nested-slide-settled: 0.198%; 0.0156 CSS px.
+power-close-settled: 0.604%; 0.0002 CSS px.
+Unmodified KINETIC preview: http://127.0.0.1:19063/

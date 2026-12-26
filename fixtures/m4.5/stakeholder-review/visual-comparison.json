@@ -1,0 +1,2008 @@
+{
+  "threshold": 0.1,
+  "includeAA": true,
+  "denied": [],
+  "errors": [],
+  "comparisons": [
+    {
+      "name": "studio-mobile-light",
+      "fraction": 0.006205777345017851,
+      "pixels": 1912,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000014799395557929529
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00003651328734122217
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000691783607180696
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "studio-mobile-dark",
+      "fraction": 0.007224926971762415,
+      "pixels": 2226,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000014799395557929529
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.000024318695068359375
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00004607439041137695
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "studio-tablet-light",
+      "fraction": 0.0037511488970588236,
+      "pixels": 1959,
+      "maxGeometry": 0.0002899169921875,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609688661177643
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000286102294921875
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "studio-tablet-dark",
+      "fraction": 0.004335171568627451,
+      "pixels": 2264,
+      "maxGeometry": 0.00026702880859375,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609688661177643
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000286102294921875
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.000013828277587890625
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00026702880859375
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00026702880859375
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00005030632019042969
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000202178955078125
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000202178955078125
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "studio-desktop-light",
+      "fraction": 0.0021053685897435897,
+      "pixels": 2102,
+      "maxGeometry": 0.000247955322265625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609690934914397
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998739765782
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.000001274622491109767
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007312367006306886
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007659455741304555
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "studio-desktop-dark",
+      "fraction": 0.0023157051282051283,
+      "pixels": 2312,
+      "maxGeometry": 0.0002460479736328125,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609690934914397
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998739765782
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.000001274622491109767
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000731236701767557
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002460479736328125
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002460479736328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00005078315734863281
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00024306777049787343
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00024306777049787343
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-mobile-light",
+      "fraction": 0.006082440765985069,
+      "pixels": 1874,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00014162063598632812
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0000067814103204000276
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000016126987247844227
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.000003367663339304272
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00003651328734122217
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000691783607180696
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-mobile-dark",
+      "fraction": 0.007435897435897436,
+      "pixels": 2291,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00014162063598632812
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0000067814103204000276
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000016126987247844227
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.000003367663339304272
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.000024318695068359375
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00004607439041137695
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-tablet-light",
+      "fraction": 0.0036324295343137256,
+      "pixels": 1897,
+      "maxGeometry": 0.0002899169921875,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00001049041748046875
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00008655677129354444
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-tablet-dark",
+      "fraction": 0.0044596354166666664,
+      "pixels": 2329,
+      "maxGeometry": 0.00026702880859375,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00001049041748046875
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00008655677129354444
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.000013828277587890625
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00026702880859375
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00026702880859375
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00005030632019042969
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000202178955078125
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000202178955078125
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-desktop-light",
+      "fraction": 0.0020132211538461536,
+      "pixels": 2010,
+      "maxGeometry": 0.00050377014440528,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00050377014440528
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.000006781410434086865
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000046211408744056826
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000003923897111235419
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007312367006306886
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007659455741304555
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "concept-desktop-dark",
+      "fraction": 0.002364783653846154,
+      "pixels": 2361,
+      "maxGeometry": 0.00050377014440528,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00050377014440528
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.000006781410434086865
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000046211408744056826
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000003923897111235419
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000731236701767557
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002460479736328125
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002460479736328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00005078315734863281
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00024306777049787343
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00024306777049787343
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "route-dissolve-settled",
+      "fraction": 0.0019751602564102564,
+      "pixels": 1972,
+      "maxGeometry": 0.00050377014440528,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00050377014440528
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.000006781410434086865
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000046211408744056826
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000003923897111235419
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007312367006306886
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007659455741304555
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "route-push-settled",
+      "fraction": 0.00360562193627451,
+      "pixels": 1883,
+      "maxGeometry": 0.0002899169921875,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00001049041748046875
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00008655677129354444
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "route-slide-in-settled",
+      "fraction": 0.003762637867647059,
+      "pixels": 1965,
+      "maxGeometry": 0.0002899169921875,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609688661177643
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000286102294921875
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "route-slide-out-settled",
+      "fraction": 0.0020572916666666665,
+      "pixels": 2054,
+      "maxGeometry": 0.000247955322265625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000037609690934914397
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998739765782
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.000001274622491109767
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007312367006306886
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007659455741304555
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "menu-slide-settled",
+      "fraction": 0.0031353456669912364,
+      "pixels": 966,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / studio / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Cinematic editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Collection index",
+          "delta": 0.000007525998626078945
+        },
+        {
+          "layer": "Studio headline",
+          "delta": 0.0000014799395557929529
+        },
+        {
+          "layer": "Studio description",
+          "delta": 0.000001912368134071585
+        },
+        {
+          "layer": "Concept call to action",
+          "delta": 0.000006593506896024337
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00003651328734122217
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000691783607180696
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "dc538b05-6e08-80c4-8009-27d841c671f7",
+            "x": 0,
+            "y": 0,
+            "width": 304,
+            "height": 154
+          },
+          "found": {
+            "x": 0,
+            "y": 0,
+            "width": 304,
+            "height": 154,
+            "board": "board:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d841c671f7"
+          },
+          "delta": 0
+        }
+      ]
+    },
+    {
+      "name": "preview-dissolve-settled",
+      "fraction": 0.009658394607843138,
+      "pixels": 5044,
+      "maxGeometry": 0.015625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00001049041748046875
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00008655677129354444
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "dc538b05-6e08-80c4-8009-27d844a545cf",
+            "x": 232,
+            "y": 191.5,
+            "width": 304,
+            "height": 296.984375
+          },
+          "found": {
+            "x": 232,
+            "y": 191.5,
+            "width": 304,
+            "height": 297,
+            "board": "board:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d844a545cf"
+          },
+          "delta": 0.015625
+        }
+      ]
+    },
+    {
+      "name": "preview-close-settled",
+      "fraction": 0.00360562193627451,
+      "pixels": 1883,
+      "maxGeometry": 0.0002899169921875,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / tablet",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00001049041748046875
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00008655677129354444
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.0001220703125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00002801729237944528
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.0002899169921875
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00010192497757088859
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00016021728515625
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    },
+    {
+      "name": "nested-slide-settled",
+      "fraction": 0.001979166666666667,
+      "pixels": 1976,
+      "maxGeometry": 0.015625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / desktop",
+          "delta": 0.000019073486328125
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826999884244287e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000031064537324709818
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00050377014440528
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.000006781410434086865
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000046211408744056826
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000003923897111235419
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.00048828125
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007312367006306886
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000247955322265625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00007659455741304555
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00019550329295725533
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012386047084874
+        }
+      ],
+      "overlayGeometry": [
+        {
+          "expected": {
+            "id": "dc538b05-6e08-80c4-8009-27d844a545cf",
+            "x": 488,
+            "y": 241.5,
+            "width": 304,
+            "height": 296.984375
+          },
+          "found": {
+            "x": 488,
+            "y": 241.5,
+            "width": 304,
+            "height": 297,
+            "board": "board:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d844a545cf"
+          },
+          "delta": 0.015625
+        },
+        {
+          "expected": {
+            "id": "dc538b05-6e08-80c4-8009-27d84843795b",
+            "x": 488,
+            "y": 313,
+            "width": 304,
+            "height": 154
+          },
+          "found": {
+            "x": 488,
+            "y": 313,
+            "width": 304,
+            "height": 154,
+            "board": "board:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d84843795b"
+          },
+          "delta": 0
+        }
+      ]
+    },
+    {
+      "name": "power-close-settled",
+      "fraction": 0.006037000973709835,
+      "pixels": 1860,
+      "maxGeometry": 0.000244140625,
+      "layerGeometry": [
+        {
+          "layer": "KINETIC / concept / mobile",
+          "delta": 0.0000095367431640625
+        },
+        {
+          "layer": "Studio header",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Wordmark",
+          "delta": 0.0000017881393432617188
+        },
+        {
+          "layer": "Series label",
+          "delta": 4.826997610507533e-7
+        },
+        {
+          "layer": "Primary navigation",
+          "delta": 0.0000018543669284554198
+        },
+        {
+          "layer": "Energy rule",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle feature",
+          "delta": 0.00014162063598632812
+        },
+        {
+          "layer": "Concept editorial",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Concept copy",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Vehicle designation",
+          "delta": 0.0000067814103204000276
+        },
+        {
+          "layer": "Concept headline",
+          "delta": 0.0000016126987247844227
+        },
+        {
+          "layer": "Concept description",
+          "delta": 0.000003367663339304272
+        },
+        {
+          "layer": "View angle",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Powertrain control",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specifications",
+          "delta": 0.00000762939453125
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.00003651328734122217
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.000244140625
+        },
+        {
+          "layer": "Range Specification",
+          "delta": 0.0000691783607180696
+        },
+        {
+          "layer": "Specification value",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Specification label",
+          "delta": 0.00001811981201171875
+        },
+        {
+          "layer": "Studio footer",
+          "delta": 0.000008012385933398036
+        }
+      ],
+      "overlayGeometry": []
+    }
+  ]
+}

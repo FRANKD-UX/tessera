@@ -144,6 +144,12 @@ See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [a
 
 See the [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) and [live VELORA qualification](handoffs/M4.4-INTERACTIONS-AND-OVERLAYS.md).
 
-## M4.5 motion decisions
+## M4.5 motion decisions — pending stakeholder acceptance
 
-The [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.md) compares CSS and Web Animations, defines transition ownership and cancellation, and fixes timing and normalized sample tolerances before qualification.
+| Decision | Qualified boundary |
+| --- | --- |
+| **M4.5-01 — Authored tracks** | Capture strict action-linked duration, easing, direction, way and offset in optional v1 metadata. Lower with Web Animations and no new dependency. Reproduce native staggered route dissolve and the observed numeric overlay opacity track. |
+| **M4.5-02 — State ownership** | Route navigation commits once, leaving a temporary inert outgoing surface. Route changes, breakpoint transitions and dismissals release scoped players; global theme survives. Reduced motion keeps the final function and authored time trigger. |
+| **M4.5-03 — Separate evidence** | Retain exact metadata, actual normalized frame samples, and separate unpaused timing. Use the fixed frame cadence and wall-clock gates to identify inconclusive native timing. A separate probe verifies board-only delay and a supplemental replay verifies its generated lifecycle. |
+
+See the [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.md) and [KINETIC qualification](handoffs/M4.5-ANIMATIONS-AND-TRANSITIONS.md).

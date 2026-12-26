@@ -1,0 +1,461 @@
+{
+  "authoredDelay": 500,
+  "tracks": [
+    {
+      "duration": 400,
+      "delay": 200,
+      "easing": "ease-in-out",
+      "endTime": 600.0000000000001,
+      "keyframes": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 1
+        }
+      ],
+      "baseline": {
+        "x": 336,
+        "y": 399,
+        "width": 768,
+        "height": 500
+      },
+      "className": "main_ui_viewer__viewport-container",
+      "element": 1,
+      "created": 19891.299999999814,
+      "start": 19877.8,
+      "done": 20478.799999999814,
+      "raf": [
+        {
+          "now": 19877.8,
+          "clock": 0
+        },
+        {
+          "now": 19894.4,
+          "clock": 16.600000000000392
+        },
+        {
+          "now": 19927.8,
+          "clock": 50.00000000000071
+        },
+        {
+          "now": 19961.1,
+          "clock": 83.29999999999771
+        },
+        {
+          "now": 19977.7,
+          "clock": 99.8999999999981
+        },
+        {
+          "now": 20011.1,
+          "clock": 133.29999999999842
+        },
+        {
+          "now": 20127.8,
+          "clock": 250
+        },
+        {
+          "now": 20161.1,
+          "clock": 283.3000000000005
+        },
+        {
+          "now": 20244.4,
+          "clock": 366.59999999999826
+        },
+        {
+          "now": 20327.8,
+          "clock": 449.9999999999993
+        },
+        {
+          "now": 20361,
+          "clock": 483.20000000000005
+        },
+        {
+          "now": 20377.7,
+          "clock": 499.9000000000002
+        },
+        {
+          "now": 20394.4,
+          "clock": 516.6000000000004
+        },
+        {
+          "now": 20411.1,
+          "clock": 533.3000000000005
+        },
+        {
+          "now": 20427.7,
+          "clock": 549.900000000001
+        },
+        {
+          "now": 20444.4,
+          "clock": 566.600000000001
+        },
+        {
+          "now": 20461.1,
+          "clock": 583.2999999999977
+        },
+        {
+          "now": 20477.8,
+          "clock": 600.0000000000001
+        }
+      ]
+    },
+    {
+      "duration": 600,
+      "delay": 0,
+      "easing": "ease-in-out",
+      "endTime": 600,
+      "keyframes": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ],
+      "baseline": {
+        "x": 336,
+        "y": 399,
+        "width": 768,
+        "height": 500
+      },
+      "className": "main_ui_viewer__viewport-container",
+      "element": 2,
+      "created": 19891.5,
+      "start": 19877.8,
+      "done": 20478.799999999814,
+      "raf": [
+        {
+          "now": 19877.8,
+          "clock": 0
+        },
+        {
+          "now": 19894.4,
+          "clock": 16.600000000000392
+        },
+        {
+          "now": 19927.8,
+          "clock": 50.00000000000071
+        },
+        {
+          "now": 19961.1,
+          "clock": 83.29999999999771
+        },
+        {
+          "now": 19977.7,
+          "clock": 99.8999999999981
+        },
+        {
+          "now": 20011.1,
+          "clock": 133.29999999999842
+        },
+        {
+          "now": 20127.8,
+          "clock": 250
+        },
+        {
+          "now": 20161.1,
+          "clock": 283.3000000000005
+        },
+        {
+          "now": 20244.4,
+          "clock": 366.59999999999826
+        },
+        {
+          "now": 20327.8,
+          "clock": 449.9999999999993
+        },
+        {
+          "now": 20361,
+          "clock": 483.20000000000005
+        },
+        {
+          "now": 20377.7,
+          "clock": 499.9000000000002
+        },
+        {
+          "now": 20394.4,
+          "clock": 516.6000000000004
+        },
+        {
+          "now": 20411.1,
+          "clock": 533.3000000000005
+        },
+        {
+          "now": 20427.7,
+          "clock": 549.900000000001
+        },
+        {
+          "now": 20444.4,
+          "clock": 566.600000000001
+        },
+        {
+          "now": 20461.1,
+          "clock": 583.2999999999977
+        },
+        {
+          "now": 20477.8,
+          "clock": 600
+        }
+      ]
+    },
+    {
+      "duration": 400,
+      "delay": 200,
+      "easing": "ease-in-out",
+      "endTime": 600.0000000000001,
+      "keyframes": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 1
+        }
+      ],
+      "baseline": {
+        "x": 336,
+        "y": 399,
+        "width": 768,
+        "height": 500
+      },
+      "className": "main_ui_viewer__viewport-container",
+      "element": 1,
+      "created": 19903.5,
+      "start": 19877.8,
+      "done": 20478.799999999814,
+      "raf": [
+        {
+          "now": 19877.8,
+          "clock": 0
+        },
+        {
+          "now": 19894.4,
+          "clock": 16.600000000000392
+        },
+        {
+          "now": 19927.8,
+          "clock": 50.00000000000071
+        },
+        {
+          "now": 19961.1,
+          "clock": 83.29999999999771
+        },
+        {
+          "now": 19977.7,
+          "clock": 99.8999999999981
+        },
+        {
+          "now": 20011.1,
+          "clock": 133.29999999999842
+        },
+        {
+          "now": 20127.8,
+          "clock": 250
+        },
+        {
+          "now": 20161.1,
+          "clock": 283.3000000000005
+        },
+        {
+          "now": 20244.4,
+          "clock": 366.59999999999826
+        },
+        {
+          "now": 20327.8,
+          "clock": 449.9999999999993
+        },
+        {
+          "now": 20361,
+          "clock": 483.20000000000005
+        },
+        {
+          "now": 20377.7,
+          "clock": 499.9000000000002
+        },
+        {
+          "now": 20394.4,
+          "clock": 516.6000000000004
+        },
+        {
+          "now": 20411.1,
+          "clock": 533.3000000000005
+        },
+        {
+          "now": 20427.7,
+          "clock": 549.900000000001
+        },
+        {
+          "now": 20444.4,
+          "clock": 566.600000000001
+        },
+        {
+          "now": 20461.1,
+          "clock": 583.2999999999977
+        },
+        {
+          "now": 20477.8,
+          "clock": 600.0000000000001
+        }
+      ]
+    },
+    {
+      "duration": 600,
+      "delay": 0,
+      "easing": "ease-in-out",
+      "endTime": 600,
+      "keyframes": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "0",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ],
+      "baseline": {
+        "x": 336,
+        "y": 399,
+        "width": 768,
+        "height": 500
+      },
+      "className": "main_ui_viewer__viewport-container",
+      "element": 2,
+      "created": 19903.600000000093,
+      "start": 19877.8,
+      "done": 20478.799999999814,
+      "raf": [
+        {
+          "now": 19877.8,
+          "clock": 0
+        },
+        {
+          "now": 19894.4,
+          "clock": 16.600000000000392
+        },
+        {
+          "now": 19927.8,
+          "clock": 50.00000000000071
+        },
+        {
+          "now": 19961.1,
+          "clock": 83.29999999999771
+        },
+        {
+          "now": 19977.7,
+          "clock": 99.8999999999981
+        },
+        {
+          "now": 20011.1,
+          "clock": 133.29999999999842
+        },
+        {
+          "now": 20127.8,
+          "clock": 250
+        },
+        {
+          "now": 20161.1,
+          "clock": 283.3000000000005
+        },
+        {
+          "now": 20244.4,
+          "clock": 366.59999999999826
+        },
+        {
+          "now": 20327.8,
+          "clock": 449.9999999999993
+        },
+        {
+          "now": 20361,
+          "clock": 483.20000000000005
+        },
+        {
+          "now": 20377.7,
+          "clock": 499.9000000000002
+        },
+        {
+          "now": 20394.4,
+          "clock": 516.6000000000004
+        },
+        {
+          "now": 20411.1,
+          "clock": 533.3000000000005
+        },
+        {
+          "now": 20427.7,
+          "clock": 549.900000000001
+        },
+        {
+          "now": 20444.4,
+          "clock": 566.600000000001
+        },
+        {
+          "now": 20461.1,
+          "clock": 583.2999999999977
+        },
+        {
+          "now": 20477.8,
+          "clock": 600
+        }
+      ]
+    }
+  ]
+}

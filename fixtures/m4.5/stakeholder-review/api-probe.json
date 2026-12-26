@@ -1,0 +1,290 @@
+{
+  "version": "2.20.0",
+  "boards": {
+    "source": "12bae7f3-3125-8014-8009-27d7c89cf9d7",
+    "target": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+    "overlay": "12bae7f3-3125-8014-8009-27d7c904353a",
+    "delayed": "12bae7f3-3125-8014-8009-27d7c90c74c8"
+  },
+  "sources": {
+    "route dissolve": {
+      "id": "12bae7f3-3125-8014-8009-27d7c91476c0",
+      "bounds": {
+        "x": 24,
+        "y": 25,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+          "animation": {
+            "type": "dissolve",
+            "duration": 600,
+            "easing": "ease-in-out"
+          }
+        }
+      ]
+    },
+    "route slide in": {
+      "id": "12bae7f3-3125-8014-8009-27d7c923007a",
+      "bounds": {
+        "x": 24,
+        "y": 85,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+          "animation": {
+            "type": "slide",
+            "way": "in",
+            "direction": "left",
+            "duration": 700,
+            "easing": "ease-out",
+            "offsetEffect": true
+          }
+        }
+      ]
+    },
+    "route slide out": {
+      "id": "12bae7f3-3125-8014-8009-27d7c92d7c4d",
+      "bounds": {
+        "x": 24,
+        "y": 145,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+          "animation": {
+            "type": "slide",
+            "way": "out",
+            "direction": "up",
+            "duration": 640,
+            "easing": "ease-in",
+            "offsetEffect": false
+          }
+        }
+      ]
+    },
+    "route push": {
+      "id": "12bae7f3-3125-8014-8009-27d7c9376a8a",
+      "bounds": {
+        "x": 24,
+        "y": 205,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+          "animation": {
+            "type": "push",
+            "direction": "right",
+            "duration": 560,
+            "easing": "linear"
+          }
+        }
+      ]
+    },
+    "overlay slide": {
+      "id": "12bae7f3-3125-8014-8009-27d7c941f30c",
+      "bounds": {
+        "x": 24,
+        "y": 265,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "open-overlay",
+          "destination": "12bae7f3-3125-8014-8009-27d7c904353a",
+          "animation": {
+            "type": "slide",
+            "way": "out",
+            "direction": "down",
+            "duration": 680,
+            "easing": "ease",
+            "offsetEffect": true
+          }
+        }
+      ]
+    },
+    "overlay close fade": {
+      "id": "12bae7f3-3125-8014-8009-27d7c94b7d56",
+      "bounds": {
+        "x": 1724.000081062317,
+        "y": 25,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "close-overlay",
+          "animation": {
+            "type": "dissolve",
+            "duration": 600,
+            "easing": "ease-in-out"
+          }
+        }
+      ]
+    },
+    "overlay close slide": {
+      "id": "12bae7f3-3125-8014-8009-27d7c955e937",
+      "bounds": {
+        "x": 1724.000081062317,
+        "y": 85,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "close-overlay",
+          "animation": {
+            "type": "slide",
+            "way": "in",
+            "direction": "up",
+            "duration": 650,
+            "easing": "ease-out",
+            "offsetEffect": false
+          }
+        }
+      ]
+    },
+    "invalid overlay push": {
+      "id": "12bae7f3-3125-8014-8009-27d7c96090c2",
+      "bounds": {
+        "x": 24,
+        "y": 325,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": []
+    },
+    "test fade": {
+      "id": "12bae7f3-3125-8014-8009-27d7c9b9ec28",
+      "bounds": {
+        "x": 205,
+        "y": 25,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06"
+        }
+      ]
+    },
+    "test smart": {
+      "id": "12bae7f3-3125-8014-8009-27d7c9c4279b",
+      "bounds": {
+        "x": 205,
+        "y": 85,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06"
+        }
+      ]
+    },
+    "test spring": {
+      "id": "12bae7f3-3125-8014-8009-27d7c9cd266e",
+      "bounds": {
+        "x": 205,
+        "y": 145,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06"
+        }
+      ]
+    },
+    "test dissolve": {
+      "id": "12bae7f3-3125-8014-8009-27d7c9d5a4b4",
+      "bounds": {
+        "x": 205,
+        "y": 205,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": []
+    },
+    "back to start": {
+      "id": "12bae7f3-3125-8014-8009-27d7ca076f11",
+      "bounds": {
+        "x": 874.9998540878296,
+        "y": 25,
+        "width": 129.99999523162842,
+        "height": 41.999998688697815
+      },
+      "actions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "12bae7f3-3125-8014-8009-27d7c89cf9d7",
+          "animation": {
+            "type": "dissolve",
+            "duration": 600,
+            "easing": "ease-in-out"
+          }
+        }
+      ]
+    }
+  },
+  "delay": {
+    "board": [
+      {
+        "trigger": "after-delay",
+        "delay": 500,
+        "kind": "navigate-to",
+        "destination": "12bae7f3-3125-8014-8009-27d7c8fabc06",
+        "animation": {
+          "type": "dissolve",
+          "duration": 600,
+          "easing": "ease-in-out"
+        }
+      }
+    ],
+    "layer": []
+  },
+  "rejected": {
+    "invalid overlay push": "Error: [PENPOT PLUGIN] Value not valid: {:event-type :click, :action-type :open-overlay, :destination #uuid \"12bae7f3-3125-8014-8009-27d7c904353a\", :position-relative-to nil, :preserve-scroll false, :overlay-pos-type :center, :animation {:animation-type :push, :direction :left, :duration 600, :easing :linear}}. Code: :addInteraction",
+    "test dissolve": "Error: [PENPOT PLUGIN] Value not valid: {:event-type :click, :action-type :navigate, :destination #uuid \"12bae7f3-3125-8014-8009-27d7c8fabc06\", :position-relative-to nil, :preserve-scroll false, :animation {:animation-type :dissolve, :duration 620}}. Code: :addInteraction",
+    "ineligible delayed layer": "Error: [PENPOT PLUGIN] Value not valid. Code: :addInteraction"
+  }
+}

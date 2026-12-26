@@ -1,0 +1,131 @@
+{
+  "method": "Pause the actual native opening, seek to 25%, then click the authored close control",
+  "opening": {
+    "duration": 560,
+    "delay": 0,
+    "easing": "ease-in",
+    "endTime": 560,
+    "keyframes": [
+      {
+        "offset": null,
+        "easing": "linear",
+        "composite": "auto",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": null,
+        "easing": "linear",
+        "composite": "auto",
+        "opacity": "100",
+        "computedOffset": 1
+      }
+    ],
+    "baseline": {
+      "x": 568,
+      "y": 500.5,
+      "width": 304,
+      "height": 296.984375
+    },
+    "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+    "name": "overlay-dc538b05-6e08-80c4-8009-27d844a545cf",
+    "element": 1,
+    "created": 7675.600000000093,
+    "raf": []
+  },
+  "midflight": [
+    {
+      "time": 140,
+      "sampledClock": 140,
+      "x": 0,
+      "y": 0,
+      "opacity": 1,
+      "progress": 0.0934646510311063,
+      "visible": true
+    }
+  ],
+  "closing": [
+    {
+      "duration": 650,
+      "delay": 0,
+      "easing": "ease-out",
+      "endTime": 650,
+      "keyframes": [
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "top": "191.5px",
+          "computedOffset": 0
+        },
+        {
+          "offset": null,
+          "easing": "linear",
+          "composite": "auto",
+          "top": "-297px",
+          "computedOffset": 1
+        }
+      ],
+      "baseline": {
+        "x": 568,
+        "y": 500.5,
+        "width": 304,
+        "height": 296.984375
+      },
+      "className": "main_ui_viewer__viewer-overlay main_ui_viewer__viewport-container",
+      "name": "overlay-dc538b05-6e08-80c4-8009-27d844a545cf",
+      "element": 1,
+      "created": 7917.399999999907,
+      "start": 8531.7,
+      "done": 9184.600000000093,
+      "raf": [
+        {
+          "now": 8531.7,
+          "clock": 0
+        },
+        {
+          "now": 8548.4,
+          "clock": 16.70000000000016
+        },
+        {
+          "now": 8565,
+          "clock": 33.299999999998775
+        },
+        {
+          "now": 8598.3,
+          "clock": 66.59999999999933
+        },
+        {
+          "now": 8698.4,
+          "clock": 166.69999999999874
+        },
+        {
+          "now": 8798.3,
+          "clock": 266.5999999999986
+        },
+        {
+          "now": 8881.7,
+          "clock": 349.99999999999966
+        },
+        {
+          "now": 8931.7,
+          "clock": 399.9999999999986
+        },
+        {
+          "now": 9031.6,
+          "clock": 499.89999999999844
+        },
+        {
+          "now": 9098.3,
+          "clock": 566.5999999999993
+        },
+        {
+          "now": 9181.7,
+          "clock": 650
+        }
+      ]
+    }
+  ],
+  "nativePanelClosed": true,
+  "remainingViewerPlayers": 0
+}

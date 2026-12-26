@@ -1,0 +1,618 @@
+{
+  "definitions": [
+    {
+      "id": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "libraryId": "2d7efa44-39d6-809d-8009-27d78234cf72",
+      "definitionId": "dc538b05-6e08-80c4-8009-27d840f70192",
+      "mainShapeId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "name": "Range Specification",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851ce4f95",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851ce4f96",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851ceb0c3",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851c3a6b0",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851c3a6b1",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851c3a6b2",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85625ecb7",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85625ecb8",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8562611df",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8561ad747",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8561ad748",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8561ad749",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85d1ea60e",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85d1ea60f",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85d1ea610",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85cb17ee8",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85cb17ee9",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85cb17eea",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86404a9e0",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86404a9e1",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86404a9e2",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8633bf187",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8633bf188",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8633bf189",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86b45e5f4",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86b45e5f5",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86b45e5f6",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86ab78fc3",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86ab78fc4",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86ab78fc5",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8733132b5",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8733132b6",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8733132b7",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8731a9a81",
+      "name": "Range Specification",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d8403b63ba",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8731a9a82",
+      "name": "Specification label",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840c52b84",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8731a9a83",
+      "name": "Specification value",
+      "component": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "dc538b05-6e08-80c4-8009-27d840855883",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85cb17ee8",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85d1ea60e",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8561ad747",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d85625ecb7",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851c3a6b0",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d851ce4f95",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8731a9a81",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8733132b5",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86ab78fc3",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86b45e5f4",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d8633bf187",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    },
+    {
+      "sourceId": "node:2d7efa44-39d6-809d-8009-27d78234cf72:2d7efa44-39d6-809d-8009-27d78234cf73:dc538b05-6e08-80c4-8009-27d86404a9e0",
+      "definitionId": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "family": "component:2d7efa44-39d6-809d-8009-27d78234cf72:dc538b05-6e08-80c4-8009-27d840f70192",
+      "file": "src/components/RangeSpecification/RangeSpecification.tsx",
+      "props": [
+        "rangeSpecificationFlex",
+        "rangeSpecificationMinWidth",
+        "specificationValue",
+        "specificationLabel"
+      ]
+    }
+  ]
+}

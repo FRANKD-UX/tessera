@@ -1,0 +1,412 @@
+{
+  "threshold": 0.1,
+  "includeAA": true,
+  "note": "Raw frame differences (including native surfaces that were unavailable). The 1% gate applies to comparable settled states only.",
+  "frames": [
+    {
+      "case": "route-dissolve",
+      "fraction": 0,
+      "width": 1280,
+      "height": 780,
+      "differing": 361610,
+      "differingFraction": 0.3621895032051282,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "route-dissolve",
+      "fraction": 0.25,
+      "width": 1280,
+      "height": 780,
+      "differing": 357473,
+      "differingFraction": 0.3580458733974359,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "route-dissolve",
+      "fraction": 0.5,
+      "width": 1280,
+      "height": 780,
+      "differing": 1972,
+      "differingFraction": 0.0019751602564102564,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "route-dissolve",
+      "fraction": 0.75,
+      "width": 1280,
+      "height": 780,
+      "differing": 1972,
+      "differingFraction": 0.0019751602564102564,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "route-dissolve",
+      "fraction": 1,
+      "width": 1280,
+      "height": 780,
+      "differing": 1972,
+      "differingFraction": 0.0019751602564102564,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "route-push",
+      "fraction": 0,
+      "width": 768,
+      "height": 680,
+      "differing": 1965,
+      "differingFraction": 0.003762637867647059,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-push",
+      "fraction": 0.25,
+      "width": 768,
+      "height": 680,
+      "differing": 8260,
+      "differingFraction": 0.015816482843137254,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-push",
+      "fraction": 0.5,
+      "width": 768,
+      "height": 680,
+      "differing": 3479,
+      "differingFraction": 0.006661688112745098,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-push",
+      "fraction": 0.75,
+      "width": 768,
+      "height": 680,
+      "differing": 6741,
+      "differingFraction": 0.012907858455882352,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-push",
+      "fraction": 1,
+      "width": 768,
+      "height": 680,
+      "differing": 1883,
+      "differingFraction": 0.00360562193627451,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-in",
+      "fraction": 0,
+      "width": 768,
+      "height": 680,
+      "differing": 1883,
+      "differingFraction": 0.00360562193627451,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-in",
+      "fraction": 0.25,
+      "width": 768,
+      "height": 680,
+      "differing": 325707,
+      "differingFraction": 0.6236730238970588,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-in",
+      "fraction": 0.5,
+      "width": 768,
+      "height": 680,
+      "differing": 165792,
+      "differingFraction": 0.31746323529411763,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-in",
+      "fraction": 0.75,
+      "width": 768,
+      "height": 680,
+      "differing": 51816,
+      "differingFraction": 0.09921875,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-in",
+      "fraction": 1,
+      "width": 768,
+      "height": 680,
+      "differing": 2007,
+      "differingFraction": 0.0038430606617647057,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-out",
+      "fraction": 0,
+      "width": 1280,
+      "height": 780,
+      "differing": 1972,
+      "differingFraction": 0.0019751602564102564,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-out",
+      "fraction": 0.25,
+      "width": 1280,
+      "height": 780,
+      "differing": 103610,
+      "differingFraction": 0.10377604166666667,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-out",
+      "fraction": 0.5,
+      "width": 1280,
+      "height": 780,
+      "differing": 323818,
+      "differingFraction": 0.3243369391025641,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-out",
+      "fraction": 0.75,
+      "width": 1280,
+      "height": 780,
+      "differing": 621816,
+      "differingFraction": 0.6228125,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "route-slide-out",
+      "fraction": 1,
+      "width": 1280,
+      "height": 780,
+      "differing": 2816,
+      "differingFraction": 0.0028205128205128207,
+      "visibleTrackMeasurements": 2
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0,
+      "width": 390,
+      "height": 790,
+      "differing": 1343,
+      "differingFraction": 0.004358974358974359,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.25,
+      "width": 390,
+      "height": 790,
+      "differing": 971,
+      "differingFraction": 0.003151574164232392,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.5,
+      "width": 390,
+      "height": 790,
+      "differing": 940,
+      "differingFraction": 0.0030509574813372283,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 0.75,
+      "width": 390,
+      "height": 790,
+      "differing": 1929,
+      "differingFraction": 0.00626095423563778,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "menu-slide",
+      "fraction": 1,
+      "width": 390,
+      "height": 790,
+      "differing": 966,
+      "differingFraction": 0.0031353456669912364,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-dissolve",
+      "fraction": 0,
+      "width": 768,
+      "height": 680,
+      "differing": 1317,
+      "differingFraction": 0.002521829044117647,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-dissolve",
+      "fraction": 0.25,
+      "width": 768,
+      "height": 680,
+      "differing": 5044,
+      "differingFraction": 0.009658394607843138,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-dissolve",
+      "fraction": 0.5,
+      "width": 768,
+      "height": 680,
+      "differing": 5044,
+      "differingFraction": 0.009658394607843138,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-dissolve",
+      "fraction": 0.75,
+      "width": 768,
+      "height": 680,
+      "differing": 5044,
+      "differingFraction": 0.009658394607843138,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-dissolve",
+      "fraction": 1,
+      "width": 768,
+      "height": 680,
+      "differing": 5044,
+      "differingFraction": 0.009658394607843138,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0,
+      "width": 768,
+      "height": 680,
+      "differing": 5044,
+      "differingFraction": 0.009658394607843138,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.25,
+      "width": 768,
+      "height": 680,
+      "differing": 2702,
+      "differingFraction": 0.005173866421568627,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.5,
+      "width": 768,
+      "height": 680,
+      "differing": 3312,
+      "differingFraction": 0.006341911764705882,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 0.75,
+      "width": 768,
+      "height": 680,
+      "differing": 1231,
+      "differingFraction": 0.0023571537990196077,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "preview-close",
+      "fraction": 1,
+      "width": 768,
+      "height": 680,
+      "differing": 1317,
+      "differingFraction": 0.002521829044117647,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0,
+      "width": 1280,
+      "height": 780,
+      "differing": 3745,
+      "differingFraction": 0.0037510016025641027,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.25,
+      "width": 1280,
+      "height": 780,
+      "differing": 4921,
+      "differingFraction": 0.004928886217948718,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.5,
+      "width": 1280,
+      "height": 780,
+      "differing": 3972,
+      "differingFraction": 0.003978365384615385,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 0.75,
+      "width": 1280,
+      "height": 780,
+      "differing": 4507,
+      "differingFraction": 0.0045142227564102565,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "nested-slide",
+      "fraction": 1,
+      "width": 1280,
+      "height": 780,
+      "differing": 1976,
+      "differingFraction": 0.001979166666666667,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "power-close",
+      "fraction": 0,
+      "width": 390,
+      "height": 790,
+      "differing": 1385,
+      "differingFraction": 0.004495293735800065,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "power-close",
+      "fraction": 0.25,
+      "width": 390,
+      "height": 790,
+      "differing": 1385,
+      "differingFraction": 0.004495293735800065,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "power-close",
+      "fraction": 0.5,
+      "width": 390,
+      "height": 790,
+      "differing": 1385,
+      "differingFraction": 0.004495293735800065,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "power-close",
+      "fraction": 0.75,
+      "width": 390,
+      "height": 790,
+      "differing": 1385,
+      "differingFraction": 0.004495293735800065,
+      "visibleTrackMeasurements": 1
+    },
+    {
+      "case": "power-close",
+      "fraction": 1,
+      "width": 390,
+      "height": 790,
+      "differing": 1320,
+      "differingFraction": 0.004284323271665044,
+      "visibleTrackMeasurements": 1
+    }
+  ]
+}

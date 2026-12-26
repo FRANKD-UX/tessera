@@ -1,0 +1,2108 @@
+{
+  "version": "2.20.0",
+  "appearance": "Dark",
+  "boards": {
+    "studio-desktop": {
+      "id": "dc538b05-6e08-80c4-8009-27d84b26eda8",
+      "bounds": {
+        "x": 0,
+        "y": 1400,
+        "width": 1280.0000190734863,
+        "height": 780.0000190734863
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84b26eda8",
+          "name": "KINETIC / studio / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 1400,
+            "width": 1280.0000190734863,
+            "height": 780.0000190734863
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84b61f370",
+          "name": "Studio header",
+          "bounds": {
+            "x": 44,
+            "y": 1418,
+            "width": 1192.0000076293945,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84b75c5f5",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 1421.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84bb1dc5a",
+          "name": "Series label",
+          "bounds": {
+            "x": 597,
+            "y": 1426.5,
+            "width": 92.00000048269999,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84be7b6c9",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 1128,
+            "y": 1425,
+            "width": 108.0000037609691,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d85d9ead68",
+              "animation": {
+                "type": "push",
+                "direction": "left",
+                "duration": 650,
+                "easing": "ease-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84c584644",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 44,
+            "y": 1476,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84c6e7f8b",
+          "name": "Cinematic editorial",
+          "bounds": {
+            "x": 44,
+            "y": 1499,
+            "width": 1192.0000076293945,
+            "height": 320.0000047683716
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84c8552e8",
+          "name": "Collection index",
+          "bounds": {
+            "x": 44,
+            "y": 1839,
+            "width": 244.00000752599874,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84ccc1fda",
+          "name": "Studio headline",
+          "bounds": {
+            "x": 44,
+            "y": 1880,
+            "width": 579.9999998745164,
+            "height": 63.00000127462249
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84d0005ab",
+          "name": "Studio description",
+          "bounds": {
+            "x": 44,
+            "y": 1963,
+            "width": 267.99999808763187,
+            "height": 37.99999892234814
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851867d07",
+          "name": "Concept call to action",
+          "bounds": {
+            "x": 44,
+            "y": 2021,
+            "width": 215.0000065935069,
+            "height": 26.999998732046606
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d85d9ead68",
+              "animation": {
+                "type": "dissolve",
+                "duration": 720,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851b66425",
+          "name": "Specifications",
+          "bounds": {
+            "x": 44,
+            "y": 2068,
+            "width": 1192.0000076293945,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851c3a6b0",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 44.000001430511475,
+            "y": 2068,
+            "width": 590.0000731236702,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851c3a6b2",
+          "name": "Specification value",
+          "bounds": {
+            "x": 52.99975395202637,
+            "y": 2073.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851c3a6b1",
+          "name": "Specification label",
+          "bounds": {
+            "x": 52.99975395202637,
+            "y": 2103.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851ce4f95",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 646.0000507831573,
+            "y": 2068,
+            "width": 589.9999908692594,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851ceb0c3",
+          "name": "Specification value",
+          "bounds": {
+            "x": 654.9997569322295,
+            "y": 2073.999981880188,
+            "width": 103.0000151472708,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851ce4f96",
+          "name": "Specification label",
+          "bounds": {
+            "x": 654.9997569322295,
+            "y": 2103.999981880188,
+            "width": 112.00000986619398,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d851de571c",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 2150,
+            "width": 264.99999198761395,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "af75f61a6f51df77278dd8b5cc7ec9dad131d1956168dc50ac52e1ce89123523"
+    },
+    "studio-tablet": {
+      "id": "dc538b05-6e08-80c4-8009-27d85242f305",
+      "bounds": {
+        "x": 1460,
+        "y": 1400,
+        "width": 767.9999828338623,
+        "height": 680.0000190734863
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85242f305",
+          "name": "KINETIC / studio / tablet",
+          "bounds": {
+            "x": 1460,
+            "y": 1400,
+            "width": 767.9999828338623,
+            "height": 680.0000190734863
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85272024e",
+          "name": "Studio header",
+          "bounds": {
+            "x": 1484,
+            "y": 1418,
+            "width": 719.9999809265137,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8529855aa",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1484.0001220703125,
+            "y": 1421.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d852c950ab",
+          "name": "Series label",
+          "bounds": {
+            "x": 1801,
+            "y": 1426.5,
+            "width": 92.00000048269976,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d852f9085e",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 2096,
+            "y": 1425,
+            "width": 108.00000376096887,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d8657350ca",
+              "animation": {
+                "type": "push",
+                "direction": "left",
+                "duration": 650,
+                "easing": "ease-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d853ea997b",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 1484,
+            "y": 1472,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d853f76e2d",
+          "name": "Cinematic editorial",
+          "bounds": {
+            "x": 1484,
+            "y": 1491.000244140625,
+            "width": 719.9999809265137,
+            "height": 246.00000381469727
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d854025a65",
+          "name": "Collection index",
+          "bounds": {
+            "x": 1484,
+            "y": 1753,
+            "width": 244.00000752599863,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d854746db7",
+          "name": "Studio headline",
+          "bounds": {
+            "x": 1484,
+            "y": 1790,
+            "width": 579.9999713897705,
+            "height": 48.000000124281996
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d854a052b1",
+          "name": "Studio description",
+          "bounds": {
+            "x": 1484,
+            "y": 1854,
+            "width": 267.99999808763187,
+            "height": 37.99999892234814
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d855d2626f",
+          "name": "Concept call to action",
+          "bounds": {
+            "x": 1484,
+            "y": 1908,
+            "width": 215.0000065935069,
+            "height": 26.999998732046606
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d8657350ca",
+              "animation": {
+                "type": "dissolve",
+                "duration": 720,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85603c41c",
+          "name": "Specifications",
+          "bounds": {
+            "x": 1484,
+            "y": 1951,
+            "width": 719.9999809265137,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8561ad747",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 1483.9999861717224,
+            "y": 1951,
+            "width": 353.99999452155544,
+            "height": 62.00000036173856
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8561ad749",
+          "name": "Specification value",
+          "bounds": {
+            "x": 1492.9997329711914,
+            "y": 1956.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8561ad748",
+          "name": "Specification label",
+          "bounds": {
+            "x": 1492.9997329711914,
+            "y": 1986.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85625ecb7",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 1849.9999496936798,
+            "y": 1951,
+            "width": 353.99999452155544,
+            "height": 62.00000036173856
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8562611df",
+          "name": "Specification value",
+          "bounds": {
+            "x": 1858.999797821045,
+            "y": 1956.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85625ecb8",
+          "name": "Specification label",
+          "bounds": {
+            "x": 1858.999797821045,
+            "y": 1986.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8563a5a5b",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1484,
+            "y": 2029,
+            "width": 264.99999198761407,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "9560aceeac8f40773befd5c3f0418bb15f155285222924e73a8121480d35033c"
+    },
+    "studio-mobile": {
+      "id": "dc538b05-6e08-80c4-8009-27d856b2b59b",
+      "bounds": {
+        "x": 2360,
+        "y": 1400,
+        "width": 390.00000953674316,
+        "height": 790.0000095367432
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d856b2b59b",
+          "name": "KINETIC / studio / mobile",
+          "bounds": {
+            "x": 2360,
+            "y": 1400,
+            "width": 390.00000953674316,
+            "height": 790.0000095367432
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d857e2ec9d",
+          "name": "Studio header",
+          "bounds": {
+            "x": 2376,
+            "y": 1418,
+            "width": 357.99999237060547,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d858029e0a",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2376,
+            "y": 1421.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85837807b",
+          "name": "Series label",
+          "bounds": {
+            "x": 2544,
+            "y": 1426.5,
+            "width": 92.00000048269976,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85876e701",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 2690,
+            "y": 1425,
+            "width": 44.00000185436693,
+            "height": 23.999999841054205
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d841c671f7",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 640,
+                "easing": "ease-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d858d60c3d",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 2376,
+            "y": 1470,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85ad8f19e",
+          "name": "Cinematic editorial",
+          "bounds": {
+            "x": 2376,
+            "y": 1487,
+            "width": 357.99999237060547,
+            "height": 198.00000190734863
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85b324913",
+          "name": "Collection index",
+          "bounds": {
+            "x": 2376,
+            "y": 1699,
+            "width": 244.00000752599863,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85b6cde3f",
+          "name": "Studio headline",
+          "bounds": {
+            "x": 2376,
+            "y": 1734,
+            "width": 282.00000035762696,
+            "height": 43.000001479939556
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85b9e3568",
+          "name": "Studio description",
+          "bounds": {
+            "x": 2376,
+            "y": 1791,
+            "width": 267.99999808763187,
+            "height": 37.99999892234814
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85bd17dbf",
+          "name": "Concept call to action",
+          "bounds": {
+            "x": 2376,
+            "y": 1843,
+            "width": 215.0000065935069,
+            "height": 26.999998732046606
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d86c87b3d8",
+              "animation": {
+                "type": "dissolve",
+                "duration": 720,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85c0dc694",
+          "name": "Specifications",
+          "bounds": {
+            "x": 2376,
+            "y": 1884,
+            "width": 357.99999237060547,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85cb17ee8",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 2376.000024318695,
+            "y": 1884,
+            "width": 173.0000063846078,
+            "height": 62.00000036173856
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85cb17eea",
+          "name": "Specification value",
+          "bounds": {
+            "x": 2384.999755859375,
+            "y": 1889.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85cb17ee9",
+          "name": "Specification label",
+          "bounds": {
+            "x": 2384.999755859375,
+            "y": 1919.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85d1ea60e",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 2560.9999539256096,
+            "y": 1884,
+            "width": 173.0000063846078,
+            "height": 62.00000036173856
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85d1ea610",
+          "name": "Specification value",
+          "bounds": {
+            "x": 2570,
+            "y": 1889.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812874082
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85d1ea60f",
+          "name": "Specification label",
+          "bounds": {
+            "x": 2570,
+            "y": 1919.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85d2d7f5d",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2376,
+            "y": 1960,
+            "width": 264.99999198761407,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "ef5c47f8cf0a67b9a7302b9d0bd897e08c60604880d67608b8f0111d7adbd483"
+    },
+    "concept-desktop": {
+      "id": "dc538b05-6e08-80c4-8009-27d85d9ead68",
+      "bounds": {
+        "x": 0,
+        "y": 2440,
+        "width": 1280.0000190734863,
+        "height": 780.0000190734863
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85d9ead68",
+          "name": "KINETIC / concept / desktop",
+          "bounds": {
+            "x": 0,
+            "y": 2440,
+            "width": 1280.0000190734863,
+            "height": 780.0000190734863
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85dd78355",
+          "name": "Studio header",
+          "bounds": {
+            "x": 44,
+            "y": 2458,
+            "width": 1192.0000076293945,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85e117120",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 44,
+            "y": 2461.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84b26eda8",
+              "animation": {
+                "type": "slide",
+                "way": "out",
+                "direction": "right",
+                "duration": 700,
+                "easing": "ease-in",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85e4f2cb0",
+          "name": "Series label",
+          "bounds": {
+            "x": 597,
+            "y": 2466.5,
+            "width": 92.00000048269999,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d85e89a029",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 1128,
+            "y": 2465,
+            "width": 108.00000310645373,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84b26eda8",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8600b8aa6",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 44,
+            "y": 2516,
+            "width": 1192.0000076293945,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8601c37de",
+          "name": "Vehicle feature",
+          "bounds": {
+            "x": 44,
+            "y": 2539,
+            "width": 1192.0000076293945,
+            "height": 307.99999237060547
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8603ba988",
+          "name": "Concept editorial",
+          "bounds": {
+            "x": 44,
+            "y": 2539,
+            "width": 600,
+            "height": 307.99999237060547
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8605623b8",
+          "name": "Concept copy",
+          "bounds": {
+            "x": 664,
+            "y": 2539.0005037701444,
+            "width": 571.999979019165,
+            "height": 194.00000238954954
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86069aff6",
+          "name": "Vehicle designation",
+          "bounds": {
+            "x": 664,
+            "y": 2539,
+            "width": 248.00000678141043,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d860a07b56",
+          "name": "Concept headline",
+          "bounds": {
+            "x": 664,
+            "y": 2565,
+            "width": 280.0000046211409,
+            "height": 63.000001274622264
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86269badd",
+          "name": "Concept description",
+          "bounds": {
+            "x": 664,
+            "y": 2633.00048828125,
+            "width": 265.9999966323369,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d862b5cb73",
+          "name": "View angle",
+          "bounds": {
+            "x": 664,
+            "y": 2676,
+            "width": 180.9999960761029,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d844a545cf",
+              "animation": {
+                "type": "dissolve",
+                "duration": 560,
+                "easing": "ease-in"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d862eac692",
+          "name": "Powertrain control",
+          "bounds": {
+            "x": 664,
+            "y": 2707.00048828125,
+            "width": 160.00000476837158,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "toggle-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84843795b",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 590,
+                "easing": "ease-in-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86324dcd1",
+          "name": "Specifications",
+          "bounds": {
+            "x": 44,
+            "y": 2867,
+            "width": 1192.0000076293945,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8633bf187",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 44.000001430511475,
+            "y": 2867,
+            "width": 590.0000731236702,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8633bf189",
+          "name": "Specification value",
+          "bounds": {
+            "x": 52.99975395202637,
+            "y": 2872.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8633bf188",
+          "name": "Specification label",
+          "bounds": {
+            "x": 52.99975395202637,
+            "y": 2902.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86404a9e0",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 646.0000507831573,
+            "y": 2867,
+            "width": 589.9999908692594,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86404a9e2",
+          "name": "Specification value",
+          "bounds": {
+            "x": 654.9997569322295,
+            "y": 2872.999981880188,
+            "width": 103.0000151472708,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86404a9e1",
+          "name": "Specification label",
+          "bounds": {
+            "x": 654.9997569322295,
+            "y": 2902.999981880188,
+            "width": 112.00000986619398,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d864270527",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 44,
+            "y": 2949,
+            "width": 264.99999198761395,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "5c48221c2436706035569ec50fcb62d8458a82a168824f7ec50eeff61b141bc4"
+    },
+    "concept-tablet": {
+      "id": "dc538b05-6e08-80c4-8009-27d8657350ca",
+      "bounds": {
+        "x": 1460,
+        "y": 2440,
+        "width": 767.9999828338623,
+        "height": 680.0000190734863
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8657350ca",
+          "name": "KINETIC / concept / tablet",
+          "bounds": {
+            "x": 1460,
+            "y": 2440,
+            "width": 767.9999828338623,
+            "height": 680.0000190734863
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d865b41c39",
+          "name": "Studio header",
+          "bounds": {
+            "x": 1484,
+            "y": 2458,
+            "width": 719.9999809265137,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d865cb7d14",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 1484.0001220703125,
+            "y": 2461.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d85242f305",
+              "animation": {
+                "type": "slide",
+                "way": "out",
+                "direction": "right",
+                "duration": 700,
+                "easing": "ease-in",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8660f06a7",
+          "name": "Series label",
+          "bounds": {
+            "x": 1801,
+            "y": 2466.5,
+            "width": 92.00000048269976,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86655f7c0",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 2096,
+            "y": 2465,
+            "width": 108.00000310645373,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d85242f305",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d868448649",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 1484,
+            "y": 2512,
+            "width": 719.9999809265137,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86855cff9",
+          "name": "Vehicle feature",
+          "bounds": {
+            "x": 1484,
+            "y": 2531,
+            "width": 719.9999809265137,
+            "height": 259.99999046325684
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86867ef53",
+          "name": "Concept editorial",
+          "bounds": {
+            "x": 1484,
+            "y": 2531,
+            "width": 364.0000104904175,
+            "height": 259.99999046325684
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8687a5b83",
+          "name": "Concept copy",
+          "bounds": {
+            "x": 1864,
+            "y": 2530.9999134432287,
+            "width": 340.00000953674316,
+            "height": 178.99999163144457
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86893bc73",
+          "name": "Vehicle designation",
+          "bounds": {
+            "x": 1863.9998779296875,
+            "y": 2531,
+            "width": 248.00000678141032,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d868deb758",
+          "name": "Concept headline",
+          "bounds": {
+            "x": 1863.9998779296875,
+            "y": 2557,
+            "width": 280.00000427319446,
+            "height": 48.000000124281996
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d869aa3844",
+          "name": "Concept description",
+          "bounds": {
+            "x": 1863.9998779296875,
+            "y": 2610,
+            "width": 265.99999663233666,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86a296cf6",
+          "name": "View angle",
+          "bounds": {
+            "x": 1863.9998779296875,
+            "y": 2653,
+            "width": 180.9999960761029,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d844a545cf",
+              "animation": {
+                "type": "dissolve",
+                "duration": 560,
+                "easing": "ease-in"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86a650e3e",
+          "name": "Powertrain control",
+          "bounds": {
+            "x": 1863.9998779296875,
+            "y": 2684,
+            "width": 160.00000476837158,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "toggle-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84843795b",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 590,
+                "easing": "ease-in-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86a9caeef",
+          "name": "Specifications",
+          "bounds": {
+            "x": 1484,
+            "y": 2807,
+            "width": 719.9999809265137,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86ab78fc3",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 1483.9999861717224,
+            "y": 2807,
+            "width": 353.99999452155544,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86ab78fc5",
+          "name": "Specification value",
+          "bounds": {
+            "x": 1492.9997329711914,
+            "y": 2812.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86ab78fc4",
+          "name": "Specification label",
+          "bounds": {
+            "x": 1492.9997329711914,
+            "y": 2842.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86b45e5f4",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 1849.9999496936798,
+            "y": 2807,
+            "width": 353.99999452155544,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86b45e5f6",
+          "name": "Specification value",
+          "bounds": {
+            "x": 1858.999797821045,
+            "y": 2812.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86b45e5f5",
+          "name": "Specification label",
+          "bounds": {
+            "x": 1858.999797821045,
+            "y": 2842.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86b6360fe",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 1484,
+            "y": 2885,
+            "width": 264.99999198761407,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "ead644b13e89c82fe26e451a16fc62b03d8610021fd0f075a8534973f63926b3"
+    },
+    "concept-mobile": {
+      "id": "dc538b05-6e08-80c4-8009-27d86c87b3d8",
+      "bounds": {
+        "x": 2360,
+        "y": 2440,
+        "width": 390.00000953674316,
+        "height": 790.0000095367432
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86c87b3d8",
+          "name": "KINETIC / concept / mobile",
+          "bounds": {
+            "x": 2360,
+            "y": 2440,
+            "width": 390.00000953674316,
+            "height": 790.0000095367432
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86cbe0eb7",
+          "name": "Studio header",
+          "bounds": {
+            "x": 2376,
+            "y": 2458,
+            "width": 357.99999237060547,
+            "height": 37.99999952316284
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86cdc721e",
+          "name": "Wordmark",
+          "bounds": {
+            "x": 2376,
+            "y": 2461.5,
+            "width": 113.99999821186066,
+            "height": 31.000001045373665
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d856b2b59b",
+              "animation": {
+                "type": "slide",
+                "way": "out",
+                "direction": "right",
+                "duration": 700,
+                "easing": "ease-in",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86d1a446d",
+          "name": "Series label",
+          "bounds": {
+            "x": 2544,
+            "y": 2466.5,
+            "width": 92.00000048269976,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86d51de12",
+          "name": "Primary navigation",
+          "bounds": {
+            "x": 2690,
+            "y": 2465,
+            "width": 44.00000185436693,
+            "height": 23.999999841053977
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d841c671f7",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 640,
+                "easing": "ease-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86e65dde7",
+          "name": "Energy rule",
+          "bounds": {
+            "x": 2376,
+            "y": 2510,
+            "width": 357.99999237060547,
+            "height": 2.9999999329447746
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86f905215",
+          "name": "Vehicle feature",
+          "bounds": {
+            "x": 2375.999858379364,
+            "y": 2527.000055351481,
+            "width": 357.9999710321431,
+            "height": 417.999990442489
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86fa84236",
+          "name": "Concept editorial",
+          "bounds": {
+            "x": 2376,
+            "y": 2527,
+            "width": 357.99999237060547,
+            "height": 229.99999523162842
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86fbd82d3",
+          "name": "Concept copy",
+          "bounds": {
+            "x": 2376,
+            "y": 2770.999999867534,
+            "width": 357.99999237060547,
+            "height": 173.9999954141649
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d86fd5e13d",
+          "name": "Vehicle designation",
+          "bounds": {
+            "x": 2376,
+            "y": 2771,
+            "width": 248.00000678141032,
+            "height": 21.0000002682209
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8700c94f6",
+          "name": "Concept headline",
+          "bounds": {
+            "x": 2376,
+            "y": 2797,
+            "width": 280.0000016126987,
+            "height": 43.00000147993978
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d870d1906a",
+          "name": "Concept description",
+          "bounds": {
+            "x": 2376,
+            "y": 2845,
+            "width": 265.99999663233666,
+            "height": 37.99999892234791
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d87109222b",
+          "name": "View angle",
+          "bounds": {
+            "x": 2375.999755859375,
+            "y": 2888,
+            "width": 180.9999960761029,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d844a545cf",
+              "animation": {
+                "type": "dissolve",
+                "duration": 560,
+                "easing": "ease-in"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8714d139c",
+          "name": "Powertrain control",
+          "bounds": {
+            "x": 2375.999755859375,
+            "y": 2919,
+            "width": 160.00000476837158,
+            "height": 26.000000131130037
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "toggle-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84843795b",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 590,
+                "easing": "ease-in-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8722618c9",
+          "name": "Specifications",
+          "bounds": {
+            "x": 2376,
+            "y": 2959,
+            "width": 357.99999237060547,
+            "height": 62.00000359330852
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8731a9a81",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 2376.000024318695,
+            "y": 2959,
+            "width": 173.0000063846078,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8731a9a83",
+          "name": "Specification value",
+          "bounds": {
+            "x": 2384.999755859375,
+            "y": 2964.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8731a9a82",
+          "name": "Specification label",
+          "bounds": {
+            "x": 2384.999755859375,
+            "y": 2994.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8733132b5",
+          "name": "Range Specification",
+          "bounds": {
+            "x": 2560.9999539256096,
+            "y": 2959,
+            "width": 173.0000063846078,
+            "height": 62.000000361738785
+          },
+          "visible": true,
+          "component": "dc538b05-6e08-80c4-8009-27d840f70192",
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8733132b7",
+          "name": "Specification value",
+          "bounds": {
+            "x": 2570,
+            "y": 2964.999981880188,
+            "width": 103.00000286871364,
+            "height": 28.999998812873855
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8733132b6",
+          "name": "Specification label",
+          "bounds": {
+            "x": 2570,
+            "y": 2994.999981880188,
+            "width": 111.999996514754,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8734471aa",
+          "name": "Studio footer",
+          "bounds": {
+            "x": 2376,
+            "y": 3035,
+            "width": 264.99999198761407,
+            "height": 20.000000724425718
+          },
+          "visible": true,
+          "actions": []
+        }
+      ],
+      "sha256": "751d54e18653c328ac5a6a59a59949d07c847e021fc4d35da1b40afbbba60d42"
+    },
+    "menu": {
+      "id": "dc538b05-6e08-80c4-8009-27d841c671f7",
+      "bounds": {
+        "x": 3350,
+        "y": 680.0000019073486,
+        "width": 303.99999618530273,
+        "height": 153.99999292080224
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d841c671f7",
+          "name": "KINETIC / menu",
+          "bounds": {
+            "x": 3350,
+            "y": 680.0000019073486,
+            "width": 303.99999618530273,
+            "height": 153.99999292080224
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d842a00991",
+          "name": "Panel heading",
+          "bounds": {
+            "x": 3367,
+            "y": 693,
+            "width": 259.99999714165597,
+            "height": 34.999998938652766
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8430a7355",
+          "name": "The studio",
+          "bounds": {
+            "x": 3367,
+            "y": 734,
+            "width": 250.9999978691335,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d856b2b59b",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "right",
+                "duration": 600,
+                "easing": "ease-out",
+                "offsetEffect": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8442df240",
+          "name": "K1 concept",
+          "bounds": {
+            "x": 3367,
+            "y": 765,
+            "width": 251.0000085735319,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "navigate-to",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d86c87b3d8",
+              "animation": {
+                "type": "dissolve",
+                "duration": 720,
+                "easing": "ease-in-out"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d844700cb8",
+          "name": "Panel close",
+          "bounds": {
+            "x": 3367,
+            "y": 796,
+            "width": 180.00000804662704,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "close-overlay",
+              "trigger": "click",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 460,
+                "easing": "ease-out"
+              }
+            }
+          ]
+        }
+      ],
+      "sha256": "00160e73e51d0307c8badb62c31a2c6415507da8881d8c2347334548d3cb2091"
+    },
+    "preview": {
+      "id": "dc538b05-6e08-80c4-8009-27d844a545cf",
+      "bounds": {
+        "x": 3710,
+        "y": 680.0000591278076,
+        "width": 303.99999618530273,
+        "height": 296.99997527782784
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d844a545cf",
+          "name": "KINETIC / preview",
+          "bounds": {
+            "x": 3710,
+            "y": 680.0000591278076,
+            "width": 303.99999618530273,
+            "height": 296.99997527782784
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d844e880a9",
+          "name": "Panel heading",
+          "bounds": {
+            "x": 3727,
+            "y": 693,
+            "width": 260.0000111210725,
+            "height": 34.999998938652766
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8453197e1",
+          "name": "Editorial angle",
+          "bounds": {
+            "x": 3727,
+            "y": 734,
+            "width": 270.0000047683716,
+            "height": 167.99999475479126
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d8454f8c57",
+          "name": "Energy profile",
+          "bounds": {
+            "x": 3727,
+            "y": 908,
+            "width": 250.99999204468213,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "open-overlay",
+              "trigger": "click",
+              "delay": null,
+              "destination": "dc538b05-6e08-80c4-8009-27d84843795b",
+              "animation": {
+                "type": "slide",
+                "way": "in",
+                "direction": "left",
+                "duration": 760,
+                "easing": "ease-in-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d845b2763b",
+          "name": "Panel close",
+          "bounds": {
+            "x": 3727,
+            "y": 939,
+            "width": 179.99999661648508,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "close-overlay",
+              "trigger": "click",
+              "delay": null,
+              "animation": {
+                "type": "slide",
+                "way": "out",
+                "direction": "up",
+                "duration": 650,
+                "easing": "ease-out",
+                "offsetEffect": false
+              }
+            }
+          ]
+        }
+      ],
+      "sha256": "dff1de7629e1bfc449fe3ddac5bebeacfbddc3bdaefab64b05bd6fa2412fb77a"
+    },
+    "power": {
+      "id": "dc538b05-6e08-80c4-8009-27d84843795b",
+      "bounds": {
+        "x": 4070,
+        "y": 680.0000019073486,
+        "width": 303.99999618530273,
+        "height": 153.99999292080224
+      },
+      "layers": [
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84843795b",
+          "name": "KINETIC / power",
+          "bounds": {
+            "x": 4070,
+            "y": 680.0000019073486,
+            "width": 303.99999618530273,
+            "height": 153.99999292080224
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84875a727",
+          "name": "Panel heading",
+          "bounds": {
+            "x": 4087,
+            "y": 693,
+            "width": 259.99999938278506,
+            "height": 34.999998938652766
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d848a93f55",
+          "name": "800 V PLATFORM",
+          "bounds": {
+            "x": 4087,
+            "y": 734,
+            "width": 250.99999552068402,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d849371efa",
+          "name": "Dual motor. Quiet by design.",
+          "bounds": {
+            "x": 4087,
+            "y": 765,
+            "width": 250.99999565915823,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": []
+        },
+        {
+          "id": "dc538b05-6e08-80c4-8009-27d84aea2577",
+          "name": "Panel close",
+          "bounds": {
+            "x": 4087,
+            "y": 796,
+            "width": 180.00000539033226,
+            "height": 24.999999604727122
+          },
+          "visible": true,
+          "actions": [
+            {
+              "kind": "close-overlay",
+              "trigger": "click",
+              "delay": null,
+              "animation": {
+                "type": "dissolve",
+                "duration": 460,
+                "easing": "ease-out"
+              }
+            }
+          ]
+        }
+      ],
+      "sha256": "e81983c71f69b3f6d97203686f0b1ed85df0d70326fa25688b5cb8976dc91aa8"
+    }
+  }
+}

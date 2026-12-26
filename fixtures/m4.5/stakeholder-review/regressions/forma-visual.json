@@ -1,0 +1,1992 @@
+{
+  "dev": {
+    "width": 1120,
+    "height": 840,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 3892,
+    "differingFraction": 0.004136904761904762,
+    "maxGeometryDeviationCssPx": 0.015625,
+    "geometry": [
+      {
+        "name": "FORMA — Objects for living",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 1120,
+          "height": 840
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 1120,
+          "height": 839.984375
+        },
+        "maxDeviationCssPx": 0.015625
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 52,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 52,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 52,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 52,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 64,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 64,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 64,
+          "y": 491.00000047683716,
+          "width": 78.00001109600089,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 64,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000011096000889665447
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 69,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 69,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Material",
+        "expected": {
+          "x": 70,
+          "y": 739,
+          "width": 165.9999956186266,
+          "height": 24.00000054495672
+        },
+        "actual": {
+          "x": 70,
+          "y": 739,
+          "width": 166,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000004381373400974553
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 302,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 302,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 396,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 396,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 396,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 396,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 408,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 408,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 408,
+          "y": 491.00000047683716,
+          "width": 78.00000806450817,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 408,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000008064508165261941
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 413,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 413,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Material",
+        "expected": {
+          "x": 414,
+          "y": 739,
+          "width": 165.9999956186266,
+          "height": 24.00000054495672
+        },
+        "actual": {
+          "x": 414,
+          "y": 739,
+          "width": 166,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000004381373400974553
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 646,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 646,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 740,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 740,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 740,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 740,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 752,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 752,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 752,
+          "y": 491.00000047683716,
+          "width": 78.00000792741753,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 752,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000007927417527753278
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 757,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 757,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 990,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 990,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Hero gradient",
+        "expected": {
+          "x": 52,
+          "y": 80,
+          "width": 1015.9999847412109,
+          "height": 290.00000953674316
+        },
+        "actual": {
+          "x": 52,
+          "y": 80,
+          "width": 1016,
+          "height": 290
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Studio editorial image",
+        "expected": {
+          "x": 540,
+          "y": 80,
+          "width": 528.000020980835,
+          "height": 290.00000953674316
+        },
+        "actual": {
+          "x": 540,
+          "y": 80,
+          "width": 528,
+          "height": 290
+        },
+        "maxDeviationCssPx": 0.0000209808349609375
+      },
+      {
+        "name": "FORMA wordmark",
+        "expected": {
+          "x": 52,
+          "y": 18,
+          "width": 159.9999986252883,
+          "height": 42.99999944905974
+        },
+        "actual": {
+          "x": 52,
+          "y": 18,
+          "width": 160,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.0000013747117009188514
+      },
+      {
+        "name": "Navigation",
+        "expected": {
+          "x": 658,
+          "y": 30,
+          "width": 298.00000190734863,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 658,
+          "y": 30,
+          "width": 298,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Collection link",
+        "expected": {
+          "x": 658,
+          "y": 30,
+          "width": 87.9999981440028,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 658,
+          "y": 30,
+          "width": 88,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000018559971977083478
+      },
+      {
+        "name": "Studio link",
+        "expected": {
+          "x": 763,
+          "y": 30,
+          "width": 74.9999980815619,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 763,
+          "y": 30,
+          "width": 75,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000019184381017112173
+      },
+      {
+        "name": "Journal link",
+        "expected": {
+          "x": 859,
+          "y": 30,
+          "width": 82.99999773740774,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 859,
+          "y": 30,
+          "width": 83,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.000002262592261104146
+      },
+      {
+        "name": "Edition",
+        "expected": {
+          "x": 84,
+          "y": 114,
+          "width": 290.0000042204905,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 84,
+          "y": 114,
+          "width": 290,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000004220490495754348
+      },
+      {
+        "name": "Hero heading",
+        "expected": {
+          "x": 80,
+          "y": 146,
+          "width": 430.00001868730067,
+          "height": 62.99999909322764
+        },
+        "actual": {
+          "x": 80,
+          "y": 146,
+          "width": 430,
+          "height": 63
+        },
+        "maxDeviationCssPx": 0.0000186873006668975
+      },
+      {
+        "name": "Editorial note",
+        "expected": {
+          "x": 84,
+          "y": 218,
+          "width": 360.00001410957725,
+          "height": 56.00000259810275
+        },
+        "actual": {
+          "x": 84,
+          "y": 218,
+          "width": 360,
+          "height": 56
+        },
+        "maxDeviationCssPx": 0.000014109577250565053
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 84,
+          "y": 302,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 84,
+          "y": 302,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 84,
+          "y": 312,
+          "width": 169.99999982432269,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 84,
+          "y": 312,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 7.152558509915252e-7
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 265,
+          "y": 302,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 265,
+          "y": 302,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 265,
+          "y": 312,
+          "width": 170.0000046943792,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 265,
+          "y": 312,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000046943791858211625
+      },
+      {
+        "name": "Collection section title",
+        "expected": {
+          "x": 52,
+          "y": 401,
+          "width": 439.9999969800305,
+          "height": 45.99999851424519
+        },
+        "actual": {
+          "x": 52,
+          "y": 401,
+          "width": 440,
+          "height": 46
+        },
+        "maxDeviationCssPx": 0.000003019969483375462
+      },
+      {
+        "name": "Collection notes",
+        "expected": {
+          "x": 55,
+          "y": 443,
+          "width": 519.9999883831763,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 55,
+          "y": 443,
+          "width": 520,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000011616823712756741
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 898,
+          "y": 411,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 898,
+          "y": 411,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 898,
+          "y": 421,
+          "width": 169.9999982337563,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 898,
+          "y": 421,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000017662437130638864
+      },
+      {
+        "name": "Footer divider",
+        "expected": {
+          "x": 52,
+          "y": 795,
+          "width": 1015.9999847412109,
+          "height": 0.9999999776482582
+        },
+        "actual": {
+          "x": 52,
+          "y": 795,
+          "width": 1016,
+          "height": 1
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Footer label",
+        "expected": {
+          "x": 52,
+          "y": 807,
+          "width": 289.999993648305,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 52,
+          "y": 807,
+          "width": 290,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.00000635169499219046
+      },
+      {
+        "name": "Navigation",
+        "expected": {
+          "x": 770,
+          "y": 806,
+          "width": 298.00000190734863,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 770,
+          "y": 806,
+          "width": 298,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Collection link",
+        "expected": {
+          "x": 770,
+          "y": 806,
+          "width": 87.9999981440028,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 770,
+          "y": 806,
+          "width": 88,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000018559971977083478
+      },
+      {
+        "name": "Studio link",
+        "expected": {
+          "x": 875,
+          "y": 806,
+          "width": 74.9999980815619,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 875,
+          "y": 806,
+          "width": 75,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000019184381017112173
+      },
+      {
+        "name": "Journal link",
+        "expected": {
+          "x": 971,
+          "y": 806,
+          "width": 82.99999773740774,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 971,
+          "y": 806,
+          "width": 83,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.000002262592261104146
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "NEW",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Oak Lounge Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SMOKED OAK",
+        "expected": 750,
+        "actual": 750,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$480",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "STUDIO",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Fold Dining Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NATURAL ASH",
+        "expected": 750,
+        "actual": 750,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$365",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LIMITED",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio Shell Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$520",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FORMA",
+        "expected": 46,
+        "actual": 46,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Collection",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Journal",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "COLLECTION / 01",
+        "expected": 126,
+        "actual": 126,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Objects for living",
+        "expected": 192,
+        "actual": 192,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Explore collection",
+        "expected": 326,
+        "actual": 326,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "See materials",
+        "expected": 326,
+        "actual": 326,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The seating edit",
+        "expected": 432,
+        "actual": 432,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "THREE FORMS. MANY WAYS TO LIVE.",
+        "expected": 455,
+        "actual": 455,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "View all objects",
+        "expected": 435,
+        "actual": 435,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FORMA STUDIO / INDEX 01",
+        "expected": 819,
+        "actual": 819,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Collection",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Journal",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Editorial note",
+        "expected": 235,
+        "actual": 235,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        328,
+        214
+      ],
+      [
+        328,
+        214
+      ],
+      [
+        328,
+        214
+      ],
+      [
+        528,
+        290
+      ]
+    ],
+    "componentRegions": [
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e7f",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 314,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e81",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+        "differingPixels": 14,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003536839",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 369,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6ac",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+        "differingPixels": 29,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d0",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 235,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d2",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+        "differingPixels": 14,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0f8",
+        "name": "Navigation",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+        "differingPixels": 199,
+        "pixels": 7748
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003f9d86a",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+        "differingPixels": 33,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003ff3d69",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+        "differingPixels": 84,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0042337c3",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+        "differingPixels": 140,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044ec600",
+        "name": "Navigation",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+        "differingPixels": 199,
+        "pixels": 7748
+      }
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  },
+  "production": {
+    "width": 1120,
+    "height": 840,
+    "threshold": 0.1,
+    "includeAA": true,
+    "differingPixels": 3892,
+    "differingFraction": 0.004136904761904762,
+    "maxGeometryDeviationCssPx": 0.0000209808349609375,
+    "geometry": [
+      {
+        "name": "FORMA — Objects for living",
+        "expected": {
+          "x": 0,
+          "y": 0,
+          "width": 1120,
+          "height": 840
+        },
+        "actual": {
+          "x": 0,
+          "y": 0,
+          "width": 1120,
+          "height": 840
+        },
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 52,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 52,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 52,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 52,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 64,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 64,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 64,
+          "y": 491.00000047683716,
+          "width": 78.00001109600089,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 64,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000011096000889665447
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 69,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 69,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Material",
+        "expected": {
+          "x": 70,
+          "y": 739,
+          "width": 165.9999956186266,
+          "height": 24.00000054495672
+        },
+        "actual": {
+          "x": 70,
+          "y": 739,
+          "width": 166,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000004381373400974553
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 302,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 302,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 396,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 396,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 396,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 396,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 408,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 408,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 408,
+          "y": 491.00000047683716,
+          "width": 78.00000806450817,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 408,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000008064508165261941
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 413,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 413,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Material",
+        "expected": {
+          "x": 414,
+          "y": 739,
+          "width": 165.9999956186266,
+          "height": 24.00000054495672
+        },
+        "actual": {
+          "x": 414,
+          "y": 739,
+          "width": 166,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000004381373400974553
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 646,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 646,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Product Card",
+        "expected": {
+          "x": 740,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 294.0000057220459
+        },
+        "actual": {
+          "x": 740,
+          "y": 475,
+          "width": 328,
+          "height": 294
+        },
+        "maxDeviationCssPx": 0.0000057220458984375
+      },
+      {
+        "name": "Product image",
+        "expected": {
+          "x": 740,
+          "y": 475,
+          "width": 327.99999713897705,
+          "height": 214.00001049041748
+        },
+        "actual": {
+          "x": 740,
+          "y": 475,
+          "width": 328,
+          "height": 214
+        },
+        "maxDeviationCssPx": 0.00001049041748046875
+      },
+      {
+        "name": "Badge",
+        "expected": {
+          "x": 752,
+          "y": 487,
+          "width": 78.00000643730118,
+          "height": 25.00000298023224
+        },
+        "actual": {
+          "x": 752,
+          "y": 487,
+          "width": 78,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000006437301180994837
+      },
+      {
+        "name": "Caption",
+        "expected": {
+          "x": 752,
+          "y": 491.00000047683716,
+          "width": 78.00000792741753,
+          "height": 24.000003405979783
+        },
+        "actual": {
+          "x": 752,
+          "y": 491,
+          "width": 78,
+          "height": 24
+        },
+        "maxDeviationCssPx": 0.000007927417527753278
+      },
+      {
+        "name": "Product name",
+        "expected": {
+          "x": 757,
+          "y": 703,
+          "width": 250.00000036489655,
+          "height": 34.00000014671912
+        },
+        "actual": {
+          "x": 757,
+          "y": 703,
+          "width": 250,
+          "height": 34
+        },
+        "maxDeviationCssPx": 3.64896550308913e-7
+      },
+      {
+        "name": "Price",
+        "expected": {
+          "x": 990,
+          "y": 710,
+          "width": 60.99999803474975,
+          "height": 28.99999977946277
+        },
+        "actual": {
+          "x": 990,
+          "y": 710,
+          "width": 61,
+          "height": 29
+        },
+        "maxDeviationCssPx": 0.000001965250248758821
+      },
+      {
+        "name": "Hero gradient",
+        "expected": {
+          "x": 52,
+          "y": 80,
+          "width": 1015.9999847412109,
+          "height": 290.00000953674316
+        },
+        "actual": {
+          "x": 52,
+          "y": 80,
+          "width": 1016,
+          "height": 290
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Studio editorial image",
+        "expected": {
+          "x": 540,
+          "y": 80,
+          "width": 528.000020980835,
+          "height": 290.00000953674316
+        },
+        "actual": {
+          "x": 540,
+          "y": 80,
+          "width": 528,
+          "height": 290
+        },
+        "maxDeviationCssPx": 0.0000209808349609375
+      },
+      {
+        "name": "FORMA wordmark",
+        "expected": {
+          "x": 52,
+          "y": 18,
+          "width": 159.9999986252883,
+          "height": 42.99999944905974
+        },
+        "actual": {
+          "x": 52,
+          "y": 18,
+          "width": 160,
+          "height": 43
+        },
+        "maxDeviationCssPx": 0.0000013747117009188514
+      },
+      {
+        "name": "Navigation",
+        "expected": {
+          "x": 658,
+          "y": 30,
+          "width": 298.00000190734863,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 658,
+          "y": 30,
+          "width": 298,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Collection link",
+        "expected": {
+          "x": 658,
+          "y": 30,
+          "width": 87.9999981440028,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 658,
+          "y": 30,
+          "width": 88,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000018559971977083478
+      },
+      {
+        "name": "Studio link",
+        "expected": {
+          "x": 763,
+          "y": 30,
+          "width": 74.9999980815619,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 763,
+          "y": 30,
+          "width": 75,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000019184381017112173
+      },
+      {
+        "name": "Journal link",
+        "expected": {
+          "x": 859,
+          "y": 30,
+          "width": 82.99999773740774,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 859,
+          "y": 30,
+          "width": 83,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.000002262592261104146
+      },
+      {
+        "name": "Edition",
+        "expected": {
+          "x": 84,
+          "y": 114,
+          "width": 290.0000042204905,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 84,
+          "y": 114,
+          "width": 290,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000004220490495754348
+      },
+      {
+        "name": "Hero heading",
+        "expected": {
+          "x": 80,
+          "y": 146,
+          "width": 430.00001868730067,
+          "height": 62.99999909322764
+        },
+        "actual": {
+          "x": 80,
+          "y": 146,
+          "width": 430,
+          "height": 63
+        },
+        "maxDeviationCssPx": 0.0000186873006668975
+      },
+      {
+        "name": "Editorial note",
+        "expected": {
+          "x": 84,
+          "y": 218,
+          "width": 360.00001410957725,
+          "height": 56.00000259810275
+        },
+        "actual": {
+          "x": 84,
+          "y": 218,
+          "width": 360,
+          "height": 56
+        },
+        "maxDeviationCssPx": 0.000014109577250565053
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 84,
+          "y": 302,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 84,
+          "y": 302,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 84,
+          "y": 312,
+          "width": 169.99999982432269,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 84,
+          "y": 312,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 7.152558509915252e-7
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 265,
+          "y": 302,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 265,
+          "y": 302,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 265,
+          "y": 312,
+          "width": 170.0000046943792,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 265,
+          "y": 312,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000046943791858211625
+      },
+      {
+        "name": "Collection section title",
+        "expected": {
+          "x": 52,
+          "y": 401,
+          "width": 439.9999969800305,
+          "height": 45.99999851424519
+        },
+        "actual": {
+          "x": 52,
+          "y": 401,
+          "width": 440,
+          "height": 46
+        },
+        "maxDeviationCssPx": 0.000003019969483375462
+      },
+      {
+        "name": "Collection notes",
+        "expected": {
+          "x": 55,
+          "y": 443,
+          "width": 519.9999883831763,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 55,
+          "y": 443,
+          "width": 520,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.000011616823712756741
+      },
+      {
+        "name": "Button",
+        "expected": {
+          "x": 898,
+          "y": 411,
+          "width": 170.00000476837158,
+          "height": 41.999998688697815
+        },
+        "actual": {
+          "x": 898,
+          "y": 411,
+          "width": 170,
+          "height": 42
+        },
+        "maxDeviationCssPx": 0.00000476837158203125
+      },
+      {
+        "name": "Label",
+        "expected": {
+          "x": 898,
+          "y": 421,
+          "width": 169.9999982337563,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 898,
+          "y": 421,
+          "width": 170,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000017662437130638864
+      },
+      {
+        "name": "Footer divider",
+        "expected": {
+          "x": 52,
+          "y": 795,
+          "width": 1015.9999847412109,
+          "height": 0.9999999776482582
+        },
+        "actual": {
+          "x": 52,
+          "y": 795,
+          "width": 1016,
+          "height": 1
+        },
+        "maxDeviationCssPx": 0.0000152587890625
+      },
+      {
+        "name": "Footer label",
+        "expected": {
+          "x": 52,
+          "y": 807,
+          "width": 289.999993648305,
+          "height": 25.000000093132257
+        },
+        "actual": {
+          "x": 52,
+          "y": 807,
+          "width": 290,
+          "height": 25
+        },
+        "maxDeviationCssPx": 0.00000635169499219046
+      },
+      {
+        "name": "Navigation",
+        "expected": {
+          "x": 770,
+          "y": 806,
+          "width": 298.00000190734863,
+          "height": 25.999999046325684
+        },
+        "actual": {
+          "x": 770,
+          "y": 806,
+          "width": 298,
+          "height": 26
+        },
+        "maxDeviationCssPx": 0.0000019073486328125
+      },
+      {
+        "name": "Collection link",
+        "expected": {
+          "x": 770,
+          "y": 806,
+          "width": 87.9999981440028,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 770,
+          "y": 806,
+          "width": 88,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000018559971977083478
+      },
+      {
+        "name": "Studio link",
+        "expected": {
+          "x": 875,
+          "y": 806,
+          "width": 74.9999980815619,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 875,
+          "y": 806,
+          "width": 75,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.0000019184381017112173
+      },
+      {
+        "name": "Journal link",
+        "expected": {
+          "x": 971,
+          "y": 806,
+          "width": 82.99999773740774,
+          "height": 26.99999928474415
+        },
+        "actual": {
+          "x": 971,
+          "y": 806,
+          "width": 83,
+          "height": 27
+        },
+        "maxDeviationCssPx": 0.000002262592261104146
+      }
+    ],
+    "paintedGeometry": [],
+    "textBaselines": [
+      {
+        "name": "NEW",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Oak Lounge Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "SMOKED OAK",
+        "expected": 750,
+        "actual": 750,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$480",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "STUDIO",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Fold Dining Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "NATURAL ASH",
+        "expected": 750,
+        "actual": 750,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$365",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "LIMITED",
+        "expected": 502,
+        "actual": 502,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio Shell Chair",
+        "expected": 723,
+        "actual": 723,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "$520",
+        "expected": 725,
+        "actual": 725,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FORMA",
+        "expected": 46,
+        "actual": 46,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Collection",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Journal",
+        "expected": 44,
+        "actual": 44,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "COLLECTION / 01",
+        "expected": 126,
+        "actual": 126,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Objects for living",
+        "expected": 192,
+        "actual": 192,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Explore collection",
+        "expected": 326,
+        "actual": 326,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "See materials",
+        "expected": 326,
+        "actual": 326,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "The seating edit",
+        "expected": 432,
+        "actual": 432,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "THREE FORMS. MANY WAYS TO LIVE.",
+        "expected": 455,
+        "actual": 455,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "View all objects",
+        "expected": 435,
+        "actual": 435,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "FORMA STUDIO / INDEX 01",
+        "expected": 819,
+        "actual": 819,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Collection",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Studio",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Journal",
+        "expected": 820,
+        "actual": 820,
+        "maxDeviationCssPx": 0
+      },
+      {
+        "name": "Editorial note",
+        "expected": 235,
+        "actual": 235,
+        "maxDeviationCssPx": 0
+      }
+    ],
+    "localImages": [
+      [
+        328,
+        214
+      ],
+      [
+        328,
+        214
+      ],
+      [
+        328,
+        214
+      ],
+      [
+        528,
+        290
+      ]
+    ],
+    "componentRegions": [
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e7f",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 314,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0033f6e81",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e001e9ca38",
+        "differingPixels": 14,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003536839",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 369,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e00353a6ac",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0023b65cc",
+        "differingPixels": 29,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d0",
+        "name": "Product Card",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e00338605f",
+        "differingPixels": 235,
+        "pixels": 96432
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0037cb2d2",
+        "name": "Badge",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0027c040f",
+        "differingPixels": 14,
+        "pixels": 1950
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003c2d0f8",
+        "name": "Navigation",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+        "differingPixels": 199,
+        "pixels": 7748
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003f9d86a",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0002111b2",
+        "differingPixels": 33,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e003ff3d69",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e000a0a904",
+        "differingPixels": 84,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0042337c3",
+        "name": "Button",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e0012525b8",
+        "differingPixels": 140,
+        "pixels": 7140
+      },
+      {
+        "id": "node:2d7efa44-39d6-809d-8009-27dfefeced63:2d7efa44-39d6-809d-8009-27dfefeced64:dc93f594-ee61-80e8-8009-27e0044ec600",
+        "name": "Navigation",
+        "componentId": "component:2d7efa44-39d6-809d-8009-27dfefeced63:dc93f594-ee61-80e8-8009-27e002dbc6b5",
+        "differingPixels": 199,
+        "pixels": 7748
+      }
+    ],
+    "offOriginRequests": 0,
+    "browserErrors": 0
+  }
+}

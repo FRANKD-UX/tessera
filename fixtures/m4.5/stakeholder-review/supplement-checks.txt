@@ -1,0 +1,2 @@
+Supplemental delayed route: 508.7 ms; reduced motion and responsive timer cleanup passed.
+Original package: theme, reduced-motion and breakpoint changes during playback passed.

@@ -1,0 +1,19 @@
+# M4.5 affected-path regressions
+
+Each test used the same dedicated Chrome tab and the M4.5 toolchain. The workstation interruption removed the earlier session's temporary profile and fixture links. For controls with published IR, the current compiler and exporter ran afresh from the recorded IR and SHA-matched, previously authorized local media. Native reference rasters are the accepted originals. VERTEX and FORMA lacked a published complete capture, so their checked-in public author plugins recreated fresh disposable fixtures and Tessera captured and exported them live. No accepted evidence was overwritten.
+
+| Control | Current path exercised | Reused evidence |
+| --- | --- | --- |
+| VELORA | [Interaction, focus and nesting checks](velora-interactions.json), [19 comparisons](velora-visual.json), worst 0.802% and 0.016 CSS px. | [Accepted IR, photographs and native overlay screenshots](../../../m4.4/stakeholder-review/) |
+| MERIDIAN | [Route history, deep access and theme](meridian-navigation.json), [24 visual comparisons](meridian-visual.json), worst 0.883% and 0.016 CSS px. | [Accepted capture and native references](../../../m4.3/stakeholder-review/) |
+| MONOGRAPH | [Breakpoint transitions](monograph-viewports.json), [native and same-board resized comparisons](monograph-visual.json) in dev and production, worst 0.865% and 0.016 CSS px. | [Accepted responsive IR and native references](../../../m4.2/stakeholder-review/) |
+| ATLAS | [Native layout](atlas-visual.json), worst 0.842% and 0.032 CSS px. [Content reflow](atlas-reflow.json) grew the card and moved both following cards by 38 CSS px. | [Accepted capture and native layout references](../../../m4.1/stakeholder-review/) |
+| VERTEX | Fresh authored fixture and actual installed-plugin downloads. [Visual results](vertex-visual.json), 0.767% Light, 0.395% Dark, 0.016 CSS px worst; [themes](vertex-theme.json), [token](vertex-tokens.json) and [component](vertex-components.json) propagation passed. | [Accepted authored fixture recipe and earlier evidence](../../../m3.6/stakeholder-review/) |
+| FORMA | Fresh fixture and installed-plugin download. [Visual results](forma-visual.json), 0.414% and 0.016 CSS px worst; [reusable components](forma-components.json), typed variants, nested slots and derived overrides passed. | [Accepted authored fixture recipe and earlier evidence](../../../m3.5/stakeholder-review/) |
+| M2 | [Fresh compilation and single-board raster comparison](m2-visual.json), 0.313% and 1 CSS px in both dev and preview. | [Accepted M2 capture, media and native raster](../../../m2/evidence/). The published raster has no raw SVG baselines, so this replay uses box/paint geometry. |
+
+Run `bash tests/e2e/kinetic-regressions.sh` after setting `TESSERA_CDP_URL` and `TESSERA_WORKSPACE_URL` as in the [handoff](../../../../docs/handoffs/M4.5-ANIMATIONS-AND-TRANSITIONS.md#reproduction). `TESSERA_REGRESSION_DIR` changes the scratch output and `TESSERA_START_AT` resumes at a numbered row (1–7). The script checks source digests before replay, recompiles twice, and exercises each independent output in the browser. The [live dependency-audit limitation](../../../../docs/handoffs/M4.4-ACCEPTANCE.md) is carried forward.
+
+The first VELORA replay detected requests from the preceding development document during the switch to production. The retry unloaded that document before changing the allowed origin; runtime checks remained strict. Fresh VERTEX/FORMA capture keeps the same live workspace between authoring, reference and plugin export, avoiding interruption of Penpot's asynchronous save. The M2 replay maps the original published Tessera-owned swatch notice to the current owned-asset attestation.
+
+All seven controls passed. The [sequential browser log](live-checks.txt) includes the initial tooling failures and the successful retries.
