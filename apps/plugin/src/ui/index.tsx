@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { boardId } from '@tessera/ir';
+import { boardId, limits } from '@tessera/ir';
 import { penpotOrigin } from '../config';
 import { protocolVersion, readResponse } from '../protocol';
 import type { CaptureRequest, JobError, Request, Selection } from '../protocol';
@@ -13,7 +13,7 @@ const selectionLabels: Record<Selection['status'], string> = {
   empty: 'Select at least one board in Penpot. No boards are captured by default.',
   'non-board': 'Select boards only. Shapes and the page root are not valid selections.',
   overlap: 'Select either a parent board or its nested board, not both.',
-  'too-many': 'Select no more than 16 boards at once.',
+  'too-many': `Select no more than ${limits.boards} boards at once.`,
   'no-page': 'Open a Penpot design page before capturing.',
   'unsupported-version': 'This adapter requires Penpot 2.20.0.',
 };

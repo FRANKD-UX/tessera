@@ -22,7 +22,8 @@ export { tokenBindingsSchema, tokenCatalogSchema, tokenLimits, tokenValueSchema 
 export type { TokenCatalog, TokenDefinition } from './tokens';
 
 export const limits = {
-  boards: 16,
+  // Five explicit responsive route triplets and four overlay destination boards.
+  boards: 19,
   nodes: 500,
   depth: 64,
   paints: 32,

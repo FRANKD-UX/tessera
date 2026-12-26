@@ -144,7 +144,7 @@ See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md) and [a
 
 See the [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION.md) and [live VELORA qualification](handoffs/M4.4-INTERACTIONS-AND-OVERLAYS.md).
 
-## M4.5 motion decisions — pending stakeholder acceptance
+## M4.5 motion decisions — accepted within the qualified scope
 
 | Decision | Qualified boundary |
 | --- | --- |
@@ -152,4 +152,9 @@ See the [pre-implementation overlay decision](architecture/M4.4-OVERLAY-DECISION
 | **M4.5-02 — State ownership** | Route navigation commits once, leaving a temporary inert outgoing surface. Route changes, breakpoint transitions and dismissals release scoped players; global theme survives. Reduced motion keeps the final function and authored time trigger. |
 | **M4.5-03 — Separate evidence** | Retain exact metadata, actual normalized frame samples, and separate unpaused timing. Use the fixed frame cadence and wall-clock gates to identify inconclusive native timing. A separate probe verifies board-only delay and a supplemental replay verifies its generated lifecycle. |
 
-See the [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.md) and [KINETIC qualification](handoffs/M4.5-ANIMATIONS-AND-TRANSITIONS.md).
+See the [pre-implementation motion decision](architecture/M4.5-MOTION-DECISION.md), [KINETIC qualification](handoffs/M4.5-ANIMATIONS-AND-TRANSITIONS.md) and [acceptance](handoffs/M4.5-ACCEPTANCE.md).
+
+## M4.6 integration decisions
+
+- The shared selection and IR limit is 19 boards, enough for five explicit viewport triplets and four overlay boards. Node, asset, payload and other limits retain their prior bounds.
+- Use the existing synthetic AETHER design and preserve checksum-verified public Penpot references. Qualify against the actual installed-plugin ZIP and retain native timing uncertainty without substituting nominal animation metadata for observed timing.
