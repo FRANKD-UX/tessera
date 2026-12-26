@@ -1,0 +1,461 @@
+{
+  "source": {
+    "id": "e176b353-6e4e-805a-8009-27acd350e040",
+    "bounds": {
+      "x": 2370,
+      "y": 1299.9999833106995,
+      "width": 390.00000953674316,
+      "height": 918.9999774769885
+    },
+    "layers": [
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd350e040",
+        "name": "MERIDIAN / destinations / mobile",
+        "type": "board",
+        "bounds": {
+          "x": 2370,
+          "y": 1299.9999833106995,
+          "width": 390.00000953674316,
+          "height": 918.9999774769885
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd409b827",
+        "name": "Site header",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1315,
+          "width": 357.99999237060547,
+          "height": 37.99999952316284
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd41f9250",
+        "name": "Wordmark",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 1320,
+          "width": 104.99999731042408,
+          "height": 27.999999585151727
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd45da2d9",
+        "name": "Travel Navigation",
+        "type": "board",
+        "bounds": {
+          "x": 2571,
+          "y": 1322.5,
+          "width": 173.00000190734863,
+          "height": 23.000000417232513
+        },
+        "visible": true,
+        "interactions": [],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acbfd45c7f",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": null
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd45da2dc",
+        "name": "Nav Home",
+        "type": "text",
+        "bounds": {
+          "x": 2571,
+          "y": 1324,
+          "width": 37.99999940395355,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd45da2db",
+        "name": "Nav Destinations",
+        "type": "text",
+        "bounds": {
+          "x": 2617,
+          "y": 1324,
+          "width": 75,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd45da2da",
+        "name": "Nav About",
+        "type": "text",
+        "bounds": {
+          "x": 2700,
+          "y": 1324,
+          "width": 44.00000023841858,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd46f000d",
+        "name": "Editorial opening",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1369.0000255511159,
+          "width": 357.99999237060547,
+          "height": 97.99999797694818
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd4dfee89",
+        "name": "Eyebrow",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 1369,
+          "width": 259.99999747556785,
+          "height": 17.000000455549753
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd56aeca7",
+        "name": "Page title",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 1388,
+          "width": 280.999998253445,
+          "height": 41.00000075953358
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd5e55aef",
+        "name": "Editorial copy",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 1431,
+          "width": 358.00000356858754,
+          "height": 35.99999976158142
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd61a407c",
+        "name": "Hero photograph",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 1483,
+          "width": 357.99999237060547,
+          "height": 175.99999904632568
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd62b0bfe",
+        "name": "Compass gradient",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 1675,
+          "width": 357.99999237060547,
+          "height": 2.9999999329447746
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd63a0e14",
+        "name": "Collection heading",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 1694,
+          "width": 248.99999157782213,
+          "height": 31.000000308299832
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6df6e7d",
+        "name": "Destination grid",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1741,
+          "width": 357.99999237060547,
+          "height": 421.99997901916504
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd71642fd",
+        "name": "Destination Card",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1962,
+          "width": 358.00000839510085,
+          "height": 201.00000642794657
+        },
+        "visible": true,
+        "interactions": [],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acc152c58c",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": null
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd7164301",
+        "name": "Card photograph",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 1961.9999780654907,
+          "width": 357.9999734667781,
+          "height": 130.99999770870454
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd71642fe",
+        "name": "Card metadata",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 2098,
+          "width": 357.9999734667781,
+          "height": 58.99999737739563
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd7164300",
+        "name": "Card title",
+        "type": "text",
+        "bounds": {
+          "x": 2397.9999985694885,
+          "y": 2101,
+          "width": 204.99997031688736,
+          "height": 27.00000055789951
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd71642ff",
+        "name": "Card description",
+        "type": "text",
+        "bounds": {
+          "x": 2397.9999985694885,
+          "y": 2129,
+          "width": 267.9999761978779,
+          "height": 17.000000455549525
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6fa6d29",
+        "name": "Destination Card",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1741,
+          "width": 358.00000839510085,
+          "height": 201.00001971978259
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acde614a11"
+          }
+        ],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acc152c58c",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": null
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6fa6d2d",
+        "name": "Card photograph",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 1740.999969959259,
+          "width": 357.9999734667781,
+          "height": 130.99999770870454
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6fa6d2a",
+        "name": "Card metadata",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 1877,
+          "width": 357.9999734667781,
+          "height": 58.99999737739563
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6fa6d2c",
+        "name": "Card title",
+        "type": "text",
+        "bounds": {
+          "x": 2397.9999985694885,
+          "y": 1880,
+          "width": 204.99997031688736,
+          "height": 27.00000055789951
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd6fa6d2b",
+        "name": "Card description",
+        "type": "text",
+        "bounds": {
+          "x": 2397.9999985694885,
+          "y": 1908,
+          "width": 267.9999761978779,
+          "height": 17.000000455549525
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd7ac12e6",
+        "name": "Footer",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 2179,
+          "width": 255.00000762535365,
+          "height": 17.999999991484856
+        },
+        "visible": true,
+        "interactions": []
+      }
+    ]
+  },
+  "baselines": [
+    [
+      "MERIDIAN",
+      1339,
+      2386.325
+    ],
+    [
+      "Home",
+      1337,
+      2571
+    ],
+    [
+      "Destinations",
+      1337,
+      2617
+    ],
+    [
+      "About",
+      1337,
+      2700
+    ],
+    [
+      "FIELD GUIDE / 01",
+      1380,
+      2386.3999
+    ],
+    [
+      "Places to stay.",
+      1414,
+      2386
+    ],
+    [
+      "A collection of quiet mountain and lakeside stays.",
+      1445,
+      2386
+    ],
+    [
+      "Made for the slow minutes between destinations.",
+      1463,
+      2386
+    ],
+    [
+      "The collection",
+      1716,
+      2386
+    ],
+    [
+      "Lake House",
+      2120,
+      2398
+    ],
+    [
+      "LAKESIDE STAY / FIELD NOTES 02",
+      2140,
+      2398.1499
+    ],
+    [
+      "Alpine House",
+      1899,
+      2398
+    ],
+    [
+      "RIDGE RETREAT / FIELD NOTES 01",
+      1919,
+      2398.1499
+    ],
+    [
+      "MERIDIAN / INDEPENDENT STAYS",
+      2190,
+      2386.24
+    ]
+  ],
+  "theme": "Light",
+  "sha256": "d9147983b46936de16a03a33626d6a2a2b4cbdb4c6b4302068cf0ab365ecc97e"
+}

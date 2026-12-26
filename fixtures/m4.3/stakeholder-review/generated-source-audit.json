@@ -1,0 +1,409 @@
+{
+  "originalZipSha256": "94cbb55e870bf7fa99823cd80f8b71e7e15ef9ffc20936d8939cee1160f8e378",
+  "archiveFiles": 46,
+  "implementation": [
+    {
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "uses": 12,
+      "bytes": 1535,
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "uses": 6,
+      "bytes": 2408,
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "uses": 9,
+      "bytes": 1929,
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel",
+        "travelActionQuietFlex",
+        "travelActionNavigation2"
+      ]
+    }
+  ],
+  "definitionCount": 4,
+  "instanceCount": 27,
+  "styles": {
+    "standardClassRules": 226,
+    "identicalBodyGroups": [
+      [
+        "src/styles/routed-pages.module.css:layer0",
+        "src/styles/routed-pages.module.css:layer48",
+        "src/styles/routed-pages.module.css:layer126",
+        "src/styles/routed-pages.module.css:layer174"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer1",
+        "src/styles/routed-pages.module.css:layer17",
+        "src/styles/routed-pages.module.css:layer33",
+        "src/styles/routed-pages.module.css:layer49",
+        "src/styles/routed-pages.module.css:layer75",
+        "src/styles/routed-pages.module.css:layer101",
+        "src/styles/routed-pages.module.css:layer127",
+        "src/styles/routed-pages.module.css:layer143",
+        "src/styles/routed-pages.module.css:layer159",
+        "src/styles/routed-pages.module.css:layer175",
+        "src/styles/routed-pages.module.css:layer194",
+        "src/styles/routed-pages.module.css:layer213"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer2",
+        "src/styles/routed-pages.module.css:layer18",
+        "src/styles/routed-pages.module.css:layer34"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer7",
+        "src/styles/routed-pages.module.css:layer23",
+        "src/styles/routed-pages.module.css:layer39",
+        "src/styles/routed-pages.module.css:layer55",
+        "src/styles/routed-pages.module.css:layer81",
+        "src/styles/routed-pages.module.css:layer107",
+        "src/styles/routed-pages.module.css:layer133",
+        "src/styles/routed-pages.module.css:layer149",
+        "src/styles/routed-pages.module.css:layer165",
+        "src/styles/routed-pages.module.css:layer181",
+        "src/styles/routed-pages.module.css:layer200",
+        "src/styles/routed-pages.module.css:layer219"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer8",
+        "src/styles/routed-pages.module.css:layer24",
+        "src/styles/routed-pages.module.css:layer40"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer10",
+        "src/styles/routed-pages.module.css:layer26",
+        "src/styles/routed-pages.module.css:layer42",
+        "src/styles/routed-pages.module.css:layer58",
+        "src/styles/routed-pages.module.css:layer84",
+        "src/styles/routed-pages.module.css:layer110",
+        "src/styles/routed-pages.module.css:layer136",
+        "src/styles/routed-pages.module.css:layer152",
+        "src/styles/routed-pages.module.css:layer168",
+        "src/styles/routed-pages.module.css:layer184",
+        "src/styles/routed-pages.module.css:layer203",
+        "src/styles/routed-pages.module.css:layer222"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer10Run0",
+        "src/styles/routed-pages.module.css:layer10Run1",
+        "src/styles/routed-pages.module.css:layer26Run0",
+        "src/styles/routed-pages.module.css:layer26Run1",
+        "src/styles/routed-pages.module.css:layer42Run0",
+        "src/styles/routed-pages.module.css:layer42Run1",
+        "src/styles/routed-pages.module.css:layer58Run0",
+        "src/styles/routed-pages.module.css:layer58Run1",
+        "src/styles/routed-pages.module.css:layer84Run0",
+        "src/styles/routed-pages.module.css:layer84Run1",
+        "src/styles/routed-pages.module.css:layer110Run0",
+        "src/styles/routed-pages.module.css:layer110Run1",
+        "src/styles/routed-pages.module.css:layer136Run0",
+        "src/styles/routed-pages.module.css:layer136Run1",
+        "src/styles/routed-pages.module.css:layer152Run0",
+        "src/styles/routed-pages.module.css:layer152Run1",
+        "src/styles/routed-pages.module.css:layer168Run0",
+        "src/styles/routed-pages.module.css:layer168Run1",
+        "src/styles/routed-pages.module.css:layer184Run0",
+        "src/styles/routed-pages.module.css:layer184Run1",
+        "src/styles/routed-pages.module.css:layer203Run0",
+        "src/styles/routed-pages.module.css:layer203Run1",
+        "src/styles/routed-pages.module.css:layer222Run0",
+        "src/styles/routed-pages.module.css:layer222Run1"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer10Paragraph0",
+        "src/styles/routed-pages.module.css:layer10Paragraph1",
+        "src/styles/routed-pages.module.css:layer26Paragraph0",
+        "src/styles/routed-pages.module.css:layer26Paragraph1",
+        "src/styles/routed-pages.module.css:layer42Paragraph0",
+        "src/styles/routed-pages.module.css:layer42Paragraph1",
+        "src/styles/routed-pages.module.css:layer58Paragraph0",
+        "src/styles/routed-pages.module.css:layer58Paragraph1",
+        "src/styles/routed-pages.module.css:layer84Paragraph0",
+        "src/styles/routed-pages.module.css:layer84Paragraph1",
+        "src/styles/routed-pages.module.css:layer110Paragraph0",
+        "src/styles/routed-pages.module.css:layer110Paragraph1",
+        "src/styles/routed-pages.module.css:layer136Paragraph0",
+        "src/styles/routed-pages.module.css:layer136Paragraph1",
+        "src/styles/routed-pages.module.css:layer152Paragraph0",
+        "src/styles/routed-pages.module.css:layer152Paragraph1",
+        "src/styles/routed-pages.module.css:layer168Paragraph0",
+        "src/styles/routed-pages.module.css:layer168Paragraph1",
+        "src/styles/routed-pages.module.css:layer184Paragraph0",
+        "src/styles/routed-pages.module.css:layer184Paragraph1",
+        "src/styles/routed-pages.module.css:layer203Paragraph0",
+        "src/styles/routed-pages.module.css:layer203Paragraph1",
+        "src/styles/routed-pages.module.css:layer222Paragraph0",
+        "src/styles/routed-pages.module.css:layer222Paragraph1"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer11",
+        "src/styles/routed-pages.module.css:layer59",
+        "src/styles/routed-pages.module.css:layer137",
+        "src/styles/routed-pages.module.css:layer185"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer12",
+        "src/styles/routed-pages.module.css:layer28",
+        "src/styles/routed-pages.module.css:layer44",
+        "src/styles/routed-pages.module.css:layer60",
+        "src/styles/routed-pages.module.css:layer86",
+        "src/styles/routed-pages.module.css:layer112",
+        "src/styles/routed-pages.module.css:layer138",
+        "src/styles/routed-pages.module.css:layer154",
+        "src/styles/routed-pages.module.css:layer170",
+        "src/styles/routed-pages.module.css:layer186",
+        "src/styles/routed-pages.module.css:layer205",
+        "src/styles/routed-pages.module.css:layer224"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer16",
+        "src/styles/routed-pages.module.css:layer74",
+        "src/styles/routed-pages.module.css:layer142",
+        "src/styles/routed-pages.module.css:layer193"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer27",
+        "src/styles/routed-pages.module.css:layer85",
+        "src/styles/routed-pages.module.css:layer153",
+        "src/styles/routed-pages.module.css:layer204"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer32",
+        "src/styles/routed-pages.module.css:layer100",
+        "src/styles/routed-pages.module.css:layer158",
+        "src/styles/routed-pages.module.css:layer212"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer43",
+        "src/styles/routed-pages.module.css:layer111",
+        "src/styles/routed-pages.module.css:layer169",
+        "src/styles/routed-pages.module.css:layer223"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer50",
+        "src/styles/routed-pages.module.css:layer76",
+        "src/styles/routed-pages.module.css:layer102",
+        "src/styles/routed-pages.module.css:layer128",
+        "src/styles/routed-pages.module.css:layer144",
+        "src/styles/routed-pages.module.css:layer160",
+        "src/styles/routed-pages.module.css:layer176",
+        "src/styles/routed-pages.module.css:layer195",
+        "src/styles/routed-pages.module.css:layer214"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer56",
+        "src/styles/routed-pages.module.css:layer82",
+        "src/styles/routed-pages.module.css:layer108"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer61",
+        "src/styles/routed-pages.module.css:layer87"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer73",
+        "src/styles/routed-pages.module.css:layer99",
+        "src/styles/routed-pages.module.css:layer141",
+        "src/styles/routed-pages.module.css:layer157"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer125",
+        "src/styles/routed-pages.module.css:layer173"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer134",
+        "src/styles/routed-pages.module.css:layer150"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer189",
+        "src/styles/routed-pages.module.css:layer208",
+        "src/styles/routed-pages.module.css:layer227"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer191",
+        "src/styles/routed-pages.module.css:layer210",
+        "src/styles/routed-pages.module.css:layer229"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer192",
+        "src/styles/routed-pages.module.css:layer211"
+      ],
+      [
+        "src/styles/routed-pages.module.css:layer209",
+        "src/styles/routed-pages.module.css:layer228"
+      ],
+      [
+        "src/styles/routed-pages.module.css:page0mobile",
+        "src/styles/routed-pages.module.css:page0tablet",
+        "src/styles/routed-pages.module.css:page0desktop",
+        "src/styles/routed-pages.module.css:page1mobile",
+        "src/styles/routed-pages.module.css:page1tablet",
+        "src/styles/routed-pages.module.css:page1desktop",
+        "src/styles/routed-pages.module.css:page2mobile",
+        "src/styles/routed-pages.module.css:page2tablet",
+        "src/styles/routed-pages.module.css:page2desktop",
+        "src/styles/routed-pages.module.css:page3mobile",
+        "src/styles/routed-pages.module.css:page3tablet",
+        "src/styles/routed-pages.module.css:page3desktop"
+      ],
+      [
+        "src/styles/routed-pages.module.css:page0mobile",
+        "src/styles/routed-pages.module.css:page0tablet",
+        "src/styles/routed-pages.module.css:page0desktop",
+        "src/styles/routed-pages.module.css:page1mobile",
+        "src/styles/routed-pages.module.css:page1tablet",
+        "src/styles/routed-pages.module.css:page1desktop",
+        "src/styles/routed-pages.module.css:page2mobile",
+        "src/styles/routed-pages.module.css:page2tablet",
+        "src/styles/routed-pages.module.css:page2desktop",
+        "src/styles/routed-pages.module.css:page3mobile",
+        "src/styles/routed-pages.module.css:page3tablet",
+        "src/styles/routed-pages.module.css:page3desktop"
+      ]
+    ],
+    "unusedStandardClasses": [
+      "src/styles/routed-pages.module.css:vectorPaint"
+    ],
+    "note": "Static class references only; multi-selectors and global rules are outside this count."
+  },
+  "runtimeDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "toolDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  },
+  "noUnusedTypeScript": true,
+  "checkedSourcesUnmodified": 17,
+  "sourceMapEntries": 243,
+  "assetDigests": [
+    {
+      "path": "src/assets/image-10d4b5204c45e7b5241874bf53a87a233675d0ca61e21171f9634472911a3533.jpg",
+      "type": "image/jpeg",
+      "sha256": "10d4b5204c45e7b5241874bf53a87a233675d0ca61e21171f9634472911a3533",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-2092317462646d7f0dcc5fc957f81b7a61d7d1229108b3c653da73e1651da99f.jpg",
+      "type": "image/jpeg",
+      "sha256": "2092317462646d7f0dcc5fc957f81b7a61d7d1229108b3c653da73e1651da99f",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-382aff4c695df34a7bcfeb9524cfa9685954439676f566611fa465613ee11c78.jpg",
+      "type": "image/jpeg",
+      "sha256": "382aff4c695df34a7bcfeb9524cfa9685954439676f566611fa465613ee11c78",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-4411e59bf56554a6ed069ce7f2159b9a6274f5375672f9b30120c61986caff3b.jpg",
+      "type": "image/jpeg",
+      "sha256": "4411e59bf56554a6ed069ce7f2159b9a6274f5375672f9b30120c61986caff3b",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-4b3635661c446003e6eaf1cc8628a2690005ecf5ce37420ea0440c618b210d41.jpg",
+      "type": "image/jpeg",
+      "sha256": "4b3635661c446003e6eaf1cc8628a2690005ecf5ce37420ea0440c618b210d41",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-57bb31afacabf1c9cf80a9ab1989696e41f4f8f4194816a6a4792d40dbca44db.jpg",
+      "type": "image/jpeg",
+      "sha256": "57bb31afacabf1c9cf80a9ab1989696e41f4f8f4194816a6a4792d40dbca44db",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-680f8055975fdd9e977a588f8279e08516324a60ea11b2d8774b796b0bbf1a7a.jpg",
+      "type": "image/jpeg",
+      "sha256": "680f8055975fdd9e977a588f8279e08516324a60ea11b2d8774b796b0bbf1a7a",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-77d7ca73a5d606c694b35ebed8cfb4936c60b1f515ae6d5d243d12c8e14439d5.jpg",
+      "type": "image/jpeg",
+      "sha256": "77d7ca73a5d606c694b35ebed8cfb4936c60b1f515ae6d5d243d12c8e14439d5",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-81c7bf9d4269b1200782df29be3d68b212811de00292c7cf1f655222478d592c.jpg",
+      "type": "image/jpeg",
+      "sha256": "81c7bf9d4269b1200782df29be3d68b212811de00292c7cf1f655222478d592c",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-8cb223dd7732dbd3bf3a488a7a3bf97ff4a97ec4a3d739e4b97e19c6b1c2db4f.jpg",
+      "type": "image/jpeg",
+      "sha256": "8cb223dd7732dbd3bf3a488a7a3bf97ff4a97ec4a3d739e4b97e19c6b1c2db4f",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-97c4db27ee0fa138d5f957bc61069faf1f580740ac0926b24aaefb813b1cc1dc.jpg",
+      "type": "image/jpeg",
+      "sha256": "97c4db27ee0fa138d5f957bc61069faf1f580740ac0926b24aaefb813b1cc1dc",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-9a4dedf46741731a5d17e31b6c8bed5547678827057898e29d0f9adc5f2c4ec7.jpg",
+      "type": "image/jpeg",
+      "sha256": "9a4dedf46741731a5d17e31b6c8bed5547678827057898e29d0f9adc5f2c4ec7",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-9db503b1a5c2eabdc0d2c1101ccc8df445b01fcd68188714f52f6de43371da8c.jpg",
+      "type": "image/jpeg",
+      "sha256": "9db503b1a5c2eabdc0d2c1101ccc8df445b01fcd68188714f52f6de43371da8c",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-b5099e9d76ae6e97c0378a13c184bb68a2fd78941d99613a0b9356e35a066e40.jpg",
+      "type": "image/jpeg",
+      "sha256": "b5099e9d76ae6e97c0378a13c184bb68a2fd78941d99613a0b9356e35a066e40",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/image-beb1f228e85db7cabc07eec2266710d3118e1cb9408e7266cd73e40aa2e0f9d4.jpg",
+      "type": "image/jpeg",
+      "sha256": "beb1f228e85db7cabc07eec2266710d3118e1cb9408e7266cd73e40aa2e0f9d4",
+      "notice": "licenses/image-permissions.txt"
+    },
+    {
+      "path": "src/assets/sourcesanspro-regular.woff",
+      "type": "font",
+      "sha256": "9a614336f048c20ebea0c6a38d64fcfc6ef92249bb3f6c00842768a871125cf2",
+      "notice": "licenses/ofl-sourcesanspro.txt"
+    }
+  ],
+  "warnings": [
+    "IMAGE_CROP",
+    "IMAGE_SEMANTICS",
+    "NAV_TARGET_NOT_MAPPED",
+    "TRIGGER_UNSUPPORTED"
+  ]
+}

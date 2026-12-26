@@ -1,0 +1,1532 @@
+{
+  "definitions": [
+    {
+      "id": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "libraryId": "034fec5f-a6df-812c-8009-27aa325a7f70",
+      "definitionId": "e176b353-6e4e-805a-8009-27acbcc5d587",
+      "mainShapeId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "name": "Travel Action",
+      "path": "",
+      "variant": {
+        "setId": "e176b353-6e4e-805a-8009-27acbe2f5699",
+        "name": "Travel Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Solid"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "libraryId": "034fec5f-a6df-812c-8009-27aa325a7f70",
+      "definitionId": "e176b353-6e4e-805a-8009-27acbe238fb9",
+      "mainShapeId": "e176b353-6e4e-805a-8009-27acbcd5cdd0",
+      "name": "Travel Action",
+      "path": "",
+      "variant": {
+        "setId": "e176b353-6e4e-805a-8009-27acbe2f5699",
+        "name": "Travel Action",
+        "axes": [
+          {
+            "name": "Tone",
+            "value": "Quiet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "libraryId": "034fec5f-a6df-812c-8009-27aa325a7f70",
+      "definitionId": "e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "mainShapeId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "name": "Travel Navigation",
+      "path": ""
+    },
+    {
+      "id": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "libraryId": "034fec5f-a6df-812c-8009-27aa325a7f70",
+      "definitionId": "e176b353-6e4e-805a-8009-27acc152c58c",
+      "mainShapeId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "name": "Destination Card",
+      "path": ""
+    }
+  ],
+  "layers": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc5412716",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc5412717",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc408d10d",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc408d10e",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc408d10f",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc408d110",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc91c1367",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc91c1368",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc684c440",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc684c441",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc6852bf3",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc6852bf4",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accb4d9b32",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accb4d9b33",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acca15d888",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acca15d889",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acca15d88a",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acca15d88b",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede8769",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede876a",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede876b",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede876c",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede876d",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec7e5ca",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec7e5cb",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec7e5cc",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec7e5cd",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec80980",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc99fd55",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc99fd56",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc99fd57",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc99fd58",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c7f166",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c8199b",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c8199c",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c8199d",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c8199e",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b0",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b1",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b2",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b3",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b4",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd0151978",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd0151979",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd015197a",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd015197b",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd71642fd",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd71642fe",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd71642ff",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd7164300",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": [
+        "text",
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd7164301",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d29",
+      "name": "Destination Card",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbfd924bf",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d2a",
+      "name": "Card metadata",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0b77090",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d2b",
+      "name": "Card description",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc10f7c5e",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d2c",
+      "name": "Card title",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0d4c484",
+      "comparison": "derived",
+      "differences": [
+        "geometry"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d2d",
+      "name": "Card photograph",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acc0a5f6f5",
+      "comparison": "derived",
+      "differences": [
+        "paint",
+        "geometry",
+        "asset"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd45da2d9",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd45da2da",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd45da2db",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd45da2dc",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acda6b0101",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbcd5cdd0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acda6b0102",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbdb8966c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd8ea36be",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd8ea36bf",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd8ea36c0",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd8ea36c1",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acddc52f6a",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbcd5cdd0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acddc52f6b",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbdb8966c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdbf46b97",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdbf46b98",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdbf46b99",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdbf46b9a",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace0e35f29",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbcd5cdd0",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace0e35f2a",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbdb8966c",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdf45e1c1",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdf45e1c2",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdf45e1c3",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdf46384f",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace4cc2d0e",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace4cc2d0f",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace2855959",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace285595a",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace285595b",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace285595c",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace9598a81",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace9598a82",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace7db93e1",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace7db93e2",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace7db93e3",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace7db93e4",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27aced540490",
+      "name": "Travel Action",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc4142b7",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27aced540491",
+      "name": "Action label",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbc8e47d0",
+      "comparison": "derived",
+      "differences": [
+        "text"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acebbe7013",
+      "name": "Travel Navigation",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": true,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe6d8190",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acebbe7014",
+      "name": "Nav About",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf64a908",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acebbe7015",
+      "name": "Nav Destinations",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbf067c53",
+      "comparison": "derived",
+      "differences": []
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acebbe7016",
+      "name": "Nav Home",
+      "component": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "head": false,
+      "main": false,
+      "referenceId": "e176b353-6e4e-805a-8009-27acbe7d5e77",
+      "comparison": "derived",
+      "differences": []
+    }
+  ],
+  "instances": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acca15d888",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc684c440",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc408d10d",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd45da2d9",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd0151978",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc99fd55",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdf45e1c1",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdbf46b97",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd8ea36be",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acebbe7013",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace7db93e1",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace2855959",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbfd45c7f",
+      "file": "src/components/TravelNavigation/TravelNavigation.tsx",
+      "props": [
+        "travelNavigationFlex",
+        "navHomeNavigation",
+        "navDestinationsNavigation",
+        "navAboutNavigation"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd6fa6d29",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd71642fd",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2b0f3b0",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd2c7f166",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accec7e5ca",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accede8769",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "family": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acc152c58c",
+      "file": "src/components/DestinationCard/DestinationCard.tsx",
+      "props": [
+        "destinationCardGridColumn",
+        "destinationCardGridRow",
+        "destinationCardMinWidth",
+        "destinationCardMinHeight",
+        "destinationCardJustifySelf",
+        "destinationCardAlignSelf",
+        "destinationCardNavigation",
+        "cardPhotographHeight",
+        "cardPhotograph",
+        "cardTitle",
+        "cardDescription"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accb4d9b32",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc91c1367",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc5412716",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27aced540490",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace9598a81",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace4cc2d0e",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbcc5d587",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionSolidFlex",
+        "travelActionNavigation",
+        "actionLabel"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace0e35f29",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionQuietFlex",
+        "travelActionNavigation2"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acddc52f6a",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionQuietFlex",
+        "travelActionNavigation2"
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acda6b0101",
+      "definitionId": "component:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe238fb9",
+      "family": "variant:034fec5f-a6df-812c-8009-27aa325a7f70:e176b353-6e4e-805a-8009-27acbe2f5699",
+      "file": "src/components/TravelAction/TravelAction.tsx",
+      "props": [
+        "travelActionQuietFlex",
+        "travelActionNavigation2"
+      ]
+    }
+  ]
+}

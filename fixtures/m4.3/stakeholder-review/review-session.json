@@ -1,0 +1,142 @@
+{
+  "preview": "http://127.0.0.1:19048/",
+  "title": "Home",
+  "theme": "Light",
+  "dedicatedTabCount": 1,
+  "restoredOriginal": true,
+  "originalZipSha256": "94cbb55e870bf7fa99823cd80f8b71e7e15ef9ffc20936d8939cee1160f8e378",
+  "shortViewportChecks": [
+    {
+      "path": "/",
+      "role": "mobile",
+      "viewportWidth": 320,
+      "viewportHeight": 480,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "scrollHeight": 556,
+      "boardWidth": 305,
+      "overhang": []
+    },
+    {
+      "path": "/",
+      "role": "tablet",
+      "viewportWidth": 768,
+      "viewportHeight": 480,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 650,
+      "boardWidth": 753,
+      "overhang": []
+    },
+    {
+      "path": "/",
+      "role": "desktop",
+      "viewportWidth": 1280,
+      "viewportHeight": 480,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 730,
+      "boardWidth": 1265,
+      "overhang": []
+    },
+    {
+      "path": "/destinations",
+      "role": "mobile",
+      "viewportWidth": 320,
+      "viewportHeight": 480,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "scrollHeight": 1009,
+      "boardWidth": 305,
+      "overhang": []
+    },
+    {
+      "path": "/destinations",
+      "role": "tablet",
+      "viewportWidth": 768,
+      "viewportHeight": 480,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 872,
+      "boardWidth": 753,
+      "overhang": []
+    },
+    {
+      "path": "/destinations",
+      "role": "desktop",
+      "viewportWidth": 1280,
+      "viewportHeight": 480,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 973,
+      "boardWidth": 1265,
+      "overhang": []
+    },
+    {
+      "path": "/destinations/alpine",
+      "role": "mobile",
+      "viewportWidth": 320,
+      "viewportHeight": 480,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "scrollHeight": 574,
+      "boardWidth": 305,
+      "overhang": []
+    },
+    {
+      "path": "/destinations/alpine",
+      "role": "tablet",
+      "viewportWidth": 768,
+      "viewportHeight": 480,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 650,
+      "boardWidth": 753,
+      "overhang": []
+    },
+    {
+      "path": "/destinations/alpine",
+      "role": "desktop",
+      "viewportWidth": 1280,
+      "viewportHeight": 480,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 730,
+      "boardWidth": 1265,
+      "overhang": []
+    },
+    {
+      "path": "/about",
+      "role": "mobile",
+      "viewportWidth": 320,
+      "viewportHeight": 480,
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "scrollHeight": 689,
+      "boardWidth": 305,
+      "overhang": []
+    },
+    {
+      "path": "/about",
+      "role": "tablet",
+      "viewportWidth": 768,
+      "viewportHeight": 480,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "scrollHeight": 771,
+      "boardWidth": 753,
+      "overhang": []
+    },
+    {
+      "path": "/about",
+      "role": "desktop",
+      "viewportWidth": 1280,
+      "viewportHeight": 480,
+      "clientWidth": 1265,
+      "scrollWidth": 1265,
+      "scrollHeight": 863,
+      "boardWidth": 1265,
+      "overhang": []
+    }
+  ]
+}

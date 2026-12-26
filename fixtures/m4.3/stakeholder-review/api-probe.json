@@ -1,0 +1,40 @@
+{
+  "version": "2.20.0",
+  "probe": {
+    "tapRejected": true,
+    "crossPageRejected": true,
+    "originPage": "034fec5f-a6df-812c-8009-27aa325a7f71",
+    "otherPage": "cca8274f-0f20-8024-8009-27ac889dd1d0",
+    "otherBoard": "cca8274f-0f20-8024-8009-27ac88b7fce9",
+    "instance": {
+      "id": "72e8ec90-3f8e-8067-8009-27ac2ae775fa",
+      "identity": "72e8ec90-3f8e-8067-8009-27ac2ad76a2c",
+      "interactions": [
+        {
+          "trigger": "click",
+          "delay": null,
+          "kind": "navigate-to",
+          "destination": "72e8ec90-3f8e-8067-8009-27ac2ab95aad"
+        }
+      ]
+    },
+    "external": [
+      {
+        "trigger": "click",
+        "delay": null,
+        "kind": "open-url",
+        "url": "https://example.com/"
+      }
+    ],
+    "previous": [
+      {
+        "trigger": "click",
+        "delay": null,
+        "kind": "previous-screen"
+      }
+    ],
+    "flow": {
+      "startingBoard": "72e8ec90-3f8e-8067-8009-27ac2a774c63"
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "source": {
+    "id": "e176b353-6e4e-805a-8009-27aceb2b4aea",
+    "bounds": {
+      "x": 2370,
+      "y": 3900.000011920929,
+      "width": 390.00000953674316,
+      "height": 598.9995182345128
+    },
+    "layers": [
+      {
+        "id": "e176b353-6e4e-805a-8009-27aceb2b4aea",
+        "name": "MERIDIAN / about / mobile",
+        "type": "board",
+        "bounds": {
+          "x": 2370,
+          "y": 3900.000011920929,
+          "width": 390.00000953674316,
+          "height": 598.9995182345128
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aceb6278ff",
+        "name": "Site header",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 3915,
+          "width": 357.99999237060547,
+          "height": 37.99999952316284
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aceb7a0d93",
+        "name": "Wordmark",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 3920,
+          "width": 104.99999731042408,
+          "height": 27.999999585151727
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebbe7013",
+        "name": "Travel Navigation",
+        "type": "board",
+        "bounds": {
+          "x": 2571,
+          "y": 3922.5,
+          "width": 173.00000190734863,
+          "height": 23.000000417232513
+        },
+        "visible": true,
+        "interactions": [],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acbfd45c7f",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": null
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebbe7016",
+        "name": "Nav Home",
+        "type": "text",
+        "bounds": {
+          "x": 2571,
+          "y": 3924,
+          "width": 37.99999940395355,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebbe7015",
+        "name": "Nav Destinations",
+        "type": "text",
+        "bounds": {
+          "x": 2617,
+          "y": 3924,
+          "width": 75,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebbe7014",
+        "name": "Nav About",
+        "type": "text",
+        "bounds": {
+          "x": 2700,
+          "y": 3924,
+          "width": 44.00000023841858,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebcb17ee",
+        "name": "Editorial opening",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 3968.9996176449677,
+          "width": 357.99999237060547,
+          "height": 97.99999797694909
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acebdda0be",
+        "name": "Eyebrow",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 3969,
+          "width": 260.00000210603093,
+          "height": 17.00000045554998
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acec194dc6",
+        "name": "Page title",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 3988,
+          "width": 280.999988857835,
+          "height": 41.00000075953358
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced184e2f",
+        "name": "Editorial copy",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4031,
+          "width": 358.00001300852955,
+          "height": 35.99999976158142
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced3629da",
+        "name": "Hero photograph",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 4083,
+          "width": 357.99999237060547,
+          "height": 175.99999904632568
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced46171a",
+        "name": "Compass gradient",
+        "type": "rectangle",
+        "bounds": {
+          "x": 2386,
+          "y": 4275,
+          "width": 357.99999237060547,
+          "height": 2.9999999329447746
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced540490",
+        "name": "Travel Action",
+        "type": "board",
+        "bounds": {
+          "x": 2386,
+          "y": 4294,
+          "width": 157.00000524520874,
+          "height": 33.999998331069946
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+          }
+        ],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acbcc5d587",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": {
+            "Tone": "Solid"
+          }
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced540491",
+        "name": "Action label",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4300.9999995827675,
+          "width": 156.99999713897705,
+          "height": 19.99999964237213
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27aced61957e",
+        "name": "Partner journal",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4344,
+          "width": 184.00001049041748,
+          "height": 22.99999964237213
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "open-url",
+            "url": "https://example.com/"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acedaf7564",
+        "name": "Archive preview",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4383,
+          "width": 184.000003672194,
+          "height": 22.000000081956387
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acee37f1c6",
+        "name": "Press notes",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4421,
+          "width": 184.00000068545341,
+          "height": 22.000000081956387
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "mouse-enter",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acee733b00",
+        "name": "Footer",
+        "type": "text",
+        "bounds": {
+          "x": 2386,
+          "y": 4459,
+          "width": 255.00000762535365,
+          "height": 17.99999999148531
+        },
+        "visible": true,
+        "interactions": []
+      }
+    ]
+  },
+  "baselines": [
+    [
+      "MERIDIAN",
+      3939,
+      2386.325
+    ],
+    [
+      "Home",
+      3937,
+      2571
+    ],
+    [
+      "Destinations",
+      3937,
+      2617
+    ],
+    [
+      "About",
+      3937,
+      2700
+    ],
+    [
+      "THE MERIDIAN PRACTICE",
+      3980,
+      2386.3999
+    ],
+    [
+      "Travel, considered.",
+      4014,
+      2386
+    ],
+    [
+      "We collect places with a distinct sense of belonging.",
+      4045,
+      2386
+    ],
+    [
+      "Made for the slow minutes between destinations.",
+      4063,
+      2386
+    ],
+    [
+      "Return to Meridian",
+      4314,
+      2410.1201
+    ],
+    [
+      "Partner journal",
+      4357,
+      2386
+    ],
+    [
+      "Archive preview",
+      4395,
+      2386
+    ],
+    [
+      "Press notes",
+      4433,
+      2386
+    ],
+    [
+      "MERIDIAN / INDEPENDENT STAYS",
+      4470,
+      2386.24
+    ]
+  ],
+  "theme": "Light",
+  "sha256": "9769d70a60eddf7b3f4b38f4d184af529bd24113f5d209fc514bea0e68b93301"
+}

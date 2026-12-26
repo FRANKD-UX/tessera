@@ -1,0 +1,103 @@
+{
+  "method": "Unchanged first actual plugin archive; inspect its captured per-board rich baseline metadata and compare raw native PNGs",
+  "before": [
+    {
+      "label": "detail-mobile-light",
+      "differing": 3425,
+      "fraction": 0.018144734053824964,
+      "maxGeometry": 0.0007548805842816364
+    },
+    {
+      "label": "detail-mobile-dark",
+      "differing": 3263,
+      "fraction": 0.017286501377410467,
+      "maxGeometry": 0.0007548805842816364
+    },
+    {
+      "label": "about-mobile-light",
+      "differing": 3702,
+      "fraction": 0.015846924361114678,
+      "maxGeometry": 0.00048176548716583056
+    },
+    {
+      "label": "about-mobile-dark",
+      "differing": 3376,
+      "fraction": 0.014451436154274218,
+      "maxGeometry": 0.00048176548716583056
+    }
+  ],
+  "note": [
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc4e32290",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc8c29dab",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accb0808a3",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accd99b696",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd0fdd0d6",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd5e55aef",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acda15a8bc",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdd7068ed",
+      "richBaselines": [
+        14,
+        32
+      ]
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace0930770",
+      "richBaselines": null
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace4595d73",
+      "richBaselines": null
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace8e64200",
+      "richBaselines": null
+    },
+    {
+      "sourceId": "node:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27aced184e2f",
+      "richBaselines": null
+    }
+  ]
+}

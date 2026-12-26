@@ -1,0 +1,23 @@
+{
+  "sequence": [
+    "/destinations",
+    "/destinations/alpine",
+    "/destinations (authored back)",
+    "/destinations/alpine (browser forward)",
+    "/destinations (browser back)",
+    "/about (keyboard)",
+    "/ (authored return)"
+  ],
+  "directRoutes": [
+    "/",
+    "/destinations",
+    "/destinations/alpine",
+    "/about"
+  ],
+  "refreshed": "/destinations/alpine",
+  "notFound": "/unknown-route",
+  "visibleKeyboardFocus": true,
+  "theme": "theme-e176b353-6e4e-805a-8009-27acbb9d4090",
+  "external": "https://example.com/",
+  "unresolvedAndUnsupportedRemainStatic": true
+}

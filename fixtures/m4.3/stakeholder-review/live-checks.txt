@@ -1,0 +1,63 @@
+Verified actual route controls and two byte-identical plugin downloads: 94cbb55e870bf7fa99823cd80f8b71e7e15ef9ffc20936d8939cee1160f8e378.
+added 24 packages, and audited 25 packages in 2s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+> tessera-export@0.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 29 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                                    0.39 kB │ gzip:  0.26 kB
+dist/assets/image-9a4dedf46741731a5d17e31b6c8bed5547678827057898e29d0f9adc5f2c4ec7-CoCDeZnv.jpg   18.56 kB
+dist/assets/image-4b3635661c446003e6eaf1cc8628a2690005ecf5ce37420ea0440c618b210d41-DFRzeLRQ.jpg   21.83 kB
+dist/assets/image-9db503b1a5c2eabdc0d2c1101ccc8df445b01fcd68188714f52f6de43371da8c-DRKw3Dc3.jpg   22.51 kB
+dist/assets/image-8cb223dd7732dbd3bf3a488a7a3bf97ff4a97ec4a3d739e4b97e19c6b1c2db4f-Cusjo3iH.jpg   23.40 kB
+dist/assets/image-4411e59bf56554a6ed069ce7f2159b9a6274f5375672f9b30120c61986caff3b-CcTVMQAi.jpg   29.04 kB
+dist/assets/sourcesanspro-regular-BjLZzQRJ.woff                                                   29.83 kB
+dist/assets/image-680f8055975fdd9e977a588f8279e08516324a60ea11b2d8774b796b0bbf1a7a-DtvqXQEU.jpg   30.14 kB
+dist/assets/image-beb1f228e85db7cabc07eec2266710d3118e1cb9408e7266cd73e40aa2e0f9d4-BQLpdvdV.jpg   33.06 kB
+dist/assets/image-57bb31afacabf1c9cf80a9ab1989696e41f4f8f4194816a6a4792d40dbca44db-M2AHWrMq.jpg   36.48 kB
+dist/assets/image-b5099e9d76ae6e97c0378a13c184bb68a2fd78941d99613a0b9356e35a066e40-DBqlm2Ry.jpg   50.48 kB
+dist/assets/image-382aff4c695df34a7bcfeb9524cfa9685954439676f566611fa465613ee11c78-B1JRZ9pE.jpg   54.56 kB
+dist/assets/image-81c7bf9d4269b1200782df29be3d68b212811de00292c7cf1f655222478d592c-eYf2ntxD.jpg   62.97 kB
+dist/assets/image-77d7ca73a5d606c694b35ebed8cfb4936c60b1f515ae6d5d243d12c8e14439d5-B5S4U0RV.jpg   66.41 kB
+dist/assets/image-97c4db27ee0fa138d5f957bc61069faf1f580740ac0926b24aaefb813b1cc1dc-D1rrEMZj.jpg   77.00 kB
+dist/assets/image-2092317462646d7f0dcc5fc957f81b7a61d7d1229108b3c653da73e1651da99f-BQHb5c5-.jpg   96.03 kB
+dist/assets/image-10d4b5204c45e7b5241874bf53a87a233675d0ca61e21171f9634472911a3533-CxMHP3ru.jpg  103.28 kB
+dist/assets/index-HBhdweyc.css                                                                    63.00 kB │ gzip:  4.52 kB
+dist/assets/index-CfTZej5W.js                                                                    298.56 kB │ gzip: 78.40 kB
+
+✓ built in 614ms
+Development server: authored Home action navigated to Destinations.
+Production: authored routes, keyboard focus, authored back, browser history, all deep links, refresh, not-found and persistent theme passed.
+home-mobile-light: 1667/188760 flagged, 0.000030517578125 CSS px max deviation.
+home-mobile-dark: 1356/188760 flagged, 0.000030517578125 CSS px max deviation.
+home-tablet-light: 1783/457728 flagged, 0.0000193583491636673 CSS px max deviation.
+home-tablet-dark: 1427/457728 flagged, 0.0000193583491636673 CSS px max deviation.
+home-desktop-light: 1893/865280 flagged, 0.000029601058486150578 CSS px max deviation.
+home-desktop-dark: 1540/865280 flagged, 0.000029601058486150578 CSS px max deviation.
+destinations-mobile-light: 2091/358410 flagged, 0.000042240416405547876 CSS px max deviation.
+destinations-mobile-dark: 1853/358410 flagged, 0.000042240416405547876 CSS px max deviation.
+destinations-tablet-light: 2141/628224 flagged, 0.00038504600888700224 CSS px max deviation.
+destinations-tablet-dark: 1900/628224 flagged, 0.00038504600888700224 CSS px max deviation.
+destinations-desktop-light: 2262/1176320 flagged, 0.00009888059685181361 CSS px max deviation.
+destinations-desktop-dark: 1967/1176320 flagged, 0.0002608299255371094 CSS px max deviation.
+detail-mobile-light: 1494/188760 flagged, 0.015597138214161532 CSS px max deviation.
+detail-mobile-dark: 1440/188760 flagged, 0.015597138214161532 CSS px max deviation.
+detail-tablet-light: 1549/457728 flagged, 0.0008452780093648471 CSS px max deviation.
+detail-tablet-dark: 1491/457728 flagged, 0.0008452780093648471 CSS px max deviation.
+detail-desktop-light: 1559/865280 flagged, 0.000697283187037101 CSS px max deviation.
+detail-desktop-dark: 1521/865280 flagged, 0.000697283187037101 CSS px max deviation.
+about-mobile-light: 1695/233610 flagged, 0.00048176548716583056 CSS px max deviation.
+about-mobile-dark: 1476/233610 flagged, 0.00048176548716583056 CSS px max deviation.
+about-tablet-light: 1784/550656 flagged, 0.00047604947758372873 CSS px max deviation.
+about-tablet-dark: 1569/550656 flagged, 0.00047604947758372873 CSS px max deviation.
+about-desktop-light: 1860/1035520 flagged, 0.0007389268685074057 CSS px max deviation.
+about-desktop-dark: 1659/1035520 flagged, 0.0007389268685074057 CSS px max deviation.
+Unmodified MERIDIAN preview: http://127.0.0.1:19048.

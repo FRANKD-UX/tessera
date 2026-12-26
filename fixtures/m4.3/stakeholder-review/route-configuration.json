@@ -1,0 +1,95 @@
+{
+  "landing": "/",
+  "pages": [
+    {
+      "name": "Home",
+      "path": "/",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc9766a74",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc5e00e96",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acc159efbf",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "Destinations",
+      "path": "/destinations",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd350e040",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accf48ee01",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27accc0a924a",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "Alpine House",
+      "path": "/destinations/alpine",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acde614a11",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acdb2299ff",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27acd807b399",
+          "minWidth": 1200
+        }
+      ]
+    },
+    {
+      "name": "About",
+      "path": "/about",
+      "viewports": [
+        {
+          "role": "mobile",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27aceb2b4aea",
+          "minWidth": 0
+        },
+        {
+          "role": "tablet",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace6d0592f",
+          "minWidth": 768
+        },
+        {
+          "role": "desktop",
+          "boardId": "board:034fec5f-a6df-812c-8009-27aa325a7f70:034fec5f-a6df-812c-8009-27aa325a7f71:e176b353-6e4e-805a-8009-27ace17ce0e2",
+          "minWidth": 1200
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "Every logical page needs a different URL path.",
+    "Enter page names and safe paths like /work or /destinations/alpine, choose a landing page and complete its board mapping.",
+    "Every captured board may belong to only one page and viewport."
+  ],
+  "originalZipSha256": "94cbb55e870bf7fa99823cd80f8b71e7e15ef9ffc20936d8939cee1160f8e378"
+}

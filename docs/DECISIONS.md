@@ -114,7 +114,7 @@ See the [integrated qualification](handoffs/M3.6-INTEGRATED-QUALIFICATION.md) an
 
 See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md) and [acceptance](handoffs/M4.1-ACCEPTANCE.md).
 
-## M4.2 responsive decisions — pending stakeholder acceptance
+## M4.2 responsive decisions — accepted within the qualified scope
 
 | Decision | Implemented boundary |
 | --- | --- |
@@ -122,4 +122,14 @@ See the [ATLAS qualification](handoffs/M4.1-NATIVE-LAYOUT.md) and [acceptance](h
 | **M4.2-02 — One document and native CSS** | Generate media ranges and select only the active authored composition with the same match queries. Keep app theme state, component modules, tokens and approved assets shared. Native CSS owns flow/size; no board scaling or interaction behavior. |
 | **M4.2-03 — Resized reference evidence** | A real 1024 px Penpot Tablet resize qualifies the actual fill behavior; generic `cover` would introduce a new crop. Test scrollbar and breakpoint boundaries using the same browser tab. Reuse unchanged historical baselines and run fresh requested affected controls. |
 
-See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md). M4.3 remains gated.
+See the [MONOGRAPH qualification](handoffs/M4.2-RESPONSIVE-LAYOUTS.md) and [acceptance](handoffs/M4.2-ACCEPTANCE.md).
+
+## M4.3 routed export decisions — pending stakeholder acceptance
+
+| Decision | Implemented boundary |
+| --- | --- |
+| **M4.3-01 — Explicit logical routes** | Configure every page name, URL, landing page and viewport board in the plugin. Use the authored destination ID to resolve a path. Keep flow starts as evidence and diagnose non-mapped boards. |
+| **M4.3-02 — Lightweight router** | The [pre-implementation decision](architecture/M4.3-ROUTER-DECISION.md) chooses exact paths, semantic navigation controls and the History API without a new dependency. Share one token/theme shell across the routed viewport compositions. |
+| **M4.3-03 — Public behavior boundary** | Qualify Penpot 2.20.0 click, same-canvas destination board identity, external URLs and previous-screen. Preserve static layers and report ambiguous, unresolved or unsupported actions. Keep the production plugin read-only. |
+
+See the [MERIDIAN qualification](handoffs/M4.3-NAVIGATION-AND-ROUTING.md).

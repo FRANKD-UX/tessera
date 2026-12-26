@@ -1,0 +1,1148 @@
+[
+  {
+    "label": "home-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acca15d88a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acca15d889",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27accb4d9b32",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acca15d88a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acca15d889",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27accb4d9b32",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc6852bf3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc684c441",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc91c1367",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc6852bf3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc684c441",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc91c1367",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc408d10f",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc408d10e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc5412716",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc408d10f",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "home-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc408d10e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "home-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acc5412716",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "destinations-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd45da2dc",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd45da2da",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd6fa6d29",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acde614a11"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "destinations-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd45da2dc",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd45da2da",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd6fa6d29",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acde614a11"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "destinations-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd015197b",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd0151979",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd2b0f3b0",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acdb2299ff"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "destinations-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd015197b",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd0151979",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd2b0f3b0",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acdb2299ff"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "destinations-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27accc99fd58",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27accc99fd56",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27accec7e5ca",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd807b399"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "destinations-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27accc99fd58",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "destinations-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27accc99fd56",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "destinations-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27accec7e5ca",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd807b399"
+    },
+    "element": "a",
+    "href": "/destinations/alpine"
+  },
+  {
+    "label": "detail-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf46384f",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf45e1c3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf45e1c2",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace0e35f29",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "detail-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf46384f",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf45e1c3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdf45e1c2",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27aceb2b4aea"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace0e35f29",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "detail-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b9a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b99",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b98",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acddc52f6a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "detail-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b9a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b99",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acdbf46b98",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace6d0592f"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acddc52f6a",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "detail-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36c1",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36c0",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36bf",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acda6b0101",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "detail-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36c1",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "detail-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36c0",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "detail-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acd8ea36bf",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+    },
+    "element": "a",
+    "href": "/about"
+  },
+  {
+    "label": "detail-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acda6b0101",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "previous-screen"
+    },
+    "element": "button",
+    "href": null
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acebbe7016",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acebbe7015",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27aced540490",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27aced61957e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acedaf7564",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-mobile-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acee37f1c6",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acebbe7016",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acebbe7015",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acd350e040"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27aced540490",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27aced61957e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acedaf7564",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-mobile-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acee37f1c6",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc9766a74"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace7db93e4",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace7db93e3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace9598a81",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace968a038",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace9a686a5",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-tablet-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27acea3fcb81",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace7db93e4",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace7db93e3",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accf48ee01"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace9598a81",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace968a038",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace9a686a5",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-tablet-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27acea3fcb81",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc5e00e96"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace285595c",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace285595b",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace4cc2d0e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace4ea0588",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace5857bec",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-desktop-light",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace60b8928",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace285595c",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace285595b",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+    },
+    "element": "a",
+    "href": "/destinations"
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace4cc2d0e",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "a",
+    "href": "/"
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace4ea0588",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "open-url",
+      "url": "https://example.com/"
+    },
+    "element": "a",
+    "href": "https://example.com/"
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace5857bec",
+    "authored": {
+      "trigger": "click",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acef14924c"
+    },
+    "element": "p",
+    "href": null
+  },
+  {
+    "label": "about-desktop-dark",
+    "sourceId": "e176b353-6e4e-805a-8009-27ace60b8928",
+    "authored": {
+      "trigger": "mouse-enter",
+      "delay": null,
+      "kind": "navigate-to",
+      "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+    },
+    "element": "p",
+    "href": null
+  }
+]

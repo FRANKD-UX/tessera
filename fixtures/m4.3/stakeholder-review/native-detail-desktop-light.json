@@ -1,0 +1,314 @@
+{
+  "source": {
+    "id": "e176b353-6e4e-805a-8009-27acd807b399",
+    "bounds": {
+      "x": 0,
+      "y": 2599.9998207092285,
+      "width": 1280.0000190734863,
+      "height": 676.0000072068806
+    },
+    "layers": [
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd807b399",
+        "name": "MERIDIAN / detail / desktop",
+        "type": "board",
+        "bounds": {
+          "x": 0,
+          "y": 2599.9998207092285,
+          "width": 1280.0000190734863,
+          "height": 676.0000072068806
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8857471",
+        "name": "Site header",
+        "type": "board",
+        "bounds": {
+          "x": 44,
+          "y": 2615,
+          "width": 1192.0000076293945,
+          "height": 37.99999952316284
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8a2f578",
+        "name": "Wordmark",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 2620,
+          "width": 104.99999731042408,
+          "height": 27.999999585151727
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8ea36be",
+        "name": "Travel Navigation",
+        "type": "board",
+        "bounds": {
+          "x": 1063,
+          "y": 2622.5,
+          "width": 173.00000190734863,
+          "height": 23.000000417232513
+        },
+        "visible": true,
+        "interactions": [],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acbfd45c7f",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": null
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8ea36c1",
+        "name": "Nav Home",
+        "type": "text",
+        "bounds": {
+          "x": 1063,
+          "y": 2624,
+          "width": 37.99999940395355,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27acc159efbf"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8ea36c0",
+        "name": "Nav Destinations",
+        "type": "text",
+        "bounds": {
+          "x": 1109,
+          "y": 2624,
+          "width": 75,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27accc0a924a"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd8ea36bf",
+        "name": "Nav About",
+        "type": "text",
+        "bounds": {
+          "x": 1192,
+          "y": 2624,
+          "width": 44.00000023841858,
+          "height": 20.000000834465027
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "navigate-to",
+            "destination": "e176b353-6e4e-805a-8009-27ace17ce0e2"
+          }
+        ]
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd90915af",
+        "name": "Editorial opening",
+        "type": "board",
+        "bounds": {
+          "x": 44,
+          "y": 2674.9991234260415,
+          "width": 1192.0000076293945,
+          "height": 120.0000031475247
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd9560126",
+        "name": "Eyebrow",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 2675,
+          "width": 260.0000076293944,
+          "height": 17.00000045554998
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acd9b3718a",
+        "name": "Page title",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 2694,
+          "width": 620.00003185678,
+          "height": 62.999999093227416
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda15a8bc",
+        "name": "Editorial copy",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 2759,
+          "width": 1192.0000296010585,
+          "height": 35.99999976158142
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda37e008",
+        "name": "Hero photograph",
+        "type": "rectangle",
+        "bounds": {
+          "x": 44,
+          "y": 2817,
+          "width": 1192.0000076293945,
+          "height": 316.00000858306885
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda571342",
+        "name": "Compass gradient",
+        "type": "rectangle",
+        "bounds": {
+          "x": 44,
+          "y": 3155,
+          "width": 1192.0000076293945,
+          "height": 2.9999999329447746
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda6b0101",
+        "name": "Travel Action",
+        "type": "board",
+        "bounds": {
+          "x": 44,
+          "y": 3180,
+          "width": 157.00000524520874,
+          "height": 33.999998331069946
+        },
+        "visible": true,
+        "interactions": [
+          {
+            "trigger": "click",
+            "delay": null,
+            "kind": "previous-screen"
+          }
+        ],
+        "component": {
+          "id": "e176b353-6e4e-805a-8009-27acbe238fb9",
+          "library": "034fec5f-a6df-812c-8009-27aa325a7f70",
+          "props": {
+            "Tone": "Quiet"
+          }
+        }
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda6b0102",
+        "name": "Action label",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 3187.000306367874,
+          "width": 157.00000190734863,
+          "height": 19.99999964237213
+        },
+        "visible": true,
+        "interactions": []
+      },
+      {
+        "id": "e176b353-6e4e-805a-8009-27acda7d13ab",
+        "name": "Footer",
+        "type": "text",
+        "bounds": {
+          "x": 44,
+          "y": 3236,
+          "width": 255.0000076253536,
+          "height": 17.999999991484856
+        },
+        "visible": true,
+        "interactions": []
+      }
+    ]
+  },
+  "baselines": [
+    [
+      "MERIDIAN",
+      2639,
+      44.325001
+    ],
+    [
+      "Home",
+      2637,
+      1063
+    ],
+    [
+      "Destinations",
+      2637,
+      1109
+    ],
+    [
+      "About",
+      2637,
+      1192
+    ],
+    [
+      "FIELD GUIDES / ALPINE HOUSE",
+      2686,
+      44.400002
+    ],
+    [
+      "Alpine House",
+      2740,
+      44
+    ],
+    [
+      "A small retreat framed by ridges and open sky.",
+      2773,
+      44
+    ],
+    [
+      "Made for the slow minutes between destinations.",
+      2791,
+      44
+    ],
+    [
+      "Previous page",
+      3200.0002,
+      81.412598
+    ],
+    [
+      "MERIDIAN / INDEPENDENT STAYS",
+      3247,
+      44.240002
+    ]
+  ],
+  "theme": "Light",
+  "sha256": "6713fe12df392ec8ffc2ef270c15e54dead0dbb18d84835c711b5d1e80774aeb"
+}
