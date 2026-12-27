@@ -20,10 +20,26 @@ export async function captureAether(page, workspace, reference, output) {
   const manifest = await (await fetch(`${origin}/manifest.json`)).json();
   assert.deepEqual(manifest.permissions, ['content:read', 'library:read', 'allow:downloads']);
   const entry = page.getByText(manifest.name, { exact: true });
+  const reinstall = process.env.TESSERA_REINSTALL_PLUGIN === '1';
+  const previousEntry = reinstall && Boolean(await entry.count());
+  if (previousEntry) {
+    await entry.locator('../..').getByRole('button', { name: 'Remove plugin' }).dispatchEvent('click');
+    await page.getByRole('button', { name: 'Remove plugin', exact: true }).last().dispatchEvent('click');
+    await entry.waitFor({ state: 'detached' });
+  }
   if (!await entry.count()) {
     await input.fill(`${origin}/manifest.json`);
     await page.getByRole('button', { name: 'Install', exact: true }).dispatchEvent('click');
-    await page.getByRole('button', { name: 'Allow', exact: true }).dispatchEvent('click');
+    const allow = page.getByRole('button', { name: 'Allow', exact: true });
+    if (reinstall) {
+      const dialog = allow.locator('xpath=ancestor::*[@role="dialog" or contains(@class,"modal-overlay")][1]');
+      await allow.waitFor();
+      const panel = await dialog.count() ? dialog : allow.locator('../../..');
+      const consent = await panel.innerText();
+      await writeFile(join(output, 'installation.json'), `${JSON.stringify({ origin, manifest, previousEntryRemoved: previousEntry, consent }, null, 2)}\n`);
+      await panel.screenshot({ path: join(output, 'install-consent.png') });
+    }
+    await allow.dispatchEvent('click');
   }
   await entry.locator('../..').getByRole('button', { name: 'Open', exact: true }).dispatchEvent('click');
   const frame = page.locator('iframe[src*="19003"]');
