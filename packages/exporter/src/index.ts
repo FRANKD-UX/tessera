@@ -13,6 +13,8 @@ import packageLock from '../template/package-lock.json?raw';
 import packageJson from '../template/package.json?raw';
 import tsconfig from '../template/tsconfig.json?raw';
 import viteConfig from '../template/vite.config.ts?raw';
+import scaffoldLicense from '../template/licenses/tessera-scaffold-MIT.txt?raw';
+import scaffoldScope from '../template/licenses/tessera-scaffold-scope.txt?raw';
 
 type FileData = string | Uint8Array;
 export type Attachment = { id: string; data: Uint8Array };
@@ -106,6 +108,8 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     ['vite.config.ts', ir.routes ? viteConfig.replace("base: './'", "base: '/'") : viteConfig], ['tsconfig.json', tsconfig], ['src/main.tsx', main],
     ['README.md', `# Tessera board export\n\n${partial ? '**Partial export.** Review the source-linked findings in \`export-diagnostics.json\`.\n\n' : ''}Use Node 22.12 or newer within Node 22.\n\n\`\`\`sh\nnpm install\nnpm run dev\n\`\`\`\n\nOpen the URL printed by Vite. Use \`npm run build\` to type-check and build, and \`npm run preview\` to serve the production build locally.\n\nThe design is editable in \`src/pages/\` and \`src/components/\`, with CSS Modules in \`src/styles/\`. ${ir.responsive ? 'Explicit viewport ranges and source board IDs are in the manifest. Only the current authored composition is mounted; native CSS handles layout inside each range.' : 'This project uses a single captured viewport.'} Images and fonts, when included, are local and have notices under \`licenses/\`. See \`export-manifest.json\` for source mappings and supported features.\n`],
     ...Object.entries(plan.files),
+    ['licenses/tessera-scaffold-MIT.txt', scaffoldLicense],
+    ['licenses/tessera-scaffold-scope.txt', scaffoldScope],
   ]);
   const includedAssets = [];
   for (const file of plan.images) {

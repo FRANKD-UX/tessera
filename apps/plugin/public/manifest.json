@@ -1,6 +1,6 @@
 {
-  "name": "Tessera M2",
-  "description": "Capture a selected Penpot board and download editable React source",
+  "name": "Tessera",
+  "description": "Export selected Penpot boards as editable React and TypeScript projects",
   "code": "plugin.js",
   "version": 2,
   "permissions": ["content:read", "library:read", "allow:downloads"]

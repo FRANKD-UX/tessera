@@ -21,11 +21,13 @@ export async function captureAether(page, workspace, reference, output) {
   assert.deepEqual(manifest.permissions, ['content:read', 'library:read', 'allow:downloads']);
   const entry = page.getByText(manifest.name, { exact: true });
   const reinstall = process.env.TESSERA_REINSTALL_PLUGIN === '1';
-  const previousEntry = reinstall && Boolean(await entry.count());
+  const legacyEntry = page.getByText('Tessera M2', { exact: true });
+  const installed = reinstall && !(await entry.count()) ? legacyEntry : entry;
+  const previousEntry = reinstall && Boolean(await installed.count());
   if (previousEntry) {
-    await entry.locator('../..').getByRole('button', { name: 'Remove plugin' }).dispatchEvent('click');
+    await installed.locator('../..').getByRole('button', { name: 'Remove plugin' }).dispatchEvent('click');
     await page.getByRole('button', { name: 'Remove plugin', exact: true }).last().dispatchEvent('click');
-    await entry.waitFor({ state: 'detached' });
+    await installed.waitFor({ state: 'detached' });
   }
   if (!await entry.count()) {
     await input.fill(`${origin}/manifest.json`);

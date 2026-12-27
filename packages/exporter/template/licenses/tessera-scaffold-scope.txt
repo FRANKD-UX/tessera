@@ -1,0 +1,13 @@
+The MIT license in tessera-scaffold-MIT.txt covers Tessera's original reusable
+starter and configuration and Tessera-authored reusable runtime and style
+helpers copied into this export. This includes entry, text, layout, theme,
+navigation, overlay and motion scaffolding where emitted. Keep the license
+with copies or substantial portions of that material.
+
+The grant does not cover your designs, content, generated design-specific app
+material, fonts, images or third-party dependencies. Files can combine reusable
+helpers with design-specific material. The ZIP and your application as a whole
+are not assigned a license by Tessera. Retain any required separate notices
+when redistributing the source project or a production build. Dependency
+licenses can be found with the installed locked packages. Supply any required
+media attribution; an image-inclusion attestation is not a license grant.

@@ -4,7 +4,7 @@
 
 Tessera is a Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
 
-> **Status:** [M6 technical qualification accepted](docs/handoffs/M6-ACCEPTANCE.md). The first candidate is staged for internal review; public distribution awaits [licensing and release approval](docs/release/LICENSE-APPROVAL.md).
+> **Status:** [M6 technical qualification accepted](docs/handoffs/M6-ACCEPTANCE.md). Tessera **0.1.0** is the first distribution candidate. The scoped licenses are approved and applied; publication requires the separate final decision.
 
 ## Quick-start
 
@@ -70,10 +70,14 @@ The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Pl
 - [Project status](docs/STATUS.md) — milestone progress.
 - [Architecture decisions](docs/DECISIONS.md) — agreed direction and pending decisions.
 - [Contributing](CONTRIBUTING.md) — community participation and contribution workflow.
-- [First-release candidate](docs/handoffs/FIRST-RELEASE-READINESS.md) — accepted baseline, hashes, evidence and remaining approvals.
+- [Release notes](docs/release/RELEASE-NOTES.md) and [security reporting](SECURITY.md).
+
+![AETHER generated from Penpot by Tessera](fixtures/m6/stakeholder-review/browser/react-home-desktop-light.png)
+
+The AETHER example has [separate photo credits](fixtures/m4.6/assets/README.md). The [M6 handoff](docs/handoffs/M6-PACKAGED-QUALIFICATION.md) records the reference, visual measurements and known pointer timing misses.
 
 ## Contributing and licensing
 
-Technical discussion and issue reports are welcome. The repository is public; a license for Tessera-owned code or scaffold material has not been granted. Code contributions and public release distribution are pending approval. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [approval checklist](docs/release/LICENSE-APPROVAL.md).
+Original Tessera tool code is [Apache-2.0](LICENSE). Original reusable export scaffold code is separately [MIT](packages/exporter/template/licenses/tessera-scaffold-MIT.txt), with its scope included in fresh exports. These grants do not license user designs, third-party dependencies, media or fonts. See [LICENSING.md](LICENSING.md), [third-party notices](docs/release/THIRD-PARTY.md) and [contribution instructions](CONTRIBUTING.md).
 
 Tessera is an independent project, not an official Penpot product.

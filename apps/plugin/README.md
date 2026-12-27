@@ -8,9 +8,9 @@ npm run build
 npm run preview
 ```
 
-Open the design in `http://localhost:19001`. Install `http://localhost:19003/manifest.json` from **Plugins → Plugins manager**. When verifying a fresh install in the dedicated review profile, remove the old Tessera entry for that origin first so Penpot shows consent again. Check that it asks to read file contents and libraries/assets and to start downloads, then allow it. The current manifest lists the installed entry as **Tessera M2**.
+Open the design in `http://localhost:19001`. Install `http://localhost:19003/manifest.json` from **Plugins → Plugins manager**. When verifying a fresh install, remove the old Tessera entry for that origin first so Penpot shows consent again. Check that it asks to read file contents and libraries/assets and to start downloads, then allow it. The installed entry is **Tessera** (previously **Tessera M2**).
 
-1. Open **Tessera M2** and select the authored boards. For a single-view export select exactly one. For responsive or routed output, explicitly configure viewport boards, breakpoints and any included overlays after capture. Enable **Read Penpot-hosted image fills** if the export should include images.
+1. Open **Tessera** and select the authored boards. For a single-view export select exactly one. For responsive or routed output, explicitly configure viewport boards, breakpoints and any included overlays after capture. Enable **Read Penpot-hosted image fills** if the export should include images.
 2. Click **Capture selected boards**. For each different image you want to include, confirm ownership or redistribution permission. Review the export findings and acknowledge any partial export. Changing image permissions invalidates any previously prepared ZIP.
 3. Click **Build project ZIP**, then **Download project ZIP**. Extract it into a fresh directory and run `npm install` and `npm run dev` from the extracted project root. Use `npm run build` to type-check and build the application.
 
@@ -22,4 +22,4 @@ The capture caps are 19 selected boards, 500 nodes, 64 descendant levels, 4 Mi U
 
 The plugin packages validated, explicitly approved static PNG/JPEG bytes and checksum-pinned OFL catalog fonts. General crop metadata remains unavailable. Unsupported, unapproved, or unreadable images are reported. Supply required media attribution with redistributed files. The extracted project runs without Penpot or inference; after dependencies are installed, it needs only its local assets. Routed builds require the SPA fallback documented in their `HOSTING.md`. See the [qualified capability matrix](../../docs/testing/M4-CAPABILITY-AND-READINESS.md).
 
-For local package qualification, build with a clean `npm ci`, archive the complete `apps/plugin/dist/`, and extract into a fresh directory. From the repository root, serve only that directory with `npm run preview --workspace @tessera/plugin -- --outDir /absolute/path/to/extracted-plugin` (stop the previous plugin preview first). This avoids substituting a development build for the package. The local setup does not grant public distribution rights; see [M6 licensing and distribution](../../docs/project/M6-LICENSING-DECISION.md).
+For an installable archive with notices, run `node scripts/package-plugin.mjs /absolute/path/to/new-output-directory` from a clean, installed checkout. Extract the resulting TAR and follow the [installation guide](../../docs/release/INSTALL.md). Keep the [distribution license boundaries](../../LICENSING.md) and all upstream notices intact.

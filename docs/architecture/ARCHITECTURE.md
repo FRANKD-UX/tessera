@@ -1,13 +1,13 @@
 # Tessera compiler architecture
 
-**Status:** M1 capture is accepted; the M2 compiler and exporter are implemented for the qualified static-board subset. The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria. The [M1 handoff](../handoffs/M1-STAKEHOLDER-REVIEW.md) and [M2 handoff](../handoffs/M2-STAKEHOLDER-REVIEW.md) record the evidence.
+**Status:** M6 has been accepted; Tessera 0.1.0 implements the pipeline below for the [qualified static, responsive and routed subset](../release/SUPPORT.md). The [engineering specification](../ENGINEERING-SPEC.md) defines the acceptance criteria. The [M6 handoff](../handoffs/M6-PACKAGED-QUALIFICATION.md) records the qualified browser and host.
 
 ```text
 Penpot public plugin API (host)  → bounded capture and normalization
                                → versioned messages → plugin UI
                                → validated IR + native evidence + in-memory assets
                                → pure compiler → file plan
-                               → exporter → preflight → ZIP download
+                               → exporter → preflight → local ZIP worker → download
                                                        ↓
                                                standalone Vite app
 ```
@@ -54,3 +54,7 @@ The host rechecks selection, page/file IDs and public file revision; subscribed 
 `@tessera/compiler` accepts validated IR and qualified local image references only. Its output is editable page and layer TSX, CSS Modules and a source map. A single freeform board uses its authored pixel viewport. Unsupported paint/layout/transform cases have source-linked diagnostics. The compiler never reads native snippets or flattens a board.
 
 `@tessera/exporter` verifies image and font bytes, applies the versioned Vite template and its lockfile, checks file paths, and produces an in-memory ZIP with ordered entries and fixed timestamps. The iframe requires acknowledgment of partial findings for the selected snapshot and exposes a download link only after packaging succeeds. The M2 manifest adds `allow:downloads` and keeps design access read-only. Packaging cancellation can discard a queued build or its link; the bounded synchronous ZIP step cannot be preempted once it starts.
+
+### Current packaging boundary
+
+Since M5 the bounded ZIP build runs in a dedicated worker, which can be stopped without publishing a partial ZIP. The current manifest requests `content:read`, `library:read` and `allow:downloads`. A fresh archive includes the [scoped MIT notices](../../LICENSING.md) and any applicable asset notices, with no change to design ownership or runnable project dependencies.

@@ -16,6 +16,6 @@ The plugin works in the [qualified local scope](apps/plugin/README.md) and has n
 
 ## Licensing
 
-The repository is public; an open-source license has not yet been selected. See the pending [project and scaffold decisions](docs/project/M6-LICENSING-DECISION.md). Until clearance, the project welcomes issues and technical discussion and holds code contributions and release distribution. Public visibility does not grant a license.
+The [license scope](LICENSING.md) separates Apache-2.0 original tool code and MIT original export scaffolding from third-party and user material. Use the applicable project terms and retain original notices. Technical discussion and issue reports are welcome; public release authorization is a separate decision.
 
-For security concerns, avoid publishing secrets or exploit details in a public issue.
+Report security concerns [privately](SECURITY.md).

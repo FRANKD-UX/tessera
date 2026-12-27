@@ -9,7 +9,7 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 ## Execution
 
 - M3 is closed within its [qualified scope](docs/handoffs/M3.6-ACCEPTANCE.md), and [M4.2 is accepted](docs/handoffs/M4.2-ACCEPTANCE.md). Preserve baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- [M4.6](docs/handoffs/M4.6-ACCEPTANCE.md), [M5](docs/handoffs/M5-ACCEPTANCE.md), and [M6](docs/handoffs/M6-ACCEPTANCE.md) are accepted. Preserve their evidence and tags. Prepare the first release without applying licenses, publishing a release, merging into `main`, or changing ADA Desktop.
+- [M4.6](docs/handoffs/M4.6-ACCEPTANCE.md), [M5](docs/handoffs/M5-ACCEPTANCE.md), and [M6](docs/handoffs/M6-ACCEPTANCE.md) are accepted. Preserve their evidence and tags. Apply the [approved scoped licensing](docs/release/LICENSE-APPROVAL.md) and qualify the first distribution. Do not publish a release, merge into `main`, or change ADA Desktop before authorization.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.

@@ -1,22 +1,20 @@
-# First-release licensing approval checklist
+# First-release licensing decision — approved
 
-**Draft for review only.** No new grant was made, and no first-party license file or SPDX declaration was added. See the [licensing decision brief](../project/M6-LICENSING-DECISION.md) for the alternatives. Local development and qualification can continue while approval is pending.
+Frank explicitly confirmed authority and approved Apache-2.0 for Tessera's original tool code, MIT for its original generated scaffold, and artifact-specific notices subject to third-party terms. The approval identifies the holder as **Frank**, used as recorded in the notices. The [applied scope](../../LICENSING.md) excludes third-party and user-owned material. This does not authorize publication.
 
-## Proposed structure, conditional on approval
+## Applied structure
 
 | Approved surface | Proposed placement after approval | Scope |
 |---|---|---|
-| Apache-2.0 tool code | Root `LICENSE`, attribution `NOTICE` where required, and a scope statement identifying exceptions; retain all existing third-party notices. Ship the approved tool notices with any distributable compiled plugin. | Independently authored plugin, IR, compiler, exporter, tooling, and documentation cleared by the rights holder. Exclude third-party code, fonts, media and other separately licensed or uncleared material. |
-| MIT reusable scaffold | Scoped source notice such as `LICENSES/tessera-scaffold-MIT.txt`; on fresh exports, include `licenses/tessera-scaffold-MIT.txt` and a scope statement in the ZIP. Keep separate font and media notices. | Confirm the reusable, Tessera-owned portions of `packages/exporter/template/`, export instructions and configuration, and shared layout, theme, text, navigation, overlay and motion helpers listed in the decision brief. Some emitted files mix reusable boilerplate with design-derived output; the grant covers the approved boilerplate, not the user's app or artwork as a whole. |
+| Apache-2.0 tool code | Root `LICENSE`, `NOTICE` and `LICENSING.md`, also packaged for distribution. | Independently authored plugin, IR, compiler, exporter, tooling, and documentation cleared by Frank. Separately licensed and user/third-party material is excluded. |
+| MIT reusable scaffold | Canonical text and scope in `packages/exporter/template/licenses/`, emitted under `licenses/` in new ZIPs. | Tessera-owned starter/configuration and reusable helper portions. In mixed files the grant covers reusable scaffolding, not the user's design or the app as a whole. |
 | Third-party material | Human-readable notices alongside the artifact whose bytes are distributed. | Match the actual files; dependency pins, package metadata, runtime bundles and standalone source ZIPs are different inventories. Do not introduce a blanket `package.json` license for customer exports. |
 
-## Confirm before public release
+## Approval and publication boundary
 
-- [ ] Frank and any other relevant rights holders confirm authority to license the proposed file ranges, the approved copyright names/years, and any exceptions or employment/client claims. The reviewed Git history lists one author display name. That is provenance evidence, not proof of copyright ownership or clearance of any copied material.
-- [ ] Approve Apache-2.0 for the identified independent tool-code scope, including the patent terms and notice handling.
-- [ ] Independently approve MIT for the identified reusable scaffold/helpers and the exact wording that separates them from work derived from the user's design. Approve the ZIP notice placement.
-- [ ] Approve the artifact-specific third-party notice set below and confirm any outstanding provenance, source-disclosure, trademark or attribution obligations. Continue holding outside code contributions until terms are adopted.
-- [ ] Approve the exact release version, artifacts and distribution channel. Implement only the approved notice changes, rebuild, renew checksums and smoke checks, and audit the final package/ZIP before authorizing publication. Do not change the accepted AETHER baseline; any post-clearance sample is a separately named artifact.
+- [x] Frank confirms authority for the original tool and scaffold scopes and approves Apache-2.0/MIT respectively, with applicable artifact notices.
+- [x] Keep separate dependency, font and media terms; license only independently authored material.
+- [ ] Record the final distribution decision before publishing `v0.1.0` or uploads. The accepted M6 files remain unchanged.
 
 ## Verified third-party notice inventory
 
@@ -25,4 +23,4 @@
 - **Accepted AETHER source ZIP:** dependency code is resolved from manifests/locks on install. The ZIP already carries the Source Sans Pro Regular OFL text and a generic image-permissions notice. All 16 packaged JPEGs match their credited fixture bytes; the source Wikimedia Commons records still list Daderot/CC0 for the two Fallingwater photographs and Edward Stojakovic/CC BY 2.0 for Eames House Interior. Preserve the [specific photo attribution](../../fixtures/m4.6/assets/README.md) beside the original ZIP, including change disclosure for the modified images. No user content or third-party material is covered by a proposed MIT scaffold grant.
 - **Built AETHER app:** the qualified production JS reproduces with React, React DOM and `scheduler` only. If distributing `dist/`, ship their actual MIT notices as well as the OFL and photo attribution with that distribution. Do not assume the ZIP-level notices automatically travel with a copy of `dist/`.
 
-Live audits were rerun against the unchanged tool and sample dependency locks and reported zero advisories. Audit results do not establish ownership or settle copyright obligations. The staged sidecars and receipts are for rights review; the accepted binary and example archives are unchanged.
+The [distribution notice inventory](THIRD-PARTY.md) records the placements for the actual release artifacts. The prior acceptance artifacts remain unchanged.

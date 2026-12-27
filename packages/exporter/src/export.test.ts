@@ -45,6 +45,9 @@ describe('editable source and project ZIP', () => {
     expect(manifest.assets[0]).toMatchObject({ path, sha256: originalAsset.digest });
     expect(entries['package-lock.json']).toBeDefined();
     expect(entries['licenses/image-permissions.txt']).toBeDefined();
+    expect(strFromU8(entries['licenses/tessera-scaffold-MIT.txt']!)).toContain('Copyright (c) 2026 Frank');
+    expect(strFromU8(entries['licenses/tessera-scaffold-scope.txt']!)).toContain('are not assigned a license by Tessera');
+    expect(JSON.parse(strFromU8(entries['package.json']!))).not.toHaveProperty('license');
     expect(manifest.assets[0].sources).toEqual([{ assetId: originalAsset.id, sha256: originalAsset.digest, permission: 'owned', metadataRemoved: false }]);
     expect(buildZip(prepareExport(JSON.stringify(ir), [attachment], owned), true)).toEqual(buildZip(prepared, true));
   });
