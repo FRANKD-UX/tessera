@@ -6,6 +6,8 @@ export default defineConfig(({ mode }) => {
   return {
     base: './',
     define: config.define,
-    preview: { cors: { origin: config.penpot } },
+    // Release TARs give every file a fixed mtime, so a same-length replacement
+    // can have the same weak static validator despite referencing new assets.
+    preview: { cors: { origin: config.penpot }, headers: { 'Cache-Control': 'no-store' } },
   };
 });
