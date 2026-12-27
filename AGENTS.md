@@ -9,7 +9,7 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 ## Execution
 
 - M3 is closed within its [qualified scope](docs/handoffs/M3.6-ACCEPTANCE.md), and [M4.2 is accepted](docs/handoffs/M4.2-ACCEPTANCE.md). Preserve baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- [M4.6](docs/handoffs/M4.6-ACCEPTANCE.md) and [M5](docs/handoffs/M5-ACCEPTANCE.md) are accepted. Keep their evidence intact. Execute M6 qualification on `feature/m6-packaged-qualification` and stop for stakeholder acceptance and the separate licensing/distribution decision before a release or merge into `main`.
+- [M4.6](docs/handoffs/M4.6-ACCEPTANCE.md), [M5](docs/handoffs/M5-ACCEPTANCE.md), and [M6](docs/handoffs/M6-ACCEPTANCE.md) are accepted. Preserve their evidence and tags. Prepare the first release without applying licenses, publishing a release, merging into `main`, or changing ADA Desktop.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -25,4 +25,4 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 
 ## Current task
 
-Deliver [M6 packaged qualification](docs/specifications/M6-PACKAGED-QUALIFICATION.md). Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Prepare the [first-release candidate](docs/handoffs/FIRST-RELEASE-READINESS.md). No new feature milestone, public deployment or paid budget is authorized.

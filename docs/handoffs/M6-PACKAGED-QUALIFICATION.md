@@ -1,6 +1,6 @@
 # M6 — Packaged qualification
 
-**Technical gates passed; awaiting owner acceptance. Public distribution remains pending licensing clearance.** [AETHER preview](http://127.0.0.1:19071/) runs from the fresh M6 export in the dedicated Chrome tab. The packaged plugin is served on loopback only. Release branch: `feature/m6-packaged-qualification`.
+**[Technical qualification accepted](M6-ACCEPTANCE.md). Public distribution remains pending licensing clearance.** [AETHER preview](http://127.0.0.1:19071/) runs from the fresh M6 export in the dedicated Chrome tab. The packaged plugin is served on loopback only. Qualification branch: `feature/m6-packaged-qualification`.
 
 [M5 technical acceptance](M5-ACCEPTANCE.md) is pinned by `m5-accepted` at `c8da48c35cb16ebd6663c9e9d12310a7dd8827ce`, the source of the qualified package. Both prior acceptance tags and their evidence are preserved. The [M6 gates](../specifications/M6-PACKAGED-QUALIFICATION.md) follow the original Tessera specification and roadmap. M6 adds package qualification and installation/usage documentation; production source, permissions and dependency locks are unchanged from M5.
 
@@ -27,7 +27,7 @@ The export retains an explicit partial marker and source-linked findings for unr
 
 [Evidence and screenshots](../../fixtures/m6/stakeholder-review/) are published. The packaged plugin TAR itself remains local. The [licensing decision brief](../project/M6-LICENSING-DECISION.md) identifies the exact pending approval categories and options. Recommend **Apache-2.0 for independently authored Tessera tool code and a separately scoped MIT grant for Tessera-owned scaffold/helpers**, subject to explicit rights-holder confirmation. MIT/MIT and MPL-2.0/MIT are alternatives with different patent and source-disclosure terms. No license was selected or applied.
 
-**Recommended next action:** accept the M6 technical evidence and separately confirm ownership, tool/scaffold grants, and artifact-specific notices. Apply the approved terms in a release-preparation change, rebuild and audit the affected artifacts, and obtain release authorization before any public distribution or merge.
+The [release candidate handoff](FIRST-RELEASE-READINESS.md) records the remaining ownership, tool/scaffold grant and distribution notice decisions. Technical acceptance does not authorize public distribution or merge.
 
 ## Reproduction
 

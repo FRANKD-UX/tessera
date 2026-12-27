@@ -1,6 +1,6 @@
 # M6 licensing and distribution decision — pending
 
-The [M0 licensing review](../discovery/M0-LICENSING-REVIEW.md) recommended separate terms for Tessera and for reusable code copied into exports. Neither that recommendation nor M4/M5 technical acceptance grants a license. The public repository's visibility does not remove the [contribution hold](../../CONTRIBUTING.md#licensing). Local development, qualification, and review may continue.
+The [M0 licensing review](../discovery/M0-LICENSING-REVIEW.md) recommended separate terms for Tessera and for reusable code copied into exports. Neither that recommendation nor the M4–M6 technical acceptances grants a license. The [first-release approval checklist](../release/LICENSE-APPROVAL.md) records draft placement and verified artifact notices. Public repository visibility does not remove the [contribution hold](../../CONTRIBUTING.md#licensing). Local development, qualification, and review may continue.
 
 ## Decisions for Frank and other relevant rights holders
 
