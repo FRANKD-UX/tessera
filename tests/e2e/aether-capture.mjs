@@ -4,6 +4,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { downloadThroughUi } from './download.mjs';
 import { routes, roles, overlays } from './aether-cases.mjs';
+import { verifyCaptureCancellation, verifyZipRecovery } from './m5-export-recovery.mjs';
 
 export async function captureAether(page, workspace, reference, output) {
   assert.equal(new URL(page.url()).searchParams.get('file-id'), new URL(workspace).searchParams.get('file-id'), 'Select the nineteen AETHER boards first.');
@@ -30,6 +31,8 @@ export async function captureAether(page, workspace, reference, output) {
   await ui.getByTestId('selection').filter({ hasText: /Capture will include only/ }).waitFor();
   const images = ui.getByLabel('Read Penpot-hosted image fills');
   if (!await images.isChecked()) await images.dispatchEvent('click');
+  const recovery = process.env.TESSERA_VERIFY_RECOVERY === '1';
+  if (recovery) await verifyCaptureCancellation(ui, frame, output);
   const timings = [];
   async function one() {
     const start = performance.now();
@@ -84,6 +87,7 @@ export async function captureAether(page, workspace, reference, output) {
     if (await findings.count() && !await findings.evaluate(el => el.parentElement.open)) await findings.dispatchEvent('click');
     const acknowledge = ui.getByLabel('I acknowledge the partial export findings for this capture.');
     if (await acknowledge.count() && !await acknowledge.isChecked()) await acknowledge.dispatchEvent('click');
+    if (recovery && timings.length === 0) await verifyZipRecovery(page, ui, frame, output);
     const configuredAt = performance.now();
     await ui.getByRole('button', { name: 'Build project ZIP' }).dispatchEvent('click');
     await ui.getByTestId('export-status').filter({ hasText: /Project ZIP ready/ }).waitFor();

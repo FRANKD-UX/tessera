@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { limits, scopeSchema, scopedId, sourceId } from '@tessera/ir';
+import type { Scope } from '@tessera/ir';
 
 export const protocolVersion = 2;
 export const qualifiedHostVersion = '2.20.0';
@@ -15,6 +16,12 @@ export const selectionSchema = z.discriminatedUnion('status', [
   }),
 ]);
 export type Selection = z.infer<typeof selectionSchema>;
+
+export function matchesSelection(selection: Selection, scope: Scope, ids: readonly string[]) {
+  return selection.status === 'ready' && selection.scope.fileId === scope.fileId && selection.scope.pageId === scope.pageId &&
+    selection.selected.length === ids.length && new Set(selection.selected.map(shape => shape.id)).size === ids.length &&
+    selection.selected.every(shape => shape.isBoard && ids.includes(shape.id));
+}
 
 const captureRequest = z.strictObject({
   version, kind: z.literal('capture'), jobId, scope: scopeSchema, ids,
@@ -74,6 +81,16 @@ export function readRequest(input: unknown): Request | null {
 /** The browser verifies both sender and exact configured origin before inspecting any payload. */
 export function readResponse(event: MessageEvent<unknown>, parent: Window, origin: string): Response | null {
   if (event.source !== parent || event.origin !== origin) return null;
-  const result = responseSchema.safeParse(event.data);
+  const input = event.data;
+  if (input && typeof input === 'object') {
+    if ('payload' in input && input.payload && typeof input.payload === 'object') {
+      const payload = input.payload as Record<string, unknown>;
+      if ((Array.isArray(payload.bytes) && payload.bytes.length > limits.assets) ||
+          (Array.isArray(payload.native) && payload.native.length > limits.boards)) return null;
+    }
+    if ('selection' in input && input.selection && typeof input.selection === 'object' &&
+        'selected' in input.selection && Array.isArray(input.selection.selected) && input.selection.selected.length > limits.boards) return null;
+  }
+  const result = responseSchema.safeParse(input);
   return result.success ? result.data : null;
 }

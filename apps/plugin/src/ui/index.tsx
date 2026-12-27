@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { boardId, limits } from '@tessera/ir';
 import { penpotOrigin } from '../config';
-import { protocolVersion, readResponse } from '../protocol';
+import { matchesSelection, protocolVersion, readResponse } from '../protocol';
 import type { CaptureRequest, JobError, Request, Selection } from '../protocol';
 import { decodeForExport, validateResult } from './result';
 import { ExportPanel } from './ExportPanel';
@@ -37,7 +37,7 @@ function Panel() {
   const [status, setStatus] = useState('Waiting for Penpot…');
   const [error, setError] = useState('');
   const [result, setResult] = useState<Awaited<ReturnType<typeof validateResult>> | null>(null);
-  const active = useRef<{ request: CaptureRequest; timer: number } | null>(null);
+  const active = useRef<{ request: CaptureRequest; timer: number; receiving: boolean } | null>(null);
   const sequence = useRef(0);
   const captureMatches = result && selection?.status === 'ready' &&
     selection.scope.fileId === result.ir.source.fileId && selection.scope.pageId === result.ir.source.pageId &&
@@ -55,6 +55,14 @@ function Panel() {
       if (!response) return;
       if (response.kind === 'selection') {
         setSelection(response.selection);
+        const job = active.current;
+        if (job && !matchesSelection(response.selection, job.request.scope, job.request.ids)) {
+          send({ version: protocolVersion, kind: 'cancel', jobId: job.request.jobId });
+          setStatus('Capture stopped.');
+          setError(errorLabels['stale-selection']);
+          settle();
+          return;
+        }
         setStatus(current => current === 'Waiting for Penpot…' ? 'Penpot connected.' : current);
         return;
       }
@@ -74,6 +82,8 @@ function Panel() {
         setError(errorLabels[response.code]);
         settle();
       } else if (response.kind === 'result') {
+        if (job.receiving) return;
+        job.receiving = true;
         setStatus('Checking received IR and asset bytes…');
         try {
           const validated = await decodeForExport(validateResult(response.payload, job.request), () => active.current === job);
@@ -93,7 +103,11 @@ function Panel() {
     send({ version: protocolVersion, kind: 'inspect' });
     return () => {
       window.removeEventListener('message', receive);
-      if (active.current) window.clearTimeout(active.current.timer);
+      if (active.current) {
+        send({ version: protocolVersion, kind: 'cancel', jobId: active.current.request.jobId });
+        window.clearTimeout(active.current.timer);
+        active.current = null;
+      }
     };
   }, []);
 
@@ -111,7 +125,7 @@ function Panel() {
       active.current = null;
       setBusy(false);
     }, 90_000);
-    active.current = { request, timer };
+    active.current = { request, timer, receiving: false };
     setBusy(true);
     setError('');
     setResult(null);

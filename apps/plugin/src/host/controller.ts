@@ -1,8 +1,8 @@
 import type { Penpot } from '@penpot/plugin-types';
 import { capture, CaptureError } from './capture';
 import { CaptureJob } from './job';
-import { isReady, matchesSelection, readSelection } from './selection';
-import { protocolVersion, readRequest } from '../protocol';
+import { isReady, readSelection } from './selection';
+import { matchesSelection, protocolVersion, readRequest } from '../protocol';
 import type { CaptureRequest, Response } from '../protocol';
 
 const cancelled = new Error('Cancelled by the user.');

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { buildZip, prepareExport } from '@tessera/exporter';
+import { prepareExport } from '@tessera/exporter';
 import type { ImagePermission } from '@tessera/exporter';
 import { responsiveRoles, validateOverlayConfiguration, validateResponsiveMapping, validateRoutes } from '@tessera/ir';
 import type { DesignIR, OverlayConfiguration, ResponsiveRole } from '@tessera/ir';
@@ -8,6 +8,7 @@ import styles from './panel.module.css';
 import { RouteControls } from './RouteControls';
 import type { PageDraft } from './RouteControls';
 import { OverlayControls } from './OverlayControls';
+import type { ZipRequest, ZipResponse } from './zip.worker';
 
 export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR }) {
   const assets = ir.assets;
@@ -50,12 +51,13 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [download, setDownload] = useState('');
-  const timer = useRef<number | undefined>(undefined);
+  const zipWorker = useRef<Worker | null>(null);
   const objectUrl = useRef('');
   const { prepared } = preflight;
 
   useEffect(() => () => {
-    window.clearTimeout(timer.current);
+    zipWorker.current?.terminate();
+    zipWorker.current = null;
     if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
   }, []);
 
@@ -66,30 +68,49 @@ export function ExportPanel({ capture, ir }: { capture: Payload; ir: DesignIR })
   }
 
   function createZip() {
-    if (!prepared || prepared.blocked || (prepared.partial && !acknowledged) || timer.current !== undefined) return;
+    if (!prepared || prepared.blocked || (prepared.partial && !acknowledged) || zipWorker.current) return;
     dropDownload();
     setError('');
     setBusy(true);
     setStatus('Packaging React source and local assets…');
-    timer.current = window.setTimeout(() => {
-      timer.current = undefined;
-      try {
-        const bytes = buildZip(prepared, acknowledged);
-        objectUrl.current = URL.createObjectURL(new Blob([bytes], { type: 'application/zip' }));
-        setDownload(objectUrl.current);
-        setStatus('Project ZIP ready.');
-      } catch (failure) {
-        setError(failure instanceof Error ? failure.message : 'The project ZIP could not be built.');
-        setStatus('Export stopped.');
-      } finally {
-        setBusy(false);
-      }
-    }, 32);
+    function fail(message: string) {
+      setError(message);
+      setStatus('Export stopped.');
+      setBusy(false);
+    }
+    try {
+      const worker = new Worker(new URL('./zip.worker.ts', import.meta.url), { type: 'module' });
+      zipWorker.current = worker;
+      const retire = () => {
+        if (zipWorker.current !== worker) return false;
+        worker.terminate();
+        zipWorker.current = null;
+        return true;
+      };
+      worker.onmessage = ({ data }: MessageEvent<ZipResponse>) => {
+        if (!retire()) return;
+        if (!data.ok) { fail(data.message); return; }
+        try {
+          objectUrl.current = URL.createObjectURL(new Blob([data.bytes], { type: 'application/zip' }));
+          setDownload(objectUrl.current);
+          setStatus('Project ZIP ready.');
+          setBusy(false);
+        } catch { fail('The project download could not be prepared.'); }
+      };
+      worker.onerror = worker.onmessageerror = () => {
+        if (retire()) fail('The ZIP worker could not complete. Build the project again.');
+      };
+      worker.postMessage({ prepared, acknowledged } satisfies ZipRequest);
+    } catch {
+      zipWorker.current?.terminate();
+      zipWorker.current = null;
+      fail('The ZIP worker could not start. Build the project again.');
+    }
   }
 
   function cancel() {
-    window.clearTimeout(timer.current);
-    timer.current = undefined;
+    zipWorker.current?.terminate();
+    zipWorker.current = null;
     dropDownload();
     setBusy(false);
     setStatus('Export cancelled.');

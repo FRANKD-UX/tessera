@@ -1,6 +1,5 @@
 import type { Board, File, Page, Penpot, Shape } from '@penpot/plugin-types';
 import { limits, scopeSchema, sourceId } from '@tessera/ir';
-import type { Scope } from '@tessera/ir';
 import { qualifiedHostVersion } from '../protocol';
 import type { Selection } from '../protocol';
 
@@ -41,10 +40,4 @@ export function readSelection(host: Penpot): ReadSelection {
     }
   }
   return { view: { status: 'ready', scope: scope.data, selected }, boards, file, page };
-}
-
-export function matchesSelection(selection: Ready, scope: Scope, ids: string[]) {
-  const live = selection.selected.map(shape => shape.id);
-  return selection.scope.fileId === scope.fileId && selection.scope.pageId === scope.pageId &&
-    live.length === ids.length && live.every(id => ids.includes(id));
 }

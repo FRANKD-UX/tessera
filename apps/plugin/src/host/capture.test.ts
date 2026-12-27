@@ -6,7 +6,7 @@ import { capture } from './capture';
 import { connectHost } from './controller';
 import { CaptureJob } from './job';
 import { isReady, readSelection } from './selection';
-import { readRequest, readResponse } from '../protocol';
+import { matchesSelection, readRequest, readResponse } from '../protocol';
 import type { CaptureRequest, Response } from '../protocol';
 import { validateResult } from '../ui/result';
 
@@ -190,6 +190,14 @@ describe('validated bridge and job lifecycle', () => {
     expect(readResponse(event, {} as Window, event.origin)).toBeNull();
     expect(readResponse(event, parent, 'http://localhost:19004')).toBeNull();
     expect(readResponse(event, parent, event.origin)?.kind).toBe('protocol-error');
+    const oversized = { ...event, data: { version: 2, kind: 'result', jobId: request.jobId,
+      payload: { irJson: '{}', bytes: new Array(limits.assets + 1).fill(null), native: [] } } };
+    expect(readResponse(oversized, parent, event.origin)).toBeNull();
+    const first = { id: 'board-a', name: 'A', isBoard: true };
+    const second = { id: 'board-b', name: 'B', isBoard: true };
+    expect(matchesSelection({ status: 'ready', scope: source, selected: [second, first] }, source, ['board-a', 'board-b'])).toBe(true);
+    expect(matchesSelection({ status: 'ready', scope: source, selected: [first, first] }, source, ['board-a', 'board-b'])).toBe(false);
+    expect(matchesSelection({ status: 'ready', scope: { ...source, pageId: 'other-page' }, selected: [first] }, source, ['board-a'])).toBe(false);
   });
 
   it('rejects stale or forged IDs instead of reading any other board', async () => {
@@ -215,6 +223,9 @@ describe('validated bridge and job lifecycle', () => {
     complete(png);
     expect(published.some(item => item.kind === 'result')).toBe(false);
     expect([...test.subscriptions.values()].some(item => item.kind === 'shapechange')).toBe(false);
+    receive({ ...request, jobId: 'retry' });
+    await vi.waitFor(() => expect(published).toContainEqual(expect.objectContaining({ kind: 'result', jobId: 'retry' })));
+    expect(published.some(item => item.kind === 'result' && item.jobId === request.jobId)).toBe(false);
   });
 
   it('rejects a changed scope while an image read is in flight', async () => {
