@@ -1,0 +1,21 @@
+{
+  "version": "2.20.0",
+  "renderer": [
+    "components/v2",
+    "design-tokens/v1",
+    "fdata/objects-map",
+    "fdata/path-data",
+    "fdata/shape-data-type",
+    "layout/grid",
+    "plugins/runtime",
+    "render-wasm/v1",
+    "styles/v2",
+    "text-editor-wasm/v1",
+    "text-editor-wasm/v1-html-paste",
+    "text-editor/v2",
+    "tokens/numeric-input",
+    "variants/v1"
+  ],
+  "appearance": "Light",
+  "selectedBoards": 19
+}

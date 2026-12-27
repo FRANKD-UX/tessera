@@ -39,6 +39,7 @@ const basePort = Number(process.env.TESSERA_AETHER_PORT_BASE ?? 19067);
 const production = `http://127.0.0.1:${basePort + 1}`;
 const development = `http://127.0.0.1:${basePort}`;
 const recheck = process.env.TESSERA_RECHECK === '1';
+const keyboardRecheck = recheck && process.env.TESSERA_RECHECK_KEYBOARD === '1';
 const darkWork = process.env.TESSERA_NATIVE_DARK_WORK_DIR;
 const viewerReferences = darkWork ? await read(darkWork, 'viewer-dark-work.json') : [];
 let origin = development;
@@ -58,7 +59,7 @@ const verifyPath = async path => {
 };
 async function visit(key, theme = 'light') {
   const role = key.split('-')[1], path = pathFor(key);
-  await page.setViewportSize({ width: widths[role], height: 1350 });
+  await page.setViewportSize({ width: widths[role], height: keyboardRecheck ? 1040 : 1350 });
   await page.goto(origin + path);
   await page.locator(`[data-logical-page="${path}"][data-viewport-layout="${role}"]`).waitFor();
   await page.getByLabel('Preview theme').selectOption(themes[theme]);
@@ -67,7 +68,13 @@ async function visit(key, theme = 'light') {
 }
 const press = async (name, role) => { await action(name, role).focus(); await page.keyboard.press('Enter'); };
 const sourceIds = (board, label) => nodeIds.get(references.light[board].layers.find(layer => layer.name === label).id);
-const activate = item => page.locator(`[data-source-id="${nodeIds.get(item.source)}"]`).click();
+async function activate(item) {
+  const control = page.locator(`[data-source-id="${nodeIds.get(item.source)}"]`);
+  if (keyboardRecheck) {
+    await control.focus();
+    await page.keyboard.press('Enter');
+  } else await control.click();
+}
 async function prepare(scenario) {
   await visit(scenario.from);
   if (scenario.setup) {
@@ -154,6 +161,7 @@ try {
       previous.generatedTiming = timing(attempts.at(-1) ?? []);
       previous.generatedAttempts.push(...attempts);
       previous.targetPreloadedOnRecheck = recheck && scenario.to.includes('-');
+      if (keyboardRecheck) previous.keyboardRecheckViewport = page.viewportSize();
       await save('animation-comparison.json', animation);
       return;
     }

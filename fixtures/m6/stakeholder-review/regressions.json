@@ -1,0 +1,74 @@
+[
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "7c524c3f04ee5cb4d29889f751eb785490e2b42ab65f26d8877326295a8dcbb0",
+    "sha256": "012b661b3e107add2508bd568e56ef12c0e9b82edc4dbc66703a3da6e8ba2782",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "kinetic",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "1b8a71f597a79a030ada335d549998acef188ed39468ebc52a22bd93e10621cf",
+    "sha256": "317abf49221bae4335ead90ab6129924396cde1e23d7aba7db733fe01a87f349",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "velora",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "94cbb55e870bf7fa99823cd80f8b71e7e15ef9ffc20936d8939cee1160f8e378",
+    "sha256": "096c1d06f43ec4b5973f632b4e9e66ed38ee51f09584e15653745fe9f0f22397",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "meridian",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "417493c204ba8118d28f092ff8dc47987b5c9fdb5db44e6af56a18e540cbfcf9",
+    "sha256": "0eb46098e2323d8794218748656a7e2be338d88bae00cf422560651b8a114edf",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "monograph",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "af55bb01a915de0d4454d96ea2432166ad5ad4c5a31a3ab806b0bc7c618af6d3",
+    "sha256": "35f2b72335db2d63e80537cff35aa20b752c2e8b6b946f438f0ab4f5cf334a83",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "atlas",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "40565c7c922502730eab8e460f04fcddf9c03395175477dfa14dc751145d2e9a",
+    "sha256": "6085a38c88871cd6607659151675c8f0351b710e14ad4833bd82a63085cff97e",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "vertex",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "1dec0d7870340871753c74de1167b258f560762edde73948949e7bbf797b069c",
+    "sha256": "b5d3b0f105ea1f90eb8947e1425fe20b3b869d7130dc43e373df9eb4e9531092",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "forma",
+    "matchesAcceptedM5": true
+  },
+  {
+    "method": "recompiled published capture",
+    "originalSha256": "d8292b1774c0960e41ef0b648fb56f90e10ab3f90eb5bb0441fbd545b3c0345d",
+    "sha256": "50fc71a2f0279ef74f745d8540c7a6c99f4997fcd32612aa8d8c7b989dfe55a7",
+    "byteIdenticalCompilations": 2,
+    "matchesControl": false,
+    "fixture": "m2",
+    "matchesAcceptedM5": true
+  }
+]

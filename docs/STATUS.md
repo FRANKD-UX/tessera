@@ -1,6 +1,6 @@
 # Project status
 
-**Current milestone:** [M6 packaged qualification](specifications/M6-PACKAGED-QUALIFICATION.md). [M5 is technically accepted](handoffs/M5-ACCEPTANCE.md).
+**Current milestone:** [M6 packaged technical qualification passed](handoffs/M6-PACKAGED-QUALIFICATION.md); awaiting owner acceptance and the separate [licensing/distribution decision](project/M6-LICENSING-DECISION.md).
 
 | Milestone | Status |
 |---|---|
@@ -10,6 +10,6 @@
 | M3 — Design fidelity | [Closed with M3.6 acceptance](handoffs/M3.6-ACCEPTANCE.md); the [M3 scope matrix](testing/M3-CAPABILITY-AND-READINESS.md) retains its qualified limits. |
 | M4 — Layout and behavior | [M4.1 accepted](handoffs/M4.1-ACCEPTANCE.md). [M4.2 accepted](handoffs/M4.2-ACCEPTANCE.md). [M4.3 accepted](handoffs/M4.3-ACCEPTANCE.md). [M4.4 accepted](handoffs/M4.4-ACCEPTANCE.md). [M4.5 accepted within scope](handoffs/M4.5-ACCEPTANCE.md). [M4.6 AETHER qualified within stated scope](handoffs/M4.6-INTEGRATED-QUALIFICATION.md). |
 | M5 — Hardening | [Technically accepted](handoffs/M5-ACCEPTANCE.md) |
-| M6 — Packaged qualification | [Authorized](specifications/M6-PACKAGED-QUALIFICATION.md); separate licensing/distribution decision pending |
+| M6 — Packaged qualification | [Technically qualified; at stakeholder review](handoffs/M6-PACKAGED-QUALIFICATION.md) |
 
 KINETIC passed 21 settled comparisons, nine normalized motion sequences, generated wall-clock timing and reduced-motion and cleanup checks. Native wall-clock evidence is qualified only where the captured frame cadence met the gate.

@@ -4,7 +4,7 @@ Tessera aims to make visual design portable through a faithful, maintainable Pen
 
 ## Current phase
 
-The project is at M0 planning and capability discovery. Read the [engineering specification](docs/ENGINEERING-SPEC.md) and [agent instructions](AGENTS.md). No working plugin has been released yet.
+The plugin works in the [qualified local scope](apps/plugin/README.md) and has not been publicly released. Read the [status](docs/STATUS.md), [engineering specification](docs/ENGINEERING-SPEC.md), and [agent instructions](AGENTS.md).
 
 ## How to participate
 
@@ -12,10 +12,10 @@ The project is at M0 planning and capability discovery. Read the [engineering sp
 - Use synthetic or redistributable examples; never upload private customer designs, credentials or unlicensed assets.
 - Keep changes focused. Include reproducible steps, tests and visual evidence where appropriate.
 - Explicitly document unsupported design properties and limitations. Fidelity is more important than silently generating plausible code.
-- Submit a pull request explaining the affected requirement, testing performed and any known gaps.
+- When code contributions open, submit a pull request explaining the affected requirement, testing performed and any known gaps.
 
 ## Licensing
 
-The repository is public; an open-source license has not yet been selected. The project must review upstream reuse and licensing obligations before accepting code contributions or distributing a release. Until then, issues and technical discussion are welcome; do not assume a license grant from public visibility.
+The repository is public; an open-source license has not yet been selected. See the pending [project and scaffold decisions](docs/project/M6-LICENSING-DECISION.md). Until clearance, the project welcomes issues and technical discussion and holds code contributions and release distribution. Public visibility does not grant a license.
 
 For security concerns, avoid publishing secrets or exploit details in a public issue.

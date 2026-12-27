@@ -1,5 +1,10 @@
 # Architecture decisions
 
+## M6 packaged qualification
+
+- Qualify the full reproducible plugin package from `m5-accepted` on self-hosted Penpot; retain the existing architecture and AETHER regression baseline. Document the exact installation, independent export, compatibility and audit evidence in the [M6 handoff](handoffs/M6-PACKAGED-QUALIFICATION.md).
+- Keep technical acceptance separate from the [pending tool/scaffold grants and distribution notices](project/M6-LICENSING-DECISION.md).
+
 ## M5 hardening
 
 - Keep IR v1 and bridge v2 compatible. Reject over-budget collections at the wire/IR boundary, revalidate image batches and portable archive tree paths at the exporter boundary, and preserve the existing bytes for valid exports.

@@ -2,9 +2,9 @@
 
 **Design visually. Export faithfully.**
 
-Tessera is a planned Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
+Tessera is a Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
 
-> **Status:** [M4.6 accepted](docs/handoffs/M4.6-ACCEPTANCE.md). The [plugin](apps/plugin/README.md) exports supported boards and explicitly mapped responsive routes from Penpot 2.20.0 to an editable standalone React/Vite project. [M5 technical qualification](docs/handoffs/M5-HARDENING.md) is at stakeholder review.
+> **Status:** [M6 packaged technical qualification passed](docs/handoffs/M6-PACKAGED-QUALIFICATION.md) and is awaiting owner acceptance. The [plugin](apps/plugin/README.md) exports supported boards and explicitly mapped responsive routes from Penpot 2.20.0 to an editable standalone React/Vite project. Public distribution awaits the separate [licensing decision](docs/project/M6-LICENSING-DECISION.md).
 
 ## The goal
 
@@ -17,9 +17,9 @@ npm install
 npm run dev
 ```
 
-The M2 export preserves the qualified static board features and runs without Penpot or AI inference. These commands run from the extracted project, not the Tessera repository.
+The export preserves supported design, layout and interaction features and runs without Penpot or AI inference. Run these commands from the extracted project root. `npm run build` type-checks and creates the production output; `npm run preview` serves it locally. Routed exports include hosting instructions for deep-link fallback.
 
-## Planned capabilities
+## Capabilities within the qualified scope
 
 - Design tokens, themes, typography, visual effects and assets.
 - Reusable components, variants and overrides.
@@ -48,7 +48,7 @@ The stack is TypeScript, React, Vite, CSS Modules, npm workspaces, Vitest and Pl
 | M3 | Components, tokens and visual fidelity |
 | M4 | Layouts, responsive mappings, interactions and motion; [accepted](docs/handoffs/M4.6-ACCEPTANCE.md) |
 | M5 | [Security, reliability and testing](docs/specifications/M5-HARDENING.md) |
-| M6 | Packaged qualification and release acceptance |
+| M6 | [Packaged qualification and release acceptance](docs/specifications/M6-PACKAGED-QUALIFICATION.md) |
 
 ### M3 delivery sequence
 

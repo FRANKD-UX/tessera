@@ -1,6 +1,6 @@
 # M5 readiness after integrated qualification
 
-This records release preparation. The [M4.6 acceptance](../handoffs/M4.6-ACCEPTANCE.md) authorizes M5; packaged release qualification remains M6.
+This records release preparation. [M5 technical qualification was accepted](../handoffs/M5-ACCEPTANCE.md); the [M6 licensing and distribution decision](M6-LICENSING-DECISION.md) tracks the separate release clearance.
 
 The [M4.6.1 recovery](../../fixtures/m4.6/stakeholder-review/recovery/) closed the five visual and two generated cadence gates in the qualified environment. Keep renderer-specific text parity, frame cadence under trace/load, and inconclusive native elapsed timing in compatibility work.
 

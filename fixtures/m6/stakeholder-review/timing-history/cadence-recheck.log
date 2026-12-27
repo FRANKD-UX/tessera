@@ -1,0 +1,25 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   motionFailed: [
++     'home-dissolve'
++   ],
+-   motionFailed: [],
+    visualFailed: []
+  }
+
+    at file:///home/frankd/RiderProjects/tessera/tests/e2e/aether-qualify.mjs:206:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { visualFailed: [], motionFailed: [ 'home-dissolve' ] },
+  expected: { visualFailed: [], motionFailed: [] },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.23.4

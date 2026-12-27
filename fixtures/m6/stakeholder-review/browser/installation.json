@@ -1,0 +1,16 @@
+{
+  "origin": "http://localhost:19003",
+  "manifest": {
+    "name": "Tessera M2",
+    "description": "Capture a selected Penpot board and download editable React source",
+    "code": "plugin.js",
+    "version": 2,
+    "permissions": [
+      "content:read",
+      "library:read",
+      "allow:downloads"
+    ]
+  },
+  "previousEntryRemoved": true,
+  "consent": "'TESSERA M2' PLUGIN WANTS ACCESS TO:\n\nRead the content of files that users have access to.\n\nRead your libraries and assets.\n\nStart file downloads.\n\nPlease note that this plugin is created by an external party, so ensure you trust it before granting access. Your data privacy and security are important to us. If you have any concerns, please contact support.\nCANCEL\nALLOW"
+}

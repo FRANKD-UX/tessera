@@ -1,6 +1,6 @@
 # M5 — Hardening qualification
 
-**Technical gates passed; awaiting stakeholder acceptance.** Branch: `feature/m5-hardening`. [M4.6 acceptance](M4.6-ACCEPTANCE.md) pins the unchanged export and original/corrective evidence at `m4.6-accepted`. The [M5 gates](../specifications/M5-HARDENING.md) come from the Tessera engineering spec and roadmap. Review build: [AETHER on loopback](http://127.0.0.1:19071/), one dedicated Chrome tab.
+**[Technical qualification accepted](M5-ACCEPTANCE.md).** Branch: `feature/m5-hardening`. [M4.6 acceptance](M4.6-ACCEPTANCE.md) pins the unchanged export and original/corrective evidence at `m4.6-accepted`. The [M5 gates](../specifications/M5-HARDENING.md) come from the Tessera engineering spec and roadmap. Review build: [AETHER on loopback](http://127.0.0.1:19071/), one dedicated Chrome tab.
 
 ## What changed
 

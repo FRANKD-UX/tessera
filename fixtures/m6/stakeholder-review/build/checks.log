@@ -1,0 +1,26 @@
+v22.23.4
+10.9.9
+c8da48c35cb16ebd6663c9e9d12310a7dd8827ce
+
+> lint
+> eslint .
+
+
+> typecheck
+> tsc --noEmit
+
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 /tmp/opencode/tessera-m6/clean
+
+
+ Test Files  13 passed (13)
+      Tests  57 passed (57)
+   Start at  10:31:49
+   Duration  3.53s (import 38%, transform 35%, tests 25%, worker 2%)
+
+    Isolate  13 workers spawned · ~282ms startup each (spawn + environment, per file)
+             at least ~940ms faster with isolate: false — reuses workers across files instead of one per file
