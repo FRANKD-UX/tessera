@@ -1,6 +1,6 @@
 # Project status
 
-**Current work:** First-release preparation after [M6 technical acceptance](handoffs/M6-ACCEPTANCE.md). Public release awaits the separate licensing and distribution decisions.
+**Current work:** [Tessera 0.1.0 distribution qualified](handoffs/FIRST-DISTRIBUTION-QUALIFICATION.md) after [M6 technical acceptance](handoffs/M6-ACCEPTANCE.md). Scoped licensing is applied; publication awaits Frank's final decision.
 
 | Milestone | Status |
 |---|---|

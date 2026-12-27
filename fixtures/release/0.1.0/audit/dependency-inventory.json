@@ -1,0 +1,84 @@
+{
+  "chunks": [
+    {
+      "file": "assets/zip.worker-0LJKjCyA.js",
+      "scope": "worker",
+      "sha256": "227506e5cac170035a5241233199a22b7114df7db33067c32257c3ef612b9813",
+      "dependencies": [
+        "fflate",
+        "zod"
+      ]
+    },
+    {
+      "file": "assets/index-D_1rOGFA.js",
+      "scope": "UI",
+      "sha256": "f0cdd5abca59f5cab966fdf3a157225bae5e08466ac3d8213f6a994e1c851a9e",
+      "dependencies": [
+        "@noble/hashes",
+        "fflate",
+        "react",
+        "react-dom",
+        "scheduler",
+        "zod"
+      ]
+    },
+    {
+      "file": "plugin.js",
+      "scope": "host",
+      "sha256": "71c163b38208e928cbb8faa903afe03f273d63e23d2d5b60f619b8208852710b",
+      "dependencies": [
+        "@noble/hashes",
+        "zod"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "@noble/hashes",
+      "version": "2.5.1",
+      "license": "MIT",
+      "notice": "licenses/third-party/noble-hashes-2.5.1-LICENSE.txt",
+      "noticeSha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec"
+    },
+    {
+      "name": "fflate",
+      "version": "0.8.4",
+      "license": "MIT",
+      "notice": "licenses/third-party/fflate-0.8.4-LICENSE.txt",
+      "noticeSha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "notice": "licenses/third-party/react-19.3.1-LICENSE.txt",
+      "noticeSha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "notice": "licenses/third-party/react-dom-19.3.1-LICENSE.txt",
+      "noticeSha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "notice": "licenses/third-party/scheduler-0.28.0-LICENSE.txt",
+      "noticeSha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "license": "MIT",
+      "notice": "licenses/third-party/zod-4.6.7-LICENSE.txt",
+      "noticeSha256": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+    }
+  ],
+  "fontNotices": [
+    "ofl-sourcesanspro.txt",
+    "ofl-worksans.txt"
+  ],
+  "verifiedAgainstFinalTar": true
+}

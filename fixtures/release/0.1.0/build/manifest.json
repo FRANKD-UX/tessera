@@ -1,0 +1,7 @@
+{
+  "name": "Tessera",
+  "description": "Export selected Penpot boards as editable React and TypeScript projects",
+  "code": "plugin.js",
+  "version": 2,
+  "permissions": ["content:read", "library:read", "allow:downloads"]
+}

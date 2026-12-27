@@ -1,6 +1,6 @@
 # First-release candidate handoff
 
-**Candidate staged for internal review; publication is gated.** [M6 is technically accepted](M6-ACCEPTANCE.md) at `5d98337b64f88c64ff14a4dd3ae28c7d5fbb8bbe`. This work prepares distribution and adoption without changing production code, the accepted AETHER export, or ADA Desktop.
+**Historical pre-approval candidate.** [M6 is technically accepted](M6-ACCEPTANCE.md) at `5d98337b64f88c64ff14a4dd3ae28c7d5fbb8bbe`. The later [licensing approval](../release/LICENSE-APPROVAL.md) and [0.1.0 distribution qualification](FIRST-DISTRIBUTION-QUALIFICATION.md) supersede the earlier release-preparation decision; the artifacts below remain unchanged.
 
 ## Local artifacts and checks
 

@@ -1,0 +1,1 @@
+Every file of the fresh production build matches the accepted M6 build.

@@ -1,0 +1,9 @@
+{
+  "candidate": "dac568719dacfecd77c4f92a7eedc5a6bccc7d5c",
+  "cachedModule": "assets/index-zHPBF5zq.js",
+  "cachedModuleStatus": 404,
+  "servedModule": "assets/index-D_1rOGFA.js",
+  "oldValidator": "W/\"542-946684800000\"",
+  "diagnosis": "Equal-length HTML and fixed TAR mtime shared a weak ETag; the browser used the prior HTML.",
+  "followUp": "Proper title, no-store entry preview, old validator revalidated with 200; actual reinstall and capture passed."
+}

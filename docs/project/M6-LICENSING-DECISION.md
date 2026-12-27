@@ -1,6 +1,6 @@
-# M6 licensing and distribution decision — pending
+# M6 licensing and distribution options — historical
 
-The [M0 licensing review](../discovery/M0-LICENSING-REVIEW.md) recommended separate terms for Tessera and for reusable code copied into exports. Neither that recommendation nor the M4–M6 technical acceptances grants a license. The [first-release approval checklist](../release/LICENSE-APPROVAL.md) records draft placement and verified artifact notices. Public repository visibility does not remove the [contribution hold](../../CONTRIBUTING.md#licensing). Local development, qualification, and review may continue.
+This brief records options considered before Frank approved Apache-2.0 for original tool code and MIT for original scaffold. The [recorded approval](../release/LICENSE-APPROVAL.md) and [applied scope](../../LICENSING.md) supersede the provisional recommendation below. Public release remains a separate decision.
 
 ## Decisions for Frank and other relevant rights holders
 

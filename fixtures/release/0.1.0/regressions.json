@@ -1,0 +1,74 @@
+[
+  {
+    "fixture": "kinetic",
+    "unchangedEntries": 43,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "893291946e49fac861e9d7f73decc14d6116cb512d243d265488f442f44b8ee0"
+  },
+  {
+    "fixture": "velora",
+    "unchangedEntries": 48,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "400ab8a669a1937742c25f70fed66dc75f6d9de4859ecdd2aa2b8885406b7334"
+  },
+  {
+    "fixture": "meridian",
+    "unchangedEntries": 51,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "190d38b2d0a8f6e535dffcd3061846e3955cafe6ccff1c865464349249555647"
+  },
+  {
+    "fixture": "monograph",
+    "unchangedEntries": 47,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "897a4ab4ce9bc2d07deea3d19efd6e1985bd930efcf1e7d2b24fb79926f56391"
+  },
+  {
+    "fixture": "atlas",
+    "unchangedEntries": 31,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "c04682fa54ee155602cfd178cf251297d092b3088184116a7a906f983621deff"
+  },
+  {
+    "fixture": "vertex",
+    "unchangedEntries": 39,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "07dfa9581e99e014ad4a8f7d80f0372282ed347c2a5e33aa1351ba54a705923a"
+  },
+  {
+    "fixture": "forma",
+    "unchangedEntries": 38,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "101dd395c319ac6543cfea5d31aecc2e03dfe3d8dd33ac8faf7ad423708fe862"
+  },
+  {
+    "fixture": "m2",
+    "unchangedEntries": 21,
+    "added": [
+      "licenses/tessera-scaffold-MIT.txt",
+      "licenses/tessera-scaffold-scope.txt"
+    ],
+    "sha256": "3ab0ed753d09392bfc95efa9f9e0f38da60d8b2290ebf1f4496aee2f70521108"
+  }
+]

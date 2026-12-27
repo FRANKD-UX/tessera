@@ -1,0 +1,17 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('iframe[src*="19003"]').contentFrame().getByTestId('selection').filter({ hasText: /Capture will include only/ }) to be visible
+
+    at captureAether (/home/frankd/RiderProjects/tessera/tests/e2e/aether-capture.mjs:49:86)
+    at async file:///home/frankd/RiderProjects/tessera/tests/e2e/aether-export.mjs:17:3 {
+  log: [
+    `  - waiting for locator('iframe[src*="19003"]').contentFrame().getByTestId('selection').filter({ hasText: /Capture will include only/ }) to be visible`
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.4

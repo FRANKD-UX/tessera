@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "commit": "0b443b3ebbf4a28b36746bee3e792488aa91c94f",
+  "penpotOrigin": "http://localhost:19001",
+  "pluginOrigin": "http://localhost:19003",
+  "node": "v22.23.4",
+  "npm": "10.9.9",
+  "lockSha256": "ea0b915337865fd4cec10ad80e80ef0103823d8da07e83ebfd84ec311c08a7ef"
+}

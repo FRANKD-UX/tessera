@@ -1,0 +1,15 @@
+{
+  "pluginSha256": "9b3c4e34ae30ea2d0ef873170ed82f65af953cdc0353fcd383924248d4877ebb",
+  "zipSha256": "a30aa62807023203fef75808ceeba161951e77a7f7af56a35cb2260f28f4e8f2",
+  "referenceZipSha256": "6a14947d7394038450f20f9bb7a85326f418a9d91b0b99813e46ffa88d2a01ea",
+  "pluginFiles": 26,
+  "unchangedExportFiles": 52,
+  "addedExportFiles": [
+    "licenses/tessera-scaffold-MIT.txt",
+    "licenses/tessera-scaffold-scope.txt"
+  ],
+  "changedExportFiles": [],
+  "verifiedAssets": 17,
+  "findings": [],
+  "method": "archive metadata/path policy, exact bytes, manifest assets/notices, targeted content scan; not a complete security audit"
+}

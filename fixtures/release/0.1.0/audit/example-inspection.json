@@ -1,0 +1,13 @@
+{
+  "sha256": "748eb59553ebbc30e85267831c7354e0d540bfd67a1c04b118063aef23b0396c",
+  "members": [
+    "AETHER-PHOTO-CREDITS.md",
+    "AETHER-ZIP.sha256",
+    "BUILD-PROVENANCE.json",
+    "README.txt",
+    "aether-react-project.zip"
+  ],
+  "type": "regular files only",
+  "matchesTestedZip": true,
+  "creditsPresent": true
+}
