@@ -36,6 +36,8 @@ export const limits = {
   irChars: 4 * 1024 * 1024,
   nativeChars: 64 * 1024,
   totalNativeChars: 512 * 1024,
+  actions: 2048,
+  flows: 64,
 } as const;
 
 export const sourceId = z.string().regex(/^[a-zA-Z0-9_-]{1,64}$/);
@@ -195,13 +197,13 @@ export const irSchema = z.strictObject({
   responsive: responsiveSchema.optional(),
   routes: routesSchema.optional(),
   overlays: overlayConfigurationSchema.optional(),
-  overlayActions: z.array(overlayActionSchema).max(2048).optional(),
-  flows: z.array(prototypeFlowSchema).max(64).optional(),
+  overlayActions: z.array(overlayActionSchema).max(limits.actions).optional(),
+  flows: z.array(prototypeFlowSchema).max(limits.flows).optional(),
   nodes: z.array(node).min(1).max(limits.nodes),
   components: z.array(componentRecordSchema).max(limits.nodes),
   tokens: z.strictObject({ catalog: observed(z.union([z.tuple([]), tokenCatalogSchema])) }),
   assets: z.array(asset).max(limits.assets),
-  interactions: z.array(navigationSchema).max(2048),
+  interactions: z.array(navigationSchema).max(limits.actions),
   diagnostics: z.array(diagnosticSchema).max(limits.diagnostics),
 });
 
@@ -337,6 +339,15 @@ export function parseIR(json: string): IRResult {
   let input: unknown;
   try { input = JSON.parse(json); }
   catch { return { ok: false, issue: 'IR is not valid JSON.' }; }
+  if (input && typeof input === 'object') {
+    const fields = input as Record<string, unknown>;
+    const maximum = { boards: limits.boards, nodes: limits.nodes, components: limits.nodes, assets: limits.assets,
+      interactions: limits.actions, overlayActions: limits.actions, flows: limits.flows, diagnostics: limits.diagnostics };
+    for (const [field, count] of Object.entries(maximum)) {
+      const entries = fields[field];
+      if (Array.isArray(entries) && entries.length > count) return { ok: false, issue: `IR ${field} exceeds its count limit.` };
+    }
+  }
   const result = irSchema.safeParse(input);
   if (!result.success) {
     const path = result.error.issues[0]?.path.join('.') || 'envelope';

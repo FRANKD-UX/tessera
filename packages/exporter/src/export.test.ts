@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { strFromU8, unzipSync } from 'fflate';
 import { describe, expect, it } from 'vitest';
-import { assetId, nodeId } from '@tessera/ir';
+import { assetId, limits, nodeId } from '@tessera/ir';
 import type { DesignIR } from '@tessera/ir';
 import { buildZip, prepareExport } from './index';
 import type { ImagePermission } from './index';
@@ -171,8 +171,39 @@ describe('editable source and project ZIP', () => {
     expect(multiple.diagnostics).toContainEqual(expect.objectContaining({ code: 'ONE_BOARD', severity: 'fatal' }));
     expect(() => buildZip(multiple, true)).toThrow('blocking');
     const plan = prepareExport(JSON.stringify(selectBoard(1)), [attachment]);
-    for (const path of ['../escape', 'src/aux.js', 'src\\escape.ts', 'PACKAGE.JSON']) {
+    for (const path of ['../escape', 'src/aux.js', 'src\\escape.ts', 'PACKAGE.JSON', 'src', 'src/ASSETS/picture.png', 'src/pages', 'package.json/child']) {
       expect(() => buildZip({ ...plan, files: new Map([...plan.files, [path, 'unsafe']]) }, true)).toThrow('path');
     }
+    for (const paths of [['one', 'one/two'], ['one/two', 'one'], ['One/first', 'one/second']]) {
+      const files = new Map(paths.map(path => [path, 'content']));
+      expect(() => buildZip({ ...plan, files }, true)).toThrow('path');
+    }
+  });
+
+  it('bounds external attachments before hashing and bounds entry count and UTF-8 bytes before packaging', () => {
+    const ir = JSON.stringify(selectBoard(1));
+    const many = Array.from({ length: limits.assets + 1 }, (_, index) => ({ id: `image-${index}`, data: png }));
+    expect(() => prepareExport(ir, many)).toThrow('Too many image attachments');
+    expect(() => prepareExport(ir, [{ ...attachment, data: new Uint8Array(limits.assetBytes + 1) }])).toThrow('byte limit');
+    const large = new Uint8Array(limits.assetBytes);
+    expect(() => prepareExport(ir, Array.from({ length: 5 }, (_, index) => ({ id: `image-${index}`, data: large })))).toThrow('total byte limit');
+    const plan = prepareExport(ir, [attachment]);
+    const files = new Map(Array.from({ length: 2049 }, (_, index) => [`entry-${index}`, '']));
+    expect(() => buildZip({ ...plan, files }, true)).toThrow('entry limit');
+    expect(() => buildZip({ ...plan, files: new Map([['text.txt', 'é'.repeat(7 * 1024 * 1024)]]) }, true)).toThrow('size limit');
+  });
+
+  it('fails malformed or over-limit IR before export and keeps CSS, SVG and URLs typed', () => {
+    const ir = selectBoard(0);
+    expect(() => prepareExport('{', [])).toThrow('not valid JSON');
+    expect(() => prepareExport(' '.repeat(limits.irChars + 1), [])).toThrow('size limit');
+    expect(() => prepareExport(JSON.stringify({ ...ir, nodes: new Array(limits.nodes + 1).fill(null) }), [])).toThrow('nodes exceeds');
+    const [root] = ir.nodes;
+    const badInputs = [
+      { ...ir, interactions: [{ kind: 'external', sourceId: root!.id, url: 'https://example.test@elsewhere.test/' }] },
+      { ...ir, nodes: [{ ...root, geometry: { ...root!.geometry, pathData: { state: 'value', value: 'M0,0 <svg>' } } }, ...ir.nodes.slice(1)] },
+      { ...ir, nodes: [{ ...root, paint: { ...root!.paint, fills: { state: 'value', value: [{ state: 'value', value: { kind: 'solid', color: 'red; outline: 0' } }] } } }, ...ir.nodes.slice(1)] },
+    ];
+    for (const input of badInputs) expect(() => prepareExport(JSON.stringify(input), [])).toThrow('Invalid IR field');
   });
 });

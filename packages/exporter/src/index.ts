@@ -61,6 +61,13 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
     if (!verified.ok) throw new Error(verified.issue);
     ir.routes = verified.routes;
   }
+  if (attachments.length > limits.assets) throw new Error('Too many image attachments.');
+  let attachmentBytes = 0;
+  for (const { data } of attachments) {
+    if (!(data instanceof Uint8Array) || data.byteLength > limits.assetBytes) throw new Error('An image attachment exceeds its byte limit or is invalid.');
+    attachmentBytes += data.byteLength;
+  }
+  if (attachmentBytes > limits.totalAssetBytes) throw new Error('Image attachments exceed the total byte limit.');
   const byId = new Map(attachments.map(attachment => [attachment.id, attachment.data]));
   if (byId.size !== attachments.length) throw new Error('Duplicate image attachments.');
   const images = new Map<string, LocalImage>();
@@ -134,20 +141,40 @@ export function prepareExport(irJson: string, attachments: readonly Attachment[]
   return { files, diagnostics, partial, blocked };
 }
 
+const directories = ['src/assets', 'src/components', 'src/pages', 'src/styles'];
+const maxArchiveBytes = limits.totalAssetBytes + 4 * 1024 * 1024;
+
 function validateFiles(files: ReadonlyMap<string, FileData>) {
+  if (files.size > 2048) throw new Error('The project exceeds the archive entry limit.');
   const allowedSegment = /^[a-zA-Z0-9_-][a-zA-Z0-9_.-]*$/;
   const windowsReserved = /^(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i;
-  const paths = new Set<string>();
+  const paths = new Map<string, string>();
+  function claim(path: string, directory: boolean) {
+    const key = path.toLowerCase();
+    const spelling = directory ? `${path}/` : path;
+    const seen = paths.get(key);
+    if (seen !== undefined && (!directory || seen !== spelling)) throw new Error('The output contains an invalid or colliding path.');
+    paths.set(key, spelling);
+  }
+  claim('src', true);
+  for (const directory of directories) claim(directory, true);
   let size = 0;
   for (const [path, value] of files) {
-    const key = path.toLowerCase();
-    if (path.length > 200 || path.split('/').some(part => !allowedSegment.test(part) || part.endsWith('.') || windowsReserved.test(part)) || paths.has(key)) {
+    const parts = path.split('/');
+    if (path.length > 200 || parts.some(part => !allowedSegment.test(part) || part.endsWith('.') || windowsReserved.test(part))) {
       throw new Error('The output contains an invalid or colliding path.');
     }
-    paths.add(key);
-    size += typeof value === 'string' ? strToU8(value).byteLength : value.byteLength;
+    for (let depth = 1; depth < parts.length; depth++) claim(parts.slice(0, depth).join('/'), true);
+    claim(path, false);
+    if (typeof value === 'string') {
+      if (value.length > maxArchiveBytes - size) throw new Error('The project exceeds the archive size limit.');
+      size += strToU8(value).byteLength;
+    } else {
+      if (!(value instanceof Uint8Array)) throw new Error('The archive contains invalid file data.');
+      size += value.byteLength;
+    }
+    if (size > maxArchiveBytes) throw new Error('The project exceeds the archive size limit.');
   }
-  if (size > limits.totalAssetBytes + 4 * 1024 * 1024) throw new Error('The project exceeds the archive size limit.');
 }
 
 /** The ZIP is assembled entirely in memory, with fixed timestamps and stable order. */
@@ -159,8 +186,8 @@ export function buildZip(prepared: PreparedExport, acknowledgeWarnings: boolean)
   validateFiles(prepared.files);
   const entries: Zippable = Object.create(null) as Zippable;
   const mtime = new Date(2000, 0, 1);
-  for (const directory of ['src/assets/', 'src/components/', 'src/pages/', 'src/styles/']) {
-    entries[directory] = [new Uint8Array(), { mtime, attrs: 0x10 }];
+  for (const directory of directories) {
+    entries[`${directory}/`] = [new Uint8Array(), { mtime, attrs: 0x10 }];
   }
   for (const [path, value] of [...prepared.files].sort(sortByKey)) {
     entries[path] = [typeof value === 'string' ? strToU8(value) : value, { mtime }];
