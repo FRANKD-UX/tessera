@@ -12,6 +12,7 @@ export async function verifyCaptureCancellation(ui, frame, output) {
   assert.equal(await ui.getByTestId('ir').count(), 0);
   assert.equal(await ui.getByRole('link', { name: 'Download project ZIP' }).count(), 0);
   assert(await capture.isEnabled());
+  await status.scrollIntoViewIfNeeded();
   await frame.screenshot({ path: join(output, 'capture-cancelled.png') });
 }
 
@@ -34,6 +35,7 @@ export async function verifyZipRecovery(page, ui, frame, output) {
     await ui.getByRole('button', { name: 'Cancel ZIP build' }).dispatchEvent('click');
     await status.filter({ hasText: 'Export cancelled.' }).waitFor();
     assert.equal(await link.count(), 0);
+    await status.scrollIntoViewIfNeeded();
     await frame.screenshot({ path: join(output, 'zip-cancelled.png') });
   } finally {
     release();
@@ -46,6 +48,7 @@ export async function verifyZipRecovery(page, ui, frame, output) {
     await status.filter({ hasText: 'Export stopped.' }).waitFor();
     assert.equal(await link.count(), 0);
     assert(await build.isEnabled());
+    await status.scrollIntoViewIfNeeded();
     await frame.screenshot({ path: join(output, 'zip-failed.png') });
   } finally { await context.unroute(workerScript, reject); }
   await writeFile(join(output, 'recovery.json'), `${JSON.stringify({ captureCancelledWithoutIR: true, zipWorkerStartupCancelled: true,

@@ -141,6 +141,15 @@ describe('scoped capture and IR validation', () => {
     expect(ir.diagnostics.some(item => item.code === 'NAME_LIMIT' && item.sourceIds[0] === ir.nodes[1]?.id)).toBe(true);
   });
 
+  it('accepts exactly the node ceiling and stops an oversized tree', async () => {
+    const sample = fixture();
+    const makeChild = (index: number): FixtureShape => ({ ...shape(`node-${index}`, 'rectangle', index), parent: sample.first });
+    sample.first.children = Array.from({ length: limits.nodes - 1 }, (_, index) => makeChild(index));
+    expect(parse((await run(sample)).irJson).nodes).toHaveLength(limits.nodes);
+    sample.first.children.push(makeChild(limits.nodes - 1));
+    await expect(run(sample)).rejects.toMatchObject({ code: 'limit' });
+  });
+
   it('rejects malformed data, detached children, duplicate roots, cycles and unlinked observations', async () => {
     const valid = parse((await run()).irJson);
     expect(parseIR('{')).toMatchObject({ ok: false });
