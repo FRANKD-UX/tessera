@@ -4,7 +4,7 @@
 
 Tessera is a Penpot-to-React compiler for designers and developers who want to turn editable visual designs into standalone frontend applications without hand-coding every visual detail.
 
-> **Status:** [M6 technical qualification accepted](docs/handoffs/M6-ACCEPTANCE.md). Tessera **0.1.0** is the first distribution candidate. The scoped licenses are approved and applied; publication requires the separate final decision.
+> **Status:** [Tessera v0.1.0 is published](https://github.com/FRANKD-UX/tessera/releases/tag/v0.1.0). The [publication record](docs/handoffs/TESSERA-0.1.0-PUBLICATION.md) lists verified hashes, qualification scope and remaining limitations. The initial roadmap is closed; the next phase is real-world adoption.
 
 ## Quick-start
 

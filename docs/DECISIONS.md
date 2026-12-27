@@ -2,6 +2,8 @@
 
 ## First distribution: approved licensing and release boundary
 
+- Frank accepted the final distribution qualification at `e3882bd` and authorized `v0.1.0` at `0b443b3` with the three pinned assets. Publication and anonymous verification are complete; see the [publication record](handoffs/TESSERA-0.1.0-PUBLICATION.md). The initial roadmap is closed. Default-branch integration is a separate decision.
+
 - Frank explicitly confirmed authority and approved Apache-2.0 for original tool code, MIT for original scaffold copied into exports, and artifact-specific notices subject to third-party terms. Use Frank as named in the approval. [Scope and notices](../LICENSING.md) exclude user designs, dependency code, fonts and media from these grants.
 - Qualify the existing plugin version `0.1.0` as a separately named distribution. Preserve `m6-accepted` and its original artifacts and keep the final publication decision separate. The distribution change adds the two scoped scaffold notice files to new exports and replaces the milestone display label in Penpot; generated application logic and dependency locks are unchanged.
 

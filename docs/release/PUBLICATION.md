@@ -1,6 +1,6 @@
-# Tessera 0.1.0 publication commands — on hold
+# Tessera 0.1.0 publication commands — completed
 
-Run only after Frank records the final distribution decision and authorizes publication of this exact set. The branch contains qualification evidence; no GitHub Release or marketplace entry has been created. Do not merge `main` as part of these commands.
+Frank accepted the final distribution qualification and authorized this exact set. The commands below were executed on 2026-12-27; see the [public verification record](../handoffs/TESSERA-0.1.0-PUBLICATION.md). Retained for history: do not rerun to replace published assets. No marketplace entry was created, and `main` was not merged.
 
 The prepared `v0.1.0` tag identifies the sources built into the package (`0b443b3ebbf4a28b36746bee3e792488aa91c94f`). The later branch commits carry the distribution evidence. Existing acceptance tags are independent and are never moved. Use the following verified asset files and prepared release description:
 
