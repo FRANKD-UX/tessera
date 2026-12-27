@@ -9,7 +9,7 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 ## Execution
 
 - M3 is closed within its [qualified scope](docs/handoffs/M3.6-ACCEPTANCE.md), and [M4.2 is accepted](docs/handoffs/M4.2-ACCEPTANCE.md). Preserve baseline evidence and consult the architecture, IR and M0 capability matrix before extending the pipeline.
-- [M4.3](docs/handoffs/M4.3-ACCEPTANCE.md), [M4.4](docs/handoffs/M4.4-ACCEPTANCE.md), and [M4.5](docs/handoffs/M4.5-ACCEPTANCE.md) are accepted. Execute M4.6 only on `feature/m4-responsive-interactions`. Stop for stakeholder review before M5.
+- [M4.6 is accepted](docs/handoffs/M4.6-ACCEPTANCE.md). Preserve its original and corrective evidence. Execute M5 hardening on `feature/m5-hardening` and stop for stakeholder review before M6 or merging into `main`.
 - Follow the milestone sequence and acceptance gates in the specification. Preserve stable contracts and use small, reviewable commits.
 - Report unsupported or uncertain properties and interactions explicitly; do not invent missing metadata or silently discard it.
 - Keep design access read-only. Do not use private APIs, fork Penpot, deploy publicly, purchase services or send private designs to external inference without explicit approval.
@@ -23,6 +23,6 @@ Tessera is an independent Penpot-to-React compiler. The designer authors the des
 - Save screenshots to disk before navigating away and compare pixels and geometry programmatically. The stakeholder review uses the same single tab in place of separate review tabs. Preserve all visual thresholds, functional checks and evidence requirements.
 - Close agent-created temporary tabs and browser processes after use, and keep only necessary local servers running. Leave Frank's personal tabs and unrelated processes alone.
 
-## First task
+## Current task
 
-Deliver [M4.6 Integrated Interactive Qualification](docs/specifications/M4.6-INTEGRATED-QUALIFICATION.md), including live AETHER qualification. Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.
+Deliver [M5 hardening](docs/specifications/M5-HARDENING.md). Author synthetic fixtures separately from the read-only production plugin. No public deployment or paid budget is granted by this file.

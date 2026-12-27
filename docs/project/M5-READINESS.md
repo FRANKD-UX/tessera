@@ -1,8 +1,8 @@
 # M5 readiness after integrated qualification
 
-This records work for stakeholder review. M5 implementation requires separate authorization.
+This records release preparation. The [M4.6 acceptance](../handoffs/M4.6-ACCEPTANCE.md) authorizes M5; packaged release qualification remains M6.
 
-The [M4.6.1 recovery](../../fixtures/m4.6/stakeholder-review/recovery/) closed the five visual and two generated cadence gates in the qualified environment. Keep renderer-specific text parity, frame cadence under trace/load, and inconclusive native elapsed timing in compatibility work. Stakeholder acceptance is still pending.
+The [M4.6.1 recovery](../../fixtures/m4.6/stakeholder-review/recovery/) closed the five visual and two generated cadence gates in the qualified environment. Keep renderer-specific text parity, frame cadence under trace/load, and inconclusive native elapsed timing in compatibility work.
 
 ## Release blockers
 

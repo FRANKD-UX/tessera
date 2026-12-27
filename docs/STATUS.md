@@ -1,6 +1,6 @@
 # Project status
 
-**Current milestone:** M4.6 — integrated qualification passed within the stated scope after [M4.6.1 recovery](specifications/M4.6.1-QUALIFICATION-RECOVERY.md); awaiting stakeholder acceptance on `feature/m4-responsive-interactions`.
+**Current milestone:** M5 hardening. [M4.6 is accepted](handoffs/M4.6-ACCEPTANCE.md).
 
 | Milestone | Status |
 |---|---|
@@ -9,7 +9,7 @@
 | M2 / M2.1 — Runnable React export and typography follow-up | [Accepted](handoffs/M2-ACCEPTANCE.md) within the qualified scope. Earlier [M2](handoffs/M2-STAKEHOLDER-REVIEW.md) and [M2.1](handoffs/M2.1-TYPOGRAPHY-FIDELITY.md) evidence preserved. |
 | M3 — Design fidelity | [Closed with M3.6 acceptance](handoffs/M3.6-ACCEPTANCE.md); the [M3 scope matrix](testing/M3-CAPABILITY-AND-READINESS.md) retains its qualified limits. |
 | M4 — Layout and behavior | [M4.1 accepted](handoffs/M4.1-ACCEPTANCE.md). [M4.2 accepted](handoffs/M4.2-ACCEPTANCE.md). [M4.3 accepted](handoffs/M4.3-ACCEPTANCE.md). [M4.4 accepted](handoffs/M4.4-ACCEPTANCE.md). [M4.5 accepted within scope](handoffs/M4.5-ACCEPTANCE.md). [M4.6 AETHER qualified within stated scope](handoffs/M4.6-INTEGRATED-QUALIFICATION.md). |
-| M5 — Hardening | Planned |
+| M5 — Hardening | [Authorized](specifications/M5-HARDENING.md) |
 | M6 — Packaged qualification | Planned |
 
 KINETIC passed 21 settled comparisons, nine normalized motion sequences, generated wall-clock timing and reduced-motion and cleanup checks. Native wall-clock evidence is qualified only where the captured frame cadence met the gate.
