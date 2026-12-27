@@ -22,4 +22,12 @@ The [published limitations](https://github.com/FRANKD-UX/tessera/blob/v0.1.0/doc
 
 **The initial M0–M6 roadmap is closed. The next phase is real-world adoption.** Use the released package for supported workflows and collect reproducible feedback. No additional engineering milestone or marketplace publication is authorized.
 
-`main` remains at `a31bf1c1821ab1c655322fdd6102ab85a370a777`, an ancestor of the release branch from before the shipped implementation. The pinned tag and About homepage direct readers to the release regardless of that default-branch gap. With separate authorization, review a `release/first-public-candidate` → `main` integration, preserve the published tag and artifacts, and verify the updated default README and license scope. The current ancestry permits a fast-forward if branch policy allows; no integration was performed here.
+## Post-release default-branch integration
+
+With Frank's separate authorization, `main` fast-forwarded from `a31bf1c1821ab1c655322fdd6102ab85a370a777` to `d8774da00add856882459939d7fd1d4095b56350`. The branches had zero divergence on the `main` side and 71 release-branch commits to integrate; no merge commit or history rewrite was needed. The integration diff brought in the already-qualified source, documentation, licenses and evidence. Compared with `v0.1.0`, production code, dependency locks and license texts were unchanged. The full historical diff flags trailing whitespace in an unchanged upstream Work Sans OFL notice; that notice was preserved byte-for-byte.
+
+Fresh `npm ci`, lint, strict TypeScript, 57 tests, build and live npm audit passed. The audit reported zero advisories. All six rebuilt browser files matched the published plugin; all eight regression replay ZIPs and the AETHER replay matched their release qualification hashes. No new browser qualification or feature milestone was started.
+
+Verified the public [default README](https://github.com/FRANKD-UX/tessera), [installation guide](https://github.com/FRANKD-UX/tessera/blob/main/docs/release/INSTALL.md), [quick-start](https://github.com/FRANKD-UX/tessera/blob/main/docs/release/QUICKSTART.md) and [license scope](https://github.com/FRANKD-UX/tessera/blob/main/LICENSING.md). GitHub now detects Apache-2.0 from the root `LICENSE`. That single repository-level label does not express the separate MIT grant for reusable scaffold code; [LICENSING.md](../../LICENSING.md) remains authoritative for scope. No license terms changed.
+
+Anonymous downloads after integration matched all three published hashes above; the annotated release tag and prior acceptance tags still resolved to the same objects and commits. The release housekeeping workstream is closed.

@@ -11,6 +11,6 @@
 | M4 — Layout and behavior | [M4.1 accepted](handoffs/M4.1-ACCEPTANCE.md). [M4.2 accepted](handoffs/M4.2-ACCEPTANCE.md). [M4.3 accepted](handoffs/M4.3-ACCEPTANCE.md). [M4.4 accepted](handoffs/M4.4-ACCEPTANCE.md). [M4.5 accepted within scope](handoffs/M4.5-ACCEPTANCE.md). [M4.6 AETHER qualified within stated scope](handoffs/M4.6-INTEGRATED-QUALIFICATION.md). |
 | M5 — Hardening | [Technically accepted](handoffs/M5-ACCEPTANCE.md) |
 | M6 — Packaged qualification | [Technically accepted](handoffs/M6-ACCEPTANCE.md) |
-| First public release | [Distribution accepted and v0.1.0 published](handoffs/TESSERA-0.1.0-PUBLICATION.md); default-branch integration remains separate |
+| First public release | [v0.1.0 published; default branch integrated and verified](handoffs/TESSERA-0.1.0-PUBLICATION.md#post-release-default-branch-integration) |
 
 KINETIC passed 21 settled comparisons, nine normalized motion sequences, generated wall-clock timing and reduced-motion and cleanup checks. Native wall-clock evidence is qualified only where the captured frame cadence met the gate.
