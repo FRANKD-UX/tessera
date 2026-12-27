@@ -1,0 +1,6 @@
+{
+  "captureCancelledWithoutIR": true,
+  "zipWorkerStartupCancelled": true,
+  "zipWorkerLoadFailureRecovered": true,
+  "downloadHiddenOnCancelAndFailure": true
+}

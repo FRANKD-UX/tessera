@@ -1,0 +1,6 @@
+./assets/index-DeewlGlO.css: OK
+./assets/index-zHPBF5zq.js: OK
+./assets/zip.worker-0LJKjCyA.js: OK
+./index.html: OK
+./manifest.json: OK
+./plugin.js: OK

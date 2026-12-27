@@ -1,0 +1,1 @@
+Fresh M5 production build and the running checksum-qualified M4.6 preview have identical dist files.

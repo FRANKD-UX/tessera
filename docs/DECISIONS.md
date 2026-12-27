@@ -1,5 +1,11 @@
 # Architecture decisions
 
+## M5 hardening
+
+- Keep IR v1 and bridge v2 compatible. Reject over-budget collections at the wire/IR boundary, revalidate image batches and portable archive tree paths at the exporter boundary, and preserve the existing bytes for valid exports.
+- Run ZIP assembly in a local worker owned by the iframe's current job. Cancellation, stale selection and unmount invalidate publication; only a complete result from the current worker becomes a download.
+- Record live dependency audits and notice inventory separately from legal permission to distribute Tessera or its scaffold. See the [M5 qualification](handoffs/M5-HARDENING.md) for the reproducible baseline and pending rights decision.
+
 ## Accepted product direction
 
 - Independent Penpot plugin; no ADA integration in the initial release.

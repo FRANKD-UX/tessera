@@ -8,7 +8,7 @@ The [M4.6.1 recovery](../../fixtures/m4.6/stakeholder-review/recovery/) closed t
 
 | Area | Required before release |
 |---|---|
-| Security and dependencies | Run a live registry dependency audit for the repository and the exported locked app. The earlier live audit limitation remains open; a lockfile-only result cannot establish the absence of currently known vulnerabilities. Review source/bridge origin validation, untrusted SVG, CSS and URLs, ZIP names and limits, cancellation, and source mutation permissions. |
+| Security and dependencies | [M5 qualification](../handoffs/M5-HARDENING.md) includes live registry audits for both installs with no reported advisories and tested bridge, archive and cancellation boundaries. Rerun the live audits on the eventual release locks. |
 | Licensing and redistribution | Confirm project and scaffold licensing, all font notices and image attestations. Document how designers supply asset attribution, and verify that exports intended for separate redistribution carry or accompany that attribution. |
 | Export validation, recovery and large designs | Exercise malformed captures, stale selections, navigation during capture, cancellation and failure/retry semantics; verify diagnostics, visible progress and that no partial artifact is presented as a success. Measure behavior near board, node, IR and asset ceilings. |
 | Browser compatibility and accessibility | Run the supported-scope fidelity, keyboard, modal and reduced-motion checks across intended browser/version combinations. Keep native timing uncertainty and renderer-specific text limitations visible. |
